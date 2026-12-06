@@ -1,0 +1,26 @@
+{
+  "sounds": 898,
+  "moveSounds": 121,
+  "vfx": 1062,
+  "plants": 16,
+  "items": 121,
+  "ui": 43,
+  "hd": 129,
+  "shiny": 3333,
+  "gender": 108,
+  "pack": 2658,
+  "desiccated": 75,
+  "skippedSpecies": [
+    "233_Porygon2_"
+  ],
+  "copied": {
+    "OranBerry": true,
+    "SitrusBerry": true,
+    "CheriBerry": true,
+    "ChestoBerry": true,
+    "PechaBerry": true,
+    "RawstBerry": true,
+    "AspearBerry": true,
+    "LumBerry": true
+  }
+}

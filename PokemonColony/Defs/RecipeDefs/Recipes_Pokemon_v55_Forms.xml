@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DNASplicers</defName>
+    <label>制作「基因之楔」</label>
+    <description>在宝可梦工作台制作 基因之楔。</description>
+    <jobString>正在制作「基因之楔」。</jobString>
+    <workAmount>3600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DNASplicers>1</PKC_DNASplicers></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_NecroFuser</defName>
+    <label>制作「奈克洛合体器」</label>
+    <description>在宝可梦工作台制作 奈克洛合体器。</description>
+    <jobString>正在制作「奈克洛合体器」。</jobString>
+    <workAmount>3600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_NecroFuser>1</PKC_NecroFuser></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ReinsOfUnity</defName>
+    <label>制作「牵绊缰绳」</label>
+    <description>在宝可梦工作台制作 牵绊缰绳。</description>
+    <jobString>正在制作「牵绊缰绳」。</jobString>
+    <workAmount>3600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ReinsOfUnity>1</PKC_ReinsOfUnity></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RevealGlass</defName>
+    <label>制作「现形镜」</label>
+    <description>在宝可梦工作台制作 现形镜。</description>
+    <jobString>正在制作「现形镜」。</jobString>
+    <workAmount>2200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>80</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Silver</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RevealGlass>1</PKC_RevealGlass></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ArceusPlateMatrix</defName>
+    <label>制作「创世石板矩阵」</label>
+    <description>在宝可梦工作台制作 创世石板矩阵。</description>
+    <jobString>正在制作「创世石板矩阵」。</jobString>
+    <workAmount>4000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ArceusPlateMatrix>1</PKC_ArceusPlateMatrix></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SilvallyMemoryHub</defName>
+    <label>制作「记忆存储中枢」</label>
+    <description>在宝可梦工作台制作 记忆存储中枢。</description>
+    <jobString>正在制作「记忆存储中枢」。</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SilvallyMemoryHub>1</PKC_SilvallyMemoryHub></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_YellowNectar</defName>
+    <label>制作「噼啪黄花蜜」</label>
+    <description>在宝可梦工作台制作 噼啪黄花蜜。</description>
+    <jobString>正在制作「噼啪黄花蜜」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_YellowNectar>1</PKC_YellowNectar></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PinkNectar</defName>
+    <label>制作「呼拉粉花蜜」</label>
+    <description>在宝可梦工作台制作 呼拉粉花蜜。</description>
+    <jobString>正在制作「呼拉粉花蜜」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PinkNectar>1</PKC_PinkNectar></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PurpleNectar</defName>
+    <label>制作「轻盈紫花蜜」</label>
+    <description>在宝可梦工作台制作 轻盈紫花蜜。</description>
+    <jobString>正在制作「轻盈紫花蜜」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PurpleNectar>1</PKC_PurpleNectar></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FurfrouShears</defName>
+    <label>制作「密阿雷造型剪刀」</label>
+    <description>在宝可梦工作台制作 密阿雷造型剪刀。</description>
+    <jobString>正在制作「密阿雷造型剪刀」。</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>25</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FurfrouShears>1</PKC_FurfrouShears></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CosplayPikachuTrunk</defName>
+    <label>制作「换装皮卡丘礼箱」</label>
+    <description>在宝可梦工作台制作 换装皮卡丘礼箱。</description>
+    <jobString>正在制作「换装皮卡丘礼箱」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>Steel</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CosplayPikachuTrunk>1</PKC_CosplayPikachuTrunk></products>
+  </RecipeDef>
+
+</Defs>

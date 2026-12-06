@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>PKC_RidingMount</defName>
+    <label>骑乘姿态</label>
+    <description>宝可梦进入可骑乘状态：移动速度提升，并更容易闪避近战攻击。由 PokeWorld 骑乘物种表解锁。</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>1.20</MoveSpeed>
+          <MeleeDodgeChance>0.10</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Airborne</defName>
+    <label>飞行姿态</label>
+    <description>宝可梦进入飞行/空战姿态：移动速度大幅提升，并获得额外闪避。由 PokeWorld 飞行物种表解锁。</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>1.80</MoveSpeed>
+          <MeleeDodgeChance>0.15</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

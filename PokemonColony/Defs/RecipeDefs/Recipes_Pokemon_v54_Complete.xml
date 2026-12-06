@@ -1,0 +1,2818 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SafariBall</defName>
+    <label>制作「狩猎球」</label>
+    <description>在营地设施中制作 狩猎球。</description>
+    <jobString>正在制作「狩猎球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SafariBall>1</PKC_SafariBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SportBall</defName>
+    <label>制作「竞赛球」</label>
+    <description>在营地设施中制作 竞赛球。</description>
+    <jobString>正在制作「竞赛球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SportBall>1</PKC_SportBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LureBall</defName>
+    <label>制作「诱饵球」</label>
+    <description>在营地设施中制作 诱饵球。</description>
+    <jobString>正在制作「诱饵球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LureBall>1</PKC_LureBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ParkBall</defName>
+    <label>制作「公园球」</label>
+    <description>在营地设施中制作 公园球。</description>
+    <jobString>正在制作「公园球」。</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ParkBall>1</PKC_ParkBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CherishBall</defName>
+    <label>制作「珍贵球」</label>
+    <description>在营地设施中制作 珍贵球。</description>
+    <jobString>正在制作「珍贵球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CherishBall>1</PKC_CherishBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FeatherBall</defName>
+    <label>制作「飞梭球」</label>
+    <description>在营地设施中制作 飞梭球。</description>
+    <jobString>正在制作「飞梭球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FeatherBall>1</PKC_FeatherBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WingBall</defName>
+    <label>制作「飞翼球」</label>
+    <description>在营地设施中制作 飞翼球。</description>
+    <jobString>正在制作「飞翼球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WingBall>1</PKC_WingBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_JetBall</defName>
+    <label>制作「喷射球」</label>
+    <description>在营地设施中制作 喷射球。</description>
+    <jobString>正在制作「喷射球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_JetBall>1</PKC_JetBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GigatonBall</defName>
+    <label>制作「巨重球」</label>
+    <description>在营地设施中制作 巨重球。</description>
+    <jobString>正在制作「巨重球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GigatonBall>1</PKC_GigatonBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_OriginBall</defName>
+    <label>制作「起源球」</label>
+    <description>在营地设施中制作 起源球。</description>
+    <jobString>正在制作「起源球」。</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_OriginBall>1</PKC_OriginBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_StrangeBall</defName>
+    <label>制作「奇异球」</label>
+    <description>在营地设施中制作 奇异球。</description>
+    <jobString>正在制作「奇异球」。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_OranBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_StrangeBall>1</PKC_StrangeBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Upgrade</defName>
+    <label>制作「升级数据」</label>
+    <description>在营地设施中制作 升级数据。</description>
+    <jobString>正在制作「升级数据」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Upgrade>1</PKC_Upgrade></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DubiousDisc</defName>
+    <label>制作「可疑补丁」</label>
+    <description>在营地设施中制作 可疑补丁。</description>
+    <jobString>正在制作「可疑补丁」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DubiousDisc>1</PKC_DubiousDisc></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DeepSeaTooth</defName>
+    <label>制作「深海之牙」</label>
+    <description>在营地设施中制作 深海之牙。</description>
+    <jobString>正在制作「深海之牙」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DeepSeaTooth>1</PKC_DeepSeaTooth></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DeepSeaScale</defName>
+    <label>制作「深海之鳞」</label>
+    <description>在营地设施中制作 深海之鳞。</description>
+    <jobString>正在制作「深海之鳞」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DeepSeaScale>1</PKC_DeepSeaScale></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DragonScale</defName>
+    <label>制作「龙之鳞片」</label>
+    <description>在营地设施中制作 龙之鳞片。</description>
+    <jobString>正在制作「龙之鳞片」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DragonScale>1</PKC_DragonScale></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Sachet</defName>
+    <label>制作「香袋」</label>
+    <description>在营地设施中制作 香袋。</description>
+    <jobString>正在制作「香袋」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Sachet>1</PKC_Sachet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WhippedDream</defName>
+    <label>制作「泡沫奶油」</label>
+    <description>在营地设施中制作 泡沫奶油。</description>
+    <jobString>正在制作「泡沫奶油」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WhippedDream>1</PKC_WhippedDream></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_StrawberrySweet</defName>
+    <label>制作「草莓糖饰」</label>
+    <description>在营地设施中制作 草莓糖饰。</description>
+    <jobString>正在制作「草莓糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_StrawberrySweet>1</PKC_StrawberrySweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LoveSweet</defName>
+    <label>制作「爱心糖饰」</label>
+    <description>在营地设施中制作 爱心糖饰。</description>
+    <jobString>正在制作「爱心糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LoveSweet>1</PKC_LoveSweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BerrySweet</defName>
+    <label>制作「莓果糖饰」</label>
+    <description>在营地设施中制作 莓果糖饰。</description>
+    <jobString>正在制作「莓果糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BerrySweet>1</PKC_BerrySweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CloverSweet</defName>
+    <label>制作「三叶草糖饰」</label>
+    <description>在营地设施中制作 三叶草糖饰。</description>
+    <jobString>正在制作「三叶草糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CloverSweet>1</PKC_CloverSweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FlowerSweet</defName>
+    <label>制作「花朵糖饰」</label>
+    <description>在营地设施中制作 花朵糖饰。</description>
+    <jobString>正在制作「花朵糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FlowerSweet>1</PKC_FlowerSweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_StarSweet</defName>
+    <label>制作「星星糖饰」</label>
+    <description>在营地设施中制作 星星糖饰。</description>
+    <jobString>正在制作「星星糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_StarSweet>1</PKC_StarSweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RibbonSweet</defName>
+    <label>制作「蝴蝶结糖饰」</label>
+    <description>在营地设施中制作 蝴蝶结糖饰。</description>
+    <jobString>正在制作「蝴蝶结糖饰」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RibbonSweet>1</PKC_RibbonSweet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GalaricaCuff</defName>
+    <label>制作「伽勒尔豆蔻手环」</label>
+    <description>在营地设施中制作 伽勒尔豆蔻手环。</description>
+    <jobString>正在制作「伽勒尔豆蔻手环」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GalaricaCuff>1</PKC_GalaricaCuff></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GalaricaWreath</defName>
+    <label>制作「伽勒尔豆蔻花环」</label>
+    <description>在营地设施中制作 伽勒尔豆蔻花环。</description>
+    <jobString>正在制作「伽勒尔豆蔻花环」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GalaricaWreath>1</PKC_GalaricaWreath></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CrackedPot</defName>
+    <label>制作「破裂的茶壶」</label>
+    <description>在营地设施中制作 破裂的茶壶。</description>
+    <jobString>正在制作「破裂的茶壶」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CrackedPot>1</PKC_CrackedPot></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChippedPot</defName>
+    <label>制作「缺损的茶壶」</label>
+    <description>在营地设施中制作 缺损的茶壶。</description>
+    <jobString>正在制作「缺损的茶壶」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChippedPot>1</PKC_ChippedPot></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_UnremarkableTeacup</defName>
+    <label>制作「凡作茶碗」</label>
+    <description>在营地设施中制作 凡作茶碗。</description>
+    <jobString>正在制作「凡作茶碗」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_UnremarkableTeacup>1</PKC_UnremarkableTeacup></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MasterpieceTeacup</defName>
+    <label>制作「杰作茶碗」</label>
+    <description>在营地设施中制作 杰作茶碗。</description>
+    <jobString>正在制作「杰作茶碗」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MasterpieceTeacup>1</PKC_MasterpieceTeacup></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MetalAlloy</defName>
+    <label>制作「复合金属」</label>
+    <description>在营地设施中制作 复合金属。</description>
+    <jobString>正在制作「复合金属」。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MetalAlloy>1</PKC_MetalAlloy></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_TealMask</defName>
+    <label>制作「碧草面具」</label>
+    <description>在营地设施中制作 碧草面具。</description>
+    <jobString>正在制作「碧草面具」。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Jade</li><li>Gold</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TealMask>1</PKC_TealMask></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WellspringMask</defName>
+    <label>制作「水井面具」</label>
+    <description>在营地设施中制作 水井面具。</description>
+    <jobString>正在制作「水井面具」。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Jade</li><li>Gold</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WellspringMask>1</PKC_WellspringMask></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HearthflameMask</defName>
+    <label>制作「火灶面具」</label>
+    <description>在营地设施中制作 火灶面具。</description>
+    <jobString>正在制作「火灶面具」。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Jade</li><li>Gold</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HearthflameMask>1</PKC_HearthflameMask></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CornerstoneMask</defName>
+    <label>制作「础石面具」</label>
+    <description>在营地设施中制作 础石面具。</description>
+    <jobString>正在制作「础石面具」。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>14</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Jade</li><li>Gold</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CornerstoneMask>1</PKC_CornerstoneMask></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BoosterEnergy</defName>
+    <label>制作「驱劲能量」</label>
+    <description>在营地设施中制作 驱劲能量。</description>
+    <jobString>正在制作「驱劲能量」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BoosterEnergy>1</PKC_BoosterEnergy></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CovertCloak</defName>
+    <label>制作「密探斗篷」</label>
+    <description>在营地设施中制作 密探斗篷。</description>
+    <jobString>正在制作「密探斗篷」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CovertCloak>1</PKC_CovertCloak></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ClearAmulet</defName>
+    <label>制作「清净坠饰」</label>
+    <description>在营地设施中制作 清净坠饰。</description>
+    <jobString>正在制作「清净坠饰」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ClearAmulet>1</PKC_ClearAmulet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_EjectButton</defName>
+    <label>制作「逃脱按键」</label>
+    <description>在营地设施中制作 逃脱按键。</description>
+    <jobString>正在制作「逃脱按键」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_EjectButton>1</PKC_EjectButton></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_EjectPack</defName>
+    <label>制作「避难背包」</label>
+    <description>在营地设施中制作 避难背包。</description>
+    <jobString>正在制作「避难背包」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_EjectPack>1</PKC_EjectPack></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RedCard</defName>
+    <label>制作「红牌」</label>
+    <description>在营地设施中制作 红牌。</description>
+    <jobString>正在制作「红牌」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RedCard>1</PKC_RedCard></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ElectricSeed</defName>
+    <label>制作「电气种子」</label>
+    <description>在营地设施中制作 电气种子。</description>
+    <jobString>正在制作「电气种子」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ElectricSeed>1</PKC_ElectricSeed></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GrassySeed</defName>
+    <label>制作「青草种子」</label>
+    <description>在营地设施中制作 青草种子。</description>
+    <jobString>正在制作「青草种子」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GrassySeed>1</PKC_GrassySeed></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MistySeed</defName>
+    <label>制作「薄雾种子」</label>
+    <description>在营地设施中制作 薄雾种子。</description>
+    <jobString>正在制作「薄雾种子」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MistySeed>1</PKC_MistySeed></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PsychicSeed</defName>
+    <label>制作「精神种子」</label>
+    <description>在营地设施中制作 精神种子。</description>
+    <jobString>正在制作「精神种子」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PsychicSeed>1</PKC_PsychicSeed></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ThroatSpray</defName>
+    <label>制作「喉咙喷雾」</label>
+    <description>在营地设施中制作 喉咙喷雾。</description>
+    <jobString>正在制作「喉咙喷雾」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ThroatSpray>1</PKC_ThroatSpray></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LoadedDice</defName>
+    <label>制作「机变骰子」</label>
+    <description>在营地设施中制作 机变骰子。</description>
+    <jobString>正在制作「机变骰子」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LoadedDice>1</PKC_LoadedDice></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PunchingGlove</defName>
+    <label>制作「拳击手套」</label>
+    <description>在营地设施中制作 拳击手套。</description>
+    <jobString>正在制作「拳击手套」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PunchingGlove>1</PKC_PunchingGlove></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PowerHerb</defName>
+    <label>制作「力量香草」</label>
+    <description>在营地设施中制作 力量香草。</description>
+    <jobString>正在制作「力量香草」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PowerHerb>1</PKC_PowerHerb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WhiteHerb</defName>
+    <label>制作「白色香草」</label>
+    <description>在营地设施中制作 白色香草。</description>
+    <jobString>正在制作「白色香草」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WhiteHerb>1</PKC_WhiteHerb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MentalHerb</defName>
+    <label>制作「心灵香草」</label>
+    <description>在营地设施中制作 心灵香草。</description>
+    <jobString>正在制作「心灵香草」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MentalHerb>1</PKC_MentalHerb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_TerrainExtender</defName>
+    <label>制作「大地膜」</label>
+    <description>在营地设施中制作 大地膜。</description>
+    <jobString>正在制作「大地膜」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TerrainExtender>1</PKC_TerrainExtender></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GripClaw</defName>
+    <label>制作「紧缠钩爪」</label>
+    <description>在营地设施中制作 紧缠钩爪。</description>
+    <jobString>正在制作「紧缠钩爪」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GripClaw>1</PKC_GripClaw></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BindingBand</defName>
+    <label>制作「束缚带」</label>
+    <description>在营地设施中制作 束缚带。</description>
+    <jobString>正在制作「束缚带」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BindingBand>1</PKC_BindingBand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_IronBall</defName>
+    <label>制作「铁球」</label>
+    <description>在营地设施中制作 铁球。</description>
+    <jobString>正在制作「铁球」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_IronBall>1</PKC_IronBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LaggingTail</defName>
+    <label>制作「后攻之尾」</label>
+    <description>在营地设施中制作 后攻之尾。</description>
+    <jobString>正在制作「后攻之尾」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LaggingTail>1</PKC_LaggingTail></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_StickyBarb</defName>
+    <label>制作「附着针」</label>
+    <description>在营地设施中制作 附着针。</description>
+    <jobString>正在制作「附着针」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_StickyBarb>1</PKC_StickyBarb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FlyingGem</defName>
+    <label>制作「飞行宝石」</label>
+    <description>在营地设施中制作 飞行宝石。</description>
+    <jobString>正在制作「飞行宝石」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FlyingGem>1</PKC_FlyingGem></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BurnDrive</defName>
+    <label>制作「火焰卡带」</label>
+    <description>在营地设施中制作 火焰卡带。</description>
+    <jobString>正在制作「火焰卡带」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BurnDrive>1</PKC_BurnDrive></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ShockDrive</defName>
+    <label>制作「闪电卡带」</label>
+    <description>在营地设施中制作 闪电卡带。</description>
+    <jobString>正在制作「闪电卡带」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ShockDrive>1</PKC_ShockDrive></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChillDrive</defName>
+    <label>制作「冰冻卡带」</label>
+    <description>在营地设施中制作 冰冻卡带。</description>
+    <jobString>正在制作「冰冻卡带」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChillDrive>1</PKC_ChillDrive></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DouseDrive</defName>
+    <label>制作「水流卡带」</label>
+    <description>在营地设施中制作 水流卡带。</description>
+    <jobString>正在制作「水流卡带」。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DouseDrive>1</PKC_DouseDrive></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FigyBerry</defName>
+    <label>制作「异奇果」</label>
+    <description>在营地设施中制作 异奇果。</description>
+    <jobString>正在制作「异奇果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FigyBerry>2</PKC_FigyBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WikiBerry</defName>
+    <label>制作「勿花果」</label>
+    <description>在营地设施中制作 勿花果。</description>
+    <jobString>正在制作「勿花果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WikiBerry>2</PKC_WikiBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MagoBerry</defName>
+    <label>制作「芒芒果」</label>
+    <description>在营地设施中制作 芒芒果。</description>
+    <jobString>正在制作「芒芒果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MagoBerry>2</PKC_MagoBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_AguavBerry</defName>
+    <label>制作「乐芭果」</label>
+    <description>在营地设施中制作 乐芭果。</description>
+    <jobString>正在制作「乐芭果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_AguavBerry>2</PKC_AguavBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_IapapaBerry</defName>
+    <label>制作「芭亚果」</label>
+    <description>在营地设施中制作 芭亚果。</description>
+    <jobString>正在制作「芭亚果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_IapapaBerry>2</PKC_IapapaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_OccaBerry</defName>
+    <label>制作「巧可果」</label>
+    <description>在营地设施中制作 巧可果。</description>
+    <jobString>正在制作「巧可果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_OccaBerry>2</PKC_OccaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PasshoBerry</defName>
+    <label>制作「千香果」</label>
+    <description>在营地设施中制作 千香果。</description>
+    <jobString>正在制作「千香果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PasshoBerry>2</PKC_PasshoBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_WacanBerry</defName>
+    <label>制作「烛木果」</label>
+    <description>在营地设施中制作 烛木果。</description>
+    <jobString>正在制作「烛木果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_WacanBerry>2</PKC_WacanBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RindoBerry</defName>
+    <label>制作「罗子果」</label>
+    <description>在营地设施中制作 罗子果。</description>
+    <jobString>正在制作「罗子果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RindoBerry>2</PKC_RindoBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_KebiaBerry</defName>
+    <label>制作「通通果」</label>
+    <description>在营地设施中制作 通通果。</description>
+    <jobString>正在制作「通通果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_KebiaBerry>2</PKC_KebiaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CobaBerry</defName>
+    <label>制作「棱瓜果」</label>
+    <description>在营地设施中制作 棱瓜果。</description>
+    <jobString>正在制作「棱瓜果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CobaBerry>2</PKC_CobaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PayapaBerry</defName>
+    <label>制作「福禄果」</label>
+    <description>在营地设施中制作 福禄果。</description>
+    <jobString>正在制作「福禄果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PayapaBerry>2</PKC_PayapaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_TangaBerry</defName>
+    <label>制作「扁樱果」</label>
+    <description>在营地设施中制作 扁樱果。</description>
+    <jobString>正在制作「扁樱果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TangaBerry>2</PKC_TangaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChartiBerry</defName>
+    <label>制作「草蚕果」</label>
+    <description>在营地设施中制作 草蚕果。</description>
+    <jobString>正在制作「草蚕果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChartiBerry>2</PKC_ChartiBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_KasibBerry</defName>
+    <label>制作「佛手果」</label>
+    <description>在营地设施中制作 佛手果。</description>
+    <jobString>正在制作「佛手果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_KasibBerry>2</PKC_KasibBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HabanBerry</defName>
+    <label>制作「莓榴果」</label>
+    <description>在营地设施中制作 莓榴果。</description>
+    <jobString>正在制作「莓榴果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HabanBerry>2</PKC_HabanBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ColburBerry</defName>
+    <label>制作「刺耳果」</label>
+    <description>在营地设施中制作 刺耳果。</description>
+    <jobString>正在制作「刺耳果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ColburBerry>2</PKC_ColburBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BabiriBerry</defName>
+    <label>制作「霹雳果」</label>
+    <description>在营地设施中制作 霹雳果。</description>
+    <jobString>正在制作「霹雳果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BabiriBerry>2</PKC_BabiriBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChilanBerry</defName>
+    <label>制作「灯浆果」</label>
+    <description>在营地设施中制作 灯浆果。</description>
+    <jobString>正在制作「灯浆果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChilanBerry>2</PKC_ChilanBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GanlonBerry</defName>
+    <label>制作「龙睛果」</label>
+    <description>在营地设施中制作 龙睛果。</description>
+    <jobString>正在制作「龙睛果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GanlonBerry>2</PKC_GanlonBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SalacBerry</defName>
+    <label>制作「沙鳞果」</label>
+    <description>在营地设施中制作 沙鳞果。</description>
+    <jobString>正在制作「沙鳞果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SalacBerry>2</PKC_SalacBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PetayaBerry</defName>
+    <label>制作「龙火果」</label>
+    <description>在营地设施中制作 龙火果。</description>
+    <jobString>正在制作「龙火果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PetayaBerry>2</PKC_PetayaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ApicotBerry</defName>
+    <label>制作「杏仔果」</label>
+    <description>在营地设施中制作 杏仔果。</description>
+    <jobString>正在制作「杏仔果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ApicotBerry>2</PKC_ApicotBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LansatBerry</defName>
+    <label>制作「兰萨果」</label>
+    <description>在营地设施中制作 兰萨果。</description>
+    <jobString>正在制作「兰萨果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LansatBerry>2</PKC_LansatBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_StarfBerry</defName>
+    <label>制作「星桃果」</label>
+    <description>在营地设施中制作 星桃果。</description>
+    <jobString>正在制作「星桃果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_StarfBerry>2</PKC_StarfBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CustapBerry</defName>
+    <label>制作「释陀果」</label>
+    <description>在营地设施中制作 释陀果。</description>
+    <jobString>正在制作「释陀果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CustapBerry>2</PKC_CustapBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_JabocaBerry</defName>
+    <label>制作「嘉珍果」</label>
+    <description>在营地设施中制作 嘉珍果。</description>
+    <jobString>正在制作「嘉珍果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_JabocaBerry>2</PKC_JabocaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RowapBerry</defName>
+    <label>制作「雾莲果」</label>
+    <description>在营地设施中制作 雾莲果。</description>
+    <jobString>正在制作「雾莲果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RowapBerry>2</PKC_RowapBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_KeeBerry</defName>
+    <label>制作「亚开果」</label>
+    <description>在营地设施中制作 亚开果。</description>
+    <jobString>正在制作「亚开果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_KeeBerry>2</PKC_KeeBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MarangaBerry</defName>
+    <label>制作「香罗果」</label>
+    <description>在营地设施中制作 香罗果。</description>
+    <jobString>正在制作「香罗果」。</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MarangaBerry>2</PKC_MarangaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PomegBerry</defName>
+    <label>制作「榴石果」</label>
+    <description>在营地设施中制作 榴石果。</description>
+    <jobString>正在制作「榴石果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PomegBerry>2</PKC_PomegBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_KelpsyBerry</defName>
+    <label>制作「藻根果」</label>
+    <description>在营地设施中制作 藻根果。</description>
+    <jobString>正在制作「藻根果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_KelpsyBerry>2</PKC_KelpsyBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_QualotBerry</defName>
+    <label>制作「比巴果」</label>
+    <description>在营地设施中制作 比巴果。</description>
+    <jobString>正在制作「比巴果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_QualotBerry>2</PKC_QualotBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HondewBerry</defName>
+    <label>制作「哈密果」</label>
+    <description>在营地设施中制作 哈密果。</description>
+    <jobString>正在制作「哈密果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HondewBerry>2</PKC_HondewBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GrepaBerry</defName>
+    <label>制作「葡葡果」</label>
+    <description>在营地设施中制作 葡葡果。</description>
+    <jobString>正在制作「葡葡果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GrepaBerry>2</PKC_GrepaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_TamatoBerry</defName>
+    <label>制作「茄番果」</label>
+    <description>在营地设施中制作 茄番果。</description>
+    <jobString>正在制作「茄番果」。</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TamatoBerry>2</PKC_TamatoBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RageCandyBar</defName>
+    <label>制作「愤怒馒头」</label>
+    <description>在营地设施中制作 愤怒馒头。</description>
+    <jobString>正在制作「愤怒馒头」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RageCandyBar>2</PKC_RageCandyBar></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LavaCookie</defName>
+    <label>制作「釜炎仙贝」</label>
+    <description>在营地设施中制作 釜炎仙贝。</description>
+    <jobString>正在制作「釜炎仙贝」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LavaCookie>2</PKC_LavaCookie></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_OldGateau</defName>
+    <label>制作「森之羊羹」</label>
+    <description>在营地设施中制作 森之羊羹。</description>
+    <jobString>正在制作「森之羊羹」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_OldGateau>2</PKC_OldGateau></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Casteliacone</defName>
+    <label>制作「飞云冰淇淋」</label>
+    <description>在营地设施中制作 飞云冰淇淋。</description>
+    <jobString>正在制作「飞云冰淇淋」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Casteliacone>2</PKC_Casteliacone></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LumioseGalette</defName>
+    <label>制作「密阿雷格雷派饼」</label>
+    <description>在营地设施中制作 密阿雷格雷派饼。</description>
+    <jobString>正在制作「密阿雷格雷派饼」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LumioseGalette>2</PKC_LumioseGalette></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BigMalasada</defName>
+    <label>制作「大马拉萨达」</label>
+    <description>在营地设施中制作 大马拉萨达。</description>
+    <jobString>正在制作「大马拉萨达」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BigMalasada>2</PKC_BigMalasada></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GalaricaCurry</defName>
+    <label>制作「伽勒尔豆蔻咖喱」</label>
+    <description>在营地设施中制作 伽勒尔豆蔻咖喱。</description>
+    <jobString>正在制作「伽勒尔豆蔻咖喱」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GalaricaCurry>2</PKC_GalaricaCurry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RedNectar</defName>
+    <label>制作「红莲花蜜」</label>
+    <description>在营地设施中制作 红莲花蜜。</description>
+    <jobString>正在制作「红莲花蜜」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RedNectar>2</PKC_RedNectar></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SweetHoney</defName>
+    <label>制作「甜甜蜜」</label>
+    <description>在营地设施中制作 甜甜蜜。</description>
+    <jobString>正在制作「甜甜蜜」。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SweetHoney>2</PKC_SweetHoney></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MaxPotion</defName>
+    <label>制作「全满药」</label>
+    <description>在营地设施中制作 全满药。</description>
+    <jobString>正在制作「全满药」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MaxPotion>1</PKC_MaxPotion></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Ether</defName>
+    <label>制作「PP 单项回复剂」</label>
+    <description>在营地设施中制作 PP 单项回复剂。</description>
+    <jobString>正在制作「PP 单项回复剂」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Ether>1</PKC_Ether></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PPUp</defName>
+    <label>制作「PP 提升剂」</label>
+    <description>在营地设施中制作 PP 提升剂。</description>
+    <jobString>正在制作「PP 提升剂」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PPUp>1</PKC_PPUp></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PPMax</defName>
+    <label>制作「PP 极限提升剂」</label>
+    <description>在营地设施中制作 PP 极限提升剂。</description>
+    <jobString>正在制作「PP 极限提升剂」。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PPMax>1</PKC_PPMax></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RevivalHerb</defName>
+    <label>制作「复活草」</label>
+    <description>在营地设施中制作 复活草。</description>
+    <jobString>正在制作「复活草」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RevivalHerb>1</PKC_RevivalHerb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_EnergyRoot</defName>
+    <label>制作「精力根」</label>
+    <description>在营地设施中制作 精力根。</description>
+    <jobString>正在制作「精力根」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_EnergyRoot>1</PKC_EnergyRoot></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_EnergyPowder</defName>
+    <label>制作「力量粉」</label>
+    <description>在营地设施中制作 力量粉。</description>
+    <jobString>正在制作「力量粉」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_EnergyPowder>1</PKC_EnergyPowder></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HealPowder</defName>
+    <label>制作「万能粉」</label>
+    <description>在营地设施中制作 万能粉。</description>
+    <jobString>正在制作「万能粉」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HealPowder>1</PKC_HealPowder></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HealthFeather</defName>
+    <label>制作「体力之羽」</label>
+    <description>在营地设施中制作 体力之羽。</description>
+    <jobString>正在制作「体力之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HealthFeather>1</PKC_HealthFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MuscleFeather</defName>
+    <label>制作「肌力之羽」</label>
+    <description>在营地设施中制作 肌力之羽。</description>
+    <jobString>正在制作「肌力之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MuscleFeather>1</PKC_MuscleFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ResistFeather</defName>
+    <label>制作「抵抗之羽」</label>
+    <description>在营地设施中制作 抵抗之羽。</description>
+    <jobString>正在制作「抵抗之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ResistFeather>1</PKC_ResistFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GeniusFeather</defName>
+    <label>制作「智力之羽」</label>
+    <description>在营地设施中制作 智力之羽。</description>
+    <jobString>正在制作「智力之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GeniusFeather>1</PKC_GeniusFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CleverFeather</defName>
+    <label>制作「精神之羽」</label>
+    <description>在营地设施中制作 精神之羽。</description>
+    <jobString>正在制作「精神之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CleverFeather>1</PKC_CleverFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SwiftFeather</defName>
+    <label>制作「瞬发之羽」</label>
+    <description>在营地设施中制作 瞬发之羽。</description>
+    <jobString>正在制作「瞬发之羽」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SwiftFeather>1</PKC_SwiftFeather></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Repel</defName>
+    <label>制作「除虫喷雾」</label>
+    <description>在营地设施中制作 除虫喷雾。</description>
+    <jobString>正在制作「除虫喷雾」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Repel>1</PKC_Repel></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SuperRepel</defName>
+    <label>制作「白银喷雾」</label>
+    <description>在营地设施中制作 白银喷雾。</description>
+    <jobString>正在制作「白银喷雾」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SuperRepel>1</PKC_SuperRepel></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_EscapeRope</defName>
+    <label>制作「离洞绳」</label>
+    <description>在营地设施中制作 离洞绳。</description>
+    <jobString>正在制作「离洞绳」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_EscapeRope>1</PKC_EscapeRope></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PokeDoll</defName>
+    <label>制作「宝可梦玩偶」</label>
+    <description>在营地设施中制作 宝可梦玩偶。</description>
+    <jobString>正在制作「宝可梦玩偶」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PokeDoll>1</PKC_PokeDoll></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_OvalCharm</defName>
+    <label>制作「椭圆护符」</label>
+    <description>在营地设施中制作 椭圆护符。</description>
+    <jobString>正在制作「椭圆护符」。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_OvalCharm>1</PKC_OvalCharm></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CatchingCharm</defName>
+    <label>制作「捕捉护符」</label>
+    <description>在营地设施中制作 捕捉护符。</description>
+    <jobString>正在制作「捕捉护符」。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CatchingCharm>1</PKC_CatchingCharm></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SootheBell</defName>
+    <label>制作「安抚之铃」</label>
+    <description>在营地设施中制作 安抚之铃。</description>
+    <jobString>正在制作「安抚之铃」。</jobString>
+    <workAmount>520</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SootheBell>1</PKC_SootheBell></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PokeFlute</defName>
+    <label>制作「宝可梦笛」</label>
+    <description>在营地设施中制作 宝可梦笛。</description>
+    <jobString>正在制作「宝可梦笛」。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PokeFlute>1</PKC_PokeFlute></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DowsingMachine</defName>
+    <label>制作「探宝器」</label>
+    <description>在营地设施中制作 探宝器。</description>
+    <jobString>正在制作「探宝器」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DowsingMachine>1</PKC_DowsingMachine></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_OldRod</defName>
+    <label>制作「破旧钓竿」</label>
+    <description>在营地设施中制作 破旧钓竿。</description>
+    <jobString>正在制作「破旧钓竿」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_OldRod>1</PKC_OldRod></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GoodRod</defName>
+    <label>制作「好钓竿」</label>
+    <description>在营地设施中制作 好钓竿。</description>
+    <jobString>正在制作「好钓竿」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GoodRod>1</PKC_GoodRod></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_SuperRod</defName>
+    <label>制作「厉害钓竿」</label>
+    <description>在营地设施中制作 厉害钓竿。</description>
+    <jobString>正在制作「厉害钓竿」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SuperRod>1</PKC_SuperRod></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_CaptureStyler</defName>
+    <label>制作「护林员捕捉器」</label>
+    <description>在营地设施中制作 护林员捕捉器。</description>
+    <jobString>正在制作「护林员捕捉器」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CaptureStyler>1</PKC_CaptureStyler></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_BadgeCase</defName>
+    <label>制作「徽章盒」</label>
+    <description>在营地设施中制作 徽章盒。</description>
+    <jobString>正在制作「徽章盒」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BadgeCase>1</PKC_BadgeCase></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_VsRecorder</defName>
+    <label>制作「对战记录仪」</label>
+    <description>在营地设施中制作 对战记录仪。</description>
+    <jobString>正在制作「对战记录仪」。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>WoodLog</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_VsRecorder>1</PKC_VsRecorder></products>
+  </RecipeDef>
+
+</Defs>

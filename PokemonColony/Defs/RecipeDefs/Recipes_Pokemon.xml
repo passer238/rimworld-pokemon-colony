@@ -1,0 +1,1779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== 营地工坊配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Craft_PokeBall</defName>
+    <label>制作精灵球 ×2</label>
+    <description>使用钢铁与橙橙果外壳在营地工坊批量装配 2 个精灵球。</description>
+    <jobString>正在制作精灵球。</jobString>
+    <workAmount>650</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers>
+      <li>PKC_PokeWorkbench</li>
+      <li>PKC_BallAssemblyBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_CampFoundations</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PKC_OranBerry</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>PKC_OranBerry</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_PokeBall>2</PKC_PokeBall>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_GreatBall</defName>
+    <label>制作超级球 ×2</label>
+    <description>使用钢铁、零部件与树果涂装制作 2 个超级球。</description>
+    <jobString>正在制作超级球。</jobString>
+    <workAmount>950</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_PokeWorkbench</li>
+      <li>PKC_BallAssemblyBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_BallCrafting</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PKC_OranBerry</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+        <li>PKC_OranBerry</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_GreatBall>2</PKC_GreatBall>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_UltraBall</defName>
+    <label>制作高级球 ×2</label>
+    <description>用钢铁、黄金、零部件与文柚果精华打造 2 个高级球。</description>
+    <jobString>正在制作高级球。</jobString>
+    <workAmount>1350</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_PokeWorkbench</li>
+      <li>PKC_BallAssemblyBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_BallCrafting</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Gold</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Gold</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_UltraBall>2</PKC_UltraBall>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_RareCandy</defName>
+    <label>合成神奇糖果</label>
+    <description>使用树果精华与高能原料调配炼制神奇糖果。</description>
+    <jobString>正在合成神奇糖果。</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_PokeWorkbench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PKC_SitrusBerry</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PKC_SitrusBerry</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_RareCandy>1</PKC_RareCandy>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef Name="PKC_Craft_StoneBase" Abstract="True">
+    <jobString>正在提炼进化石。</jobString>
+    <workAmount>2200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>CutStone</effectWorking>
+    <soundWorking>Recipe_MakeStoneBlocks</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_PokeWorkbench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_FireStone</defName>
+    <label>提炼火之石</label>
+    <description>将钢、黄金与化合燃料提炼凝结为火之石。</description>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Gold</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Chemfuel</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Gold</li><li>Chemfuel</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_FireStone>1</PKC_FireStone>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_WaterStone</defName>
+    <label>提炼水之石</label>
+    <description>将翡翠与玻璃钢碎片凝结提炼为水之石。</description>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Jade</li></thingDefs></filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Jade</li><li>PKC_OranBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_WaterStone>1</PKC_WaterStone>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_ThunderStone</defName>
+    <label>提炼雷之石</label>
+    <description>用钢铁、黄金与零部件聚能提炼出雷之石。</description>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Gold</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_ThunderStone>1</PKC_ThunderStone>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_LeafStone</defName>
+    <label>提炼叶之石</label>
+    <description>用钢铁、翡翠与树果精华凝结提炼出叶之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Jade</li><li>PKC_SitrusBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_LeafStone>1</PKC_LeafStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_MoonStone</defName>
+    <label>提炼月之石</label>
+    <description>用钢铁、银与中性胺凝结提炼出月之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Silver</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_MoonStone>1</PKC_MoonStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_SunStone</defName>
+    <label>提炼日之石</label>
+    <description>用黄金、化合燃料与树果提炼出日之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Chemfuel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Gold</li><li>Chemfuel</li><li>PKC_OranBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_SunStone>1</PKC_SunStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_IceStone</defName>
+    <label>提炼冰之石</label>
+    <description>用钢铁、银与草药精华凝结成永不融化的冰之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Silver</li><li>MedicineHerbal</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_IceStone>1</PKC_IceStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_ShinyStone</defName>
+    <label>提炼光之石</label>
+    <description>用黄金、银与零部件聚能提炼出光之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Gold</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_ShinyStone>1</PKC_ShinyStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_DuskStone</defName>
+    <label>提炼暗之石</label>
+    <description>用玻璃钢、钢铁与化合燃料提炼出暗之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Chemfuel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Chemfuel</li><li>ComponentIndustrial</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_DuskStone>1</PKC_DuskStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_DawnStone</defName>
+    <label>提炼觉醒之石</label>
+    <description>用黄金、翡翠与零部件精密合成觉醒之石。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Gold</li><li>Jade</li><li>ComponentIndustrial</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_DawnStone>1</PKC_DawnStone></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="PKC_Craft_StoneBase">
+    <defName>PKC_Craft_LinkingCord</defName>
+    <label>制作连接绳</label>
+    <description>用钢铁、布匹与零部件装配可激发通信进化的连接绳。</description>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Cloth</li><li>ComponentIndustrial</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><PKC_LinkingCord>1</PKC_LinkingCord></products>
+  </RecipeDef>
+
+  <!-- ==================== 草药调剂台配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Mix_Potion</defName>
+    <label>调配伤药 ×2</label>
+    <description>用草药与橙橙果在草药调剂台调配 2 瓶基础伤药。</description>
+    <jobString>正在调配伤药。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers>
+      <li>PKC_HerbalistBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_LifeSensing</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>MedicineHerbal</li><li>PKC_OranBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_Potion>2</PKC_Potion>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_SuperPotion</defName>
+    <label>调配好伤药 ×2</label>
+    <description>结合医药、中性胺与橙橙果调配 2 瓶好伤药。</description>
+    <jobString>正在调配好伤药。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>4</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_HerbalistBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_LifeSensing</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>PKC_Potion</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Neutroamine</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>PKC_Potion</li><li>Neutroamine</li><li>PKC_OranBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_SuperPotion>2</PKC_SuperPotion>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_HyperPotion</defName>
+    <label>调配厉害伤药</label>
+    <description>使用好伤药、文柚果与中性胺精炼厉害伤药。</description>
+    <jobString>正在调配厉害伤药。</jobString>
+    <workAmount>850</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_HerbalistBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_LifeSensing</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>PKC_SuperPotion</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Neutroamine</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>PKC_SuperPotion</li><li>PKC_SitrusBerry</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_HyperPotion>1</PKC_HyperPotion>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_FullRestore</defName>
+    <label>调配全复药</label>
+    <description>将厉害伤药与高浓度草药、文柚果结合，制备出能消除异常状态的万能全复药。</description>
+    <jobString>正在调配全复药。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <skillRequirements>
+      <Intellectual>8</Intellectual>
+      <Medicine>6</Medicine>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PKC_HerbalistBench</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>PKC_HyperPotion</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>PKC_HyperPotion</li><li>PKC_SitrusBerry</li><li>MedicineHerbal</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_FullRestore>1</PKC_FullRestore>
+    </products>
+  </RecipeDef>
+
+  <!-- ==================== 树果榨汁机与晒果架配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Press_BerryJuice</defName>
+    <label>榨取树果汁 ×2</label>
+    <description>压榨新鲜橙橙果制作 2 份清凉美味的树果汁。</description>
+    <jobString>正在榨取树果汁。</jobString>
+    <workAmount>450</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers>
+      <li>PKC_BerryPress</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_OrchardCultivation</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>PKC_OranBerry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_BerryJuice>2</PKC_BerryJuice>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Dry_BerryRation</defName>
+    <label>晾晒树果干粮 ×4</label>
+    <description>无需燃料，把橙橙果、文柚果或原版浆果晾干制成 4 份久存不坏的营地干粮。</description>
+    <jobString>正在晾晒干粮。</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers>
+      <li>PKC_DryingRack</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_CampFoundations</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PKC_OranBerry</li>
+            <li>PKC_SitrusBerry</li>
+            <li>RawBerries</li>
+          </thingDefs>
+        </filter>
+        <count>16</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PKC_OranBerry</li>
+        <li>PKC_SitrusBerry</li>
+        <li>RawBerries</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PKC_DriedRation>4</PKC_DriedRation>
+    </products>
+  </RecipeDef>
+
+  <!-- ==================== v3.0 特色精灵球配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Craft_PremierBall</defName>
+    <label>制作纪念球 ×2</label>
+    <description>使用钢铁、白银与柑橘风味树果打造纯白纪念球 2 枚。</description>
+    <jobString>正在制作纪念球。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>16</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PremierBall>2</PKC_PremierBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_NestBall</defName>
+    <label>制作巢穴球 ×2</label>
+    <description>结合钢铁与翠绿树果涂层打造专门针对低等级幼崽的巢穴球 2 枚。</description>
+    <jobString>正在制作巢穴球。</jobString>
+    <workAmount>850</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_NestBall>2</PKC_NestBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_NetBall</defName>
+    <label>制作捕网球 ×2</label>
+    <description>结合布匹网纹与钢铁壳体制造专攻水系与虫系宝可梦的捕网球 2 枚。</description>
+    <jobString>正在制作捕网球。</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Cloth</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_NetBall>2</PKC_NetBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DuskBall</defName>
+    <label>制作黑暗球 ×2</label>
+    <description>使用钢铁、化合燃料与零部件打造适用夜间及室内的黑暗球 2 枚。</description>
+    <jobString>正在制作黑暗球。</jobString>
+    <workAmount>980</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Chemfuel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Chemfuel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DuskBall>2</PKC_DuskBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_QuickBall</defName>
+    <label>制作先机球 ×2</label>
+    <description>精密组装高效能速投传感元件，制造先机球 2 枚（满血首投倍率高达 2.4 倍）。</description>
+    <jobString>正在制作先机球。</jobString>
+    <workAmount>1150</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_QuickBall>2</PKC_QuickBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_HealBall</defName>
+    <label>制作治愈球 ×2</label>
+    <description>融合文柚果草药微囊制造温柔治疗的治愈球 2 枚。</description>
+    <jobString>正在制作治愈球。</jobString>
+    <workAmount>980</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>PKC_SitrusBerry</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_HealBall>2</PKC_HealBall></products>
+  </RecipeDef>
+
+  <!-- ==================== v3.0 异常树果、复苏药物与饮料料理配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Mix_CheriBerry</defName>
+    <label>精制樱子果 ×3</label>
+    <description>将橙橙果与草药在调剂台提纯为专治麻痹的樱子果 ×3。</description>
+    <jobString>正在提纯异常树果。</jobString>
+    <workAmount>480</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_CheriBerry>3</PKC_CheriBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_ChestoBerry</defName>
+    <label>精制零余果 ×3</label>
+    <description>提炼用于唤醒「催眠孢子」昏睡状态的零余果 ×3。</description>
+    <jobString>正在提纯异常树果。</jobString>
+    <workAmount>480</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChestoBerry>3</PKC_ChestoBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_PechaBerry</defName>
+    <label>精制桃桃果 ×3</label>
+    <description>调配清甜排毒的桃桃果 ×3，用于化解毒素积聚。</description>
+    <jobString>正在提纯异常树果。</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PechaBerry>3</PKC_PechaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_LumBerry</defName>
+    <label>提炼木子果 ×2</label>
+    <description>使用文柚果与三种药理精华融合提炼全异常净化神果「木子果」 ×2。</description>
+    <jobString>正在提炼木子果。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>MedicineHerbal</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LumBerry>2</PKC_LumBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_LeppaBerry</defName>
+    <label>调配苹野果 ×2</label>
+    <description>提炼激发招式灵力、立刻刷新宝可梦招式冷却的苹野果 ×2。</description>
+    <jobString>正在调配苹野果。</jobString>
+    <workAmount>720</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LeppaBerry>2</PKC_LeppaBerry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_Revive</defName>
+    <label>合成活力碎片 ×2</label>
+    <description>结合草药、中性胺与文柚果合成急救倒地伤员与宝可梦的活力碎片 ×2。</description>
+    <jobString>正在合成活力碎片。</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_StatusRemedies</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>Neutroamine</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Revive>2</PKC_Revive></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_MaxRevive</defName>
+    <label>精炼活力块</label>
+    <description>使用活力碎片、原版医药与闪耀微粒调剂成瞬间满血复苏的圣药「活力块」。</description>
+    <jobString>正在精炼活力块。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_MedicalCapsuleTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_Revive</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_Revive</li><li>MedicineIndustrial</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MaxRevive>1</PKC_MaxRevive></products>
+  </RecipeDef>
+
+  <!-- ==================== 饮品与联盟便当配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Brew_FreshWater</defName>
+    <label>过滤美味水 ×4</label>
+    <description>过滤净化橙橙果与甘泉精华制成清爽解渴的美味水 ×4。</description>
+    <jobString>正在制备美味水。</jobString>
+    <workAmount>380</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers>
+      <li>PKC_BerryPress</li>
+      <li>PKC_CampHearth</li>
+    </recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li><li>RawBerries</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>RawBerries</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FreshWater>4</PKC_FreshWater></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Brew_SodaPop</defName>
+    <label>调配劲爽汽水 ×3</label>
+    <description>使用美味水与文柚果压榨调制成冒泡甜润的劲爽汽水 ×3。</description>
+    <jobString>正在调配劲爽汽水。</jobString>
+    <workAmount>480</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers><li>PKC_BerryPress</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_SodaPop>3</PKC_SodaPop></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Brew_Lemonade</defName>
+    <label>特调果汁牛奶 ×2</label>
+    <description>将鲜奶（哞哞鲜奶或牛奶）与文柚果混合摇匀，制作大份补给果汁牛奶 ×2。</description>
+    <jobString>正在特调果汁牛奶。</jobString>
+    <workAmount>550</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers><li>PKC_BerryPress</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>PKC_MoomooMilk</li><li>Milk</li><li>PKC_OranBerry</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_MoomooMilk</li><li>Milk</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Lemonade>2</PKC_Lemonade></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Cook_LeagueBento</defName>
+    <label>烹制冠军联盟便当 ×2</label>
+    <description>在营地暖炉灶台烹调色香味俱全的冠军联盟便当 ×2，兼顾美味、治愈、解除异常与增进深厚羁绊！</description>
+    <jobString>正在烹制冠军联盟便当。</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li><li>RawBerries</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>PKC_MoomooMilk</li><li>Milk</li><li>PKC_LuckyEggFood</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_OranBerry</li><li>RawBerries</li><li>PKC_MoomooMilk</li><li>Milk</li><li>PKC_LuckyEggFood</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LeagueBento>2</PKC_LeagueBento></products>
+  </RecipeDef>
+
+  <!-- ==================== 携带饰品、招式学习器与闪耀护符配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Craft_Leftovers</defName>
+    <label>精制「吃剩的东西」</label>
+    <description>使用大量文柚果、干粮与防腐银壳制造能令伙伴长期缓慢回血的携带秘宝。</description>
+    <jobString>正在制作携带秘宝。</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>PKC_DriedRation</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_DriedRation</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Leftovers>1</PKC_Leftovers></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LuckyEggCharm</defName>
+    <label>铸造「幸运蛋」护符</label>
+    <description>将黄金、白银与树果精华结合制成蕴含祝福之力的经验加成护符。</description>
+    <jobString>正在制作幸运蛋护符。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LuckyEggCharm>1</PKC_LuckyEggCharm></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Charcoal</defName>
+    <label>炼制极品木炭</label>
+    <description>使用原木与化合燃料高热炭化，提炼提升元素招式威力的极品木炭。</description>
+    <jobString>正在炼制属性秘宝。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>60</count></li>
+      <li><filter><thingDefs><li>Chemfuel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>WoodLog</li><li>Chemfuel</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Charcoal>1</PKC_Charcoal></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MysticWater</defName>
+    <label>凝聚神秘水滴</label>
+    <description>以翡翠与水石残片结晶制作强化招式伤害的神秘水滴。</description>
+    <jobString>正在凝聚属性秘宝。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>PKC_FreshWater</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Jade</li><li>Silver</li><li>PKC_FreshWater</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MysticWater>1</PKC_MysticWater></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Magnet</defName>
+    <label>磁化强力磁铁</label>
+    <description>用钢铁、铂钢与精密零件打造激发招式共鸣的强力磁铁。</description>
+    <jobString>正在磁化强力磁铁。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>45</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Magnet>1</PKC_Magnet></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MiracleSeed</defName>
+    <label>培育奇迹种子</label>
+    <description>将多枚高级树果与翡翠灵石融合培育出蕴含属性共鸣的奇迹种子。</description>
+    <jobString>正在培育奇迹种子。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_SitrusBerry</li><li>Jade</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MiracleSeed>1</PKC_MiracleSeed></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_AmuletCoin</defName>
+    <label>铸造护符金币</label>
+    <description>用高纯黄金与白银精雕象征幸运与鼓舞的护符金币。</description>
+    <jobString>正在铸造护符金币。</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>60</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Gold</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_AmuletCoin>1</PKC_AmuletCoin></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MoveTM</defName>
+    <label>刻录招式学习器</label>
+    <description>利用玻璃钢、高级零部件与树果结晶刻录高能招式学习器（可令宝可梦元素招式强化 +1 阶，至多 +5 阶）。</description>
+    <jobString>正在刻录招式学习器。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>ComponentIndustrial</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MoveTM>1</PKC_MoveTM></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ShinyCharm</defName>
+    <label>凝聚「闪耀护符」</label>
+    <description>使用高级零部件、玻璃钢、黄金与道馆徽章凝聚闪耀护符！使用后永久将全图野生与召唤闪光宝可梦出现率大幅提升至 1/12！</description>
+    <jobString>正在凝聚闪耀护符。</jobString>
+    <workAmount>4500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>PKC_GymBadge</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>ComponentSpacer</li><li>Plasteel</li><li>Gold</li><li>PKC_GymBadge</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ShinyCharm>1</PKC_ShinyCharm></products>
+  </RecipeDef>
+
+  <!-- ==================== 机动锯木台与珍宝鉴定台配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Sawmill_Chemfuel</defName>
+    <label>木果生物炼油 ×15</label>
+    <description>在机动锯木台将大量原木与树果高效干馏提炼为 15 份化合燃料。</description>
+    <jobString>正在干馏提炼化合燃料。</jobString>
+    <workAmount>850</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PoweredSawmill</li></recipeUsers>
+    <researchPrerequisite>PKC_PoweredIndustry</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>WoodLog</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><Chemfuel>15</Chemfuel></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Sawmill_UltraBallBulk</defName>
+    <label>流水线批量制造高级球 ×4</label>
+    <description>利用机动锯木台高效率成批冲压装配 4 个高级球。</description>
+    <jobString>正在批量装配高级球。</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PoweredSawmill</li></recipeUsers>
+    <researchPrerequisite>PKC_PoweredIndustry</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>36</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_UltraBall>4</PKC_UltraBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_NuggetToSilver</defName>
+    <label>鉴定兑现：巨大金珠 → 白银 ×340</label>
+    <description>将巨大金珠由鉴定台定级入库并折换为 340 白银通用货币。</description>
+    <jobString>正在鉴定巨大金珠。</jobString>
+    <workAmount>350</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_Nugget</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_Nugget</li></thingDefs></fixedIngredientFilter>
+    <products><Silver>340</Silver></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_StarPieceToSilver</defName>
+    <label>鉴定兑现：星星碎片 → 白银 ×500</label>
+    <description>将珍稀星星碎片鉴定收购并结算为 500 白银。</description>
+    <jobString>正在鉴定星星碎片。</jobString>
+    <workAmount>350</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_StarPiece</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_StarPiece</li></thingDefs></fixedIngredientFilter>
+    <products><Silver>500</Silver></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_MasterBall</defName>
+    <label>联盟秘宝置换：特制大师球</label>
+    <description>向鉴定台提交 2 枚巨大金珠、1 枚星星碎片与 1 颗高级球，通过联盟渠道置换 1 枚百分百必中大师球！</description>
+    <jobString>正在置换大师球。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_Nugget</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_StarPiece</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PKC_UltraBall</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_Nugget</li><li>PKC_StarPiece</li><li>PKC_UltraBall</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MasterBall>1</PKC_MasterBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_MoveTM</defName>
+    <label>珍宝换购：心之鳞片 &amp; 招式学习器</label>
+    <description>向鉴定台提交 1 枚孤岛道馆徽章与 1 份星星碎片，兑换 1 张招式学习器与 2 片心之鳞片。</description>
+    <jobString>正在兑换招式典籍。</jobString>
+    <workAmount>800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_GymBadge</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PKC_StarPiece</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_GymBadge</li><li>PKC_StarPiece</li></thingDefs></fixedIngredientFilter>
+    <products>
+      <PKC_MoveTM>1</PKC_MoveTM>
+      <PKC_HeartScale>2</PKC_HeartScale>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_Everstone</defName>
+    <label>打磨不变之石</label>
+    <description>以钢铁、白银打磨出能抑止等级进化的不变之石。</description>
+    <jobString>正在打磨不变之石。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_Everstone>1</PKC_Everstone></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_MegaStone</defName>
+    <label>凝聚超级进化钥石</label>
+    <description>在营地工坊使用高级材料与星尘结晶凝炼突破界限的超级进化钥石。</description>
+    <jobString>正在凝聚超级进化钥石。</jobString>
+    <workAmount>1800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_ShinyCharmMastery</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>Jade</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_MegaStone>1</PKC_MegaStone></products>
+  </RecipeDef>
+
+  <!-- ==================== v4.4.0 新功能球、携带道具、培育工具与料理配方 ==================== -->
+
+  <RecipeDef>
+    <defName>PKC_Craft_RepeatBall</defName>
+    <label>制作重复球 ×2</label>
+    <description>使用钢铁、金与零部件加装图鉴记忆模块，制作专攻已收服图鉴品种的重复球 2 枚。</description>
+    <jobString>正在制作重复球。</jobString>
+    <workAmount>980</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_RepeatBall>2</PKC_RepeatBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_TimerBall</defName>
+    <label>制作计时球 ×2</label>
+    <description>装配稳定计时器与强韧壳体，打造越战越强力的计时球 2 枚。</description>
+    <jobString>正在制作计时球。</jobString>
+    <workAmount>1020</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TimerBall>2</PKC_TimerBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LevelBall</defName>
+    <label>制作等级球 ×2</label>
+    <description>利用钢铁、铜金与橙橙果组装高等级压制捕获球 2 枚。</description>
+    <jobString>正在制作等级球。</jobString>
+    <workAmount>980</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Gold</li><li>PKC_OranBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LevelBall>2</PKC_LevelBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FriendBall</defName>
+    <label>制作友友球 ×2</label>
+    <description>结合翡翠、文柚果安抚内衬制作收服即赠高亲密度的友友球 2 枚。</description>
+    <jobString>正在制作友友球。</jobString>
+    <workAmount>1020</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_BallAssemblyBench</li></recipeUsers>
+    <researchPrerequisite>PKC_SpecialtyBalls</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FriendBall>2</PKC_FriendBall></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_LifeOrb</defName>
+    <label>凝炼「生命宝珠」</label>
+    <description>使用玻璃钢、翡翠、金与零部件凝炼令攻击招式威力暴涨 30% 的生命宝珠。</description>
+    <jobString>正在凝炼生命宝珠。</jobString>
+    <workAmount>1800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Jade</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_LifeOrb>1</PKC_LifeOrb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChoiceBand</defName>
+    <label>编织「讲究头带」</label>
+    <description>使用高品质布匹、魔鬼布或皮革搭配白银饰扣编织讲究头带，提升物攻战力 ×1.35。</description>
+    <jobString>正在编织讲究头带。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li></thingDefs></filter><count>45</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li><li>Silver</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChoiceBand>1</PKC_ChoiceBand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChoiceSpecs</defName>
+    <label>精制「讲究眼镜」</label>
+    <description>以铂钢镜架与晶体镜片制作讲究眼镜，提升特殊攻击战力 ×1.35。</description>
+    <jobString>正在精制讲究眼镜。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Gold</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChoiceSpecs>1</PKC_ChoiceSpecs></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_ChoiceScarf</defName>
+    <label>编织「讲究围巾」</label>
+    <description>缝制敏捷飘逸的讲究围巾，大幅提高移动速度、闪避与招式冷却缩减。</description>
+    <jobString>正在编织讲究围巾。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>35</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li><li>Jade</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ChoiceScarf>1</PKC_ChoiceScarf></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_FocusSash</defName>
+    <label>编织「气势披带」</label>
+    <description>制作能在满血遭遇重击时撑住一次致命打击的气势披带。</description>
+    <jobString>正在编织气势披带。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>Gold</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_FocusSash>1</PKC_FocusSash></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_AssaultVest</defName>
+    <label>锻造「突击背心」</label>
+    <description>将铂钢甲片与缓冲织物结合锻造突击背心，大幅提升特殊防御。</description>
+    <jobString>正在锻造突击背心。</jobString>
+    <workAmount>1650</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_HeldCharmsAndTMs</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>25</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li><li>Steel</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_AssaultVest>1</PKC_AssaultVest></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_DestinyKnot</defName>
+    <label>编结「红线」</label>
+    <description>使用细腻红织物与银质扣环编结培育遗传必需品「红线」，确保亲本 5 项个体值遗传！</description>
+    <jobString>正在编结红线。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li></thingDefs></filter><count>35</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>45</count></li>
+      <li><filter><thingDefs><li>PKC_HeartScale</li><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>DevilstrandCloth</li><li>Silver</li><li>PKC_HeartScale</li><li>PKC_SitrusBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_DestinyKnot>1</PKC_DestinyKnot></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Craft_PowerTrainingBand</defName>
+    <label>制作「力量锻炼器」</label>
+    <description>用高密度钢块与零部件制造努力值 3 倍加速手环「力量锻炼器」。</description>
+    <jobString>正在制作力量锻炼器。</jobString>
+    <workAmount>1150</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PowerTrainingBand>1</PKC_PowerTrainingBand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Mix_NatureMint</defName>
+    <label>提炼「性格薄荷」</label>
+    <description>将树果精华与精选草药在草药调剂台培育成性格薄荷。</description>
+    <jobString>正在提炼性格薄荷。</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_HerbalistBench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_LumBerry</li><li>PKC_SitrusBerry</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_LumBerry</li><li>PKC_SitrusBerry</li><li>MedicineHerbal</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_NatureMint>1</PKC_NatureMint></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_BottleCap</defName>
+    <label>联盟兑换：银色王冠</label>
+    <description>向鉴定台提交 1 枚孤岛道馆徽章与白银，兑换可用于单项 IV 极限特训的银色王冠！</description>
+    <jobString>正在兑换银色王冠。</jobString>
+    <workAmount>650</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_GymBadge</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>80</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_GymBadge</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_BottleCap>1</PKC_BottleCap></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_GoldBottleCap</defName>
+    <label>联盟兑换：金色王冠</label>
+    <description>提交 2 枚道馆徽章、1 份星星碎片与黄金，换取直接 6V 满个体特训的金色王冠！</description>
+    <jobString>正在兑换金色王冠。</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_GymBadge</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>PKC_StarPiece</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>12</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_GymBadge</li><li>PKC_StarPiece</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_GoldBottleCap>1</PKC_GoldBottleCap></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Appraise_AbilityPatch</defName>
+    <label>联盟兑换：特性膏药</label>
+    <description>使用道馆徽章、中性胺与巨大金珠兑换可自由切换隐藏特性的「特性膏药」。</description>
+    <jobString>正在兑换特性膏药。</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Intellectual</workSkill>
+    <recipeUsers><li>PKC_AppraisalStand</li></recipeUsers>
+    <researchPrerequisite>PKC_AppraisalTradeTech</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_GymBadge</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PKC_Nugget</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_GymBadge</li><li>PKC_Nugget</li><li>Neutroamine</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_AbilityPatch>1</PKC_AbilityPatch></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Cook_PokeCurry</defName>
+    <label>熬煮营地树果咖喱 ×2</label>
+    <description>在营地暖炉灶台熬煮香浓美味的树果咖喱 ×2，回复生命并大大提高伙伴亲密度！</description>
+    <jobString>正在熬煮树果咖喱。</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li><li>RawBerries</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>PKC_MoomooMilk</li><li>Milk</li><li>RawPotatoes</li><li>RawRice</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>RawBerries</li><li>PKC_SitrusBerry</li><li>PKC_MoomooMilk</li><li>Milk</li><li>RawPotatoes</li><li>RawRice</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PokeCurry>2</PKC_PokeCurry></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Cook_PokeBlock</defName>
+    <label>调和高能能量方块 ×4</label>
+    <description>用各种美味树果在暖炉灶台调和调配零食「能量方块」 ×4，喂食即可狂飙亲密与经验！</description>
+    <jobString>正在调和能量方块。</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <recipeUsers><li>PKC_CampHearth</li></recipeUsers>
+    <researchPrerequisite>PKC_CulinaryHearth</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>PKC_OranBerry</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>PKC_SitrusBerry</li><li>PKC_LumBerry</li><li>PKC_LeppaBerry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>PKC_OranBerry</li><li>PKC_SitrusBerry</li><li>PKC_LumBerry</li><li>PKC_LeppaBerry</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_PokeBlock>4</PKC_PokeBlock></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Make_TeraOrb</defName>
+    <label>精工合成太晶调和珠</label>
+    <description>使用钢铁、翡翠与黄金/星星碎片在营地工坊打磨能改变太晶属性的「太晶调和珠」。</description>
+    <jobString>正在合成太晶调和珠。</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>Gold</li><li>PKC_StarPiece</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Jade</li><li>Gold</li><li>PKC_StarPiece</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_TeraOrb>1</PKC_TeraOrb></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PKC_Make_ZRing</defName>
+    <label>精工锻造 Z 强力手环</label>
+    <description>使用钢铁、黄金、翡翠与工业零部件在营地工坊打造镶嵌纯晶的「Z 强力手环」，全面强化 Z 招式威力与回转！</description>
+    <jobString>正在锻造 Z 强力手环。</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers><li>PKC_PokeWorkbench</li></recipeUsers>
+    <researchPrerequisite>PKC_PartnerTraining</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Jade</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Gold</li><li>Jade</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><PKC_ZRing>1</PKC_ZRing></products>
+  </RecipeDef>
+
+</Defs>

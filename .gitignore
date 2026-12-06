@@ -1,0 +1,18 @@
+/dist/
+__pycache__/
+*.pyc
+
+# 本地开发资料：保留在工作区，不进入公开仓库
+/tools/
+/wiki/
+/archive/
+/AutoTestMod/
+/credits.html
+/findings.md
+/progress.md
+/task_plan.md
+/test_full_suite_report.md
+/Mod简介表.md
+/未完成清单.md
+/未测试清单.md
+/环世界宝可梦_全量百科.md

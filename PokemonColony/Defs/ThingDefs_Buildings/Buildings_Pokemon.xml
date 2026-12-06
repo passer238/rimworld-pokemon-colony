@@ -1,0 +1,2115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== 工坊与生产设施 ==================== -->
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_PokeWorkbench</defName>
+    <label>营地工坊</label>
+    <description>仿照《宝可梦：开拓营地》搭建的木制工坊工作台。可手工制作各类精灵球、神奇糖果及提炼火/水/雷进化石。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokeWorkbench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1.5)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>10</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <WorkTableWorkSpeedFactor>1.0</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>45</WoodLog>
+      <Steel>35</Steel>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_HerbalistBench</defName>
+    <label>草药调剂台</label>
+    <description>整洁卫生的营地药房台面，可将树果、药草与中性胺调配为各档次的营地伤药与全复药。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/HerbalistBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>20</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <Cleanliness>3</Cleanliness>
+      <WorkTableWorkSpeedFactor>1.0</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>35</WoodLog>
+      <Steel>25</Steel>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_LifeSensing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_BerryPress</defName>
+    <label>树果榨汁机</label>
+    <description>利用木质螺旋压榨机与滤网，将新鲜橙橙果或文柚果冷榨制成美味回血的树果汁。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/BerryPress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>30</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>35</WoodLog>
+      <Steel>15</Steel>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_OrchardCultivation</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_DryingRack</defName>
+    <label>晒果架</label>
+    <description>完全无需柴火与电力，直接利用海风与日照将树果晾晒制成耐久耐储存的营地树果干粮。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/DryingRack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>40</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>550</WorkToBuild>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== 营地核心交互设施（训练场 / 吸引装置 / 孤岛道馆） ==================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_TrainingFacility</defName>
+    <label>伙伴训练场</label>
+    <description>木制沙袋靶桩训练场。选中后点击「开展营地特训」，可为周围 6.5 格内的所有己方宝可梦批量增加经验、+4 指定努力值，并附加「特训亢奋」战斗状态。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/TrainingFacility</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.35,1.35)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>50</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>6.5</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.9</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Cloth>20</Cloth>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_TrainingFacility">
+        <cooldownTicks>12000</cooldownTicks>
+        <xpReward>45</xpReward>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PartnerTraining</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_WildLure</defName>
+    <label>宝可梦吸引装置</label>
+    <description>使用橙橙果或文柚果作为诱香燃料的营地设备。存有燃料时定期吸引野生宝可梦迁入领地，也可随时主动触发「散发树果诱香」召唤宝可梦。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/WildLure</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.4,1.4)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>60</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1400</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>40</WoodLog>
+      <Steel>35</Steel>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>2.0</fuelConsumptionRate>
+        <fuelCapacity>30.0</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>PKC_OranBerry</li>
+            <li>PKC_SitrusBerry</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>0.5</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="PokemonColony.CompProperties_WildLure">
+        <autoSpawnIntervalTicks>30000</autoSpawnIntervalTicks>
+        <manualCooldownTicks>15000</manualCooldownTicks>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_BallCrafting</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_IslandGym</defName>
+    <label>孤岛道馆</label>
+    <description>开拓营地最高规格的标志性道馆殿堂。为周围 10 格己方成员赋予「孤岛道馆荣耀」鼓舞，且可主动开启初/中/高三阶道馆试炼挑战，击退来袭试炼战队即可空投赢取道馆徽章、神奇糖果、进化石与大师球！</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/IslandGym</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.2,3.2)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>70</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>10</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>850</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>35</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>120</WoodLog>
+      <Steel>140</Steel>
+      <Gold>15</Gold>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_IslandGym" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IslandGymTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== 能源、照明、供暖与休养建筑 ==================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PokeGenerator</defName>
+    <label>生物电蓄能桩</label>
+    <description>极具《开拓营地》特色的生物发电设备。基础稳定发电 400 W；周围 6.5 格内每存在 1 只清醒的己方电系宝可梦（如皮卡丘、咩利羊、小磁怪等），发电量额外增加 +400 W，最高可达 1600 W！</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokeGenerator</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>80</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.7</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>6.5</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>-5</Beauty>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>PokemonColony.CompPokeGenerator</compClass>
+        <basePowerConsumption>-400</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>generator</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PokeBattery</defName>
+    <label>营地蓄电池</label>
+    <description>高效率营地储能装置（最大容量 900 Wd，转换效率 65%），用于储存电系伙伴提供的多余电力。</description>
+    <thingClass>Building_Battery</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokeBattery</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>90</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsPower</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>18</Mass>
+      <Flammability>0.8</Flammability>
+      <Beauty>-8</Beauty>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <storedEnergyMax>900</storedEnergyMax>
+        <efficiency>0.65</efficiency>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>battery</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_CampBrazier</defName>
+    <label>营地火盆</label>
+    <description>温暖典雅的木石火盆，添加木材即可持续照亮室内并提供 25℃ 恒定采暖，护佑营地安渡寒冬风雪。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampBrazier</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>100</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>450</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <Steel>15</Steel>
+    </costList>
+    <placeWorkers>
+      <li>PlaceWorker_Heater</li>
+      <li>PlaceWorker_GlowRadius</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>5.0</fuelConsumptionRate>
+        <fuelCapacity>30.0</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>1.0</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>11</glowRadius>
+        <glowColor>(252,187,113,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>18</heatPerSecond>
+        <heatPushMaxTemperature>25</heatPushMaxTemperature>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>0.65</fireSize>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_EverlightLamp</defName>
+    <label>长明照明灯</label>
+    <description>融合电气晶体工艺的永久照明灯具，无需接电与加注燃料即可全天候散发柔和温暖的广域照明，同时美化营地。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/EverlightLamp</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>110</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.25</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>550</WorkToBuild>
+      <Mass>6</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <placeWorkers>
+      <li>PlaceWorker_GlowRadius</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>14</glowRadius>
+        <glowColor>(250,235,180,0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="AnimalBedFurnitureBase">
+    <defName>PKC_CampMedBed</defName>
+    <label>伙伴休养病床</label>
+    <description>专门为受伤或疲惫的宝可梦伙伴准备的舒适病床，能显著加速伤势愈合与精力恢复。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampMedBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>120</uiOrder>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <building>
+      <bed_healPerDay>8</bed_healPerDay>
+    </building>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Flammability>0.8</Flammability>
+      <WorkToBuild>700</WorkToBuild>
+      <Mass>8</Mass>
+      <BedRestEffectiveness>1.15</BedRestEffectiveness>
+      <Comfort>0.85</Comfort>
+      <ImmunityGainSpeedFactor>1.15</ImmunityGainSpeedFactor>
+      <SurgerySuccessChanceFactor>1.10</SurgerySuccessChanceFactor>
+    </statBases>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BasicBedBase">
+    <defName>PKC_AdvancedBed</defName>
+    <label>营地高级床</label>
+    <description>借鉴《开拓营地》手工木艺制成的精美单人床，让辛苦管理营地的殖民者获得更深度的舒适休养。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/AdvancedBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.4,2.1)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>130</uiOrder>
+    <costStuffCount>55</costStuffCount>
+    <costList>
+      <Cloth>25</Cloth>
+    </costList>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Beauty>8</Beauty>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>32</Mass>
+      <BedRestEffectiveness>1.10</BedRestEffectiveness>
+      <Comfort>0.88</Comfort>
+    </statBases>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== 守岛三大防御陷阱 ==================== -->
+
+  <ThingDef ParentName="BuildingBase" Name="PKC_TrapBase" Abstract="True">
+    <thingClass>PokemonColony.Building_PokemonTrap</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <tickerType>Normal</tickerType>
+    <stealable>false</stealable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <passability>Standable</passability>
+    <pathCost>8</pathCost>
+    <building>
+      <isTrap>true</isTrap>
+      <trapDestroyOnSpring>true</trapDestroyOnSpring>
+      <trapPeacefulWildAnimalsSpringChanceFactor>0.1</trapPeacefulWildAnimalsSpringChanceFactor>
+      <expandHomeArea>false</expandHomeArea>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_NeverAdjacentTrap</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_TrapBase">
+    <defName>PKC_ThunderPost</defName>
+    <label>电磁麻痹桩</label>
+    <description>守岛核心雷电防线！敌人触碰时会释放高压电击（造成 24 点电击伤害与短暂晕眩），并附加持续性的「电磁麻痹」大幅降低移速与战斗能力。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/ThunderPost</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiOrder>140</uiOrder>
+    <statBases>
+      <Mass>6</Mass>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>-2</Beauty>
+      <TrapMeleeDamage>24</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <costList>
+      <Steel>35</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_TrapBase">
+    <defName>PKC_StealthRocks</defName>
+    <label>隐形岩阵</label>
+    <description>在营地要冲布下的锐利岩阵陷阱。敌人踏入后尖锐岩刺暴起（造成 42 点高穿甲切割伤害），重创来袭掠夺者与野生巨兽。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/StealthRocks</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiOrder>150</uiOrder>
+    <statBases>
+      <Mass>12</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+      <TrapMeleeDamage>42</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount>
+    <researchPrerequisites>
+      <li>PKC_IslandDefense</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_TrapBase">
+    <defName>PKC_SporeLantern</defName>
+    <label>催眠孢子灯</label>
+    <description>草系防御灯塔。敌方接近触发后向周围 2.8 格喷洒浓密催眠孢子，直接使范围内的敌人倒地昏睡，配合己方收服或逐个击破。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/SporeLantern</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiOrder>160</uiOrder>
+    <specialDisplayRadius>2.8</specialDisplayRadius>
+    <statBases>
+      <Mass>5</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.6</Flammability>
+      <Beauty>2</Beauty>
+      <TrapMeleeDamage>5</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <costList>
+      <WoodLog>25</WoodLog>
+      <Steel>15</Steel>
+      <PKC_OranBerry>4</PKC_OranBerry>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_LifeSensing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== v3.0 营地扩张建筑：农艺、冷链、工业与防御 ==================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_IrrigationWheel</defName>
+    <label>灌溉水车</label>
+    <description>缓缓旋转的岛屿木制水车，将清澈淡水播撒至周围 6.5 格范围，大幅加速附近耕地农作物与树果树的自然生长。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/IrrigationWheel</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>170</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.65</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>6.5</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Flammability>0.6</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>70</WoodLog>
+      <Steel>35</Steel>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_IrrigationWheel">
+        <radius>6.5</radius>
+        <growthBoost>0.032</growthBoost>
+        <maxPlantsPerPulse>6</maxPlantsPerPulse>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IrrigationCraft</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_WaterPost</defName>
+    <label>清泉引水桩</label>
+    <description>占地小巧的田间自动灌溉泉眼桩，持续湿润周边 3.8 格土地并加快作物成长，也可装点果园庭院。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/WaterPost</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>180</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>3.8</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_IrrigationWheel">
+        <radius>3.8</radius>
+        <growthBoost>0.022</growthBoost>
+        <maxPlantsPerPulse>3</maxPlantsPerPulse>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IrrigationCraft</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_PoweredSawmill</defName>
+    <label>机动锯木台</label>
+    <description>由电力驱动的高效营地木石加工台，可高速切割石块与成批加工精制木材、树果燃料块和精灵球外壳部件。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PoweredSawmill</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.1,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>190</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>210</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <WorkTableWorkSpeedFactor>1.35</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>45</WoodLog>
+      <Steel>65</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>sawmill</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PoweredIndustry</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_AppraisalStand</defName>
+    <label>珍宝鉴定台</label>
+    <description>装备精密天平与放大镜组的联盟商会柜台，可将巨大金珠、星星碎片或道馆徽章鉴定折换为大量白银、心之鳞片或罕见大师球。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/AppraisalStand</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>200</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>170</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>8</Beauty>
+      <WorkTableWorkSpeedFactor>1.1</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Steel>35</Steel>
+      <Gold>5</Gold>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_AppraisalTradeTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BedWithQualityBase">
+    <defName>PKC_AdvancedMedBed</defName>
+    <label>高级医疗恢复舱</label>
+    <description>借鉴宝可梦中心治疗仓原理打造的高端医疗病床！提供极高的手术成功率与护理质量加成，每日恢复伤势速度显著快于普通医疗床。</description>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/AdvancedMedBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,2.0)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>210</uiOrder>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>3200</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0.4</Flammability>
+      <BedRestEffectiveness>1.08</BedRestEffectiveness>
+      <Comfort>0.88</Comfort>
+      <ImmunityGainSpeedFactor>1.25</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>0.18</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>1.20</SurgerySuccessChanceFactor>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <building>
+      <bed_showSleeperBody>False</bed_showSleeperBody>
+      <bed_healPerDay>18</bed_healPerDay>
+      <bed_defaultMedical>true</bed_defaultMedical>
+      <buildingSizeCategory>Small</buildingSizeCategory>
+      <paintable>false</paintable>
+    </building>
+    <fillPercent>0.45</fillPercent>
+    <pathCost>42</pathCost>
+    <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+    <staticSunShadowHeight>0.17</staticSunShadowHeight>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>110</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>medbed</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_MedicalCapsuleTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_WallHanging</defName>
+    <label>营地纪念挂饰</label>
+    <description>手工编织并缀有精灵球纹章的精致挂毯立饰，摆放在房间内可大幅提升营地美观度与心情体验。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/WallHanging</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.2,1.2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>220</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>20</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <Mass>4</Mass>
+      <WorkToBuild>550</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <Beauty>28</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>15</WoodLog>
+      <Cloth>25</Cloth>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_Greenhouse</defName>
+    <label>生态温室穹顶</label>
+    <description>透明聚晶构成的现代化植物培育穹顶，接电运行后可持续提供 24℃ 温暖补光，并用微雾水肥催化周围 5.5 格全部树果与农作物快速生长。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/Greenhouse</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.1,3.1)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>230</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>5.5</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>18</Beauty>
+    </statBases>
+    <costList>
+      <Steel>110</Steel>
+      <WoodLog>50</WoodLog>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>240</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(225,255,195,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>10</heatPerSecond>
+        <heatPushMaxTemperature>24</heatPushMaxTemperature>
+      </li>
+      <li Class="PokemonColony.CompProperties_IrrigationWheel">
+        <radius>5.5</radius>
+        <growthBoost>0.042</growthBoost>
+        <maxPlantsPerPulse>8</maxPlantsPerPulse>
+      </li>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>greenhouse</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PoweredIndustry</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_FoodShelf</defName>
+    <label>树果保鲜货架</label>
+    <description>专为收纳橙橙果、文柚果、树果汁及各类营地餐食打造的多层木架（每格可叠放 3 组且防止室外老化）。</description>
+    <thingClass>Building_Storage</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/FoodShelf</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.3)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>240</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Flammability>0.9</Flammability>
+      <Beauty>3</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>35</WoodLog>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>3</maxItemsInCell>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <storageGroupTag>Shelf</storageGroupTag>
+      <fixedStorageSettings>
+        <filter>
+          <disallowNotEverStorable>true</disallowNotEverStorable>
+          <categories>
+            <li>Foods</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Foods</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <researchPrerequisites>
+      <li>PKC_CulinaryHearth</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_StorageCrate</defName>
+    <label>营地物资储物箱</label>
+    <description>高密度加固的开拓营地储物木箱，单格至多可整洁码放 4 组物品，且彻底隔绝户外日晒雨淋损毁。</description>
+    <thingClass>Building_Storage</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/StorageCrate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>250</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <WorkToBuild>550</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>25</WoodLog>
+      <Steel>10</Steel>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>4</maxItemsInCell>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <storageGroupTag>Shelf</storageGroupTag>
+      <fixedStorageSettings>
+        <filter>
+          <disallowNotEverStorable>true</disallowNotEverStorable>
+          <categories>
+            <li>Root</li>
+          </categories>
+          <disallowedCategories>
+            <li>Chunks</li>
+            <li>Plants</li>
+            <li>Buildings</li>
+          </disallowedCategories>
+          <specialFiltersToDisallow>
+            <li>AllowLargeCorpses</li>
+          </specialFiltersToDisallow>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Manufactured</li>
+            <li>ResourcesRaw</li>
+            <li>Items</li>
+            <li>Weapons</li>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_CampHearth</defName>
+    <label>营地暖炉灶台</label>
+    <description>砖木垒砌的多功能温暖壁炉灶台。燃烧木材时兼顾室内采暖与照明，并能烹制热气腾腾的冠军联盟便当与日常简餐。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampHearth</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>260</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <recipes>
+      <li>CookMealSimple</li>
+      <li>CookMealSimpleBulk</li>
+      <li>Make_Pemmican</li>
+    </recipes>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1400</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>8</Beauty>
+      <WorkTableWorkSpeedFactor>1.1</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>35</WoodLog>
+      <Steel>40</Steel>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+      <li>PlaceWorker_Heater</li>
+    </placeWorkers>
+    <building>
+      <isMealSource>true</isMealSource>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+    </building>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>4.0</fuelConsumptionRate>
+        <fuelCapacity>35.0</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>1.0</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(252,187,113,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>14</heatPerSecond>
+        <heatPushMaxTemperature>22</heatPushMaxTemperature>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>0.6</fireSize>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_CulinaryHearth</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_CampRecreation</defName>
+    <label>宝可梦对战桌游台</label>
+    <description>绘有属性克制棋盘与迷你精灵模型的营地娱乐方桌！殖民者闲暇时对弈研究战术，可大幅回复娱乐值并锻炼智识技能。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampRecreation</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>270</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <building>
+      <joyKind>Gaming_Cerebral</joyKind>
+    </building>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <Mass>8</Mass>
+      <WorkToBuild>950</WorkToBuild>
+      <Flammability>0.8</Flammability>
+      <Beauty>8</Beauty>
+      <JoyGainFactor>1.25</JoyGainFactor>
+    </statBases>
+    <costList>
+      <WoodLog>45</WoodLog>
+      <Steel>15</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_CampCooler</defName>
+    <label>营地冰霜冷风柜</label>
+    <description>无需凿开墙体即可直接安放在库房内部的冰系制冷机组，接电运行后稳定释放凛冽冷气，能轻松把冷藏室降温至零下以长期保鲜树果与食材。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampCooler</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>280</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <placeWorkers>
+      <li>PlaceWorker_CoolerSimple</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>95</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>-20</heatPerSecond>
+        <heatPushMinTemperature>-6</heatPushMinTemperature>
+      </li>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>cooler</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_CulinaryHearth</li>
+      <li>Electricity</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_WatchPost</defName>
+    <label>岛屿警戒瞭望桩</label>
+    <description>兼具高可靠射击掩体（75% 掩护率）与夜视灯火照明的坚固守望哨塔！指派飞行、龙或超能力系宝可梦驻守时，还可按冷却凌空拦截敌方迫击炮弹，并提前发现预警敌方空投仓落点。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/WatchPost</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>290</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.75</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>30</WoodLog>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>9</glowRadius>
+        <glowColor>(255,220,165,0)</glowColor>
+      </li>
+      <li Class="PokemonColony.CompProperties_WatchPostGuard" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IslandDefense</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_CampBarricade</defName>
+    <label>营地防卫木栅栏</label>
+    <description>快速构筑的木石结合防卫矮墙路障，可作为标准掩体减免敌方远程火力，并延缓掠夺者突入防线。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CampBarricade</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.05,1.05)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>295</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <WorkToBuild>320</WorkToBuild>
+      <Flammability>0.6</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>15</WoodLog>
+      <Steel>8</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== v4.0 正作核心设施（电脑箱 / 回复机 / 培育屋） ==================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PokemonPC</defName>
+    <label>宝可梦电脑箱</label>
+    <description>正辉开发的营地联网宝可梦寄存终端！最多可将 1200 只己方宝可梦安全传送存放在电脑盒子里（零粮食消耗、零地图性能占用），支持检索提取与全箱一键满血恢复。</description>
+    <thingClass>PokemonColony.Building_PokemonPC</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokemonPC</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>300</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>120</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(110,210,255,0)</glowColor>
+      </li>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>pc</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_HealingMachine</defName>
+    <label>宝可梦中心回复机</label>
+    <description>宝可梦中心标志性的六槽一键治愈机！通电点击按钮可瞬间治愈周围 9 格内的所有己方宝可梦（包括濒死倒地状态与精灵球内部的伙伴），并净化麻痹/睡眠/灼伤/冰冻/剧毒/挑衅/灭亡诅咒/濒死/威吓/中毒/失血等异常与刷新招式冷却！</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/HealingMachine</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>310</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <selectable>true</selectable>
+    <specialDisplayRadius>9</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <WorkToBuild>2800</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>14</Beauty>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <Gold>6</Gold>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>160</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,155,185,0)</glowColor>
+      </li>
+      <li Class="PokemonColony.CompProperties_HealingMachine">
+        <radius>9.0</radius>
+        <cooldownTicks>1500</cooldownTicks>
+      </li>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>healing</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_MedicalCapsuleTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PokemonDayCare</defName>
+    <label>宝可梦培育屋</label>
+    <description>温馨舒适的宝可梦繁育基地！可放入 2 只同物种、同属性蛋群或含「百变怪」在内的己方常规宝可梦定期产下宝可梦蛋，传承双亲高潜力值（IV）与更高闪光诞生率！</description>
+    <thingClass>PokemonColony.Building_PokemonDayCare</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokemonDayCare</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>320</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.6</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>12</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>95</WoodLog>
+      <Steel>35</Steel>
+      <Cloth>25</Cloth>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_OrchardCultivation</li>
+    </researchPrerequisites>
+    <comps>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>daycare</visualKind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_ExpeditionBoard</defName>
+    <label>宝可梦远征派遣所</label>
+    <description>深度联动 1200 格电脑箱的战术远征公告板！可直接从电脑箱或地图调派 1~6 只闲置宝可梦组成探索队，前往矿脉废墟、古代遗迹、树果秘境等五大远征区带回海量矿石、强化道具、进化石、薄荷与王冠！</description>
+    <thingClass>PokemonColony.Building_ExpeditionBoard</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/ExpeditionBoard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.6)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>330</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Steel>45</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_PartnerTraining</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_FieldHazard</defName>
+    <label>战场阵地陷阱</label>
+    <description>宝可梦对战招式（隐形岩、撒菱、毒菱、黏黏网）在战场铺设的战术陷阱，敌人靠近踩踏时触发伤害、剧毒或显著减速效果。</description>
+    <thingClass>PokemonColony.Building_FieldHazard</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/FieldHazard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(0.9,0.9)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <selectable>true</selectable>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>true</destroyable>
+    <comps>
+      <li Class="CompProperties_Lifespan">
+        <lifespanTicks>15000</lifespanTicks>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>PKC_BallAssemblyBench</defName>
+    <label>精灵球流水线台</label>
+    <description>专为高速量产捕捉道具打造的精密流水线工作台（制作速度 125%）！全面接管 18 种进阶与特色精灵球及黄金喷雾制作，彻底为「营地工坊」工单栏减负。</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/BallAssemblyBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.1,1.3)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>340</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <WorkTableWorkSpeedFactor>1.25</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>PKC_BallCrafting</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_FossilReviver</defName>
+    <label>古生物化石复活机</label>
+    <description>得文制造风格的基因重塑分析舱！可直接读取并复原全地图任意【古生物化石】，稳定唤醒 Lv.18、自带随机 4 项完美 31 个体值且闪光几率翻倍的远古精锐宝可梦（附近 12 格内有穿着「大木研究所白大褂」的学者时更额外晋升至 5V）！</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/FossilReviver</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>350</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.65</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>85</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Jade>10</Jade>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_FossilReviver" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>fossil</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PartnerTraining</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== v5.0.0 团战巢穴、荣誉纪念馆、乐园与形态切换装置 ==================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_RaidDen</defName>
+    <label>太晶极巨能量巢穴</label>
+    <description>散发着奇异粉紫光的地下结晶巢穴！选中后可主动「发起太晶/极巨团战」，击败或收服守护其中的霸主 Boss 后即可收获太晶碎块宝玉、大量经验糖果 L/XL 与珍宝赏金（3 天内未挑战将自然消散）。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/RaidDen</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.3,2.3)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>18</Beauty>
+    </statBases>
+    <comps>
+      <li Class="PokemonColony.CompProperties_RaidDen" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>raidden</visualKind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_BadgeCabinet</defName>
+    <label>联盟徽章展示柜</label>
+    <description>典雅华贵的胡桃木金边徽章陈列柜！记录殖民地已收集的全国图鉴数与联盟征战进度，路过的殖民者驻足观赏时会获得正向心情，周围伙伴亦倍感温馨。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/BadgeCabinet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>360</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>10</Mass>
+      <WorkToBuild>1100</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>42</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>35</WoodLog>
+      <Steel>15</Steel>
+      <Gold>3</Gold>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_MuseumDecor">
+        <decorKind>cabinet</decorKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PikachuStatue</defName>
+    <label>皮卡丘黄金雕像</label>
+    <description>由精钢与纯金铸造、底座打磨考究的经典皮卡丘纪念雕像，不仅拥有极高的房间美观度，更为营地带来亲切活力与电系同伴亲和感。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PikachuStatue</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.35,1.35)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>370</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Mass>15</Mass>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>65</Beauty>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <Gold>8</Gold>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_LegendaryMonument</defName>
+    <label>创世神兽纪念碑</label>
+    <description>以碧玉石柱和千宙黄金光轮构筑的宏伟神兽纪念方尖碑！象征人类与传说宝可梦之间的无上羁绊，可大幅美化大厅并鼓舞路过的每位殖民者与超能力/龙系宝可梦。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/LegendaryMonument</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>380</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.65</fillPercent>
+    <statBases>
+      <MaxHitPoints>420</MaxHitPoints>
+      <WorkToBuild>3200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>115</Beauty>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <Jade>25</Jade>
+      <Gold>12</Gold>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_MuseumDecor">
+        <decorKind>monument</decorKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IslandGymTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_PokemonPlayground</defName>
+    <label>宝可梦乐园秋千架</label>
+    <description>涂有精灵球主题彩绘的双人快乐秋千架！既可供殖民者日常娱乐消遣，也能定期发起「伴侣嬉戏时光」同步提升周边宝可梦亲密度与训练家心情。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/PokemonPlayground</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>390</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <selectable>true</selectable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <building>
+      <joyKind>Gaming_Dexterity</joyKind>
+    </building>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>14</Mass>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.6</Flammability>
+      <Beauty>18</Beauty>
+      <JoyGainFactor>1.30</JoyGainFactor>
+    </statBases>
+    <costList>
+      <WoodLog>45</WoodLog>
+      <Steel>20</Steel>
+      <Cloth>15</Cloth>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonPlayground" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_RotomApplianceRack</defName>
+    <label>洛托姆家电转换柜</label>
+    <description>专供【洛托姆】附身切换的秘密家电展示架（内嵌微波炉、洗衣机、冰箱、电风扇与割草机模块）！可令己方洛托姆自由切换 6 种属性与战力形态，并立即领悟过热/水炮/暴风雪/空气之刃/飞叶风暴！</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/RotomApplianceRack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.4)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>400</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>15</Beauty>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_FormChanger">
+        <changerKind>rotom</changerKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_PowerLinking</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_MythicFormAltar</defName>
+    <label>幻兽陨石形态祭坛</label>
+    <description>融合宇宙陨石星晶、葛拉西蒂亚花环、白金宝玉与惩戒之壶能量的神秘祭坛！选中即可为己方的【代欧奇希斯】【谢米】【骑拉帝纳】【胡帕】【美洛耶塔】自由调谐官方专属形态与招牌大招！</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/MythicFormAltar</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>410</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>55</pathCost>
+    <fillPercent>0.65</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>35</Beauty>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <Plasteel>20</Plasteel>
+      <Jade>20</Jade>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_FormChanger">
+        <changerKind>mythic</changerKind>
+      </li>
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>altar</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_IslandGymTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_TempBarrier</defName>
+    <label>元素结晶掩体</label>
+    <description>由光墙、反射壁、极光幕或岩石封锁凝聚而成的临时战术结晶掩体，可短暂阻挡敌方子弹与炮火（约 25 秒后自然消散）。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/TempBarrier</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.15,1.15)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.75</fillPercent>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <comps>
+      <li Class="PokemonColony.CompProperties_TempBarrier" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_WeatherConsole</defName>
+    <label>基地气象调谐台</label>
+    <description>与掌握「求雨、大晴天、暴风雪、沙暴」或对应属性力量（水/火/冰/岩地）的营地伙伴协同共鸣的基地气象装置！通电后可按冷却主动扭转天气并强行驱散致命热浪、极寒潮或浓雾阴霾。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/WeatherConsole</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.25)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>395</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <selectable>true</selectable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+            <Mass>15</Mass>
+<MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1400</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <Gold>6</Gold>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>120</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(130,220,255,0)</glowColor>
+      </li>
+      <li Class="PokemonColony.CompProperties_WeatherConsole" />
+    
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>weather</visualKind>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_CompostBin</defName>
+    <label>宝可梦生态堆肥池</label>
+    <description>收集树果果渣与落叶的营地有机肥料槽！只要有己方草系或虫系宝可梦在 10 格内照料，便会持续加速周边农作物成长，并逐步将附近普通泥土/砂砾滋养改良为高产沃土。</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/PokemonColony/CompostBin</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.0,1.2)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>396</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <selectable>true</selectable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+            <Mass>10</Mass>
+<MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>650</WorkToBuild>
+      <Flammability>0.4</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>55</WoodLog>
+      <Steel>20</Steel>
+    </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_CompostBin" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Vanilla Expanded Framework 的 StatDef 只有英文 label/description。
+       中文语言包不会覆盖第三方 Def，因此这里补充 DefInjected 中文。 -->
+  <VEF_VerbRangeFactor.label>武器射程系数</VEF_VerbRangeFactor.label>
+  <VEF_VerbRangeFactor.description>武器射程乘以此数值。</VEF_VerbRangeFactor.description>
+
+  <VEF_EnergyShieldEnergyMaxOffset.label>护盾最大能量偏移</VEF_EnergyShieldEnergyMaxOffset.label>
+  <VEF_EnergyShieldEnergyMaxOffset.description>通过多种方式提升的护盾最大能量偏移值。</VEF_EnergyShieldEnergyMaxOffset.description>
+
+  <VEF_EnergyShieldEnergyMaxFactor.label>护盾最大能量系数</VEF_EnergyShieldEnergyMaxFactor.label>
+  <VEF_EnergyShieldEnergyMaxFactor.description>通过多种方式提升的护盾最大能量倍率。</VEF_EnergyShieldEnergyMaxFactor.description>
+
+  <VEF_MeleeAttackDamageFactor.label>近战攻击伤害系数</VEF_MeleeAttackDamageFactor.label>
+  <VEF_MeleeAttackDamageFactor.description>近战攻击伤害的倍率。</VEF_MeleeAttackDamageFactor.description>
+
+  <VEF_RangeAttackDamageFactor.label>远程攻击伤害系数</VEF_RangeAttackDamageFactor.label>
+  <VEF_RangeAttackDamageFactor.description>远程攻击伤害的倍率。</VEF_RangeAttackDamageFactor.description>
+
+  <VEF_FoodCapacityMultiplier.label>食物容量系数</VEF_FoodCapacityMultiplier.label>
+  <VEF_FoodCapacityMultiplier.description>提高该角色饥饿条的上限；不影响饥饿速度。</VEF_FoodCapacityMultiplier.description>
+
+  <VEF_GrowthPointMultiplier.label>成长点系数</VEF_GrowthPointMultiplier.label>
+  <VEF_GrowthPointMultiplier.description>提高儿童学习时获得的成长点。</VEF_GrowthPointMultiplier.description>
+
+  <VEF_BodySize_Offset.label>体型偏移</VEF_BodySize_Offset.label>
+  <VEF_BodySize_Offset.description>在当前体型基础上增加体型。</VEF_BodySize_Offset.description>
+
+  <VEF_BodySize_Multiplier.label>体型系数</VEF_BodySize_Multiplier.label>
+  <VEF_BodySize_Multiplier.description>按当前体型的倍数增加体型。</VEF_BodySize_Multiplier.description>
+
+  <VEF_CosmeticBodySize_Offset.label>外观体型偏移</VEF_CosmeticBodySize_Offset.label>
+  <VEF_CosmeticBodySize_Offset.description>在当前体型基础上调整外观体型。</VEF_CosmeticBodySize_Offset.description>
+
+  <VEF_CosmeticBodySize_Multiplier.label>外观体型系数</VEF_CosmeticBodySize_Multiplier.label>
+  <VEF_CosmeticBodySize_Multiplier.description>按当前体型的倍数调整外观体型。</VEF_CosmeticBodySize_Multiplier.description>
+
+  <VEF_HeadSize_Cosmetic.label>头部大小系数</VEF_HeadSize_Cosmetic.label>
+
+  <VEF_PawnRenderPosOffset.label>角色渲染偏移</VEF_PawnRenderPosOffset.label>
+  <VEF_PawnRenderPosOffset.description>调整角色渲染位置的 Y 轴偏移。</VEF_PawnRenderPosOffset.description>
+
+  <VEF_MassCarryCapacity.label>商队载重能力</VEF_MassCarryCapacity.label>
+  <VEF_MassCarryCapacity.description>商队中该角色的总载重能力。</VEF_MassCarryCapacity.description>
+
+  <VEF_MTBLovinFactor.label>求偶间隔系数</VEF_MTBLovinFactor.label>
+  <VEF_MTBLovinFactor.description>该角色寻找伴侣的平均间隔（MTB）系数。</VEF_MTBLovinFactor.description>
+
+  <VEF_PositiveThoughtDurationFactor.label>正面心情持续时间系数</VEF_PositiveThoughtDurationFactor.label>
+  <VEF_PositiveThoughtDurationFactor.description>正面想法持续时间乘以此数值。</VEF_PositiveThoughtDurationFactor.description>
+
+  <VEF_NeutralThoughtDurationFactor.label>中性心情持续时间系数</VEF_NeutralThoughtDurationFactor.label>
+  <VEF_NeutralThoughtDurationFactor.description>中性想法持续时间乘以此数值。</VEF_NeutralThoughtDurationFactor.description>
+
+  <VEF_NegativeThoughtDurationFactor.label>负面心情持续时间系数</VEF_NegativeThoughtDurationFactor.label>
+  <VEF_NegativeThoughtDurationFactor.description>负面想法持续时间乘以此数值。</VEF_NegativeThoughtDurationFactor.description>
+
+  <VEF_RangedDodgeChance.label>远程闪避率</VEF_RangedDodgeChance.label>
+  <VEF_RangedDodgeChance.description>闪避原本会命中自己的远程攻击的概率；若为负值，则更容易被原本瞄准其他目标的远程攻击误伤。</VEF_RangedDodgeChance.description>
+
+  <VEF_HeatstrokeBuildupMultiplier.label>中暑累积倍率</VEF_HeatstrokeBuildupMultiplier.label>
+  <VEF_HeatstrokeBuildupMultiplier.description>中暑积累速度的系数。</VEF_HeatstrokeBuildupMultiplier.description>
+
+  <VEF_AnimalProductYieldFactor.label>动物产物产量系数</VEF_AnimalProductYieldFactor.label>
+  <VEF_AnimalProductYieldFactor.description>该动物特殊产物产量的倍率。</VEF_AnimalProductYieldFactor.description>
+
+  <VEF_AnimalProductIntervalFactor.label>动物产物间隔系数</VEF_AnimalProductIntervalFactor.label>
+  <VEF_AnimalProductIntervalFactor.description>该动物特殊产物产出间隔的倍率。</VEF_AnimalProductIntervalFactor.description>
+
+  <VRE_HealthFromGenesScale.label>基础生命值系数</VRE_HealthFromGenesScale.label>
+  <VRE_HealthFromGenesScale.description>受基因影响的基础生命值倍率。</VRE_HealthFromGenesScale.description>
+</LanguageData>

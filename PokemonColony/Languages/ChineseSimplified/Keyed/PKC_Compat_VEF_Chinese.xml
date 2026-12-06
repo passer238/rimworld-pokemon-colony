@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Vanilla Expanded Framework 动物行为：作息节律（Body clock）
+       该框架只提供英文 Keyed 文本；在开发模式下，未翻译的回退英文会被
+       RimWorld 的伪本地化（Pseudo-localization）处理成重音字母文本。
+       这里补齐简体中文，中文环境下会优先命中本翻译，不再走伪本地化回退。 -->
+  <NocturnalAnimals.BodyClock>生物钟</NocturnalAnimals.BodyClock>
+  <NocturnalAnimals.BodyClock_Description>决定动物何时睡眠、何时清醒。\n\n昼行动物在夜间睡眠、白天活动；夜行动物在白天睡眠、夜间活动；晨昏行动物主要在黄昏活动。</NocturnalAnimals.BodyClock_Description>
+  <NocturnalAnimals.BodyClock_Diurnal>昼行</NocturnalAnimals.BodyClock_Diurnal>
+  <NocturnalAnimals.BodyClock_Nocturnal>夜行</NocturnalAnimals.BodyClock_Nocturnal>
+  <NocturnalAnimals.BodyClock_Crepuscular>晨昏</NocturnalAnimals.BodyClock_Crepuscular>
+
+  <!-- 同一框架中会在动物信息/交互里出现的常见提示 -->
+  <VEF_NotTameable>该生物无法驯服</VEF_NotTameable>
+  <VEF_TimeToMetamorphosis>距变态还有：{0}</VEF_TimeToMetamorphosis>
+  <VEF_TimeToDie>动物剩余寿命：{0}</VEF_TimeToDie>
+  <VEF_DisableAnimal>禁用 {0}</VEF_DisableAnimal>
+  <VEF_StomachContents>已整吞 {0} 个生物。</VEF_StomachContents>
+  <VEF_DigestionTime>将在 {0} 后消化</VEF_DigestionTime>
+  <VEF_TerrainsNeedsDiggable>此处地形必须可挖掘才能执行</VEF_TerrainsNeedsDiggable>
+  <VEF_RangeAttackSpeedFactor>远程攻击速度系数</VEF_RangeAttackSpeedFactor>
+  <VFECore.StatsReport_Powered>已通电</VFECore.StatsReport_Powered>
+  <VFECore.StatsReport_Unpowered>未通电</VFECore.StatsReport_Unpowered>
+</LanguageData>

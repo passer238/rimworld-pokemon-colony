@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>PKC_ResearchTab</defName>
+    <label>开拓营地</label>
+    <generalTitle>宝可梦开拓营地科技树</generalTitle>
+    <generalDescription>参考《宝可梦：开拓营地》设计的营地生存、球具制造、医疗药房、电网供能、防御阵地与孤岛道馆体系。</generalDescription>
+  </ResearchTabDef>
+
+</Defs>

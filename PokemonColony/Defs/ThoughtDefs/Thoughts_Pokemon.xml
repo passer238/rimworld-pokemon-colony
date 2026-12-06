@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_PartnerBond</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>宝可梦搭档陪伴</label>
+        <description>与高亲密度的宝可梦搭档并肩生活，让我感到格外安心与温暖。</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_ShinyPride</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>闪光宝可梦的荣耀</label>
+        <description>能够成为稀有闪光宝可梦的训练家，每次看到它闪耀的光辉都无比自豪！</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_PartnerFainted</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>搭档倒下令人揪心</label>
+        <description>我的宝可梦搭档受重伤昏迷了，我得赶快照顾它让它恢复精神。</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_AteSandwich</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>品尝帕底亚秘传三明治</label>
+        <description>香酥面包夹着新鲜秘传食材，一口咬下去让人元气满满，整个营地都充满了野外露营的喜悦！</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_WitnessEvolution</defName>
+    <durationDays>1.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>见证宝可梦进化奇迹</label>
+        <description>看到营地的宝可梦伙伴在绚丽白光中迈向更高形态，生命进化的奇迹真让人热泪盈眶！</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_EggHatched</defName>
+    <durationDays>1.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>迎来宝可梦新生命</label>
+        <description>培育屋孵出的可爱小家伙破壳而出，营地大家庭又添新成员啦！</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_PettedPokemon</defName>
+    <durationDays>0.8</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>与宝可梦亲密嬉戏</label>
+        <description>毛茸茸或者亮闪闪的宝可梦伙伴在我身旁蹭来蹭去一起玩耍，一天的疲惫一扫而空。</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_VisitedMuseum</defName>
+    <durationDays>0.8</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>漫步宝可梦荣誉展馆</label>
+        <description>闪耀着道馆徽章与神兽荣光的纪念陈列令人肃然起敬，我们开拓的成就熠熠生辉！</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_PsychicSoothe</defName>
+    <durationDays>0.6</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>心灵安抚守护</label>
+        <description>身旁的超能力与妖精系宝可梦向我传递了温柔宁静的精神波纹，心中的阴霾与焦躁烟消云散。</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_BerryDrinkJoy</defName>
+    <durationDays>1.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>畅饮树果活力饮</label>
+        <description>用大奶罐醇香鲜奶与新鲜树果酿成的酸甜特饮，喝一口瞬间充满干劲！</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>PKC_Thought_CalmingPollen</defName>
+    <durationDays>0.8</durationDays>
+    <stackLimit>1</stackLimit>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>安神花粉抚慰</label>
+        <description>草与妖精系伙伴采集的淡雅安神花香令人心旷神怡，疲惫感一下子轻了大半。</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

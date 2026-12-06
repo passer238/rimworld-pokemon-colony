@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>宝可梦：开拓营地 (Pokemon Colony) v6.4.1 - 官方中文百科 Wiki</title>
+  <link rel="icon" type="image/png" href="../About/ModIcon.png" />
+  <link rel="stylesheet" href="styles.css?v=6.4.1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-mark" id="brandHomeBtn" title="返回模组主页">
+        <div class="pokeball-badge" aria-hidden="true"></div>
+        <div>
+          <span class="brand-title">宝可梦：开拓营地 Wiki</span>
+          <span class="brand-sub">RimWorld 1.6 / 1.7 中文资料百科 · v6.4.1</span>
+        </div>
+      </div>
+
+      <div class="global-search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          id="globalSearchInput"
+          class="global-search-input"
+          type="search"
+          placeholder="全局检索：宝可梦、物品、建筑、招式、特性、配方、科技、训练家..."
+          autocomplete="off"
+        />
+        <span class="search-kbd">Ctrl+K</span>
+        <div id="globalSearchDropdown" class="search-dropdown hidden"></div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="randomPokeBtn" class="btn btn-sm" type="button">🎲 随机宝可梦</button>
+        <button id="calcQuickBtn" class="btn btn-sm btn-primary" type="button">⚡ 属性克制计算</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="#intro" data-tab="intro">百科首页</a>
+      <span class="sep">›</span>
+      <span>RimWorld 1.6 / 1.7 模组</span>
+      <span class="sep">›</span>
+      <span>宝可梦与生态扩展</span>
+      <span class="sep">›</span>
+      <strong id="breadcrumbCurrent">宝可梦：开拓营地 (Pokemon Colony)</strong>
+    </nav>
+
+    <section class="hero-card" aria-label="模组词条概览">
+      <div class="hero-banner" id="heroBanner"></div>
+    </section>
+
+    <div class="tabs-bar">
+      <nav class="wiki-tabs" id="wikiTabs" aria-label="百科功能分栏"></nav>
+    </div>
+
+    <div class="wiki-layout">
+      <div class="main-col" id="mainContent"></div>
+      <aside class="side-col" id="sideInfobox"></aside>
+    </div>
+  </main>
+
+  <footer class="wiki-footer">
+    <div>
+      <strong>《宝可梦：开拓营地 (Pokemon Colony)》v6.4.1</strong> · 作者：xyz ·
+      静态数据由正式 Mod XML 定义与纹理目录自动抽取生成
+    </div>
+    <div>
+      非商业同人作品 · 原画师署名详见 Mod 根目录 CREDITS.md · <a href="WIKI_HOME.md">查看 Markdown 总纲</a>
+    </div>
+  </footer>
+
+  <!-- MC百科词条详情弹窗 -->
+  <div id="entryModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+          <button id="modalBackBtn" class="btn btn-sm hidden" type="button">← 返回上一词条</button>
+          <strong id="modalTitle" style="font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">词条详情</strong>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button id="modalCopyBtn" class="btn btn-sm" type="button">复制 DefName</button>
+          <button id="modalCloseBtn" class="btn btn-sm" type="button">关闭 (Esc)</button>
+        </div>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <button id="backToTopBtn" class="back-to-top" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+
+  <!-- 图片放大预览 -->
+  <div id="imageLightbox" class="image-lightbox hidden" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <div class="image-lightbox-toolbar">
+      <span id="imageLightboxCaption" class="image-lightbox-caption"></span>
+      <div class="image-lightbox-actions">
+        <button id="imageZoomOut" class="image-lightbox-btn" type="button" title="缩小">−</button>
+        <button id="imageLightboxReset" class="image-lightbox-btn image-lightbox-zoom" type="button" title="适应窗口">100%</button>
+        <button id="imageZoomIn" class="image-lightbox-btn" type="button" title="放大">+</button>
+        <button id="imageLightboxClose" class="image-lightbox-btn image-lightbox-close" type="button" title="关闭 (Esc)">×</button>
+      </div>
+    </div>
+    <div id="imageLightboxStage" class="image-lightbox-stage">
+      <img id="imageLightboxImg" alt="" draggable="false" />
+    </div>
+    <div class="image-lightbox-hint">滚轮缩放 · 拖拽平移 · 双击切换 · Esc 关闭</div>
+  </div>
+
+  <div id="toastBox" class="toast hidden" role="status"></div>
+
+  <script src="data/wiki_data.js?v=6.4.1"></script>
+  <script src="data/gallery_data.js?v=6.4.1"></script>
+  <script src="app.js?v=6.4.1"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef Name="PKC_ProjectileBase" Abstract="True">
+    <thingClass>PokemonColony.Projectile_PokemonMove</thingClass>
+    <category>Projectile</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <neverMultiSelect>true</neverMultiSelect>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <stoppingPower>0.8</stoppingPower>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_ProjectileBase">
+    <defName>PKC_ElementalMoveProjectile</defName>
+    <label>元素能量弹</label>
+    <graphicData>
+      <texPath>Things/Projectile/PokemonColony/ElementalOrb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.75</drawSize>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Normal</defName><label>破坏光线</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Normal</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.75</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Fire</defName><label>喷射火焰</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Fire</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Water</defName><label>高压水炮</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Water</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Electric</defName><label>十万伏特</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Electric</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Grass</defName><label>飞叶风暴</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Grass</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Ice</defName><label>冰冻光束</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Ice</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Fighting</defName><label>波导弹</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Fighting</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Poison</defName><label>污泥炸弹</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Poison</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.78</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Ground</defName><label>大地之力</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Ground</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Flying</defName><label>空气斩</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Flying</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Psychic</defName><label>精神强念</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Psychic</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Bug</defName><label>虫鸣声波</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Bug</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.75</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Rock</defName><label>尖石攻击</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Rock</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Ghost</defName><label>暗影球</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Ghost</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Dragon</defName><label>龙之波动</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Dragon</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.88</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Dark</defName><label>恶之波动</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Dark</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Steel</defName><label>加农光炮</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Steel</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+  <ThingDef ParentName="PKC_ProjectileBase"><defName>PKC_Proj_Fairy</defName><label>月亮之力</label><graphicData><texPath>Things/Projectile/PokemonColony/Orb_Fairy</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize><shaderType>Transparent</shaderType></graphicData></ThingDef>
+
+</Defs>

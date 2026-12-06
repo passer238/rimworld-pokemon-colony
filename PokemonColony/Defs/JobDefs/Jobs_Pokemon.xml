@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>PKC_CastElementalMove</defName>
+    <driverClass>PokemonColony.JobDriver_CastPokemonMove</driverClass>
+    <reportString>正在释放元素招式。</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>PKC_CampWork</defName>
+    <driverClass>PokemonColony.JobDriver_PokemonCampTask</driverClass>
+    <reportString>正在协助营地工作。</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+</Defs>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>PKC_Faction_League</defName>
+    <label>宝可梦联盟护林员</label>
+    <fixedName>宝可梦联盟护林员</fixedName>
+    <description>活跃于边缘星球孤岛群岛之间的正规宝可梦保护与研究组织。他们派出商队收购农牧特产，并发布委托悬赏打击非法盗猎行为。</description>
+    <colorSpectrum>
+      <li>(0.25, 0.72, 0.95)</li>
+      <li>(0.45, 0.88, 0.75)</li>
+    </colorSpectrum>
+    <classicIdeo>true</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>45</configurationListOrderPriority>
+    <caravanTraderKinds>
+      <li>PKC_Caravan_PokemonColony</li>
+      <li>PKC_Caravan_Qingli</li>
+      <li>PKC_Caravan_Breeder</li>
+      <li>PKC_Caravan_Gourmet</li>
+      <li>Caravan_Outlander_BulkGoods</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>PKC_Caravan_PokemonColony</li>
+      <li>PKC_Caravan_Gourmet</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>PKC_Caravan_PokemonColony</li>
+    </baseTraderKinds>
+  </FactionDef>
+
+  <FactionDef ParentName="OutlanderRoughBase">
+    <defName>PKC_Faction_Rocket</defName>
+    <label>火箭偷猎同盟</label>
+    <fixedName>火箭偷猎同盟</fixedName>
+    <description>由野心勃勃的宝可梦偷猎者与灰色佣兵构成的敌对联合势力，长期企图掠夺野生与驯养宝可梦。</description>
+    <colorSpectrum>
+      <li>(0.75, 0.22, 0.25)</li>
+      <li>(0.45, 0.25, 0.45)</li>
+    </colorSpectrum>
+    <permanentEnemy>true</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+    <classicIdeo>true</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>55</configurationListOrderPriority>
+  </FactionDef>
+
+  <FactionDef ParentName="OutlanderRoughBase">
+    <defName>PKC_Faction_Magma</defName>
+    <label>火岩队</label>
+    <fixedName>火岩队</fixedName>
+    <description>崇尚扩张大地与熔岩能量的极端派系，常率领火与地面系宝可梦强袭边缘聚落并搜刮炽热矿藏。</description>
+    <colorSpectrum>
+      <li>(0.90, 0.28, 0.18)</li>
+      <li>(0.65, 0.20, 0.16)</li>
+    </colorSpectrum>
+    <permanentEnemy>true</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+    <classicIdeo>true</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>56</configurationListOrderPriority>
+  </FactionDef>
+
+  <FactionDef ParentName="OutlanderRoughBase">
+    <defName>PKC_Faction_Aqua</defName>
+    <label>水舰队</label>
+    <fixedName>水舰队</fixedName>
+    <description>梦想扩张海洋版图的极端海盗组织，驱使水与恶系宝可梦沿海岸线登陆掠夺。</description>
+    <colorSpectrum>
+      <li>(0.18, 0.45, 0.88)</li>
+      <li>(0.15, 0.30, 0.65)</li>
+    </colorSpectrum>
+    <permanentEnemy>true</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+    <classicIdeo>true</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>57</configurationListOrderPriority>
+  </FactionDef>
+
+  <FactionDef ParentName="OutlanderRoughBase">
+    <defName>PKC_Faction_Galactic</defName>
+    <label>银河队</label>
+    <fixedName>银河队</fixedName>
+    <description>拥有冷酷科研企图的未来派反派组织，擅长操控时空秘宝与恶/毒/超能/钢系精锐战团。</description>
+    <colorSpectrum>
+      <li>(0.32, 0.68, 0.78)</li>
+      <li>(0.42, 0.38, 0.56)</li>
+    </colorSpectrum>
+    <permanentEnemy>true</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+    <classicIdeo>true</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>58</configurationListOrderPriority>
+  </FactionDef>
+
+</Defs>

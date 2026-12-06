@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- 设计约束：宝可梦只能通过精灵球捕获，原版“驯服”不应出现。
+       TameUtility.CanTame 要求 Wildness < 1；把全部 PKC_ 物种的 Wildness 置为 1，
+       即可让原版驯兽员无法对宝可梦下达驯服命令。
+       捕捉后的训练/亲密度仍由 CompPokemon 与 Poké Ball 捕获路径处理。 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PKC_")]/statBases/Wildness</xpath>
+    <value>
+      <Wildness>1</Wildness>
+    </value>
+  </Operation>
+
+</Patch>

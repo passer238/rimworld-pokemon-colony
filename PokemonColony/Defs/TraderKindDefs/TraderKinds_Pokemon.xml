@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 矿石商人·青砾 -->
+  <TraderKindDef>
+    <defName>PKC_Caravan_Qingli</defName>
+    <label>矿石商人·青砾</label>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1200~2000</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Steel</thingDef>
+        <countRange>200~450</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Plasteel</thingDef>
+        <countRange>45~120</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Gold</thingDef>
+        <countRange>30~75</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Jade</thingDef>
+        <countRange>35~90</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>10~25</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentSpacer</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+      <!-- 进化石与链接绳 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FireStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_WaterStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ThunderStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeafStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MoonStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SunStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_IceStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ShinyStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DuskStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DawnStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LinkingCord</thingDef><countRange>1~2</countRange></li>
+      <!-- 宝玉与珍品 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Nugget</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_StarPiece</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Charcoal</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MysticWater</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Magnet</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MiracleSeed</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BottleCap</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_GoldBottleCap</thingDef><countRange>-2~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PowerTrainingBand</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TeraOrb</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ZRing</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MasterBall</thingDef><countRange>-4~1</countRange></li>
+      <!-- 矿产系进化秘宝、岩石属性饰品与古生物化石 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MetalCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_KingsRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Protector</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BlackAugurite</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PeatBlock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HardStone</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SoftSand</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HeatRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DampRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_IcyRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SmoothRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RockyHelmet</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Eviolite</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HelixFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DomeFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_OldAmber</thingDef><countRange>-1~1</countRange></li>
+      <!-- 训练家专属服饰、工具与帕底亚三明治 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TrainerCap</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RangerCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ResearcherCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SynergyBracelet</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeBallLauncher</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AuraCommandWhistle</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Sparkling</thingDef><countRange>-1~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Catching</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Exp</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_ItemDrop</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Encounter</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RootFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ClawFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SkullFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ArmorFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PlumeFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_JawFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SailFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_GalarFossil</thingDef><countRange>-1~1</countRange></li>
+      <!-- 收购清单 -->
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>ExoticMisc</tag></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_GymBadge</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_Nugget</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_StarPiece</thingDef></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- 开拓营地宝可梦商队 -->
+  <TraderKindDef>
+    <defName>PKC_Caravan_PokemonColony</defName>
+    <label>开拓营地宝可梦商队</label>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1000~1800</countRange>
+      </li>
+      <!-- 精灵球系列 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeBall</thingDef><countRange>10~20</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_GreatBall</thingDef><countRange>6~12</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_UltraBall</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PremierBall</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_NestBall</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_NetBall</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DuskBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_QuickBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HealBall</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RepeatBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TimerBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LevelBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FriendBall</thingDef><countRange>2~5</countRange></li>
+      <!-- 医疗、复活与状态果 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Potion</thingDef><countRange>6~12</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SuperPotion</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HyperPotion</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FullRestore</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Revive</thingDef><countRange>2~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MaxRevive</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_CheriBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChestoBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PechaBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LumBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeppaBerry</thingDef><countRange>2~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ResetEvBerry</thingDef><countRange>3~7</countRange></li>
+      <!-- 饮料、美食、育成与饰品 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FreshWater</thingDef><countRange>4~10</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SodaPop</thingDef><countRange>3~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Lemonade</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeagueBento</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeCurry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeBlock</thingDef><countRange>3~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RareCandy</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HeartScale</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MoveTM</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_NatureMint</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TeraOrb</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ZRing</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BottleCap</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AbilityPatch</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LifeOrb</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChoiceBand</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChoiceSpecs</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChoiceScarf</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FocusSash</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AssaultVest</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DestinyKnot</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PowerTrainingBand</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Leftovers</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LuckyEggCharm</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AmuletCoin</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Everstone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MegaStone</thingDef><countRange>0~1</countRange></li>
+      <!-- 特色精灵球 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LuxuryBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HeavyBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DiveBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FastBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MoonBall</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LoveBall</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DreamBall</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BeastBall</thingDef><countRange>0~2</countRange></li>
+      <!-- 异常急救药、PP全补剂、功能树果与驱离喷雾 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Antidote</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ParalyzeHeal</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BurnHeal</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FullHeal</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MaxElixir</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MaxRepel</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RawstBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AspearBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_YacheBerry</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ShucaBerry</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RoseliBerry</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChopleBerry</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LiechiBerry</thingDef><countRange>0~2</countRange></li>
+      <!-- 营养剂、特性胶囊与经验糖果 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HPUp</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Protein</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Iron</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Calcium</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Zinc</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Carbos</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AbilityCapsule</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyS</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyM</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyL</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyXL</thingDef><countRange>-1~1</countRange></li>
+      <!-- 战术饰品、全属性携带物与稀有圣灰 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HeavyDutyBoots</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RockyHelmet</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Eviolite</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AirBalloon</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SafetyGoggles</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_WeaknessPolicy</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpertBelt</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ShellBell</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BlackSludge</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_WideLens</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ScopeLens</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_KingsRock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FlameOrb</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ToxicOrb</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MetronomeItem</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LightClay</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LightBall</thingDef><countRange>-1~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SoulDew</thingDef><countRange>-2~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ThickClub</thingDef><countRange>-1~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RustedRelic</thingDef><countRange>-3~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_OriginOrb</thingDef><countRange>-3~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SacredAsh</thingDef><countRange>-3~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SilkScarf</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_NeverMeltIce</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BlackBelt</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PoisonBarb</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SoftSand</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SharpBeak</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TwistedSpoon</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SilverPowder</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HardStone</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SpellTag</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DragonFang</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BlackGlasses</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MetalCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FairyFeather</thingDef><countRange>0~1</countRange></li>
+      <!-- 独立进化秘宝与古生物化石 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Protector</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Electirizer</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Magmarizer</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ReaperCloth</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RazorClaw</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RazorFang</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PrismScale</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SweetApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TartApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SyrupyApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AuspiciousArmor</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MaliciousArmor</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BlackAugurite</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PeatBlock</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HelixFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DomeFossil</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_OldAmber</thingDef><countRange>-1~1</countRange></li>
+      <!-- 训练家专属服饰、工具与帕底亚三明治 -->
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TrainerCap</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RangerCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ResearcherCoat</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SynergyBracelet</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeBallLauncher</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AuraCommandWhistle</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Sparkling</thingDef><countRange>-1~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Catching</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Exp</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_ItemDrop</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Encounter</thingDef><countRange>0~2</countRange></li>
+      <!-- 收购农牧特产与宝藏 -->
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>ExoticMisc</tag></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_MoomooMilk</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_LuckyEggFood</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_Nugget</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_StarPiece</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_GymBadge</thingDef></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- 宝可梦培育家商团 -->
+  <TraderKindDef>
+    <defName>PKC_Caravan_Breeder</defName>
+    <label>宝可梦培育家商团</label>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef"><thingDef>Silver</thingDef><countRange>1100~1900</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LuxuryBall</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FriendBall</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HealBall</thingDef><countRange>3~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LoveBall</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DreamBall</thingDef><countRange>2~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DestinyKnot</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Everstone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_NatureMint</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AbilityCapsule</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AbilityPatch</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_HPUp</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Protein</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Iron</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Calcium</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Zinc</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Carbos</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyS</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyM</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ExpCandyL</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RareCandy</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LinkingCord</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FireStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_WaterStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ThunderStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeafStone</thingDef><countRange>1~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MoonStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SunStone</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ShinyStone</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_DawnStone</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PrismScale</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SweetApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_TartApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SyrupyApple</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AuspiciousArmor</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MaliciousArmor</thingDef><countRange>0~1</countRange></li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>ExoticMisc</tag></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_Nugget</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_StarPiece</thingDef></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- 秘传美食与树果行商 -->
+  <TraderKindDef>
+    <defName>PKC_Caravan_Gourmet</defName>
+    <label>秘传美食与树果行商</label>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef"><thingDef>Silver</thingDef><countRange>900~1600</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Sparkling</thingDef><countRange>0~2</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Catching</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Exp</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_ItemDrop</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Sandwich_Encounter</thingDef><countRange>1~3</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeCurry</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeagueBento</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PokeBlock</thingDef><countRange>4~10</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_MoomooMilk</thingDef><countRange>4~10</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_BerryJuice</thingDef><countRange>4~9</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_FreshWater</thingDef><countRange>5~12</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SodaPop</thingDef><countRange>4~9</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_Lemonade</thingDef><countRange>3~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_OranBerry</thingDef><countRange>6~12</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_SitrusBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LumBerry</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LeppaBerry</thingDef><countRange>3~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_CheriBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChestoBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_PechaBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RawstBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_AspearBerry</thingDef><countRange>4~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_YacheBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ShucaBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_RoseliBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ChopleBerry</thingDef><countRange>2~5</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_LiechiBerry</thingDef><countRange>1~4</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>PKC_ResetEvBerry</thingDef><countRange>3~7</countRange></li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>ExoticMisc</tag></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_MoomooMilk</thingDef></li>
+      <li Class="StockGenerator_BuySingleDef"><thingDef>PKC_LuckyEggFood</thingDef></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+</Defs>
