@@ -98,10 +98,30 @@ namespace PokemonColony
             public Material[] HopMat = new Material[2];
         }
 
+        private sealed class RetiredEntry
+        {
+            public AtlasEntryBase Entry;
+            public float RetireAtSeconds;
+        }
+
+        private enum LoadPixelsStatus
+        {
+            Ok = 0,
+            PermanentFail = 1,
+            DeferToMainThread = 2
+        }
+
+        private delegate T AtlasEntryBuilder<T>(string relPath, Color32[] pixels, int cellSize) where T : AtlasEntryBase;
+
+        private static readonly long ClockOriginUtcTicks = DateTime.UtcNow.Ticks;
+
+        private static readonly object CacheLock = new object();
         private static readonly Dictionary<string, SheetEntry> Cache =
             new Dictionary<string, SheetEntry>(StringComparer.Ordinal);
         private static readonly List<string> LruOrder = new List<string>();
         private static readonly HashSet<string> MissingSheets =
+            new HashSet<string>(StringComparer.Ordinal);
+        private static readonly HashSet<string> LoadingSheets =
             new HashSet<string>(StringComparer.Ordinal);
 
         private static readonly Dictionary<string, ExtSheetEntry> ExtCache =
@@ -109,6 +129,16 @@ namespace PokemonColony
         private static readonly List<string> ExtLruOrder = new List<string>();
         private static readonly HashSet<string> ExtMissingSheets =
             new HashSet<string>(StringComparer.Ordinal);
+        private static readonly HashSet<string> ExtLoadingSheets =
+            new HashSet<string>(StringComparer.Ordinal);
+
+        private static readonly HashSet<string> PendingMainSet =
+            new HashSet<string>(StringComparer.Ordinal);
+        private static readonly List<string> PendingMainQueue = new List<string>();
+        private static readonly HashSet<string> PendingExtSet =
+            new HashSet<string>(StringComparer.Ordinal);
+        private static readonly List<string> PendingExtQueue = new List<string>();
+        private static readonly List<RetiredEntry> RetiredEntries = new List<RetiredEntry>();
 
         private static readonly object ExistsLock = new object();
         private static readonly Dictionary<string, bool> ExistsProbeCache =
@@ -116,28 +146,72 @@ namespace PokemonColony
         private static readonly Dictionary<string, bool> ExtExistsProbeCache =
             new Dictionary<string, bool>(StringComparer.Ordinal);
 
+        static PokemonAnimAtlasCache()
+        {
+            Log.Message("[PokemonColony] AnimAtlas v6.9.1 active (every-frame refresh + thread-safe LRU + 128px/256px dual-spec)");
+        }
+
+        public static float AnimNowSeconds()
+        {
+            long elapsedTicks = DateTime.UtcNow.Ticks - ClockOriginUtcTicks;
+            if (elapsedTicks < 0L)
+            {
+                elapsedTicks = 0L;
+            }
+            return (float)(elapsedTicks / 10000000.0);
+        }
+
         public static void ClearCache()
         {
-            foreach (KeyValuePair<string, SheetEntry> kv in Cache)
+            float nowSec = AnimNowSeconds();
+            lock (CacheLock)
             {
-                DestroyEntry(kv.Value);
-            }
-            Cache.Clear();
-            LruOrder.Clear();
-            MissingSheets.Clear();
+                foreach (KeyValuePair<string, SheetEntry> kv in Cache)
+                {
+                    if (kv.Value != null)
+                    {
+                        RetiredEntries.Add(new RetiredEntry
+                        {
+                            Entry = kv.Value,
+                            RetireAtSeconds = nowSec + 0.5f
+                        });
+                    }
+                }
+                Cache.Clear();
+                LruOrder.Clear();
+                MissingSheets.Clear();
+                LoadingSheets.Clear();
+                PendingMainSet.Clear();
+                PendingMainQueue.Clear();
 
-            foreach (KeyValuePair<string, ExtSheetEntry> kv in ExtCache)
-            {
-                DestroyEntry(kv.Value);
+                foreach (KeyValuePair<string, ExtSheetEntry> kv in ExtCache)
+                {
+                    if (kv.Value != null)
+                    {
+                        RetiredEntries.Add(new RetiredEntry
+                        {
+                            Entry = kv.Value,
+                            RetireAtSeconds = nowSec + 0.5f
+                        });
+                    }
+                }
+                ExtCache.Clear();
+                ExtLruOrder.Clear();
+                ExtMissingSheets.Clear();
+                ExtLoadingSheets.Clear();
+                PendingExtSet.Clear();
+                PendingExtQueue.Clear();
             }
-            ExtCache.Clear();
-            ExtLruOrder.Clear();
-            ExtMissingSheets.Clear();
 
             lock (ExistsLock)
             {
                 ExistsProbeCache.Clear();
                 ExtExistsProbeCache.Clear();
+            }
+
+            if (UnityData.IsInMainThread)
+            {
+                FlushRetiredOnMainThread(true);
             }
         }
 
@@ -422,24 +496,22 @@ namespace PokemonColony
             texArr = entry.ShootSouth; matArr = entry.ShootSouthMat;
         }
 
-        private static bool TryLoadAtlasPixels(
+        private static LoadPixelsStatus TryLoadAtlasPixels(
             string folderName,
             string relPath,
-            HashSet<string> missingSet,
             out Color32[] pixels,
             out int cellSize)
         {
             pixels = null;
             cellSize = 0;
-            if (missingSet.Contains(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
+            if (string.IsNullOrEmpty(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
             {
-                return false;
+                return LoadPixelsStatus.PermanentFail;
             }
             string fullPath = Path.Combine(PokemonColonyMod.ModRootDir, folderName, relPath);
             if (!File.Exists(fullPath))
             {
-                missingSet.Add(relPath);
-                return false;
+                return LoadPixelsStatus.PermanentFail;
             }
             Texture2D atlas = null;
             try
@@ -452,63 +524,267 @@ namespace PokemonColony
                     || atlas.width < 256
                     || atlas.width > 2048)
                 {
+                    Log.Warning("[PokemonColony] Anim atlas rejected: " + relPath + " " + atlas.width + "x" + atlas.height);
                     UnityEngine.Object.Destroy(atlas);
-                    missingSet.Add(relPath);
-                    return false;
+                    return LoadPixelsStatus.PermanentFail;
                 }
                 cellSize = atlas.width / 4;
+                if (cellSize != DefaultCellSize)
+                {
+                    Log.Message("[PokemonColony] HD anim atlas loaded: " + relPath + " " + atlas.width + "x" + atlas.height + " cell=" + cellSize);
+                }
                 pixels = atlas.GetPixels32();
                 UnityEngine.Object.Destroy(atlas);
-                return true;
+                return LoadPixelsStatus.Ok;
             }
-            catch
+            catch (Exception ex)
             {
-                if (atlas != null) UnityEngine.Object.Destroy(atlas);
-                missingSet.Add(relPath);
-                return false;
+                if (atlas != null)
+                {
+                    try { UnityEngine.Object.Destroy(atlas); } catch { }
+                }
+                if (!UnityData.IsInMainThread)
+                {
+                    return LoadPixelsStatus.DeferToMainThread;
+                }
+                Log.Warning("[PokemonColony] Anim atlas load failed: " + relPath + " (" + ex.GetType().Name + ": " + ex.Message + ")");
+                return LoadPixelsStatus.PermanentFail;
+            }
+        }
+
+        private static T GetOrLoadEntryCore<T>(
+            string folderName,
+            string relPath,
+            Dictionary<string, T> cache,
+            List<string> lruOrder,
+            HashSet<string> missingSet,
+            HashSet<string> loadingSet,
+            HashSet<string> pendingSet,
+            List<string> pendingQueue,
+            int maxCached,
+            AtlasEntryBuilder<T> builder) where T : AtlasEntryBase
+        {
+            if (string.IsNullOrEmpty(relPath))
+            {
+                return null;
+            }
+            lock (CacheLock)
+            {
+                T cached;
+                if (cache.TryGetValue(relPath, out cached))
+                {
+                    TouchLru(lruOrder, relPath);
+                    return cached;
+                }
+                if (missingSet.Contains(relPath) || loadingSet.Contains(relPath))
+                {
+                    return null;
+                }
+                loadingSet.Add(relPath);
+            }
+
+            T built = null;
+            LoadPixelsStatus status = LoadPixelsStatus.PermanentFail;
+            bool finalized = false;
+            try
+            {
+                Color32[] pixels;
+                int cellSize;
+                status = TryLoadAtlasPixels(folderName, relPath, out pixels, out cellSize);
+                if (status == LoadPixelsStatus.Ok)
+                {
+                    try
+                    {
+                        built = builder(relPath, pixels, cellSize);
+                    }
+                    catch (Exception ex)
+                    {
+                        if (built != null)
+                        {
+                            try { DestroyEntry(built); } catch { }
+                            built = null;
+                        }
+                        if (!UnityData.IsInMainThread)
+                        {
+                            status = LoadPixelsStatus.DeferToMainThread;
+                        }
+                        else
+                        {
+                            Log.Warning("[PokemonColony] Anim atlas build failed: " + relPath + " (" + ex.GetType().Name + ": " + ex.Message + ")");
+                            status = LoadPixelsStatus.PermanentFail;
+                        }
+                    }
+                }
+
+                float nowSec = AnimNowSeconds();
+                lock (CacheLock)
+                {
+                    loadingSet.Remove(relPath);
+                    finalized = true;
+                    if (status == LoadPixelsStatus.Ok && built != null)
+                    {
+                        T existing;
+                        if (cache.TryGetValue(relPath, out existing))
+                        {
+                            RetiredEntries.Add(new RetiredEntry
+                            {
+                                Entry = built,
+                                RetireAtSeconds = nowSec + 0.5f
+                            });
+                            TouchLru(lruOrder, relPath);
+                            return existing;
+                        }
+                        missingSet.Remove(relPath);
+                        EvictIfNeeded(cache, lruOrder, LruLimitForCell(built.Cell, maxCached), nowSec);
+                        cache[relPath] = built;
+                        lruOrder.Insert(0, relPath);
+                        return built;
+                    }
+                    if (status == LoadPixelsStatus.DeferToMainThread)
+                    {
+                        if (pendingSet.Add(relPath))
+                        {
+                            pendingQueue.Add(relPath);
+                        }
+                        return null;
+                    }
+                    missingSet.Add(relPath);
+                    return null;
+                }
+            }
+            catch (Exception ex)
+            {
+                if (built != null)
+                {
+                    try { DestroyEntry(built); } catch { }
+                }
+                if (UnityData.IsInMainThread)
+                {
+                    Log.Warning("[PokemonColony] Anim atlas load exception: " + relPath + " (" + ex.GetType().Name + ": " + ex.Message + ")");
+                }
+                return null;
+            }
+            finally
+            {
+                if (!finalized)
+                {
+                    lock (CacheLock)
+                    {
+                        loadingSet.Remove(relPath);
+                    }
+                }
             }
         }
 
         private static SheetEntry GetOrLoadEntry(string relPath)
         {
-            SheetEntry cached;
-            if (Cache.TryGetValue(relPath, out cached))
-            {
-                TouchLru(LruOrder, relPath);
-                return cached;
-            }
-            Color32[] pixels;
-            int cellSize;
-            if (!TryLoadAtlasPixels("AnimSheets", relPath, MissingSheets, out pixels, out cellSize))
-            {
-                return null;
-            }
-            SheetEntry entry = BuildEntryFromPixels(relPath, pixels, cellSize);
-            EvictIfNeeded(Cache, LruOrder, LruLimitForCell(cellSize, MaxCachedSheets));
-            Cache[relPath] = entry;
-            LruOrder.Insert(0, relPath);
-            return entry;
+            return GetOrLoadEntryCore(
+                "AnimSheets",
+                relPath,
+                Cache,
+                LruOrder,
+                MissingSheets,
+                LoadingSheets,
+                PendingMainSet,
+                PendingMainQueue,
+                MaxCachedSheets,
+                BuildEntryFromPixels);
         }
 
         private static ExtSheetEntry GetOrLoadExtEntry(string relPath)
         {
-            ExtSheetEntry cached;
-            if (ExtCache.TryGetValue(relPath, out cached))
+            return GetOrLoadEntryCore(
+                "AnimSheetsExt",
+                relPath,
+                ExtCache,
+                ExtLruOrder,
+                ExtMissingSheets,
+                ExtLoadingSheets,
+                PendingExtSet,
+                PendingExtQueue,
+                MaxCachedExtSheets,
+                BuildExtEntryFromPixels);
+        }
+
+        private static void FlushRetiredOnMainThread(bool forceAll)
+        {
+            if (!UnityData.IsInMainThread)
             {
-                TouchLru(ExtLruOrder, relPath);
-                return cached;
+                return;
             }
-            Color32[] pixels;
-            int cellSize;
-            if (!TryLoadAtlasPixels("AnimSheetsExt", relPath, ExtMissingSheets, out pixels, out cellSize))
+            List<AtlasEntryBase> toDestroy = null;
+            float now = AnimNowSeconds();
+            lock (CacheLock)
             {
-                return null;
+                for (int i = RetiredEntries.Count - 1; i >= 0; i--)
+                {
+                    RetiredEntry re = RetiredEntries[i];
+                    if (forceAll || re == null || now >= re.RetireAtSeconds)
+                    {
+                        if (re != null && re.Entry != null)
+                        {
+                            if (toDestroy == null) toDestroy = new List<AtlasEntryBase>();
+                            toDestroy.Add(re.Entry);
+                        }
+                        RetiredEntries.RemoveAt(i);
+                    }
+                }
             }
-            ExtSheetEntry entry = BuildExtEntryFromPixels(relPath, pixels, cellSize);
-            EvictIfNeeded(ExtCache, ExtLruOrder, LruLimitForCell(cellSize, MaxCachedExtSheets));
-            ExtCache[relPath] = entry;
-            ExtLruOrder.Insert(0, relPath);
-            return entry;
+            if (toDestroy != null)
+            {
+                for (int i = 0; i < toDestroy.Count; i++)
+                {
+                    DestroyEntry(toDestroy[i]);
+                }
+            }
+        }
+
+        public static void FlushPendingOnMainThread(int maxLoadsPerCall)
+        {
+            if (!UnityData.IsInMainThread)
+            {
+                return;
+            }
+            FlushRetiredOnMainThread(false);
+            if (maxLoadsPerCall <= 0)
+            {
+                return;
+            }
+            int loaded = 0;
+            while (loaded < maxLoadsPerCall)
+            {
+                string nextMain = null;
+                string nextExt = null;
+                lock (CacheLock)
+                {
+                    if (PendingMainQueue.Count > 0)
+                    {
+                        nextMain = PendingMainQueue[0];
+                        PendingMainQueue.RemoveAt(0);
+                        PendingMainSet.Remove(nextMain);
+                    }
+                    else if (PendingExtQueue.Count > 0)
+                    {
+                        nextExt = PendingExtQueue[0];
+                        PendingExtQueue.RemoveAt(0);
+                        PendingExtSet.Remove(nextExt);
+                    }
+                }
+                if (nextMain != null)
+                {
+                    GetOrLoadEntry(nextMain);
+                    loaded++;
+                }
+                else if (nextExt != null)
+                {
+                    GetOrLoadExtEntry(nextExt);
+                    loaded++;
+                }
+                else
+                {
+                    break;
+                }
+            }
         }
 
         // 高清 256px 帧占用的显存是 128px 帧的 4 倍，按像素预算折算缓存条数，避免 1024x2048 图集把显存打爆。
@@ -679,7 +955,7 @@ namespace PokemonColony
             }
         }
 
-        private static void EvictIfNeeded<T>(Dictionary<string, T> dict, List<string> lru, int maxCount) where T : AtlasEntryBase
+        private static void EvictIfNeeded<T>(Dictionary<string, T> dict, List<string> lru, int maxCount, float nowSeconds) where T : AtlasEntryBase
         {
             while (dict.Count >= maxCount && lru.Count > 0)
             {
@@ -689,8 +965,15 @@ namespace PokemonColony
                 T victimEntry;
                 if (dict.TryGetValue(victim, out victimEntry))
                 {
-                    DestroyEntry(victimEntry);
                     dict.Remove(victim);
+                    if (victimEntry != null)
+                    {
+                        RetiredEntries.Add(new RetiredEntry
+                        {
+                            Entry = victimEntry,
+                            RetireAtSeconds = nowSeconds + 2.0f
+                        });
+                    }
                 }
             }
         }

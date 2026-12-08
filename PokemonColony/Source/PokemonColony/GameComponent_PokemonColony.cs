@@ -406,6 +406,12 @@ namespace PokemonColony
             return pt;
         }
 
+        public override void GameComponentUpdate()
+        {
+            base.GameComponentUpdate();
+            PokemonAnimAtlasCache.FlushPendingOnMainThread(2);
+        }
+
         public override void GameComponentTick()
         {
             base.GameComponentTick();

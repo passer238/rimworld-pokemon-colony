@@ -56,7 +56,7 @@ namespace PokemonColony
             {
                 return baseFacing;
             }
-            float now = Time.realtimeSinceStartup;
+            float now = PokemonAnimAtlasCache.AnimNowSeconds();
             if (now < cp.animLungeUntilTime + 0.35f && cp.animLungeDir.sqrMagnitude > 0.01f)
             {
                 return DirectionFromVector(cp.animLungeDir.x, cp.animLungeDir.z, baseFacing);
@@ -110,6 +110,12 @@ namespace PokemonColony
             base.AppendDrawRequests(node, parms, requests);
         }
 
+        public override void PreDraw(PawnRenderNode node, Material mat, PawnDrawParms parms)
+        {
+            base.PreDraw(node, mat, parms);
+            PokemonAnimAtlasCache.FlushPendingOnMainThread(2);
+        }
+
         public override Material GetFinalizedMaterial(PawnRenderNode node, PawnDrawParms parms)
         {
             Pawn pawn = parms.pawn;
@@ -117,96 +123,115 @@ namespace PokemonColony
                 && (parms.flags & PawnRenderFlags.Portrait) == PawnRenderFlags.None
                 && !parms.dead
                 && parms.rotDrawMode == RotDrawMode.Fresh
-                && !parms.statueColor.HasValue
-                && PokemonColonyMod.Settings.enableAnimatedSprites)
+                && !parms.statueColor.HasValue)
             {
                 CompPokemon cp = pawn.TryGetComp<CompPokemon>();
                 if (cp != null)
                 {
-                    float now = Time.realtimeSinceStartup;
-                    float phase = (pawn.thingIDNumber % 53) * 0.41f;
-                    bool sleeping = IsPokemonSleeping(pawn);
-                    bool frozen = IsPokemonFrozen(pawn);
-                    bool moving = !sleeping && !frozen && pawn.pather != null && pawn.pather.MovingNow;
-                    bool floating = IsFloatingSpecies(cp);
+                    if (!pawn.Downed && pawn.Spawned)
+                    {
+                        parms.facing = ComputeVisualFacing(pawn, cp, parms.facing);
+                    }
+                    if (PokemonColonyMod.Settings.enableAnimatedSprites)
+                    {
+                        float now = PokemonAnimAtlasCache.AnimNowSeconds();
+                        float phase = (pawn.thingIDNumber % 53) * 0.41f;
+                        bool sleeping = IsPokemonSleeping(pawn);
+                        bool frozen = IsPokemonFrozen(pawn);
+                        bool moving = !sleeping && !frozen && pawn.pather != null && pawn.pather.MovingNow;
+                        bool floating = IsFloatingSpecies(cp);
 
-                    PokemonAnimState animState = PokemonAnimState.Idle;
-                    int frameIdx = 0;
+                        PokemonAnimState animState = PokemonAnimState.Idle;
+                        int frameIdx = 0;
 
-                    if (sleeping)
-                    {
-                        animState = PokemonAnimState.Sleep;
-                        frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 1.4f);
-                    }
-                    else if (now < cp.animHurtUntilTime + 0.12f)
-                    {
-                        animState = PokemonAnimState.Hurt;
-                        float progH = 1f - Mathf.Clamp01((cp.animHurtUntilTime + 0.12f - now) / 0.34f);
-                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(progH * 2f), 0, 1);
-                    }
-                    else if (now < cp.animShootUntilTime)
-                    {
-                        animState = PokemonAnimState.Shoot;
-                        float progS = 1f - Mathf.Clamp01((cp.animShootUntilTime - now) / 0.48f);
-                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(progS * 4f), 0, 3);
-                    }
-                    else if (now < cp.animLungeUntilTime + 0.25f)
-                    {
-                        animState = PokemonAnimState.Attack;
-                        float prog = 1f - Mathf.Clamp01((cp.animLungeUntilTime + 0.25f - now) / 0.49f);
-                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(prog * 4f), 0, 3);
-                    }
-                    else if (now < cp.animChargeUntilTime)
-                    {
-                        animState = PokemonAnimState.Charge;
-                        float progC = 1f - Mathf.Clamp01((cp.animChargeUntilTime - now) / Math.Max(0.18f, cp.animChargeDuration));
-                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(progC * 4f), 0, 3);
-                    }
-                    else if (now < cp.animJoyUntilTime)
-                    {
-                        animState = PokemonAnimState.Hop;
-                        float progJ = 1f - Mathf.Clamp01((cp.animJoyUntilTime - now) / Math.Max(0.25f, cp.animJoyDuration));
-                        frameIdx = Mathf.FloorToInt(progJ * 4f);
-                    }
-                    else if (moving)
-                    {
-                        animState = PokemonAnimState.Walk;
-                        frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 7.5f);
-                    }
-                    else if (floating)
-                    {
-                        animState = PokemonAnimState.Walk;
-                        frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 4.2f);
-                    }
-                    else
-                    {
-                        animState = PokemonAnimState.Idle;
-                        frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 2.2f);
-                    }
+                        if (sleeping)
+                        {
+                            animState = PokemonAnimState.Sleep;
+                            frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 1.4f);
+                        }
+                        else if (now < cp.animHurtUntilTime + 0.12f)
+                        {
+                            animState = PokemonAnimState.Hurt;
+                            float progH = 1f - Mathf.Clamp01((cp.animHurtUntilTime + 0.12f - now) / 0.34f);
+                            frameIdx = Mathf.Clamp(Mathf.FloorToInt(progH * 2f), 0, 1);
+                        }
+                        else if (now < cp.animShootUntilTime)
+                        {
+                            animState = PokemonAnimState.Shoot;
+                            float progS = 1f - Mathf.Clamp01((cp.animShootUntilTime - now) / 0.48f);
+                            frameIdx = Mathf.Clamp(Mathf.FloorToInt(progS * 4f), 0, 3);
+                        }
+                        else if (now < cp.animLungeUntilTime + 0.25f)
+                        {
+                            animState = PokemonAnimState.Attack;
+                            float prog = 1f - Mathf.Clamp01((cp.animLungeUntilTime + 0.25f - now) / 0.49f);
+                            frameIdx = Mathf.Clamp(Mathf.FloorToInt(prog * 4f), 0, 3);
+                        }
+                        else if (now < cp.animChargeUntilTime)
+                        {
+                            animState = PokemonAnimState.Charge;
+                            float progC = 1f - Mathf.Clamp01((cp.animChargeUntilTime - now) / Math.Max(0.18f, cp.animChargeDuration));
+                            frameIdx = Mathf.Clamp(Mathf.FloorToInt(progC * 4f), 0, 3);
+                        }
+                        else if (now < cp.animJoyUntilTime)
+                        {
+                            animState = PokemonAnimState.Hop;
+                            float progJ = 1f - Mathf.Clamp01((cp.animJoyUntilTime - now) / Math.Max(0.25f, cp.animJoyDuration));
+                            frameIdx = Mathf.FloorToInt(progJ * 4f);
+                        }
+                        else if (moving)
+                        {
+                            animState = PokemonAnimState.Walk;
+                            frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 7.5f);
+                        }
+                        else if (floating)
+                        {
+                            animState = PokemonAnimState.Walk;
+                            frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 4.2f);
+                        }
+                        else
+                        {
+                            animState = PokemonAnimState.Idle;
+                            frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 2.2f);
+                        }
 
-                    Material sharedMat;
-                    Texture2D frameTex;
-                    if (PokemonAnimAtlasCache.TryGetAnimFrame(pawn, cp, animState, parms.facing, frameIdx, out sharedMat, out frameTex))
-                    {
-                        Color col = node.ColorFor(pawn);
-                        if (parms.tint != Color.white)
+                        Material sharedMat;
+                        Texture2D frameTex;
+                        if (PokemonAnimAtlasCache.TryGetAnimFrame(pawn, cp, animState, parms.facing, frameIdx, out sharedMat, out frameTex))
                         {
-                            col = new Color(col.r * parms.tint.r, col.g * parms.tint.g, col.b * parms.tint.b, col.a * parms.tint.a);
+                            Color col = node.ColorFor(pawn);
+                            if (parms.tint != Color.white)
+                            {
+                                col = new Color(col.r * parms.tint.r, col.g * parms.tint.g, col.b * parms.tint.b, col.a * parms.tint.a);
+                            }
+                            if (Mathf.Approximately(col.r, 1f)
+                                && Mathf.Approximately(col.g, 1f)
+                                && Mathf.Approximately(col.b, 1f)
+                                && Mathf.Approximately(col.a, 1f))
+                            {
+                                return sharedMat;
+                            }
+                            try
+                            {
+                                if (cp.animRuntimeTintMats == null)
+                                {
+                                    cp.animRuntimeTintMats = new Material[32];
+                                }
+                                int tintSlot = ((int)animState & 7) * 4 + (frameIdx & 3);
+                                if (cp.animRuntimeTintMats[tintSlot] == null)
+                                {
+                                    cp.animRuntimeTintMats[tintSlot] = new Material(ShaderDatabase.Cutout);
+                                }
+                                Material frameMat = cp.animRuntimeTintMats[tintSlot];
+                                frameMat.mainTexture = frameTex;
+                                frameMat.color = col;
+                                return frameMat;
+                            }
+                            catch
+                            {
+                                return sharedMat;
+                            }
                         }
-                        if (Mathf.Approximately(col.r, 1f)
-                            && Mathf.Approximately(col.g, 1f)
-                            && Mathf.Approximately(col.b, 1f)
-                            && Mathf.Approximately(col.a, 1f))
-                        {
-                            return sharedMat;
-                        }
-                        if (cp.animRuntimeTintMat == null)
-                        {
-                            cp.animRuntimeTintMat = new Material(ShaderDatabase.Cutout);
-                        }
-                        cp.animRuntimeTintMat.mainTexture = frameTex;
-                        cp.animRuntimeTintMat.color = col;
-                        return cp.animRuntimeTintMat;
                     }
                 }
             }
@@ -221,7 +246,7 @@ namespace PokemonColony
             CompPokemon cp = pawn.TryGetComp<CompPokemon>();
             if (cp == null) return off;
 
-            float now = Time.realtimeSinceStartup;
+            float now = PokemonAnimAtlasCache.AnimNowSeconds();
             float phase = (pawn.thingIDNumber % 53) * 0.41f;
             bool sleeping = IsPokemonSleeping(pawn);
             bool frozen = IsPokemonFrozen(pawn);
@@ -318,7 +343,7 @@ namespace PokemonColony
             CompPokemon cp = pawn.TryGetComp<CompPokemon>();
             if (cp == null) return rot;
 
-            float now = Time.realtimeSinceStartup;
+            float now = PokemonAnimAtlasCache.AnimNowSeconds();
             float phase = (pawn.thingIDNumber % 53) * 0.41f;
             float tiltDeg = 0f;
             bool sleeping = IsPokemonSleeping(pawn);
@@ -400,7 +425,7 @@ namespace PokemonColony
                 // 蓄力压低与膨胀 + 睡眠缓呼吸 + 常态生命呼吸
                 if (!parms.pawn.Downed)
                 {
-                    float now = Time.realtimeSinceStartup;
+                    float now = PokemonAnimAtlasCache.AnimNowSeconds();
                     float phase = (parms.pawn.thingIDNumber % 53) * 0.41f;
                     bool frozen = IsPokemonFrozen(parms.pawn);
                     bool sleeping = IsPokemonSleeping(parms.pawn);
@@ -608,6 +633,16 @@ namespace PokemonColony
             }
         }
 
+        protected override IEnumerable<Graphic> GraphicsFor(Pawn pawn)
+        {
+            Graphic g = this.GraphicFor(pawn);
+            if (g != null)
+            {
+                yield return g;
+                yield return g;
+            }
+        }
+
         public override Graphic GraphicFor(Pawn pawn)
         {
             Graphic baseG = base.GraphicFor(pawn);
@@ -703,13 +738,14 @@ namespace PokemonColony
                 return baseColor;
             }
             CompPokemon comp = pawn.TryGetComp<CompPokemon>();
-            if (comp != null && Time.realtimeSinceStartup < comp.animEvoUntilTime)
+            float nowAnim = PokemonAnimAtlasCache.AnimNowSeconds();
+            if (comp != null && nowAnim < comp.animEvoUntilTime)
             {
-                float eu = 1f - Mathf.Clamp01((comp.animEvoUntilTime - Time.realtimeSinceStartup) / Math.Max(0.5f, comp.animEvoDuration));
+                float eu = 1f - Mathf.Clamp01((comp.animEvoUntilTime - nowAnim) / Math.Max(0.5f, comp.animEvoDuration));
                 float whiteMix = eu < 0.78f ? (0.72f + 0.28f * Mathf.Abs(Mathf.Sin(eu * 18f))) : Mathf.Clamp01(1f - (eu - 0.78f) / 0.22f);
                 return Color.Lerp(baseColor, new Color(1.0f, 1.0f, 1.0f, baseColor.a), whiteMix);
             }
-            if (comp != null && Time.realtimeSinceStartup < comp.animHurtUntilTime)
+            if (comp != null && nowAnim < comp.animHurtUntilTime)
             {
                 return new Color(1.0f, 0.72f, 0.72f, baseColor.a);
             }

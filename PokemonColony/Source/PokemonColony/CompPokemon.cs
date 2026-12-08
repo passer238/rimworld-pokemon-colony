@@ -202,13 +202,14 @@ namespace PokemonColony
         public Rot4 animLookAtRot = Rot4.Invalid;
         public bool animHasSheetCached = false;
         public Material animRuntimeTintMat = null;
+        public Material[] animRuntimeTintMats = null;
 
         public void TriggerLungeAnim(Vector3 dir)
         {
             Vector3 flat = new Vector3(dir.x, 0f, dir.z);
             if (flat.sqrMagnitude < 0.001f) flat = Vector3.forward;
             this.animLungeDir = flat.normalized;
-            this.animLungeUntilTime = Time.realtimeSinceStartup + 0.24f;
+            this.animLungeUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + 0.24f;
         }
 
         public void TriggerShootAnim(Vector3 dir, float duration = 0.48f)
@@ -216,26 +217,26 @@ namespace PokemonColony
             Vector3 flat = new Vector3(dir.x, 0f, dir.z);
             if (flat.sqrMagnitude < 0.001f) flat = Vector3.forward;
             this.animShootDir = flat.normalized;
-            this.animShootUntilTime = Time.realtimeSinceStartup + Mathf.Max(0.20f, duration);
+            this.animShootUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + Mathf.Max(0.20f, duration);
         }
 
         public void TriggerHurtAnim()
         {
-            this.animHurtUntilTime = Time.realtimeSinceStartup + 0.22f;
+            this.animHurtUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + 0.22f;
         }
 
         public void TriggerChargeAnim(float duration = 0.55f)
         {
             float d = Mathf.Max(0.18f, duration);
             this.animChargeDuration = d;
-            this.animChargeUntilTime = Time.realtimeSinceStartup + d;
+            this.animChargeUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + d;
         }
 
         public void TriggerJoyAnim(float duration = 0.65f)
         {
             float d = Mathf.Max(0.25f, duration);
             this.animJoyDuration = d;
-            this.animJoyUntilTime = Time.realtimeSinceStartup + d;
+            this.animJoyUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + d;
         }
 
         public void TriggerKnockbackAnim(Vector3 dir, float duration = 0.24f)
@@ -243,14 +244,14 @@ namespace PokemonColony
             Vector3 flat = new Vector3(dir.x, 0f, dir.z);
             if (flat.sqrMagnitude < 0.001f) flat = Vector3.back;
             this.animKnockbackDir = flat.normalized;
-            this.animKnockbackUntilTime = Time.realtimeSinceStartup + Mathf.Max(0.12f, duration);
+            this.animKnockbackUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + Mathf.Max(0.12f, duration);
         }
 
         public void TriggerEvoAnim(float duration = 2.25f)
         {
             float d = Mathf.Max(0.5f, duration);
             this.animEvoDuration = d;
-            this.animEvoUntilTime = Time.realtimeSinceStartup + d;
+            this.animEvoUntilTime = PokemonAnimAtlasCache.AnimNowSeconds() + d;
         }
 
         private void UpdateIdleLookAndAnimCacheOnMainThread(Pawn pawn)
@@ -2475,6 +2476,26 @@ namespace PokemonColony
             PokemonWildEcologyHelper.TriggerWildMotherDefense(this.parent as Pawn, this, dinfo);
         }
 
+        public override void Notify_UsedVerb(Pawn pawn, Verb verb)
+        {
+            base.Notify_UsedVerb(pawn, verb);
+            if (pawn == null || verb == null || pawn.Dead)
+            {
+                return;
+            }
+            if (verb.IsMeleeAttack)
+            {
+                float now = PokemonAnimAtlasCache.AnimNowSeconds();
+                if (now >= this.animShootUntilTime && now >= this.animChargeUntilTime)
+                {
+                    Vector3 dir = verb.CurrentTarget.IsValid
+                        ? (verb.CurrentTarget.CenterVector3 - pawn.DrawPos)
+                        : pawn.Rotation.FacingCell.ToVector3();
+                    this.TriggerLungeAnim(dir);
+                }
+            }
+        }
+
         private static void ApplyReactiveDamage(Pawn target, DamageInfo dinfo)
         {
             if (target == null || target.Dead || reactiveDamageDepth > 0)
@@ -4354,6 +4375,18 @@ namespace PokemonColony
             {
                 UnityEngine.Object.Destroy(this.animRuntimeTintMat);
                 this.animRuntimeTintMat = null;
+            }
+            if (this.animRuntimeTintMats != null)
+            {
+                for (int i = 0; i < this.animRuntimeTintMats.Length; i++)
+                {
+                    if (this.animRuntimeTintMats[i] != null)
+                    {
+                        UnityEngine.Object.Destroy(this.animRuntimeTintMats[i]);
+                        this.animRuntimeTintMats[i] = null;
+                    }
+                }
+                this.animRuntimeTintMats = null;
             }
         }
     }
