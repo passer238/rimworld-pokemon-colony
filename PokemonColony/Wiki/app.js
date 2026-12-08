@@ -1,4 +1,4 @@
-(function () {
+﻿(function () {
   "use strict";
 
   const D = window.PKC_WIKI_DATA;
@@ -245,24 +245,52 @@ const SECTION_LINKS = {
     return s ? s.tex : "";
   }
 
+  function isExtAnimAction(action) {
+    return action === "shoot" || action === "charge" || action === "hurt" || action === "hop";
+  }
+
   function getAnimStageProps(action, dir) {
     const act = action || "walk";
     const d = dir || "south";
     const isWest = d === "west";
-    if (act === "attack") {
+    if (act === "attack" || act === "charge") {
       const rowY = d === "north" ? "57.1429%" : ((d === "east" || isWest) ? "71.4286%" : "42.8571%");
       return { rowY, cls: `anim-stage anim-4f${isWest ? " anim-flip" : ""}` };
     }
-    if (act === "idle") {
+    if (act === "idle" || act === "hurt") {
       if (d === "north") return { rowY: "100%", cls: "anim-stage anim-2f-a" };
       if (d === "east" || isWest) return { rowY: "85.7143%", cls: `anim-stage anim-2f-b${isWest ? " anim-flip" : ""}` };
       return { rowY: "85.7143%", cls: "anim-stage anim-2f-a" };
     }
-    if (act === "sleep") {
+    if (act === "sleep" || act === "hop") {
       return { rowY: "100%", cls: "anim-stage anim-2f-b" };
     }
+    // walk / shoot
     const rowY = d === "north" ? "14.2857%" : ((d === "east" || isWest) ? "28.5714%" : "0%");
     return { rowY, cls: `anim-stage anim-4f${isWest ? " anim-flip" : ""}` };
+  }
+
+  function applyAnimStageState(stage) {
+    if (!stage) return;
+    let act = stage.dataset.action || "walk";
+    const baseSheet = stage.dataset.baseSheet || "";
+    const extSheet = stage.dataset.extSheet || "";
+    const useExt = isExtAnimAction(act);
+    if (useExt && !extSheet) {
+      act = "walk";
+      stage.dataset.action = act;
+      const modal = stage.closest(".modal-card") || document;
+      modal.querySelectorAll("[data-anim-action]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.animAction === "walk");
+      });
+    }
+    const sheetUrl = (useExt && extSheet) ? extSheet : baseSheet;
+    if (sheetUrl) {
+      stage.style.backgroundImage = `url('${sheetUrl}')`;
+    }
+    const p = getAnimStageProps(act, stage.dataset.dir || "south");
+    stage.className = p.cls;
+    stage.style.setProperty("--anim-row-y", p.rowY);
   }
 
   function collectSpeciesSpriteVariants(s) {
@@ -330,37 +358,55 @@ const SECTION_LINKS = {
 
   function renderAnimSheetPanel(s) {
     const sheets = [
-      { id: "base", label: "普色四态", src: s.animBase },
-      { id: "base_shiny", label: "★ 闪光四态", src: s.animBaseShiny },
-      { id: "male", label: "♂ 雄性四态", src: s.animMale },
-      { id: "female", label: "♀ 雌性四态", src: s.animFemale },
-      { id: "male_shiny", label: "★♂ 雄闪四态", src: s.animMaleShiny },
-      { id: "female_shiny", label: "★♀ 雌闪四态", src: s.animFemaleShiny }
+      { id: "base", label: "普色四态", src: s.animBase, extSrc: s.animExtBase || "" },
+      { id: "base_shiny", label: "★ 闪光四态", src: s.animBaseShiny, extSrc: s.animExtBaseShiny || "" },
+      { id: "male", label: "♂ 雄性四态", src: s.animMale, extSrc: s.animExtMale || "" },
+      { id: "female", label: "♀ 雌性四态", src: s.animFemale, extSrc: s.animExtFemale || "" },
+      { id: "male_shiny", label: "★♂ 雄闪四态", src: s.animMaleShiny, extSrc: s.animExtMaleShiny || "" },
+      { id: "female_shiny", label: "★♀ 雌闪四态", src: s.animFemaleShiny, extSrc: s.animExtFemaleShiny || "" }
     ].filter((x) => !!x.src);
     if (!sheets.length) return "";
     const cur = sheets[0];
+    const hasAnyExt = sheets.some((x) => !!x.extSrc);
+    const extCount = sheets.filter((x) => !!x.extSrc).length;
     const initStage = getAnimStageProps("walk", "south");
+    const panelTitle = hasAnyExt
+      ? `🎞️ 512×1024 八态动作图集与实时序列帧预览（${sheets.length} 主 + ${extCount} 扩展）`
+      : `🎞️ 512×1024 四态动作图集与实时序列帧预览（${sheets.length} 套）`;
+    const panelSub = hasAnyExt
+      ? "4列×8行 @ 128×128 (Walk/Attack/Idle/Sleep + Shoot/Charge/Hurt/Hop)"
+      : "4列×8行 @ 128×128 (Walk / Attack / Idle / Sleep)";
+    const thumbList = [];
+    for (const sh of sheets) {
+      thumbList.push({ label: sh.label, src: sh.src });
+      if (sh.extSrc) thumbList.push({ label: sh.label + "·扩展", src: sh.extSrc });
+    }
     return `
       <div class="feature-card" style="background:#FAF8FF;border-color:#D8CBFF;">
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
-          <h4 style="margin:0;">🎞️ 512×1024 四态动作图集与实时序列帧预览（${sheets.length} 套）</h4>
-          <span class="mono muted" style="font-size:11px;">4列×8行 @ 128×128 (Walk / Attack / Idle / Sleep)</span>
+          <h4 style="margin:0;">${panelTitle}</h4>
+          <span class="mono muted" style="font-size:11px;">${panelSub}</span>
         </div>
         <div class="anim-preview-wrap">
           <div class="anim-stage-box checker-bg">
-            <div id="spAnimStage" class="${initStage.cls}" data-action="walk" data-dir="south" style="background-image:url('${esc(cur.src)}');--anim-row-y:${initStage.rowY};"></div>
+            <div id="spAnimStage" class="${initStage.cls}" data-action="walk" data-dir="south" data-base-sheet="${esc(cur.src)}" data-ext-sheet="${esc(cur.extSrc || "")}" style="background-image:url('${esc(cur.src)}');--anim-row-y:${initStage.rowY};"></div>
           </div>
           <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:8px;">
             <div style="display:flex;flex-wrap:wrap;gap:4px;align-items:center;">
               <span class="muted" style="font-size:12px;">图集版本：</span>
-              ${sheets.map((sh, idx) => `<button type="button" class="variant-tab ${idx === 0 ? "active" : ""}" data-anim-sheet="${esc(sh.src)}">${esc(sh.label)}</button>`).join("")}
+              ${sheets.map((sh, idx) => `<button type="button" class="variant-tab ${idx === 0 ? "active" : ""}" data-anim-sheet="${esc(sh.src)}" data-anim-ext-sheet="${esc(sh.extSrc || "")}">${esc(sh.label)}</button>`).join("")}
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:4px;align-items:center;">
               <span class="muted" style="font-size:12px;">动作状态：</span>
               <button type="button" class="dir-btn active" data-anim-action="walk">Walk 移动/振翅</button>
-              <button type="button" class="dir-btn" data-anim-action="attack">Attack 出招</button>
+              <button type="button" class="dir-btn" data-anim-action="attack">Attack 近战</button>
               <button type="button" class="dir-btn" data-anim-action="idle">Idle 待机</button>
               <button type="button" class="dir-btn" data-anim-action="sleep">Sleep 睡眠</button>
+              ${hasAnyExt ? `
+              <button type="button" class="dir-btn" data-anim-action="shoot">Shoot 远程</button>
+              <button type="button" class="dir-btn" data-anim-action="charge">Charge 蓄力</button>
+              <button type="button" class="dir-btn" data-anim-action="hurt">Hurt 受击</button>
+              <button type="button" class="dir-btn" data-anim-action="hop">Hop 欢呼</button>` : ""}
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:4px;align-items:center;">
               <span class="muted" style="font-size:12px;">预览朝向：</span>
@@ -371,12 +417,12 @@ const SECTION_LINKS = {
             </div>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;">
-            ${sheets.map((sh) => `
+            ${thumbList.map((th) => `
               <div style="text-align:center;">
-                <div class="anim-sheet-thumb-box checker-bg" title="点击放大查看 512×1024 原始图集：${esc(sh.label)}">
-                  <img class="pixel-img" data-allow-zoom="1" src="${esc(sh.src)}" alt="${esc(s.label)} ${esc(sh.label)} 图集" loading="lazy" />
+                <div class="anim-sheet-thumb-box checker-bg" title="点击放大查看 512×1024 原始图集：${esc(th.label)}">
+                  <img class="pixel-img" data-allow-zoom="1" src="${esc(th.src)}" alt="${esc(s.label)} ${esc(th.label)} 图集" loading="lazy" />
                 </div>
-                <div class="muted" style="font-size:11px;margin-top:3px;">${esc(sh.label)}</div>
+                <div class="muted" style="font-size:11px;margin-top:3px;">${esc(th.label)}</div>
               </div>
             `).join("")}
           </div>
@@ -3164,9 +3210,11 @@ const SECTION_LINKS = {
     if (animSheetBtn) {
       const stage = document.getElementById("spAnimStage");
       if (stage) {
-        stage.style.backgroundImage = `url('${animSheetBtn.dataset.animSheet}')`;
+        stage.dataset.baseSheet = animSheetBtn.dataset.animSheet || "";
+        stage.dataset.extSheet = animSheetBtn.dataset.animExtSheet || "";
         animSheetBtn.parentElement.querySelectorAll(".variant-tab").forEach((b) => b.classList.remove("active"));
         animSheetBtn.classList.add("active");
+        applyAnimStageState(stage);
       }
       return;
     }
@@ -3177,11 +3225,9 @@ const SECTION_LINKS = {
       if (stage) {
         const act = animActBtn.dataset.animAction;
         stage.dataset.action = act;
-        const p = getAnimStageProps(act, stage.dataset.dir || "south");
-        stage.className = p.cls;
-        stage.style.setProperty("--anim-row-y", p.rowY);
         animActBtn.parentElement.querySelectorAll(".dir-btn").forEach((b) => b.classList.remove("active"));
         animActBtn.classList.add("active");
+        applyAnimStageState(stage);
       }
       return;
     }
@@ -3190,13 +3236,10 @@ const SECTION_LINKS = {
     if (animDirBtn) {
       const stage = document.getElementById("spAnimStage");
       if (stage) {
-        const d = animDirBtn.dataset.animDir;
-        stage.dataset.dir = d;
-        const p = getAnimStageProps(stage.dataset.action || "walk", d);
-        stage.className = p.cls;
-        stage.style.setProperty("--anim-row-y", p.rowY);
+        stage.dataset.dir = animDirBtn.dataset.animDir;
         animDirBtn.parentElement.querySelectorAll(".dir-btn").forEach((b) => b.classList.remove("active"));
         animDirBtn.classList.add("active");
+        applyAnimStageState(stage);
       }
       return;
     }

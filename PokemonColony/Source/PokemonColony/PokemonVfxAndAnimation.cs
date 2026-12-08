@@ -915,16 +915,22 @@ namespace PokemonColony
             PokemonPwAudio.PlayMoveSound(caster, abilityDefName, moveType, moveCategory, moveKind, moveLabel);
             PokemonPwVfx.SpawnCast(caster, target, abilityDefName, moveLabel, moveCategory, moveKind, moveType, info, aoeRadius);
 
-            // 驱动宝可梦动作动画（强化/治疗蓄力膨胀，攻击前冲扑击）
+            // 驱动宝可梦动作动画（强化/治疗/天气蓄力播 Charge，近距离物理斩击播 Attack + 前冲，远程/光束/AOE 播 Shoot）
             if (comp != null)
             {
-                if (moveKind == "buff" || moveKind == "heal")
+                if (moveKind == "buff" || moveKind == "heal" || moveKind == "weather" || moveKind == "wish")
                 {
-                    comp.TriggerChargeAnim(0.35f);
+                    comp.TriggerChargeAnim(0.45f);
+                }
+                else if (IsSlashOrMeleeMove(abilityDefName, moveLabel, moveCategory)
+                    && moveKind != "aoe"
+                    && (to - from).sqrMagnitude <= 25f)
+                {
+                    comp.TriggerLungeAnim(to - from);
                 }
                 else
                 {
-                    comp.TriggerLungeAnim(to - from);
+                    comp.TriggerShootAnim(to - from, 0.48f);
                 }
             }
 

@@ -186,6 +186,8 @@ namespace PokemonColony
         // v5.8.0 纯运行时动画状态（不序列化，零存档负担）
         public float animLungeUntilTime = 0f;
         public Vector3 animLungeDir = Vector3.zero;
+        public float animShootUntilTime = 0f;
+        public Vector3 animShootDir = Vector3.zero;
         public float animHurtUntilTime = 0f;
         public float animChargeUntilTime = 0f;
         public float animChargeDuration = 0.55f;
@@ -207,6 +209,14 @@ namespace PokemonColony
             if (flat.sqrMagnitude < 0.001f) flat = Vector3.forward;
             this.animLungeDir = flat.normalized;
             this.animLungeUntilTime = Time.realtimeSinceStartup + 0.24f;
+        }
+
+        public void TriggerShootAnim(Vector3 dir, float duration = 0.48f)
+        {
+            Vector3 flat = new Vector3(dir.x, 0f, dir.z);
+            if (flat.sqrMagnitude < 0.001f) flat = Vector3.forward;
+            this.animShootDir = flat.normalized;
+            this.animShootUntilTime = Time.realtimeSinceStartup + Mathf.Max(0.20f, duration);
         }
 
         public void TriggerHurtAnim()
@@ -3013,7 +3023,7 @@ namespace PokemonColony
 
                 string curAb = this.GetEffectiveAbilityName(pawn);
 
-                // 威吓特性：周围敌对目标附加 PKC_Intimidated（兼顾精神力/黄金之躯/不服输/好胜/唱反调）
+                // 威吓特性：周围敌对目标附加 PKC_Intimidated（统一由 ApplyStatusByDefNameStatic 处理精神力/黄金之躯/不服输/好胜/唱反调/看门犬/镜甲）
                 if (curAb == "威吓" && PokemonDefOf.PKC_Intimidated != null && now >= this.nextIntimidateTick)
                 {
                     this.nextIntimidateTick = now + 500;
@@ -3027,31 +3037,14 @@ namespace PokemonColony
                             if (enemy != null && !enemy.Dead && GenHostility.HostileTo(pawn, enemy)
                                 && enemy.health != null && enemy.health.hediffSet != null)
                             {
+                                if (enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Intimidated) != null)
+                                {
+                                    continue;
+                                }
                                 CompPokemon eComp = enemy.TryGetComp<CompPokemon>();
                                 string eAb = eComp != null ? eComp.GetEffectiveAbilityName(enemy) : "";
                                 if (eAb == "精神力" || eAb == "黄金之躯") continue;
-                                if (eAb == "不服输" || eAb == "唱反调")
-                                {
-                                    if (PokemonDefOf.PKC_SwordsDanceBuff != null && enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SwordsDanceBuff) == null)
-                                    {
-                                        enemy.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SwordsDanceBuff, enemy, null), null, null, null);
-                                        MoteMaker.ThrowText(enemy.Position.ToVector3Shifted(), enemy.Map, eAb == "唱反调" ? "唱反调·逆转强攻!" : "不服输·战意爆发!", new Color(1.0f, 0.55f, 0.35f), 2.1f);
-                                    }
-                                    continue;
-                                }
-                                if (eAb == "好胜")
-                                {
-                                    if (PokemonDefOf.PKC_SpAtkUp != null && enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkUp) == null)
-                                    {
-                                        enemy.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpAtkUp, enemy, null), null, null, null);
-                                        MoteMaker.ThrowText(enemy.Position.ToVector3Shifted(), enemy.Map, "好胜·特攻高扬!", new Color(0.85f, 0.55f, 1.0f), 2.1f);
-                                    }
-                                    continue;
-                                }
-                                if (enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Intimidated) == null)
-                                {
-                                    enemy.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Intimidated, enemy, null), null, null, null);
-                                }
+                                Projectile_PokemonMove.ApplyStatusByDefNameStatic(enemy, PokemonDefOf.PKC_Intimidated.defName, pawn);
                             }
                         }
                     }

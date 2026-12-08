@@ -61,6 +61,10 @@ namespace PokemonColony
             {
                 return DirectionFromVector(cp.animLungeDir.x, cp.animLungeDir.z, baseFacing);
             }
+            if (now < cp.animShootUntilTime && cp.animShootDir.sqrMagnitude > 0.01f)
+            {
+                return DirectionFromVector(cp.animShootDir.x, cp.animShootDir.z, baseFacing);
+            }
             if (IsPokemonSleeping(pawn) || IsPokemonFrozen(pawn))
             {
                 return baseFacing;
@@ -134,6 +138,18 @@ namespace PokemonColony
                         animState = PokemonAnimState.Sleep;
                         frameIdx = frozen ? 0 : Mathf.FloorToInt((now + phase) * 1.4f);
                     }
+                    else if (now < cp.animHurtUntilTime + 0.12f)
+                    {
+                        animState = PokemonAnimState.Hurt;
+                        float progH = 1f - Mathf.Clamp01((cp.animHurtUntilTime + 0.12f - now) / 0.34f);
+                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(progH * 2f), 0, 1);
+                    }
+                    else if (now < cp.animShootUntilTime)
+                    {
+                        animState = PokemonAnimState.Shoot;
+                        float progS = 1f - Mathf.Clamp01((cp.animShootUntilTime - now) / 0.48f);
+                        frameIdx = Mathf.Clamp(Mathf.FloorToInt(progS * 4f), 0, 3);
+                    }
                     else if (now < cp.animLungeUntilTime + 0.25f)
                     {
                         animState = PokemonAnimState.Attack;
@@ -142,9 +158,15 @@ namespace PokemonColony
                     }
                     else if (now < cp.animChargeUntilTime)
                     {
-                        animState = PokemonAnimState.Attack;
+                        animState = PokemonAnimState.Charge;
                         float progC = 1f - Mathf.Clamp01((cp.animChargeUntilTime - now) / Math.Max(0.18f, cp.animChargeDuration));
                         frameIdx = Mathf.Clamp(Mathf.FloorToInt(progC * 4f), 0, 3);
+                    }
+                    else if (now < cp.animJoyUntilTime)
+                    {
+                        animState = PokemonAnimState.Hop;
+                        float progJ = 1f - Mathf.Clamp01((cp.animJoyUntilTime - now) / Math.Max(0.25f, cp.animJoyDuration));
+                        frameIdx = Mathf.FloorToInt(progJ * 4f);
                     }
                     else if (moving)
                     {
@@ -228,12 +250,18 @@ namespace PokemonColony
                 }
             }
 
-            // 2. 施放招式前冲扑击动画
+            // 2. 施放招式前冲扑击 / 远程发射微震动画
             if (now < cp.animLungeUntilTime)
             {
                 float rem = Mathf.Clamp01((cp.animLungeUntilTime - now) / 0.24f);
                 float curve = Mathf.Sin(rem * Mathf.PI);
                 off += cp.animLungeDir * (0.28f * curve);
+            }
+            else if (now < cp.animShootUntilTime)
+            {
+                float remS = Mathf.Clamp01((cp.animShootUntilTime - now) / 0.48f);
+                float recoil = Mathf.Sin(remS * Mathf.PI);
+                off -= cp.animShootDir * (0.09f * recoil);
             }
 
             // 3. 蓄力觉醒弹出位移（后半程向上挺身）

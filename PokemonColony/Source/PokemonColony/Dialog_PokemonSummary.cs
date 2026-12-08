@@ -288,6 +288,16 @@ namespace PokemonColony
                 }
             }
 
+            string variantPath;
+            if (PokemonSpriteVariants.TryGetVariantPath(this.pawn, this.comp, out variantPath))
+            {
+                tex = ContentFinder<Texture2D>.Get(variantPath + "_south", false);
+                if (tex != null)
+                {
+                    return tex;
+                }
+            }
+
             if (this.pawn.gender == Gender.Male || this.pawn.gender == Gender.Female)
             {
                 string g = this.pawn.gender == Gender.Male ? "Male" : "Female";

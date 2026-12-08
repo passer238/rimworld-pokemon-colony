@@ -1073,6 +1073,7 @@ namespace PokemonColony
                             hz.hazardKind = hKind;
                             hz.friendlyToPlayer = (caster.Faction == Faction.OfPlayer);
                             hz.remainingTriggers = 3;
+                            PokemonPwVfx.SpawnHazardTriggerVfx(map, hc.ToVector3Shifted(), hKind);
                             placedHazards++;
                             if (placedHazards >= 2) break;
                         }
@@ -1108,15 +1109,18 @@ namespace PokemonColony
                             // 若玩家关闭了防误伤保护，高威 AOE 可伤及附近单位
                             if (caster.Faction != Faction.OfPlayer) continue;
                         }
-                        if (!Projectile_PokemonMove.RollMoveHit(caster, map, this.Props.accuracy, this.Props.alwaysHitInWeather))
+                        bool isStatusAoe = string.Equals(mCat, "Status", StringComparison.Ordinal);
+                        if (!Projectile_PokemonMove.RollMoveHit(caster, victim, map, this.Props.accuracy, this.Props.alwaysHitInWeather, isStatusAoe))
                         {
                             MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
                             continue;
                         }
                         CompPokemon vCompPre = victim.TryGetComp<CompPokemon>();
-                        if (vCompPre != null && map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
+                        string casterAtkAb = casterComp != null ? casterComp.GetEffectiveAbilityName(caster) : "";
+                        string vPreAb = vCompPre != null ? vCompPre.GetEffectiveAbilityName(victim) : "";
+                        bool noGuardAoe = (casterAtkAb == "无防守" || vPreAb == "无防守");
+                        if (!noGuardAoe && vCompPre != null && map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
                         {
-                            string vPreAb = vCompPre.GetEffectiveAbilityName(victim);
                             WeatherDef cwAoe = map.weatherManager.curWeather;
                             bool snowDodgeAoe = (vPreAb == "雪隐") && (cwAoe.snowRate > 0.05f || (victim.Position.InBounds(map) && victim.Position.GetTemperature(map) <= 2f));
                             bool sandDodgeAoe = (vPreAb == "沙隐") && (cwAoe.windSpeedFactor >= 1.20f
@@ -1128,8 +1132,8 @@ namespace PokemonColony
                                 continue;
                             }
                         }
-                        float envDodgeAoe = PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(victim, map)
-                            + PokemonSquadSynergyHelper.GetSquadDodgeBonus(victim);
+                        float envDodgeAoe = noGuardAoe ? 0f : (PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(victim, map)
+                            + PokemonSquadSynergyHelper.GetSquadDodgeBonus(victim));
                         if (envDodgeAoe > 0.01f && Rand.Chance(Mathf.Min(0.45f, envDodgeAoe)))
                         {
                             MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "地形身法·闪避!", new Color(0.75f, 0.88f, 1.0f), 1.9f);
@@ -1200,19 +1204,19 @@ namespace PokemonColony
                                 float ch = this.Props.statusChance > 0f ? this.Props.statusChance : 0.25f;
                                 if (Rand.Chance(ch))
                                 {
-                                    ApplyStatusByDefName(victim, this.Props.applyHediffDefName);
+                                    ApplyStatusByDefName(victim, this.Props.applyHediffDefName, caster);
                                 }
                             }
                             else if (!victim.Dead && info.statusHediff != null && Rand.Chance(info.statusChance))
                             {
-                                ApplyStatusHediff(victim, info.statusHediff);
+                                ApplyStatusHediff(victim, info.statusHediff, caster);
                             }
                             if (!victim.Dead && !string.IsNullOrEmpty(this.Props.foeDebuffHediff))
                             {
                                 float ch2 = this.Props.statusChance > 0f ? this.Props.statusChance : 0.25f;
                                 if (Rand.Chance(ch2))
                                 {
-                                    ApplyStatusByDefName(victim, this.Props.foeDebuffHediff);
+                                    ApplyStatusByDefName(victim, this.Props.foeDebuffHediff, caster);
                                 }
                             }
                             hitCount++;
@@ -1237,6 +1241,10 @@ namespace PokemonColony
                 CompPokemon cComp = caster.TryGetComp<CompPokemon>();
                 if (spec == "selfdestruct" && PokemonDefOf.PKC_Fainted != null && caster.health != null && caster.health.hediffSet != null)
                 {
+                    Vector3 blastPos = center.ToVector3Shifted();
+                    PokemonVfxHelper.SpawnShockwaveRing(map, blastPos, info.textColor, 4.2f, 26);
+                    PokemonPwVfx.Spawn(map, center, "Hybrid150/Burst", 0, blastPos, blastPos, info.textColor, 2.4f, 24, false, "", 0f);
+                    PokemonPwVfx.Spawn(map, center, "PixelFx133/Smoke", 0, blastPos, blastPos, new Color(0.95f, 0.90f, 0.85f, 0.85f), 2.2f, 28, false, "", 0f);
                     ApplyStatusByDefName(caster, PokemonDefOf.PKC_Fainted.defName);
                     Messages.Message(string.Format("{0} 施展【{1}】引爆全场并进入濒死保护状态！", caster.LabelShortCap, this.parent.def.label),
                         caster, MessageTypeDefOf.NeutralEvent, false);
@@ -1313,11 +1321,6 @@ namespace PokemonColony
                     }
                     return;
                 }
-                if (!Projectile_PokemonMove.RollMoveHit(caster, map, this.Props.accuracy, this.Props.alwaysHitInWeather))
-                {
-                    MoteMaker.ThrowText(center.ToVector3Shifted(), map, this.parent.def.label + "·未命中!", new Color(0.8f, 0.8f, 0.85f), 2.1f);
-                    return;
-                }
                 float rad = this.Props.aoeRadius > 0.1f ? this.Props.aoeRadius : 1.0f;
                 bool safeFriendStatus = PokemonColonyMod.Settings.friendlyFireSafe;
                 PokemonTypeChart.SpawnElementalImpactEffects(map, center, info);
@@ -1332,10 +1335,15 @@ namespace PokemonColony
                         if (victim == null || victim == caster || victim.Dead) continue;
                         if (safeFriendStatus && !GenHostility.HostileTo(caster, victim)) continue;
                         if (caster.Faction == Faction.OfPlayer && safeFriendStatus && victim.Faction == Faction.OfPlayer) continue;
-                        ApplyStatusByDefName(victim, this.Props.applyHediffDefName);
+                        if (!Projectile_PokemonMove.RollMoveHit(caster, victim, map, this.Props.accuracy, this.Props.alwaysHitInWeather, true))
+                        {
+                            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
+                            continue;
+                        }
+                        ApplyStatusByDefName(victim, this.Props.applyHediffDefName, caster);
                         if (!string.IsNullOrEmpty(this.Props.foeDebuffHediff))
                         {
-                            ApplyStatusByDefName(victim, this.Props.foeDebuffHediff);
+                            ApplyStatusByDefName(victim, this.Props.foeDebuffHediff, caster);
                         }
                     }
                 }
@@ -1546,15 +1554,25 @@ namespace PokemonColony
 
         private static void ApplyStatusByDefName(Pawn p, string defName)
         {
+            ApplyStatusByDefName(p, defName, null);
+        }
+
+        private static void ApplyStatusByDefName(Pawn p, string defName, Pawn attacker)
+        {
             if (p == null || p.Dead || string.IsNullOrEmpty(defName)) return;
             HediffDef hd = DefDatabase<HediffDef>.GetNamed(defName, false);
-            if (hd != null) ApplyStatusHediff(p, hd);
+            if (hd != null) ApplyStatusHediff(p, hd, attacker);
         }
 
         private static void ApplyStatusHediff(Pawn p, HediffDef hd)
         {
+            ApplyStatusHediff(p, hd, null);
+        }
+
+        private static void ApplyStatusHediff(Pawn p, HediffDef hd, Pawn attacker)
+        {
             if (p == null || p.Dead || hd == null) return;
-            Projectile_PokemonMove.ApplyStatusByDefNameStatic(p, hd.defName);
+            Projectile_PokemonMove.ApplyStatusByDefNameStatic(p, hd.defName, attacker);
         }
     }
 

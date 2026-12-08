@@ -149,82 +149,239 @@ namespace PokemonColony
             return null;
         }
 
-        private static string Pick(string prefix, string suffix)
+        // 基于种子从全部有效帧集中稳定轮选，让同一属性的不同招式展现各具特色的多帧特效而不重复拥堵首项。
+        private static string PickPool(string seedKey, params string[] sets)
         {
-            string set = "PixelFx144/" + prefix + suffix;
-            return SetExists(set) ? set : null;
-        }
-
-        private static string PickAny(string prefix, params string[] suffixes)
-        {
-            for (int i = 0; i < suffixes.Length; i++)
+            if (sets == null || sets.Length == 0) return null;
+            List<string> valid = new List<string>(sets.Length);
+            for (int i = 0; i < sets.Length; i++)
             {
-                string set = Pick(prefix, suffixes[i]);
-                if (set != null) return set;
+                if (SetExists(sets[i])) valid.Add(sets[i]);
             }
-            return null;
+            if (valid.Count == 0) return null;
+            if (valid.Count == 1) return valid[0];
+            if (string.IsNullOrEmpty(seedKey))
+            {
+                return valid[Rand.RangeInclusive(0, valid.Count - 1)];
+            }
+            int hash = 23;
+            for (int i = 0; i < seedKey.Length; i++)
+            {
+                hash = hash * 31 + seedKey[i];
+            }
+            int idx = (hash & 0x7FFFFFFF) % valid.Count;
+            return valid[idx];
         }
 
-        private static string PickTypedBeam(string type)
+        private static string PickTypedBeam(string type, string seed)
         {
-            if (type == "Fire" || type == "Grass")
-                return PickSet("PixelFx144/BEAM_Solar", "PixelFx144/BEAM_Force", "ETFX129/BW2Streak129", "Hybrid150/Solar");
+            if (type == "Fire")
+                return PickPool(seed, "PixelFx144/BEAM_Solar", "Hybrid150/Solar");
+            if (type == "Grass")
+                return PickPool(seed, "PixelFx144/BEAM_Solar", "PixelFx144/ORB_Grass");
             if (type == "Water")
-                return PickSet("Evolution182/PressureColumn", "PixelFx144/BEAM_Aurora", "PixelFx144/BEAM_Spectrum", "Hybrid150/Aurora");
+                return PickPool(seed, "Evolution182/PressureColumn", "PixelFx144/BEAM_Aurora");
             if (type == "Plasma")
-                return PickSet("ETFX129/ETFXArc129", "PixelFx144/BEAM_Aurora", "PixelFx144/BEAM_Force", "Hybrid150/Aurora");
+                return PickPool(seed, "ETFX129/ETFXArc129", "PixelFx144/BEAM_Aurora");
             if (type == "Ice")
-                return PickSet("PixelFx144/BEAM_Ice", "PixelFx144/BEAM_Aurora", "Hybrid150/Ice");
+                return PickPool(seed, "PixelFx144/BEAM_Ice", "Hybrid150/Ice");
+            if (type == "Fairy")
+                return PickPool(seed, "PixelFx144/BEAM_Aurora", "Hybrid150/Aurora");
+            if (type == "Psychic")
+                return PickPool(seed, "PixelFx144/BEAM_Psychic", "Hybrid150/Psychic");
             if (type == "Ghost" || type == "Dark")
-                return PickSet("PixelFx144/BEAM_Spectrum", "PixelFx144/BEAM_Psychic", "Hybrid150/Spectrum");
-            if (type == "Fairy" || type == "Psychic")
-                return PickSet("PixelFx144/BEAM_Psychic", "PixelFx144/BEAM_Aurora", "PixelFx144/BEAM_Spectrum", "Hybrid150/Psychic");
+                return PickPool(seed, "PixelFx144/BEAM_Spectrum", "Hybrid150/Spectrum");
+            if (type == "Poison")
+                return PickPool(seed, "Hybrid150/Spectrum", "PixelFx144/BEAM_Spectrum");
             if (type == "Dragon" || type == "Steel")
-                return PickSet("PixelFx144/BEAM_Force", "PixelFx144/BEAM_Spectrum", "Hybrid150/Force");
-            return PickSet("PixelFx144/BEAM_Force", "PixelFx144/BEAM_Solar", "PixelFx144/BEAM_Aurora", "ETFX129/BW2Streak129");
+                return PickPool(seed, "PixelFx144/BEAM_Force", "Hybrid150/Force");
+            return PickPool(seed, "PixelFx144/BEAM_Force", "Hybrid150/Force", "PixelFx144/BEAM_Aurora");
         }
 
-        private static string PickTypedOrb(string type)
+        private static string PickTypedOrb(string type, string seed)
         {
-            if (type == "Fire") return PickSet("ETFX130/ETFXFlame130", "PixelFx144/ORB_Fire", "OriginalBW2/BW2Fire", "Imported166/EmberBloom", "PixelFx133/Fire");
-            if (type == "Water") return PickSet("PixelFx144/ORB_Water", "OriginalBW2/BW2Water", "Colony184/Waterline", "Hybrid150/Bubble", "PixelFx133/Water");
-            if (type == "Grass" || type == "Bug") return PickSet("PixelFx144/ORB_Grass", "OriginalBW2/BW2Leaf", "PixelFx133/Leaf");
-            if (type == "Plasma") return PickSet("PixelFx144/ORB_Plasma", "OriginalBW2/BW2Electric", "ETFX129/ETFXArc129", "Imported166/LightningStrike");
-            if (type == "Ice") return PickSet("PixelFx144/ORB_Ice", "OriginalBW2/BW2Ice", "ETFX129/ETFXCrystal129", "PixelFx133/Frost", "Hybrid150/Ice");
-            if (type == "Ghost" || type == "Dark" || type == "Poison") return PickSet("PixelFx144/ORB_Shadow", "OriginalBW2/BW2Ghost", "Layer166/ShadowBall");
-            if (type == "Flying") return PickSet("PixelFx133/Wind", "ETFX129/ETFXWave129", "Layer166/Twister");
-            if (type == "Rock" || type == "Ground") return PickSet("OriginalBW2/BW2Rock", "OriginalBW2/BW2Mud", "Hybrid150/Rock", "Hybrid150/Spire");
-            if (type == "Fairy") return PickSet("ETFX130/ETFXGlow130", "PixelFx133/Moon", "ETFX129/ETFXGlint129", "PixelFx144/ORB_Arcane", "Hybrid150/Aurora");
-            if (type == "Dragon" || type == "Steel") return PickSet("Hybrid150/Force", "ETFX129/ETFXCrystal129", "PixelFx144/ORB_Arcane");
-            if (type == "Psychic") return PickSet("PixelFx144/ORB_Arcane", "ETFX129/ETFXGlint129", "Hybrid150/Psychic");
-            return PickSet("Layer166/Swift", "OriginalBW2/BW2Glow", "PixelFx133/Ring", "PixelFx144/ORB_Arcane");
+            if (type == "Fire") return PickPool(seed, "PixelFx144/ORB_Fire", "PixelFx133/Fire", "Imported166/EmberBloom");
+            if (type == "Water") return PickPool(seed, "PixelFx144/ORB_Water", "Hybrid150/Bubble", "PixelFx133/Water");
+            if (type == "Grass") return PickPool(seed, "PixelFx144/ORB_Grass", "PixelFx133/Leaf");
+            if (type == "Bug") return PickPool(seed, "PixelFx133/Leaf", "PixelFx144/TRACE_Thorns");
+            if (type == "Plasma") return PickPool(seed, "PixelFx144/ORB_Plasma", "ETFX129/ETFXArc129");
+            if (type == "Ice") return PickPool(seed, "PixelFx133/Frost", "Hybrid150/Ice", "Jeff134/IceDrift");
+            if (type == "Ghost") return PickPool(seed, "Layer166/ShadowBall", "PixelFx144/ORB_Shadow");
+            if (type == "Dark") return PickPool(seed, "PixelFx144/ORB_Shadow", "Hybrid150/Crescent");
+            if (type == "Poison") return PickPool(seed, "PixelFx133/Smoke", "Hybrid150/Bubble", "Jeff134/Smoke");
+            if (type == "Flying") return PickPool(seed, "PixelFx133/Wind", "Jeff134/Trail", "Layer166/Twister");
+            if (type == "Rock") return PickPool(seed, "Hybrid150/Rock", "Hybrid150/Burst");
+            if (type == "Ground") return PickPool(seed, "Hybrid150/Spire", "Hybrid150/Rock");
+            if (type == "Fairy") return PickPool(seed, "PixelFx133/Moon", "Hybrid150/Aurora");
+            if (type == "Psychic") return PickPool(seed, "PixelFx144/ORB_Arcane", "Hybrid150/Psychic");
+            if (type == "Dragon") return PickPool(seed, "Hybrid150/Force", "Hybrid150/Crest");
+            if (type == "Steel") return PickPool(seed, "PixelFx133/Ring", "Hybrid150/Force");
+            if (type == "Fighting") return PickPool(seed, "Hybrid150/Burst", "PixelFx144/HIT_Blunt");
+            return PickPool(seed, "Layer166/Swift", "PixelFx133/Ring");
         }
 
-        private static string PickTypedImpact(string type)
+        private static string PickTypedImpact(string type, string seed)
         {
-            if (type == "Fire") return PickSet("Jeff134/FireHit", "OriginalBW2/BW2Fire", "ETFX130/ETFXFlame130", "Imported166/EmberBloom", "PixelFx133/Fire");
-            if (type == "Water") return PickSet("ETFX129/ETFXSplash129", "Imported166/WaterBurst", "OriginalBW2/BW2Water", "PixelFx144/HIT_Liquid", "PixelFx133/Water");
-            if (type == "Plasma") return PickSet("Imported166/LightningStrike", "OriginalBW2/BW2Electric", "PixelFx144/HIT_Shock");
-            if (type == "Ice") return PickSet("Jeff134/IceHit", "OriginalBW2/BW2Ice", "ETFX129/ETFXCrystal129", "PixelFx144/HIT_Frost", "Jeff134/IceDrift");
-            if (type == "Grass" || type == "Bug") return PickSet("OriginalBW2/BW2Needle", "PixelFx133/Leaf", "OriginalBW2/BW2Leaf", "Hybrid150/Burst");
-            if (type == "Ghost" || type == "Dark" || type == "Poison") return PickSet("Jeff134/ShadowHit", "ETFX129/ETFXMist129", "OriginalBW2/BW2Ghost", "Layer166/ShadowBall", "PixelFx133/Smoke");
-            if (type == "Flying") return PickSet("ETFX129/ETFXWave129", "PixelFx133/Wind", "Layer166/Twister", "Jeff134/Trail");
-            if (type == "Rock") return PickSet("OriginalBW2/BW2Rock", "Hybrid150/Rock", "Hybrid150/Spire", "PixelFx144/HIT_Blunt");
-            if (type == "Ground") return PickSet("OriginalBW2/BW2Mud", "Hybrid150/Spire", "Hybrid150/Rock", "PixelFx144/HIT_Blunt");
-            if (type == "Fairy") return PickSet("ETFX129/ETFXGlint129", "PixelFx133/Moon", "Hybrid150/Aurora", "PixelFx144/WAVE_Psychic");
-            if (type == "Psychic") return PickSet("Hybrid150/Psychic", "ETFX130/ETFXGlow130", "PixelFx144/WAVE_Psychic");
-            if (type == "Fighting" || type == "Steel") return PickSet("Jeff134/SwordHit", "OriginalBW2/BW2Hit", "PixelFx144/HIT_Blunt", "PixelFx144/HIT_Shock");
-            if (type == "Dragon") return PickSet("Hybrid150/Crest", "Hybrid150/Force", "PixelFx144/HIT_Shock");
-            return PickSet("OriginalBW2/BW2Hit", "PixelFx144/HIT_Blunt", "Jeff134/Smoke", "Layer166/Swift");
+            if (type == "Fire") return PickPool(seed, "Jeff134/FireHit", "PixelFx133/Fire", "Imported166/EmberBloom");
+            if (type == "Water") return PickPool(seed, "ETFX129/ETFXSplash129", "Imported166/WaterBurst", "PixelFx144/HIT_Liquid");
+            if (type == "Plasma") return PickPool(seed, "Imported166/LightningStrike", "PixelFx144/HIT_Shock");
+            if (type == "Ice") return PickPool(seed, "PixelFx144/HIT_Frost", "Jeff134/IceHit", "PixelFx133/Frost");
+            if (type == "Grass") return PickPool(seed, "PixelFx133/Leaf", "PixelFx144/ORB_Grass");
+            if (type == "Bug") return PickPool(seed, "PixelFx144/TRACE_Thorns", "PixelFx133/Leaf");
+            if (type == "Poison") return PickPool(seed, "PixelFx144/HIT_Liquid", "PixelFx133/Smoke", "Jeff134/Smoke");
+            if (type == "Ghost") return PickPool(seed, "Layer166/ShadowBall", "Jeff134/ShadowHit");
+            if (type == "Dark") return PickPool(seed, "Jeff134/ShadowHit", "Hybrid150/Crescent");
+            if (type == "Flying") return PickPool(seed, "Jeff134/Trail", "PixelFx133/Wind", "Layer166/Twister");
+            if (type == "Rock") return PickPool(seed, "Hybrid150/Rock", "PixelFx144/HIT_Blunt");
+            if (type == "Ground") return PickPool(seed, "Hybrid150/Spire", "Hybrid150/Rock");
+            if (type == "Fairy") return PickPool(seed, "Hybrid150/Aurora", "PixelFx133/Moon");
+            if (type == "Psychic") return PickPool(seed, "PixelFx144/WAVE_Psychic", "Hybrid150/Psychic");
+            if (type == "Fighting") return PickPool(seed, "PixelFx144/HIT_Blunt", "Hybrid150/Burst");
+            if (type == "Steel") return PickPool(seed, "Jeff134/SwordHit", "PixelFx144/HIT_Shock");
+            if (type == "Dragon") return PickPool(seed, "Hybrid150/Crest", "Hybrid150/Force");
+            return PickPool(seed, "PixelFx144/HIT_Blunt", "Hybrid150/Burst", "Layer166/Swift");
         }
 
-        private static string PickTypedMelee(string type)
+        private static string PickTypedMelee(string type, string defName, string moveLabel)
         {
-            if (type == "Grass" || type == "Bug") return PickSet("PixelFx144/TRACE_Thorns", "PixelFx144/TRACE_Whip", "OriginalBW2/BW2Needle", "PixelFx133/Claw");
-            if (type == "Ghost" || type == "Dark") return PickSet("Hybrid150/Crescent", "ETFX129/ETFXSlash129", "PixelFx144/TRACE_Slash", "Jeff134/Slash");
-            if (type == "Flying") return PickSet("PixelFx144/TRACE_Sweep", "ETFX129/ETFXWave129", "PixelFx133/Wind", "PixelFx144/TRACE_Slash");
-            if (type == "Steel" || type == "Dragon") return PickSet("Jeff134/SwordHit", "ETFX129/ETFXSlash129", "OriginalBW2/BW2Claw", "PixelFx133/Claw");
-            return PickSet("OriginalBW2/BW2Claw", "ETFX129/ETFXSlash129", "PixelFx144/TRACE_Slash", "PixelFx133/Claw", "PixelFx144/TRACE_Sweep", "Jeff134/Slash");
+            string n = defName ?? "";
+            string l = moveLabel ?? "";
+            if (n.IndexOf("Whip", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Vine", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Lash", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Tail", StringComparison.OrdinalIgnoreCase) >= 0
+                || l.Contains("鞭") || l.Contains("藤"))
+            {
+                string whip = PickSet("PixelFx144/TRACE_Whip", "PixelFx144/TRACE_Thorns");
+                if (whip != null) return whip;
+            }
+            if (n.IndexOf("Punch", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Kick", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Slam", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Tackle", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Crush", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Hammer", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Stomp", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Impact", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Press", StringComparison.OrdinalIgnoreCase) >= 0
+                || l.Contains("拳") || l.Contains("踢") || l.Contains("撞") || l.Contains("压") || l.Contains("砸") || l.Contains("冲"))
+            {
+                string blunt = PickSet("PixelFx144/HIT_Blunt", "Hybrid150/Burst");
+                if (blunt != null) return blunt;
+            }
+            if (n.IndexOf("Claw", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Scratch", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Fury", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Bite", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Fang", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Crunch", StringComparison.OrdinalIgnoreCase) >= 0
+                || l.Contains("爪") || l.Contains("咬") || l.Contains("牙") || l.Contains("抓"))
+            {
+                string claw = PickSet("PixelFx133/Claw", "PixelFx144/TRACE_Slash");
+                if (claw != null) return claw;
+            }
+
+            if (type == "Grass" || type == "Bug") return PickPool(n, "PixelFx144/TRACE_Thorns", "PixelFx144/TRACE_Whip");
+            if (type == "Ghost" || type == "Dark") return PickPool(n, "Hybrid150/Crescent", "Jeff134/Slash");
+            if (type == "Flying") return PickPool(n, "PixelFx144/TRACE_Sweep", "Jeff134/Trail");
+            if (type == "Steel" || type == "Dragon") return PickPool(n, "Jeff134/SwordHit", "Jeff134/Slash");
+            if (type == "Fighting" || type == "Rock" || type == "Ground") return PickPool(n, "PixelFx144/HIT_Blunt", "PixelFx144/TRACE_Slash");
+            if (type == "Fire") return PickPool(n, "PixelFx144/TRACE_Slash", "Jeff134/FireHit");
+            if (type == "Water") return PickPool(n, "PixelFx144/TRACE_Slash", "PixelFx144/HIT_Liquid");
+            if (type == "Plasma") return PickPool(n, "PixelFx144/TRACE_Slash", "PixelFx144/HIT_Shock");
+            if (type == "Ice") return PickPool(n, "PixelFx144/TRACE_Slash", "PixelFx144/HIT_Frost");
+            return PickPool(n, "PixelFx144/TRACE_Slash", "PixelFx133/Claw", "Jeff134/Slash");
+        }
+
+        private static string PickTypedAoe(string type, string seed)
+        {
+            if (type == "Water") return PickPool(seed, "Imported166/WaterBurst", "Hybrid150/Rain", "PixelFx133/Water");
+            if (type == "Fire") return PickPool(seed, "Imported166/EmberBloom", "PixelFx133/Fire");
+            if (type == "Plasma") return PickPool(seed, "Imported166/LightningStrike", "PixelFx144/HIT_Shock");
+            if (type == "Grass" || type == "Bug") return PickPool(seed, "PixelFx133/Leaf", "PixelFx144/TRACE_Thorns");
+            if (type == "Ice") return PickPool(seed, "Jeff134/IceDrift", "PixelFx144/HIT_Frost", "Hybrid150/Ice");
+            if (type == "Rock") return PickSet("Hybrid150/Rock", "Hybrid150/Burst");
+            if (type == "Ground") return PickSet("Hybrid150/Spire", "Hybrid150/Rock");
+            if (type == "Flying") return PickPool(seed, "Layer166/Twister", "PixelFx133/Wind");
+            if (type == "Psychic") return PickPool(seed, "PixelFx144/WAVE_Psychic", "Hybrid150/Psychic");
+            if (type == "Fairy") return PickPool(seed, "Hybrid150/Aurora", "PixelFx133/Moon");
+            if (type == "Ghost" || type == "Dark") return PickPool(seed, "PixelFx144/WAVE_Vortex", "Layer166/ShadowBall");
+            if (type == "Poison") return PickPool(seed, "PixelFx133/Smoke", "Hybrid150/Bubble");
+            if (type == "Dragon" || type == "Steel") return PickPool(seed, "Hybrid150/Spectrum", "Hybrid150/Force");
+            return PickPool(seed, "Hybrid150/Burst", "PixelFx133/Ring");
+        }
+
+        private static string PickWeatherVfx(string defName, string moveLabel)
+        {
+            string n = defName ?? "";
+            string l = moveLabel ?? "";
+            if (n.IndexOf("Sunny", StringComparison.OrdinalIgnoreCase) >= 0 || l.Contains("晴"))
+                return PickSet("Hybrid150/Solar", "PixelFx133/Fire");
+            if (n.IndexOf("Rain", StringComparison.OrdinalIgnoreCase) >= 0 || l.Contains("雨"))
+                return PickSet("Hybrid150/Rain", "PixelFx133/Water");
+            if (n.IndexOf("Hail", StringComparison.OrdinalIgnoreCase) >= 0 || n.IndexOf("Snow", StringComparison.OrdinalIgnoreCase) >= 0 || l.Contains("雪") || l.Contains("雹"))
+                return PickSet("Jeff134/IceDrift", "Hybrid150/Ice");
+            if (n.IndexOf("Sand", StringComparison.OrdinalIgnoreCase) >= 0 || l.Contains("沙"))
+                return PickSet("PixelFx133/Wind", "Jeff134/Smoke");
+            return PickSet("Hybrid150/Aurora", "PixelFx133/Ring");
+        }
+
+        private static string PickStatusCastVfx(string type, string defName, string moveLabel)
+        {
+            if (IsSoundMove(defName, moveLabel))
+                return PickSet("PixelFx144/WAVE_Sound", "PixelFx133/Ring");
+            string n = defName ?? "";
+            string l = moveLabel ?? "";
+            if (n.IndexOf("Spore", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Powder", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Smoke", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Toxic", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Poison", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Gas", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Haze", StringComparison.OrdinalIgnoreCase) >= 0
+                || n.IndexOf("Smog", StringComparison.OrdinalIgnoreCase) >= 0
+                || l.Contains("毒") || l.Contains("粉") || l.Contains("雾") || l.Contains("催眠") || l.Contains("烟"))
+            {
+                return PickPool(n, "PixelFx133/Smoke", "Jeff134/Smoke", "Hybrid150/Bubble");
+            }
+            if (type == "Fire") return PickSet("PixelFx133/Fire", "PixelFx144/ORB_Fire");
+            if (type == "Plasma") return PickSet("PixelFx144/HIT_Shock", "PixelFx144/ORB_Plasma");
+            if (type == "Ghost" || type == "Dark" || type == "Psychic")
+                return PickPool(n, "PixelFx144/WAVE_Vortex", "PixelFx144/WAVE_Psychic");
+            return PickPool(n, "PixelFx133/Ring", "PixelFx144/ORB_Arcane");
+        }
+
+        public static void SpawnHazardTriggerVfx(Map map, Vector3 pos, string hazardKind)
+        {
+            if (map == null) return;
+            IntVec3 cell = pos.ToIntVec3();
+            if (!cell.InBounds(map)) return;
+            string set;
+            Color col;
+            if (hazardKind == "toxicspikes")
+            {
+                set = PickSet("PixelFx133/Smoke", "Jeff134/Smoke", "Hybrid150/Bubble");
+                col = new Color(0.78f, 0.42f, 0.95f);
+            }
+            else if (hazardKind == "stickyweb")
+            {
+                set = PickSet("PixelFx144/WAVE_Vortex", "PixelFx133/Ring");
+                col = new Color(0.82f, 0.95f, 0.45f);
+            }
+            else if (hazardKind == "spikes")
+            {
+                set = PickSet("PixelFx144/TRACE_Thorns", "Hybrid150/Rock");
+                col = new Color(0.92f, 0.80f, 0.56f);
+            }
+            else
+            {
+                set = PickSet("Hybrid150/Rock", "Hybrid150/Spire");
+                col = new Color(0.88f, 0.74f, 0.52f);
+            }
+            if (set != null)
+            {
+                Spawn(map, cell, set, 0, pos, pos, col, 1.25f, 18, false, "", 0f);
+            }
         }
 
         private static bool IsSoundMove(string defName, string moveLabel)
@@ -277,39 +434,45 @@ namespace PokemonColony
             bool beam = false;
             if (moveKind == "heal")
             {
-                set = PickSet("PixelFx133/Heal", "PixelFx144/ORB_Grass", "PixelFx133/Moon", "Hybrid150/Bubble");
+                set = PickPool(abilityDefName, "PixelFx133/Heal", "Hybrid150/Bubble", "PixelFx133/Moon");
             }
             else if (moveKind == "buff")
             {
-                set = PickSet("Hybrid150/Crest", "PixelFx133/Ring", "PixelFx144/ORB_Arcane", "PixelFx133/Heal");
+                set = PickPool(abilityDefName, "Hybrid150/Crest", "PixelFx133/Ring", "PixelFx144/ORB_Arcane");
+            }
+            else if (moveKind == "weather")
+            {
+                set = PickWeatherVfx(abilityDefName, moveLabel);
+            }
+            else if (moveKind == "wish")
+            {
+                set = PickPool(abilityDefName, "PixelFx133/Moon", "Hybrid150/Aurora");
+            }
+            else if (moveKind == "status")
+            {
+                set = PickStatusCastVfx(type, abilityDefName, moveLabel);
             }
             else if (moveKind == "aoe")
             {
-                if (IsSoundMove(abilityDefName, moveLabel)) set = PickSet("PixelFx144/WAVE_Sound", "ETFX129/ETFXWave129");
-                else if (type == "Water") set = PickSet("Colony184/Waterline", "Hybrid150/Rain", "Imported166/WaterBurst", "PixelFx144/WAVE_Vortex");
-                else if (type == "Fire") set = PickSet("Imported166/EmberBloom", "ETFX130/ETFXFlame130", "Hybrid150/Burst", "PixelFx133/Fire");
-                else if (type == "Plasma") set = PickSet("Imported166/LightningStrike", "ETFX129/ETFXArc129", "PixelFx144/WAVE_Vortex", "Hybrid150/Burst");
-                else if (type == "Rock" || type == "Ground") set = PickSet("Hybrid150/Rock", "Hybrid150/Spire", "OriginalBW2/BW2Rock", "PixelFx144/WAVE_Vortex");
-                else if (type == "Flying") set = PickSet("Layer166/Twister", "ETFX129/ETFXWave129", "PixelFx133/Wind", "PixelFx144/WAVE_Vortex");
-                else if (type == "Ice") set = PickSet("Jeff134/IceDrift", "ETFX129/ETFXCrystal129", "Hybrid150/Ice", "PixelFx133/Frost");
-                else set = PickAny("WAVE_", "Sound", "Psychic", "Vortex") ?? PickSet("Hybrid150/Burst", "PixelFx133/Ring");
+                if (IsSoundMove(abilityDefName, moveLabel)) set = PickSet("PixelFx144/WAVE_Sound", "PixelFx133/Ring");
+                else set = PickTypedAoe(type, abilityDefName);
             }
             else if (IsSoundMove(abilityDefName, moveLabel))
             {
-                set = PickSet("PixelFx144/WAVE_Sound", "ETFX129/ETFXWave129");
+                set = PickSet("PixelFx144/WAVE_Sound", "PixelFx133/Ring");
             }
             else if (PokemonVfxHelper.IsBeamMove(abilityDefName, moveLabel, moveCategory))
             {
                 beam = true;
-                set = PickTypedBeam(type) ?? PickTypedOrb(type);
+                set = PickTypedBeam(type, abilityDefName) ?? PickTypedOrb(type, abilityDefName);
             }
             else if (PokemonVfxHelper.IsSlashOrMeleeMove(abilityDefName, moveLabel, moveCategory))
             {
-                set = PickTypedMelee(type);
+                set = PickTypedMelee(type, abilityDefName, moveLabel);
             }
             else
             {
-                set = PickTypedOrb(type) ?? PickTypedImpact(type);
+                set = PickTypedOrb(type, abilityDefName) ?? PickTypedImpact(type, abilityDefName);
             }
             if (set == null && SetExists("PixelFx144/ORB_Fire")) set = "PixelFx144/ORB_Fire";
             if (set == null) return;
@@ -333,9 +496,9 @@ namespace PokemonColony
             string type = TypeKey(moveType);
             string set;
             if (PokemonVfxHelper.IsSlashOrMeleeMove(abilityDefName, moveLabel, moveCategory))
-                set = PickTypedMelee(type);
+                set = PickTypedMelee(type, abilityDefName, moveLabel);
             else
-                set = PickTypedImpact(type) ?? PickTypedOrb(type);
+                set = PickTypedImpact(type, abilityDefName) ?? PickTypedOrb(type, abilityDefName);
             if (set == null) return;
             IntVec3 cell = hitPos.ToIntVec3();
             if (!cell.InBounds(map)) return;

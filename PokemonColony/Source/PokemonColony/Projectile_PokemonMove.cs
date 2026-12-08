@@ -56,6 +56,42 @@ namespace PokemonColony
                         FleckMaker.WaterSplash(dp, this.Map, 0.65f, 0.9f);
                         FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.55f, tc);
                     }
+                    else if (mt == "冰")
+                    {
+                        FleckMaker.ThrowAirPuffUp(dp, this.Map);
+                        FleckMaker.ThrowLightningGlow(dp, this.Map, 0.55f);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.50f, tc);
+                    }
+                    else if (mt == "草" || mt == "虫")
+                    {
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.58f, tc);
+                        FleckMaker.ThrowMicroSparks(dp, this.Map);
+                    }
+                    else if (mt == "毒" || mt == "恶")
+                    {
+                        FleckMaker.ThrowSmoke(dp, this.Map, 0.65f);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.62f, tc);
+                    }
+                    else if (mt == "岩石" || mt == "地面")
+                    {
+                        FleckMaker.ThrowDustPuff(dp, this.Map, 0.85f);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.68f, tc);
+                    }
+                    else if (mt == "飞行")
+                    {
+                        FleckMaker.ThrowAirPuffUp(dp, this.Map);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.45f, tc);
+                    }
+                    else if (mt == "钢")
+                    {
+                        FleckMaker.ThrowMicroSparks(dp, this.Map);
+                        FleckMaker.ThrowLightningGlow(dp, this.Map, 0.50f);
+                    }
+                    else if (mt == "格斗")
+                    {
+                        FleckMaker.ThrowFireGlow(dp, this.Map, 0.42f);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.62f, tc);
+                    }
                     else if (mt == "妖精" || mt == "超能力" || mt == "幽灵")
                     {
                         FleckMaker.ThrowLightningGlow(dp, this.Map, 0.72f);
@@ -63,7 +99,7 @@ namespace PokemonColony
                     }
                     else
                     {
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.72f, tc);
+                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.65f, tc);
                     }
                 }
             }
@@ -71,23 +107,31 @@ namespace PokemonColony
 
         public static bool RollMoveHit(Map map, int accuracy, string alwaysHitInWeather)
         {
-            return RollMoveHit(null, map, accuracy, alwaysHitInWeather);
+            return RollMoveHit(null, null, map, accuracy, alwaysHitInWeather, false);
         }
 
         public static bool RollMoveHit(Pawn attacker, Map map, int accuracy, string alwaysHitInWeather)
         {
-            if (accuracy <= 0 || accuracy >= 100)
+            return RollMoveHit(attacker, null, map, accuracy, alwaysHitInWeather, false);
+        }
+
+        public static bool RollMoveHit(Pawn attacker, Pawn defender, Map map, int accuracy, string alwaysHitInWeather, bool isStatusMove)
+        {
+            if (accuracy <= 0)
             {
                 return true;
             }
             CompPokemon atkComp = attacker != null ? attacker.TryGetComp<CompPokemon>() : null;
-            string atkAb = atkComp != null ? (atkComp.abilityName ?? "") : "";
-            if (atkAb == "无防守")
+            CompPokemon defComp = defender != null ? defender.TryGetComp<CompPokemon>() : null;
+            string atkAb = atkComp != null ? atkComp.GetEffectiveAbilityName(attacker) : "";
+            string defAb = defComp != null ? defComp.GetEffectiveAbilityName(defender) : "";
+            if (atkAb == "无防守" || defAb == "无防守")
             {
                 return true;
             }
             if (map != null && map.weatherManager != null && map.weatherManager.curWeather != null
-                && !string.IsNullOrEmpty(alwaysHitInWeather))
+                && !string.IsNullOrEmpty(alwaysHitInWeather)
+                && !PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, defender))
             {
                 if (string.Equals(alwaysHitInWeather, "Rain", StringComparison.Ordinal)
                     && map.weatherManager.curWeather.rainRate > 0.1f)
@@ -101,7 +145,7 @@ namespace PokemonColony
                 }
             }
             float accChance = accuracy / 100f;
-            accChance *= PokemonTraitRuntime.GetAccuracyMultiplier(attacker, atkComp, null, false);
+            accChance *= PokemonTraitRuntime.GetAccuracyMultiplier(attacker, atkComp, defender, isStatusMove);
             if (atkComp != null)
             {
                 if (string.Equals(atkComp.heldItemDefName, "PKC_WideLens", StringComparison.Ordinal))
@@ -115,6 +159,10 @@ namespace PokemonColony
                 && attacker.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_WatchPostBuff) != null)
             {
                 accChance += 0.12f;
+            }
+            if (accChance >= 1.0f)
+            {
+                return true;
             }
             return Rand.Chance(Mathf.Clamp01(accChance));
         }
@@ -856,8 +904,9 @@ namespace PokemonColony
             Pawn targetPawn = hitThing as Pawn;
             CompPokemon defComp = targetPawn != null ? targetPawn.TryGetComp<CompPokemon>() : null;
 
-            // 命中率与天气必中判定（接入无防守/复眼）
-            if (!RollMoveHit(attacker, map, this.overrideAccuracy, this.overrideAlwaysHitWeather))
+            // 命中率与天气必中判定（接入无防守/复眼/奇迹皮肤/蹒跚）
+            bool isStatusMoveImpact = string.Equals(this.overrideMoveCategory, "Status", StringComparison.Ordinal);
+            if (!RollMoveHit(attacker, targetPawn, map, this.overrideAccuracy, this.overrideAlwaysHitWeather, isStatusMoveImpact))
             {
                 if (map != null && pos.InBounds(map))
                 {
@@ -907,8 +956,10 @@ namespace PokemonColony
                 string impT1, impT2;
                 defComp.GetDefenseTypes(targetPawn, out impT1, out impT2);
                 effectiveness = PokemonTypeChart.GetEffectiveness(moveType, impT1, impT2);
+                string impAtkAb = atkComp != null ? atkComp.GetEffectiveAbilityName(attacker) : "";
                 string impDefAb = defComp.GetEffectiveAbilityName(targetPawn);
-                if (map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
+                bool noGuardBypass = (impAtkAb == "无防守" || impDefAb == "无防守");
+                if (!noGuardBypass && map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
                 {
                     WeatherDef cwImp = map.weatherManager.curWeather;
                     bool snowDodge = (impDefAb == "雪隐") && (cwImp.snowRate > 0.05f || (pos.InBounds(map) && pos.GetTemperature(map) <= 2f));
@@ -925,8 +976,8 @@ namespace PokemonColony
                         return;
                     }
                 }
-                float envSquadDodge = PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(targetPawn, map)
-                    + PokemonSquadSynergyHelper.GetSquadDodgeBonus(targetPawn);
+                float envSquadDodge = noGuardBypass ? 0f : (PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(targetPawn, map)
+                    + PokemonSquadSynergyHelper.GetSquadDodgeBonus(targetPawn));
                 if (envSquadDodge > 0.01f && Rand.Chance(Mathf.Min(0.45f, envSquadDodge)))
                 {
                     if (pos.InBounds(map))
@@ -1285,7 +1336,7 @@ namespace PokemonColony
                 TypeMoveInfo info = PokemonTypeChart.GetTypeMoveInfo(chosenType);
                 if (comp != null)
                 {
-                    comp.TriggerLungeAnim(target.DrawPos - this.pawn.DrawPos);
+                    comp.TriggerShootAnim(target.DrawPos - this.pawn.DrawPos, 0.45f);
                 }
                 if (PokemonVfxHelper.IsBeamMove("", info.moveName, "Special"))
                 {

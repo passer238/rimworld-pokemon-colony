@@ -12,20 +12,31 @@ namespace PokemonColony
         Idle = 0,
         Walk = 1,
         Sleep = 2,
-        Attack = 3
+        Attack = 3,
+        Shoot = 4,
+        Charge = 5,
+        Hurt = 6,
+        Hop = 7
     }
 
-    // 运行时按需懒加载 512x1024 POT 四态动作图集（4列x8行 @ 128x128），内置 LRU 上限防止多物种显存溢出。
+    // 运行时按需懒加载 512x1024 POT 动作图集（主图集 4 态 + 扩展图集 Shoot/Charge/Hurt/Hop），内置 LRU 上限防止显存溢出。
     public static class PokemonAnimAtlasCache
     {
         private const int SheetWidth = 512;
         private const int SheetHeight = 1024;
         private const int CellSize = 128;
         private const int MaxCachedSheets = 64;
+        private const int MaxCachedExtSheets = 48;
 
-        private sealed class SheetEntry
+        private abstract class AtlasEntryBase
         {
             public string Key;
+            public readonly List<Texture2D> AllTextures = new List<Texture2D>();
+            public readonly List<Material> AllMaterials = new List<Material>();
+        }
+
+        private sealed class SheetEntry : AtlasEntryBase
+        {
             public Texture2D[] WalkSouth = new Texture2D[4];
             public Texture2D[] WalkNorth = new Texture2D[4];
             public Texture2D[] WalkEast = new Texture2D[4];
@@ -53,9 +64,37 @@ namespace PokemonColony
             public Material[] IdleEastMat = new Material[2];
             public Material[] IdleWestMat = new Material[2];
             public Material[] SleepMat = new Material[2];
+        }
 
-            public readonly List<Texture2D> AllTextures = new List<Texture2D>();
-            public readonly List<Material> AllMaterials = new List<Material>();
+        private sealed class ExtSheetEntry : AtlasEntryBase
+        {
+            public Texture2D[] ShootSouth = new Texture2D[4];
+            public Texture2D[] ShootNorth = new Texture2D[4];
+            public Texture2D[] ShootEast = new Texture2D[4];
+            public Texture2D[] ShootWest = new Texture2D[4];
+            public Texture2D[] ChargeSouth = new Texture2D[4];
+            public Texture2D[] ChargeNorth = new Texture2D[4];
+            public Texture2D[] ChargeEast = new Texture2D[4];
+            public Texture2D[] ChargeWest = new Texture2D[4];
+            public Texture2D[] HurtSouth = new Texture2D[2];
+            public Texture2D[] HurtNorth = new Texture2D[2];
+            public Texture2D[] HurtEast = new Texture2D[2];
+            public Texture2D[] HurtWest = new Texture2D[2];
+            public Texture2D[] HopFrames = new Texture2D[2];
+
+            public Material[] ShootSouthMat = new Material[4];
+            public Material[] ShootNorthMat = new Material[4];
+            public Material[] ShootEastMat = new Material[4];
+            public Material[] ShootWestMat = new Material[4];
+            public Material[] ChargeSouthMat = new Material[4];
+            public Material[] ChargeNorthMat = new Material[4];
+            public Material[] ChargeEastMat = new Material[4];
+            public Material[] ChargeWestMat = new Material[4];
+            public Material[] HurtSouthMat = new Material[2];
+            public Material[] HurtNorthMat = new Material[2];
+            public Material[] HurtEastMat = new Material[2];
+            public Material[] HurtWestMat = new Material[2];
+            public Material[] HopMat = new Material[2];
         }
 
         private static readonly Dictionary<string, SheetEntry> Cache =
@@ -63,8 +102,17 @@ namespace PokemonColony
         private static readonly List<string> LruOrder = new List<string>();
         private static readonly HashSet<string> MissingSheets =
             new HashSet<string>(StringComparer.Ordinal);
+
+        private static readonly Dictionary<string, ExtSheetEntry> ExtCache =
+            new Dictionary<string, ExtSheetEntry>(StringComparer.Ordinal);
+        private static readonly List<string> ExtLruOrder = new List<string>();
+        private static readonly HashSet<string> ExtMissingSheets =
+            new HashSet<string>(StringComparer.Ordinal);
+
         private static readonly object ExistsLock = new object();
         private static readonly Dictionary<string, bool> ExistsProbeCache =
+            new Dictionary<string, bool>(StringComparer.Ordinal);
+        private static readonly Dictionary<string, bool> ExtExistsProbeCache =
             new Dictionary<string, bool>(StringComparer.Ordinal);
 
         public static void ClearCache()
@@ -76,13 +124,23 @@ namespace PokemonColony
             Cache.Clear();
             LruOrder.Clear();
             MissingSheets.Clear();
+
+            foreach (KeyValuePair<string, ExtSheetEntry> kv in ExtCache)
+            {
+                DestroyEntry(kv.Value);
+            }
+            ExtCache.Clear();
+            ExtLruOrder.Clear();
+            ExtMissingSheets.Clear();
+
             lock (ExistsLock)
             {
                 ExistsProbeCache.Clear();
+                ExtExistsProbeCache.Clear();
             }
         }
 
-        private static void DestroyEntry(SheetEntry entry)
+        private static void DestroyEntry(AtlasEntryBase entry)
         {
             if (entry == null) return;
             for (int i = 0; i < entry.AllMaterials.Count; i++)
@@ -103,7 +161,7 @@ namespace PokemonColony
             entry.AllTextures.Clear();
         }
 
-        private static bool SheetFileExists(string relPath)
+        private static bool FileExistsInFolder(string folderName, string relPath, Dictionary<string, bool> probeCache)
         {
             if (string.IsNullOrEmpty(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
             {
@@ -112,18 +170,28 @@ namespace PokemonColony
             bool exists;
             lock (ExistsLock)
             {
-                if (ExistsProbeCache.TryGetValue(relPath, out exists))
+                if (probeCache.TryGetValue(relPath, out exists))
                 {
                     return exists;
                 }
             }
-            string fullPath = Path.Combine(PokemonColonyMod.ModRootDir, "AnimSheets", relPath);
+            string fullPath = Path.Combine(PokemonColonyMod.ModRootDir, folderName, relPath);
             exists = File.Exists(fullPath);
             lock (ExistsLock)
             {
-                ExistsProbeCache[relPath] = exists;
+                probeCache[relPath] = exists;
             }
             return exists;
+        }
+
+        private static bool SheetFileExists(string relPath)
+        {
+            return FileExistsInFolder("AnimSheets", relPath, ExistsProbeCache);
+        }
+
+        private static bool ExtSheetFileExists(string relPath)
+        {
+            return FileExistsInFolder("AnimSheetsExt", relPath, ExtExistsProbeCache);
         }
 
         public static bool TryResolveSheetRelPath(Pawn pawn, CompPokemon comp, out string relPath)
@@ -219,6 +287,28 @@ namespace PokemonColony
                 return false;
             }
 
+            if (IsExtendedState(state))
+            {
+                if (ExtSheetFileExists(relPath))
+                {
+                    ExtSheetEntry extEntry = GetOrLoadExtEntry(relPath);
+                    if (extEntry != null)
+                    {
+                        Texture2D[] extTex;
+                        Material[] extMat;
+                        SelectExtArrays(extEntry, state, facing, out extTex, out extMat);
+                        if (PickArrayFrame(extTex, extMat, frameIndex, out sharedMat, out frameTex))
+                        {
+                            return true;
+                        }
+                    }
+                }
+                // 无扩展图集时优雅回退到主图集（Shoot/Charge -> Attack；Hurt/Hop -> Idle）
+                state = (state == PokemonAnimState.Shoot || state == PokemonAnimState.Charge)
+                    ? PokemonAnimState.Attack
+                    : PokemonAnimState.Idle;
+            }
+
             SheetEntry entry = GetOrLoadEntry(relPath);
             if (entry == null)
             {
@@ -228,11 +318,30 @@ namespace PokemonColony
             Texture2D[] texArr;
             Material[] matArr;
             SelectArrays(entry, state, facing, out texArr, out matArr);
+            return PickArrayFrame(texArr, matArr, frameIndex, out sharedMat, out frameTex);
+        }
+
+        private static bool IsExtendedState(PokemonAnimState state)
+        {
+            return state == PokemonAnimState.Shoot
+                || state == PokemonAnimState.Charge
+                || state == PokemonAnimState.Hurt
+                || state == PokemonAnimState.Hop;
+        }
+
+        private static bool PickArrayFrame(
+            Texture2D[] texArr,
+            Material[] matArr,
+            int frameIndex,
+            out Material sharedMat,
+            out Texture2D frameTex)
+        {
+            sharedMat = null;
+            frameTex = null;
             if (texArr == null || texArr.Length == 0 || matArr == null || matArr.Length == 0)
             {
                 return false;
             }
-
             int idx = frameIndex % texArr.Length;
             if (idx < 0) idx += texArr.Length;
             frameTex = texArr[idx];
@@ -276,26 +385,59 @@ namespace PokemonColony
             texArr = entry.IdleSouth; matArr = entry.IdleSouthMat;
         }
 
-        private static SheetEntry GetOrLoadEntry(string relPath)
+        private static void SelectExtArrays(
+            ExtSheetEntry entry,
+            PokemonAnimState state,
+            Rot4 facing,
+            out Texture2D[] texArr,
+            out Material[] matArr)
         {
-            SheetEntry cached;
-            if (Cache.TryGetValue(relPath, out cached))
+            if (state == PokemonAnimState.Hop)
             {
-                TouchLru(relPath);
-                return cached;
+                texArr = entry.HopFrames;
+                matArr = entry.HopMat;
+                return;
             }
-            if (MissingSheets.Contains(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
+            if (state == PokemonAnimState.Hurt)
             {
-                return null;
+                if (facing == Rot4.North) { texArr = entry.HurtNorth; matArr = entry.HurtNorthMat; return; }
+                if (facing == Rot4.East) { texArr = entry.HurtEast; matArr = entry.HurtEastMat; return; }
+                if (facing == Rot4.West) { texArr = entry.HurtWest; matArr = entry.HurtWestMat; return; }
+                texArr = entry.HurtSouth; matArr = entry.HurtSouthMat;
+                return;
             }
+            if (state == PokemonAnimState.Charge)
+            {
+                if (facing == Rot4.North) { texArr = entry.ChargeNorth; matArr = entry.ChargeNorthMat; return; }
+                if (facing == Rot4.East) { texArr = entry.ChargeEast; matArr = entry.ChargeEastMat; return; }
+                if (facing == Rot4.West) { texArr = entry.ChargeWest; matArr = entry.ChargeWestMat; return; }
+                texArr = entry.ChargeSouth; matArr = entry.ChargeSouthMat;
+                return;
+            }
+            // Shoot
+            if (facing == Rot4.North) { texArr = entry.ShootNorth; matArr = entry.ShootNorthMat; return; }
+            if (facing == Rot4.East) { texArr = entry.ShootEast; matArr = entry.ShootEastMat; return; }
+            if (facing == Rot4.West) { texArr = entry.ShootWest; matArr = entry.ShootWestMat; return; }
+            texArr = entry.ShootSouth; matArr = entry.ShootSouthMat;
+        }
 
-            string fullPath = Path.Combine(PokemonColonyMod.ModRootDir, "AnimSheets", relPath);
+        private static bool TryLoadAtlasPixels(
+            string folderName,
+            string relPath,
+            HashSet<string> missingSet,
+            out Color32[] pixels)
+        {
+            pixels = null;
+            if (missingSet.Contains(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
+            {
+                return false;
+            }
+            string fullPath = Path.Combine(PokemonColonyMod.ModRootDir, folderName, relPath);
             if (!File.Exists(fullPath))
             {
-                MissingSheets.Add(relPath);
-                return null;
+                missingSet.Add(relPath);
+                return false;
             }
-
             Texture2D atlas = null;
             try
             {
@@ -306,26 +448,59 @@ namespace PokemonColony
                     || atlas.height != SheetHeight)
                 {
                     UnityEngine.Object.Destroy(atlas);
-                    MissingSheets.Add(relPath);
-                    return null;
+                    missingSet.Add(relPath);
+                    return false;
                 }
-
-                Color32[] pixels = atlas.GetPixels32();
+                pixels = atlas.GetPixels32();
                 UnityEngine.Object.Destroy(atlas);
-                atlas = null;
-
-                SheetEntry entry = BuildEntryFromPixels(relPath, pixels);
-                EvictIfNeeded();
-                Cache[relPath] = entry;
-                LruOrder.Insert(0, relPath);
-                return entry;
+                return true;
             }
             catch
             {
                 if (atlas != null) UnityEngine.Object.Destroy(atlas);
-                MissingSheets.Add(relPath);
+                missingSet.Add(relPath);
+                return false;
+            }
+        }
+
+        private static SheetEntry GetOrLoadEntry(string relPath)
+        {
+            SheetEntry cached;
+            if (Cache.TryGetValue(relPath, out cached))
+            {
+                TouchLru(LruOrder, relPath);
+                return cached;
+            }
+            Color32[] pixels;
+            if (!TryLoadAtlasPixels("AnimSheets", relPath, MissingSheets, out pixels))
+            {
                 return null;
             }
+            SheetEntry entry = BuildEntryFromPixels(relPath, pixels);
+            EvictIfNeeded(Cache, LruOrder, MaxCachedSheets);
+            Cache[relPath] = entry;
+            LruOrder.Insert(0, relPath);
+            return entry;
+        }
+
+        private static ExtSheetEntry GetOrLoadExtEntry(string relPath)
+        {
+            ExtSheetEntry cached;
+            if (ExtCache.TryGetValue(relPath, out cached))
+            {
+                TouchLru(ExtLruOrder, relPath);
+                return cached;
+            }
+            Color32[] pixels;
+            if (!TryLoadAtlasPixels("AnimSheetsExt", relPath, ExtMissingSheets, out pixels))
+            {
+                return null;
+            }
+            ExtSheetEntry entry = BuildExtEntryFromPixels(relPath, pixels);
+            EvictIfNeeded(ExtCache, ExtLruOrder, MaxCachedExtSheets);
+            ExtCache[relPath] = entry;
+            ExtLruOrder.Insert(0, relPath);
+            return entry;
         }
 
         private static SheetEntry BuildEntryFromPixels(string relPath, Color32[] atlasPixels)
@@ -371,8 +546,51 @@ namespace PokemonColony
             return entry;
         }
 
+        private static ExtSheetEntry BuildExtEntryFromPixels(string relPath, Color32[] atlasPixels)
+        {
+            ExtSheetEntry entry = new ExtSheetEntry();
+            entry.Key = relPath;
+
+            bool usePoint = PokemonColonyMod.Settings.usePixelPointFilter;
+            FilterMode filterMode = usePoint ? FilterMode.Point : FilterMode.Bilinear;
+            int aniso = usePoint ? 0 : 2;
+            Shader shader = ShaderDatabase.Cutout;
+            Color32[] scratch = new Color32[CellSize * CellSize];
+
+            // Row 0: Shoot South (4), Row 1: Shoot North (4), Row 2: Shoot East (4)
+            for (int c = 0; c < 4; c++)
+            {
+                SliceFrame(entry, atlasPixels, scratch, c, 0, false, filterMode, aniso, shader, out entry.ShootSouth[c], out entry.ShootSouthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 1, false, filterMode, aniso, shader, out entry.ShootNorth[c], out entry.ShootNorthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 2, false, filterMode, aniso, shader, out entry.ShootEast[c], out entry.ShootEastMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 2, true, filterMode, aniso, shader, out entry.ShootWest[c], out entry.ShootWestMat[c]);
+            }
+
+            // Row 3: Charge South (4), Row 4: Charge North (4), Row 5: Charge East (4)
+            for (int c = 0; c < 4; c++)
+            {
+                SliceFrame(entry, atlasPixels, scratch, c, 3, false, filterMode, aniso, shader, out entry.ChargeSouth[c], out entry.ChargeSouthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 4, false, filterMode, aniso, shader, out entry.ChargeNorth[c], out entry.ChargeNorthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 5, false, filterMode, aniso, shader, out entry.ChargeEast[c], out entry.ChargeEastMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 5, true, filterMode, aniso, shader, out entry.ChargeWest[c], out entry.ChargeWestMat[c]);
+            }
+
+            // Row 6: Hurt South (Col 0-1) + Hurt East (Col 2-3)
+            // Row 7: Hurt North (Col 0-1) + Hop South (Col 2-3)
+            for (int c = 0; c < 2; c++)
+            {
+                SliceFrame(entry, atlasPixels, scratch, c, 6, false, filterMode, aniso, shader, out entry.HurtSouth[c], out entry.HurtSouthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c + 2, 6, false, filterMode, aniso, shader, out entry.HurtEast[c], out entry.HurtEastMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c + 2, 6, true, filterMode, aniso, shader, out entry.HurtWest[c], out entry.HurtWestMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c, 7, false, filterMode, aniso, shader, out entry.HurtNorth[c], out entry.HurtNorthMat[c]);
+                SliceFrame(entry, atlasPixels, scratch, c + 2, 7, false, filterMode, aniso, shader, out entry.HopFrames[c], out entry.HopMat[c]);
+            }
+
+            return entry;
+        }
+
         private static void SliceFrame(
-            SheetEntry entry,
+            AtlasEntryBase entry,
             Color32[] atlasPixels,
             Color32[] dstBuf,
             int col,
@@ -423,32 +641,32 @@ namespace PokemonColony
             entry.AllMaterials.Add(mat);
         }
 
-        private static void TouchLru(string key)
+        private static void TouchLru(List<string> lru, string key)
         {
-            int idx = LruOrder.IndexOf(key);
+            int idx = lru.IndexOf(key);
             if (idx > 0)
             {
-                LruOrder.RemoveAt(idx);
-                LruOrder.Insert(0, key);
+                lru.RemoveAt(idx);
+                lru.Insert(0, key);
             }
             else if (idx < 0)
             {
-                LruOrder.Insert(0, key);
+                lru.Insert(0, key);
             }
         }
 
-        private static void EvictIfNeeded()
+        private static void EvictIfNeeded<T>(Dictionary<string, T> dict, List<string> lru, int maxCount) where T : AtlasEntryBase
         {
-            while (Cache.Count >= MaxCachedSheets && LruOrder.Count > 0)
+            while (dict.Count >= maxCount && lru.Count > 0)
             {
-                int last = LruOrder.Count - 1;
-                string victim = LruOrder[last];
-                LruOrder.RemoveAt(last);
-                SheetEntry victimEntry;
-                if (Cache.TryGetValue(victim, out victimEntry))
+                int last = lru.Count - 1;
+                string victim = lru[last];
+                lru.RemoveAt(last);
+                T victimEntry;
+                if (dict.TryGetValue(victim, out victimEntry))
                 {
                     DestroyEntry(victimEntry);
-                    Cache.Remove(victim);
+                    dict.Remove(victim);
                 }
             }
         }

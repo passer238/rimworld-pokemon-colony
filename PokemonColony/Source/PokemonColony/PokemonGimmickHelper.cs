@@ -489,7 +489,7 @@ namespace PokemonColony
             FleckMaker.ThrowLightningGlow(cVec, map, 3.6f);
             FleckMaker.ThrowDustPuffThick(cVec, map, 2.6f, spec.color);
             comp.TriggerChargeAnim(0.55f);
-            comp.TriggerLungeAnim(cVec - caster.DrawPos);
+            comp.TriggerShootAnim(cVec - caster.DrawPos, 0.55f);
             PokemonVfxHelper.SpawnBeam(map, caster.DrawPos, cVec, spec.color, 0.95f, 26);
             PokemonVfxHelper.SpawnAwakeningBurst(map, cVec, spec.color, Mathf.Clamp(spec.radius * 0.42f, 1.35f, 2.3f));
             PokemonPwVfx.SpawnAwakeningFrameVfx(map, cVec, spec.color, "zmove");

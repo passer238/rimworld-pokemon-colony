@@ -38,7 +38,7 @@ namespace PokemonColony
 
         private static readonly HashSet<string> StatDropImmuneAbilities = new HashSet<string>(StringComparer.Ordinal)
         {
-            "恒净之躯", "白色烟雾", "金属防护", "黄金之躯", "洁净之盐", "怪力钳", "健壮胸肌", "花幕", "看门犬"
+            "恒净之躯", "白色烟雾", "金属防护", "黄金之躯", "洁净之盐", "怪力钳", "健壮胸肌", "花幕", "看门犬", "镜甲"
         };
 
         private static readonly HashSet<string> SoundMoveNames = new HashSet<string>(StringComparer.Ordinal)
@@ -404,8 +404,16 @@ namespace PokemonColony
                 }
                 if (ab == "镜甲" && attacker != null && !attacker.Dead && attacker != target)
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, statusDefName);
-                    reason = "镜甲·反弹削弱";
+                    HediffDef refHd = DefDatabase<HediffDef>.GetNamed(statusDefName, false);
+                    if (refHd != null && !HasStatus(attacker, refHd))
+                    {
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, statusDefName);
+                        reason = "镜甲·反弹削弱";
+                    }
+                    else
+                    {
+                        reason = "镜甲·稳固";
+                    }
                     return true;
                 }
                 reason = ab + "·稳固";
@@ -775,8 +783,11 @@ namespace PokemonColony
                 }
             }
 
-            if (defAb == "奇迹皮肤" && isStatusMove) mult *= 0.50f;
-            else if (defAb == "蹒跚" && HasStatus(defender, PokemonDefOf.PKC_BlindDaze)) mult *= 0.70f;
+            if (!IsMoldBreaker(atkAb))
+            {
+                if (defAb == "奇迹皮肤" && isStatusMove) mult *= 0.50f;
+                else if (defAb == "蹒跚" && HasStatus(defender, PokemonDefOf.PKC_BlindDaze)) mult *= 0.70f;
+            }
 
             return mult;
         }
