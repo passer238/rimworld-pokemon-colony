@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Runtime.CompilerServices;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -102,6 +103,22 @@ namespace RimPoke
         {
             public AtlasEntryBase Entry;
             public float RetireAtSeconds;
+            public int RetireAtFrame;
+        }
+
+        private sealed class RefMaterialComparer : IEqualityComparer<Material>
+        {
+            public static readonly RefMaterialComparer Instance = new RefMaterialComparer();
+
+            public bool Equals(Material x, Material y)
+            {
+                return object.ReferenceEquals(x, y);
+            }
+
+            public int GetHashCode(Material obj)
+            {
+                return RuntimeHelpers.GetHashCode(obj);
+            }
         }
 
         private enum LoadPixelsStatus
@@ -139,6 +156,10 @@ namespace RimPoke
             new HashSet<string>(StringComparer.Ordinal);
         private static readonly List<string> PendingExtQueue = new List<string>();
         private static readonly List<RetiredEntry> RetiredEntries = new List<RetiredEntry>();
+        private static readonly HashSet<Material> ActiveAnimMaterials =
+            new HashSet<Material>(RefMaterialComparer.Instance);
+        private static int LastObservedFrameCount = -1;
+        private static int MainThreadFrameTicks = 0;
 
         private static readonly object ExistsLock = new object();
         private static readonly Dictionary<string, bool> ExistsProbeCache =
@@ -148,7 +169,19 @@ namespace RimPoke
 
         static PokemonAnimAtlasCache()
         {
-            Log.Message("[RimPoke] AnimAtlas v6.9.1 active (every-frame refresh + thread-safe LRU + 128px/256px dual-spec)");
+            Log.Message("[RimPoke] AnimAtlas v6.9.1 active (main-thread GPU upload + MPB tint + thread-safe LRU + 128px/256px dual-spec)");
+        }
+
+        public static bool IsAnimMaterial(Material mat)
+        {
+            if (object.ReferenceEquals(mat, null))
+            {
+                return false;
+            }
+            lock (CacheLock)
+            {
+                return ActiveAnimMaterials.Contains(mat);
+            }
         }
 
         public static float AnimNowSeconds()
@@ -166,6 +199,7 @@ namespace RimPoke
             float nowSec = AnimNowSeconds();
             lock (CacheLock)
             {
+                int retireFrame = MainThreadFrameTicks + 8;
                 foreach (KeyValuePair<string, SheetEntry> kv in Cache)
                 {
                     if (kv.Value != null)
@@ -173,7 +207,8 @@ namespace RimPoke
                         RetiredEntries.Add(new RetiredEntry
                         {
                             Entry = kv.Value,
-                            RetireAtSeconds = nowSec + 0.5f
+                            RetireAtSeconds = nowSec + 0.5f,
+                            RetireAtFrame = retireFrame
                         });
                     }
                 }
@@ -191,7 +226,8 @@ namespace RimPoke
                         RetiredEntries.Add(new RetiredEntry
                         {
                             Entry = kv.Value,
-                            RetireAtSeconds = nowSec + 0.5f
+                            RetireAtSeconds = nowSec + 0.5f,
+                            RetireAtFrame = retireFrame
                         });
                     }
                 }
@@ -211,13 +247,24 @@ namespace RimPoke
 
             if (UnityData.IsInMainThread)
             {
-                FlushRetiredOnMainThread(true);
+                FlushRetiredOnMainThread(false);
             }
         }
 
         private static void DestroyEntry(AtlasEntryBase entry)
         {
-            if (entry == null) return;
+            if (entry == null || !UnityData.IsInMainThread) return;
+            lock (CacheLock)
+            {
+                for (int i = 0; i < entry.AllMaterials.Count; i++)
+                {
+                    Material m = entry.AllMaterials[i];
+                    if (!object.ReferenceEquals(m, null))
+                    {
+                        ActiveAnimMaterials.Remove(m);
+                    }
+                }
+            }
             for (int i = 0; i < entry.AllMaterials.Count; i++)
             {
                 if (entry.AllMaterials[i] != null)
@@ -504,6 +551,10 @@ namespace RimPoke
         {
             pixels = null;
             cellSize = 0;
+            if (!UnityData.IsInMainThread)
+            {
+                return LoadPixelsStatus.DeferToMainThread;
+            }
             if (string.IsNullOrEmpty(relPath) || string.IsNullOrEmpty(RimPokeMod.ModRootDir))
             {
                 return LoadPixelsStatus.PermanentFail;
@@ -580,6 +631,16 @@ namespace RimPoke
                 {
                     return null;
                 }
+                // RimWorld 1.7 Waylith 并行预渲染作业不会在工作线程调用 Texture2D/Material 时抛异常，
+                // 必须显式限制所有 GPU 纹理与材质创建严格在主线程执行，工作线程仅登记待加载队列。
+                if (!UnityData.IsInMainThread)
+                {
+                    if (pendingSet.Add(relPath))
+                    {
+                        pendingQueue.Add(relPath);
+                    }
+                    return null;
+                }
                 loadingSet.Add(relPath);
             }
 
@@ -629,7 +690,8 @@ namespace RimPoke
                             RetiredEntries.Add(new RetiredEntry
                             {
                                 Entry = built,
-                                RetireAtSeconds = nowSec + 0.5f
+                                RetireAtSeconds = nowSec + 0.5f,
+                                RetireAtFrame = MainThreadFrameTicks + 8
                             });
                             TouchLru(lruOrder, relPath);
                             return existing;
@@ -638,6 +700,14 @@ namespace RimPoke
                         EvictIfNeeded(cache, lruOrder, LruLimitForCell(built.Cell, maxCached), nowSec);
                         cache[relPath] = built;
                         lruOrder.Insert(0, relPath);
+                        for (int mi = 0; mi < built.AllMaterials.Count; mi++)
+                        {
+                            Material bm = built.AllMaterials[mi];
+                            if (!object.ReferenceEquals(bm, null))
+                            {
+                                ActiveAnimMaterials.Add(bm);
+                            }
+                        }
                         return built;
                     }
                     if (status == LoadPixelsStatus.DeferToMainThread)
@@ -714,12 +784,19 @@ namespace RimPoke
             }
             List<AtlasEntryBase> toDestroy = null;
             float now = AnimNowSeconds();
+            int unityFrame = Time.frameCount;
             lock (CacheLock)
             {
+                if (unityFrame != LastObservedFrameCount)
+                {
+                    LastObservedFrameCount = unityFrame;
+                    MainThreadFrameTicks++;
+                }
+                int curTick = MainThreadFrameTicks;
                 for (int i = RetiredEntries.Count - 1; i >= 0; i--)
                 {
                     RetiredEntry re = RetiredEntries[i];
-                    if (forceAll || re == null || now >= re.RetireAtSeconds)
+                    if (forceAll || re == null || (now >= re.RetireAtSeconds && curTick >= re.RetireAtFrame))
                     {
                         if (re != null && re.Entry != null)
                         {
@@ -971,7 +1048,8 @@ namespace RimPoke
                         RetiredEntries.Add(new RetiredEntry
                         {
                             Entry = victimEntry,
-                            RetireAtSeconds = nowSeconds + 2.0f
+                            RetireAtSeconds = nowSeconds + 3.0f,
+                            RetireAtFrame = MainThreadFrameTicks + 30
                         });
                     }
                 }

@@ -116,6 +116,25 @@ namespace RimPoke
             PokemonAnimAtlasCache.FlushPendingOnMainThread(2);
         }
 
+        public override MaterialPropertyBlock GetMaterialPropertyBlock(PawnRenderNode node, Material material, PawnDrawParms parms)
+        {
+            MaterialPropertyBlock mpb = base.GetMaterialPropertyBlock(node, material, parms);
+            if (mpb != null
+                && node != null
+                && parms.pawn != null
+                && !parms.statueColor.HasValue
+                && PokemonAnimAtlasCache.IsAnimMaterial(material))
+            {
+                Color col = node.ColorFor(parms.pawn);
+                if (parms.tint != Color.white)
+                {
+                    col = new Color(col.r * parms.tint.r, col.g * parms.tint.g, col.b * parms.tint.b, col.a * parms.tint.a);
+                }
+                mpb.SetColor(ShaderPropertyIDs.Color, col);
+            }
+            return mpb;
+        }
+
         public override Material GetFinalizedMaterial(PawnRenderNode node, PawnDrawParms parms)
         {
             Pawn pawn = parms.pawn;
@@ -199,38 +218,9 @@ namespace RimPoke
                         Texture2D frameTex;
                         if (PokemonAnimAtlasCache.TryGetAnimFrame(pawn, cp, animState, parms.facing, frameIdx, out sharedMat, out frameTex))
                         {
-                            Color col = node.ColorFor(pawn);
-                            if (parms.tint != Color.white)
-                            {
-                                col = new Color(col.r * parms.tint.r, col.g * parms.tint.g, col.b * parms.tint.b, col.a * parms.tint.a);
-                            }
-                            if (Mathf.Approximately(col.r, 1f)
-                                && Mathf.Approximately(col.g, 1f)
-                                && Mathf.Approximately(col.b, 1f)
-                                && Mathf.Approximately(col.a, 1f))
-                            {
-                                return sharedMat;
-                            }
-                            try
-                            {
-                                if (cp.animRuntimeTintMats == null)
-                                {
-                                    cp.animRuntimeTintMats = new Material[32];
-                                }
-                                int tintSlot = ((int)animState & 7) * 4 + (frameIdx & 3);
-                                if (cp.animRuntimeTintMats[tintSlot] == null)
-                                {
-                                    cp.animRuntimeTintMats[tintSlot] = new Material(ShaderDatabase.Cutout);
-                                }
-                                Material frameMat = cp.animRuntimeTintMats[tintSlot];
-                                frameMat.mainTexture = frameTex;
-                                frameMat.color = col;
-                                return frameMat;
-                            }
-                            catch
-                            {
-                                return sharedMat;
-                            }
+                            // 仅返回只读共享材质，严禁在并行预渲染作业线程中 new Material 或原地改写 mainTexture/color；
+                            // 染色统一在主线程 GetMaterialPropertyBlock 通过 ShaderPropertyIDs.Color 注入。
+                            return sharedMat;
                         }
                     }
                 }
@@ -610,7 +600,7 @@ namespace RimPoke
         // 根据设置选择采样过滤模式：默认 Bilinear 让 B1 xBRZ 柔和无狗牙，开启选项则使用硬边 Point。
         private static void MakeCrisp(Graphic graphic)
         {
-            if (graphic == null) return;
+            if (graphic == null || !UnityData.IsInMainThread) return;
             bool usePoint = RimPokeMod.Settings.usePixelPointFilter;
             FilterMode fMode = usePoint ? FilterMode.Point : FilterMode.Bilinear;
             int aniso = usePoint ? 0 : 2;
