@@ -1,4 +1,4 @@
-# 环世界宝可梦：开拓营地 (Pokemon Colony)
+# RimPoke 边缘宝可梦
 
 RimWorld 1.6 / 1.7 大型全图鉴宝可梦模组：**1,025** 种宝可梦、**248** 个特殊形态、**849** 个招式、**314** 项特性，以及内置离线 Wiki。
 
@@ -18,13 +18,13 @@ RimWorld 1.6 / 1.7 大型全图鉴宝可梦模组：**1,025** 种宝可梦、**2
    ```text
    RimWorld/Mods/PokemonColony
    ```
-2. 在游戏模组列表中启用「环世界宝可梦」
+2. 在游戏模组列表中启用「RimPoke 边缘宝可梦」
 
 Wiki 已内置在 `PokemonColony/Wiki`，无需额外安装。
 
 ## 游戏内 Wiki 入口
 
-- **选项 → 模组设置 → 环世界宝可梦 → 打开 Wiki**
+- **选项 → 模组设置 → RimPoke 边缘宝可梦 → 打开 Wiki**
 - **底部「宝可梦图鉴」页签 → 筛选栏右侧「Wiki 百科」**
 
 入口会读取 `PokemonColony/Wiki/index.html`，用默认浏览器离线打开。

@@ -1,4 +1,4 @@
-# 《宝可梦：开拓营地 (Pokemon Colony)》v6.4.1 官方中文百科总纲
+# 《RimPoke 边缘宝可梦》v6.4.1 官方中文百科总纲
 
 > 💡 **交互式全量网页百科入口**：直接用现代浏览器双击打开本目录下的 [`index.html`](./index.html)（支持全局 `Ctrl+K` 搜索、1025 只全图鉴四向精灵预览、全特殊形态与传说合体详情、18 属性克制计算器、可视化合成配方卡、SVG 科技树、129 关道馆档案与离线零联网浏览；正文关键词支持点击互链）。
 
@@ -6,8 +6,8 @@
 
 | 属性项 | 详情 |
 |---|---|
-| 中文名称 | 宝可梦：开拓营地 (Pokemon Colony) |
-| PackageId | `pokemoncolony.rimworld` |
+| 中文名称 | RimPoke 边缘宝可梦 |
+| PackageId | `rimpoke.rimworld` |
 | 当前版本 | **v6.4.1** |
 | 支持游戏版本 | RimWorld **1.6, 1.7** |
 | 内容词条规模 | 宝可梦 **1025** / 招式 **849** / 特性 **314** / 物品 **343** / 建筑 **48** / 植物 **15** / 地形 **8** / 配方 **317** / 科技 **18** / 联赛关卡 **129** |
@@ -345,9 +345,9 @@
 
 ## 十一、非商业与版权致谢
 
-# 宝可梦：开拓营地 (RimWorld 1.6 Mod) · 资源来源与署名声明
+# RimPoke 边缘宝可梦 (RimWorld 1.6 Mod) · 资源来源与署名声明
 
-本模组为免费、非商业性质的环世界（RimWorld 1.6）同人模组，灵感与像素美术资产均取材自免费同人网页游戏《宝可梦：开拓营地》（`https://pokemon-colony-v1.pages.dev/`）。
+本模组为免费、非商业性质的环世界（RimWorld 1.6）同人模组，灵感与像素美术资产均取材自免费同人网页游戏同人网页宝可梦经营游戏（`https://pokemon-colony-v1.pages.dev/`）。
 
 ## 版权与非商业声明
 - 宝可梦（Pokémon）相关角色名称、物种形象及设定版权均归 Nintendo / Creatures / GAME FREAK / The Pokémon Company 原权利人所有。
@@ -356,11 +356,11 @@
 ## 核心社区开源素材署名
 1. **宝可梦动作与像素贴图（PMDCollab / SpriteCollab）**
    - 许可协议：[Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)
-   - 来源快照修订：`dd3fefd39e0bcfd22fdfe4f6ddb1e7004f855925`（来自《宝可梦：开拓营地》公开打包资源）
+   - 来源快照修订：`dd3fefd39e0bcfd22fdfe4f6ddb1e7004f855925`（来自同人网页宝可梦经营游戏公开打包资源）
    - 向包括 CHUNSOFT、Audino、SilverDeoxys563 等在内的全部 261 位 PMDCollab 社区画师致谢。
 2. **道具图标、建筑图集与物种基础数据**
    - 道具图标与基础物种数据参考 [PokéAPI &amp; PokéAPI/sprites](https://github.com/PokeAPI/pokeapi)（BSD 3-Clause License）。
-   - 营地设施（训练场、吸引装置、工坊、晒果架、调剂台、榨汁机、电磁麻痹桩、隐形岩阵、催眠孢子灯、孤岛道馆等）与界面图标提取自《宝可梦：开拓营地》公开分发客户端资源包。
+   - 营地设施（训练场、吸引装置、工坊、晒果架、调剂台、榨汁机、电磁麻痹桩、隐形岩阵、催眠孢子灯、孤岛道馆等）与界面图标提取自同人网页宝可梦经营游戏公开分发客户端资源包。
 3. **同人参考源**
    - 网页游戏原地址：https://pokemon-colony-v1.pages.dev/
    - 原网页游戏署名页：https://pokemon-colony-v1.pages.dev/credits.html

@@ -135,7 +135,7 @@ namespace PokemonColony
 
         public override string SettingsCategory()
         {
-            return "环世界宝可梦 (Pokemon Colony)";
+            return "RimPoke 边缘宝可梦";
         }
 
         // 打开随模组/安装包分发的本地 Wiki；优先找模组内 Wiki，其次找 Mods/Wiki 同级目录。
@@ -260,7 +260,7 @@ namespace PokemonColony
             if (Widgets.ButtonText(new Rect(inRect.x, inRect.yMax - 32f, 180f, 30f), "恢复全部默认设置", true, true, true, null))
             {
                 s.ResetDefaults();
-                Messages.Message("环世界宝可梦设置已恢复为默认值。", MessageTypeDefOf.NeutralEvent, false);
+                Messages.Message("RimPoke 边缘宝可梦设置已恢复为默认值。", MessageTypeDefOf.NeutralEvent, false);
             }
             if (Widgets.ButtonText(new Rect(inRect.x + 190f, inRect.yMax - 32f, 180f, 30f), "打开 Wiki", true, true, true, null))
             {

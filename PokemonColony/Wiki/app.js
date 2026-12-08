@@ -625,10 +625,10 @@ const SECTION_LINKS = {
           <span class="pill pill-neutral">零前置 / 零 Harmony</span>
         </div>
         <h1 class="hero-title">
-          宝可梦：开拓营地 <span class="hero-title-en">Pokemon Colony</span>
+          RimPoke 边缘宝可梦 <span class="hero-title-en">RimPoke</span>
         </h1>
         <p class="hero-desc">
-          仿照同人网页游戏《宝可梦：开拓营地》制作的环世界 ${esc(D.meta.supportedVersions.join(" / "))} 完整全图鉴生态大型模组——收录全世代
+          仿照同人网页游戏同人网页宝可梦经营游戏制作的环世界 ${esc(D.meta.supportedVersions.join(" / "))} 完整全图鉴生态大型模组——收录全世代
           <strong>${D.species.length}</strong> 只宝可梦、<strong>${D.moves.length}</strong> 项原生 AbilityDef 招式、
           <strong>9</strong> 大地区 <strong>129</strong> 关道馆联盟、<strong>18</strong> 属性生存生态与历代四大爆发体系。
         </p>
@@ -658,7 +658,7 @@ const SECTION_LINKS = {
 
     const curTab = TABS.find((t) => t.id === state.tab);
     document.getElementById("breadcrumbCurrent").textContent =
-      `宝可梦：开拓营地 (${curTab ? curTab.label : "介绍"})`;
+      `RimPoke 边缘宝可梦 (${curTab ? curTab.label : "介绍"})`;
   }
 
   function renderSideInfobox() {
@@ -778,7 +778,7 @@ const SECTION_LINKS = {
       <section class="panel">
         <div class="panel-header"><h2 class="panel-title">模组概述与核心体系</h2><span class="pill pill-red">RimWorld ${esc(D.meta.supportedVersions.join(" / "))} 原生 AbilityDef 架构</span></div>
         <p style="margin-top:0;">
-          <strong>《宝可梦：开拓营地 (Pokemon Colony)》</strong> 是以同名网页同人作品为灵感构建的 RimWorld ${esc(D.meta.supportedVersions.join(" / "))} 大型全图鉴扩展模组。
+          <strong>《RimPoke 边缘宝可梦》</strong> 是以同名网页同人作品为灵感构建的 RimWorld ${esc(D.meta.supportedVersions.join(" / "))} 大型全图鉴扩展模组。
           在边缘星球的未知群岛上，殖民者训练家们不再孤军奋战：你可以用精灵球与投球器收服全世代 <strong>${D.species.length}</strong> 种宝可梦，
           借助 <strong>13</strong> 项营地自动化工作调度与 <strong>18</strong> 属性专属生存生态建设家园，并挑战横跨 <strong>9</strong> 大地区的 <strong>129</strong> 座道馆联盟乃至无限对战塔。
         </p>

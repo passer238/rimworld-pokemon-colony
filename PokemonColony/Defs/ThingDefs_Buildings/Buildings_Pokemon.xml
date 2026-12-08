@@ -6,7 +6,7 @@
   <ThingDef ParentName="BenchBase">
     <defName>PKC_PokeWorkbench</defName>
     <label>营地工坊</label>
-    <description>仿照《宝可梦：开拓营地》搭建的木制工坊工作台。可手工制作各类精灵球、神奇糖果及提炼火/水/雷进化石。</description>
+    <description>仿照同人网页宝可梦经营游戏搭建的木制工坊工作台。可手工制作各类精灵球、神奇糖果及提炼火/水/雷进化石。</description>
     <thingClass>Building_WorkTable</thingClass>
     <graphicData>
       <texPath>Things/Building/PokemonColony/PokeWorkbench</texPath>

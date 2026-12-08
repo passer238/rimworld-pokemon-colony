@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>宝可梦：开拓营地 (Pokemon Colony)</name>
+  <name>RimPoke 边缘宝可梦</name>
   <author>xyz</author>
-  <packageId>pokemoncolony.rimworld</packageId>
+  <packageId>rimpoke.rimworld</packageId>
   <modVersion>6.4.1</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <description>仿照同人网页游戏《宝可梦：开拓营地》制作的环世界 1.6 / 1.7 完整全图鉴模组（收录全部 1025 种宝可梦与九大地区 129 关道馆联盟）。
+  <description>仿照同人网页宝可梦经营游戏制作的环世界 1.6 / 1.7 完整全图鉴模组（收录全部 1025 种宝可梦与九大地区 129 关道馆联盟）。
 
 v6.4.1 版本：
 - 高清贴图主目录合并去重，清理 7,744 张冗余标清贴图，全模组 PNG 由 25,131 张精简至 17,387 张；
@@ -79,5 +79,5 @@ v5.2/v5.3 核心体系一应俱全：
 - 无限对战塔层数进阶、5 层保底头目战与全量存档兼容字段。
 
 非商业声明与署名：
-本模组为非商业同人作品，直接提取自《宝可梦：开拓营地》公开社区资源，保留对 PMDCollab / SpriteCollab (CC BY-NC 4.0) 社区画师、PokéAPI 及原网页游戏作者的完整署名（详见模组目录下 CREDITS.md）。</description>
+本模组为非商业同人作品，直接提取自同人网页宝可梦经营游戏公开社区资源，保留对 PMDCollab / SpriteCollab (CC BY-NC 4.0) 社区画师、PokéAPI 及原网页游戏作者的完整署名（详见模组目录下 CREDITS.md）。</description>
 </ModMetaData>
