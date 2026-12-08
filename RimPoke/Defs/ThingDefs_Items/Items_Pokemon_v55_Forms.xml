@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_DNASplicers</defName>
+    <label>基因之楔</label>
+    <description>蕴含合众双龙远古基因共鸣的神秘楔子。使用后可令地图中己方「酋雷姆」与「莱希拉姆」或「捷克罗姆」完成无损合体（变为焰白酋雷姆/暗黑酋雷姆），亦可随时解除合体并完好归还副体（可重复使用）。选中物品后可直接点击「基因之楔：合体 / 分离」按钮，或右键选择「基因之楔：打开合体 / 分离菜单」；无需小人寻路。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/DNASplicers</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1800</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>激活 {0_label}（酋雷姆合体/分离）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFusionRelic"><fusionGroup>kyurem</fusionGroup></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_NecroFuser</defName>
+    <label>奈克洛合体器</label>
+    <description>融合太阳与月亮光辉的阿罗拉究极棱镜装置（整合太阳合体器与月亮合体器）。使用后可令地图中己方「奈克洛兹玛」与「索尔迦雷欧」或「露奈雅拉」完成无损合体（变为黄昏之鬃/拂晓之翼），亦可随时解除合体（可重复使用）。选中物品后可直接点击「奈克洛合体器：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/NecroFuser</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1800</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>激活 {0_label}（奈克洛兹玛合体/分离）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFusionRelic"><fusionGroup>necrozma</fusionGroup></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ReinsOfUnity</defName>
+    <label>牵绊缰绳</label>
+    <description>由丰饶之王与爱马共同编织的光辉缰绳。使用后可令地图中己方「蕾冠王」与「雪暴马」或「灵幽马」完成无损骑乘合体（变为骑白马/骑黑马的蕾冠王），亦可随时解除合体并完好归还爱马（可重复使用）。选中物品后可直接点击「牵绊缰绳：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/ReinsOfUnity</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1800</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>激活 {0_label}（蕾冠王合体/分离）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFusionRelic"><fusionGroup>calyrex</fusionGroup></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_RevealGlass</defName>
+    <label>现形镜</label>
+    <description>映照出风雷大地与爱恋真容的远古神镜。使用后可令己方「龙卷云、雷电云、土地云、眷恋云」在化身形态与灵兽形态间自由切换，并同步变换专属特性与战力倾向（可重复使用）。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/RevealGlass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>950</MarketValue>
+      <Mass>0.35</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>照耀 {0_label}（切换云神化身/灵兽）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>reveal_glass</relicKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ArceusPlateMatrix</defName>
+    <label>创世石板矩阵</label>
+    <description>收录创世神全部 18 种属性石板波动的矩阵盘。使用后可为己方「阿尔宙斯」自由切换任意常驻属性形态，并同步改变招牌技【制裁光砾】的招式属性（可重复使用）。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/ArceusPlateMatrix</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>2200</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>调谐 {0_label}（阿尔宙斯18属性石板）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>arceus_plate</relicKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_SilvallyMemoryHub</defName>
+    <label>记忆存储中枢</label>
+    <description>以太基金会研制的 18 属性 AR 系统存储碟整合中枢。使用后可为己方「银伴战兽」自由切换任意常驻属性形态，并同步改变招牌技【多属性攻击】的招式属性（可重复使用）。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/SilvallyMemoryHub</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>写入 {0_label}（银伴战兽18属性记忆）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>silvally_memory</relicKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_YellowNectar</defName>
+    <label>噼啪黄花蜜</label>
+    <description>阿罗拉美乐美乐花园采集的明黄花蜜！可令己方「花舞鸟」切换为电/飞行系的【啪滋啪滋风格】，并使【觉醒之舞】同步变为电属性。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/YellowNectar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>48</MarketValue>
+      <Mass>0.25</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>奉上 {0_label}（切换花舞鸟·啪滋啪滋）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>nectar_yellow</relicKind></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PinkNectar</defName>
+    <label>呼拉粉花蜜</label>
+    <description>阿罗拉阿卡拉皇家大道花田采集的柔粉花蜜！可令己方「花舞鸟」切换为超能力/飞行系的【呼拉呼拉风格】，并使【觉醒之舞】同步变为超能力属性。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/PinkNectar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>48</MarketValue>
+      <Mass>0.25</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>奉上 {0_label}（切换花舞鸟·呼拉呼拉）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>nectar_pink</relicKind></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PurpleNectar</defName>
+    <label>轻盈紫花蜜</label>
+    <description>阿罗拉波尼花园采集的幽紫花蜜！可令己方「花舞鸟」切换为幽灵/飞行系的【轻盈轻盈风格】，并使【觉醒之舞】同步变为幽灵属性。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/PurpleNectar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>48</MarketValue>
+      <Mass>0.25</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>奉上 {0_label}（切换花舞鸟·轻盈轻盈）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>nectar_purple</relicKind></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_FurfrouShears</defName>
+    <label>密阿雷造型剪刀</label>
+    <description>卡洛斯密阿雷市高档沙龙定制的宠物美容剪刀。可为己方「多丽米亚」修剪 9 种官方华丽造型（心形/星形/菱形/淑女/贵妇/绅士/女王/歌舞伎/国王），华丽造型能令周边殖民者心旷神怡（可重复使用）。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/FurfrouShears</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>320</MarketValue>
+      <Mass>0.3</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>使用 {0_label}（为多丽米亚修剪造型）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>furfrou_trim</relicKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CosplayPikachuTrunk</defName>
+    <label>换装皮卡丘礼箱</label>
+    <description>丰缘华丽大赛专属服装礼箱！使用后可为己方「皮卡丘」换上摇滚/贵妇/偶像/博士/假面摔角手等 6 种换装形态，并立即领悟对应的招牌招式（彗星拳/冰柱坠击/吸取之吻/电气场地/飞身重压）（可重复使用）。</description>
+    <thingCategories><li>ItemsMisc</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>1</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/CosplayPikachuTrunk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>480</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>打开 {0_label}（为皮卡丘换装并领悟绝招）</useLabel>
+        <showUseGizmo>true</showUseGizmo>
+        <useDuration>40</useDuration>
+      </li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>cosplay_pikachu</relicKind></li>
+    </comps>
+  </ThingDef>
+
+</Defs>

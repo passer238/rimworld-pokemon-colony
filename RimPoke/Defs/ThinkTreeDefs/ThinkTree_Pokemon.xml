@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThinkTreeDef>
+    <defName>PKC_PokemonBehaviorSubTree</defName>
+    <insertTag>Animal_PreMain</insertTag>
+    <insertPriority>50</insertPriority>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="RimPoke.JobGiver_PokemonTacticalCommand" />
+        <li Class="RimPoke.JobGiver_PokemonElementalAttack" />
+        <li Class="RimPoke.JobGiver_PokemonCampWork" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+</Defs>

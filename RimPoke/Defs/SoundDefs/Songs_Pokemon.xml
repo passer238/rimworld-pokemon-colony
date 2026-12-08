@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 城镇日常曲目 -->
+  <SongDef>
+    <defName>PKC_Song_TownDay</defName>
+    <clipPath>Songs/RimPoke/town_day</clipPath>
+    <volume>0.72</volume>
+    <allowedTimeOfDay>Day</allowedTimeOfDay>
+  </SongDef>
+
+  <SongDef>
+    <defName>PKC_Song_TownNight</defName>
+    <clipPath>Songs/RimPoke/town_night</clipPath>
+    <volume>0.72</volume>
+    <allowedTimeOfDay>Night</allowedTimeOfDay>
+  </SongDef>
+
+  <SongDef>
+    <defName>PKC_Song_TownPark</defName>
+    <clipPath>Songs/RimPoke/town_park</clipPath>
+    <volume>0.68</volume>
+  </SongDef>
+
+  <!-- 道馆与袭扰战斗曲目 -->
+  <SongDef>
+    <defName>PKC_Song_GymBattle</defName>
+    <clipPath>Songs/RimPoke/gym_battle</clipPath>
+    <volume>0.85</volume>
+    <tense>true</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>PKC_Song_RaidBattle</defName>
+    <clipPath>Songs/RimPoke/raid_battle</clipPath>
+    <volume>0.85</volume>
+    <tense>true</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>PKC_Song_ChampionBattle</defName>
+    <clipPath>Songs/RimPoke/champion_battle</clipPath>
+    <volume>0.88</volume>
+    <tense>true</tense>
+  </SongDef>
+
+</Defs>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>PKC_PokeWorldVfx</defName>
+    <label>PokeWorld 帧特效</label>
+    <thingClass>RimPoke.Thing_PokemonFrameVfx</thingClass>
+    <category>Mote</category>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <neverMultiSelect>true</neverMultiSelect>
+    <selectable>false</selectable>
+    <isSaveable>false</isSaveable>
+    <graphicData>
+      <texPath>Things/Mote/RimPoke/Vfx_Starburst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

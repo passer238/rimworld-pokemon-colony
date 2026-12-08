@@ -1,0 +1,2432 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_SafariBall</defName>
+    <label>狩猎球</label>
+    <description>狩猎地带经典迷彩精灵球！在温带森林、草原与荒野生态中捕获野生宝可梦效率极佳（倍率 ×1.5）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/SafariBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>95</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>1.5</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_SportBall</defName>
+    <label>竞赛球</label>
+    <description>捕虫大赛纪念红白精灵球！对虫系与森林敏捷宝可梦捕获加成显著（倍率 ×1.5）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/SportBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>95</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>1.5</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_LureBall</defName>
+    <label>诱饵球</label>
+    <description>专为水域垂钓与滨水捕猎设计的诱饵精灵球！对水系与钓竿引出的野生宝可梦捕获率极高（倍率 ×1.8）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/LureBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>105</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>1.8</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_ParkBall</defName>
+    <label>公园球</label>
+    <description>伙伴公园专用黄金纪念球！拥有极高稳定度与必中捕获效能，适合珍稀伙伴保护收容。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/ParkBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>680</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>6</ballMultiplier><guaranteedCapture>true</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_CherishBall</defName>
+    <label>珍贵球</label>
+    <description>通体绯红的典藏级珍贵球！收服的宝可梦拥有极佳初始信赖度（倍率 ×2.2）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/CherishBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>420</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2.2</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_FeatherBall</defName>
+    <label>飞梭球</label>
+    <description>洗翠古法轻羽精灵球！适合在开阔地形高速投掷捕捉飞行系与轻盈目标（倍率 ×1.6）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/FeatherBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>110</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>1.6</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_WingBall</defName>
+    <label>飞翼球</label>
+    <description>洗翠进阶飞翼精灵球！流线羽翼造型令远距离投掷捕获稳定性大幅提升（倍率 ×2.0）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/WingBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>155</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_JetBall</defName>
+    <label>喷射球</label>
+    <description>洗翠最高规格喷射精灵球！超高速笔直飞行，轻松收服高阶高速野生目标（倍率 ×2.5）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/JetBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>230</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2.5</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_GigatonBall</defName>
+    <label>巨重球</label>
+    <description>洗翠沉重球终极上位！以精铁铸造，针对大型、重甲与霸主级野生宝可梦发挥压倒性捕获倍率（×2.6）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/GigatonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>230</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2.6</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_OriginBall</defName>
+    <label>起源球</label>
+    <description>镌刻洗翠神奥起源纹章的神圣精灵球！拥有 100% 必中捕获力量，连时空传说神兽亦可收入囊中。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/OriginBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>1500</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>10</ballMultiplier><guaranteedCapture>true</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_PokeBallBase">
+    <defName>PKC_StrangeBall</defName>
+    <label>奇异球</label>
+    <description>跨越时空的翡翠奇异精灵球！面对图鉴尚未登录的罕见外来宝可梦时捕获效率显著提升（倍率 ×2.1）。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/StrangeBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>180</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>投掷 {0_label} 收服宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2.1</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_Upgrade</defName>
+    <label>升级数据</label>
+    <description>西尔佛公司研发的透明数据盘！可催化多边兽进化为多边兽２型。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/Upgrade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>240</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_DubiousDisc</defName>
+    <label>可疑补丁</label>
+    <description>内部充斥奇异加密代码的数据盘！可催化多边兽２型进化为多边兽Ｚ。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/DubiousDisc</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>280</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_DeepSeaTooth</defName>
+    <label>深海之牙</label>
+    <description>闪烁寒光的深海利齿！可催化珍珠贝进化为猎斑鱼。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/DeepSeaTooth</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>260</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_DeepSeaScale</defName>
+    <label>深海之鳞</label>
+    <description>流淌梦幻粉彩的深海柔鳞！可催化珍珠贝进化为樱花鱼。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/DeepSeaScale</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>260</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_DragonScale</defName>
+    <label>龙之鳞片</label>
+    <description>坚硬而闪耀湛蓝光泽的古龙鳞片！可催化海刺龙进化为刺龙王。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/DragonScale</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>260</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_Sachet</defName>
+    <label>香袋</label>
+    <description>装满馥郁花香的粉红锦囊！可催化粉香香进化为芳香精。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/Sachet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>240</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_WhippedDream</defName>
+    <label>泡沫奶油</label>
+    <description>蓬松香甜的梦幻奶油！可催化绵绵泡芙进化为胖甜妮。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/WhippedDream</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>240</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_StrawberrySweet</defName>
+    <label>草莓糖饰</label>
+    <description>鲜红甘甜的草莓造型糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/StrawberrySweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_LoveSweet</defName>
+    <label>爱心糖饰</label>
+    <description>浪漫粉嫩的爱心糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/LoveSweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_BerrySweet</defName>
+    <label>莓果糖饰</label>
+    <description>清新蓝莓造型糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/BerrySweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_CloverSweet</defName>
+    <label>三叶草糖饰</label>
+    <description>象征幸运的三叶草糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/CloverSweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_FlowerSweet</defName>
+    <label>花朵糖饰</label>
+    <description>明媚向阳的花朵糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/FlowerSweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_StarSweet</defName>
+    <label>星星糖饰</label>
+    <description>璀璨耀眼的星形糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/StarSweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_RibbonSweet</defName>
+    <label>蝴蝶结糖饰</label>
+    <description>典雅精致的蝴蝶结糖饰！可催化小仙奶进化为霜奶仙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/RibbonSweet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>220</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_GalaricaCuff</defName>
+    <label>伽勒尔豆蔻手环</label>
+    <description>以伽勒尔豆蔻枝条编织的手环！可催化呆呆兽开启铠岛分支进化。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/GalaricaCuff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>260</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_GalaricaWreath</defName>
+    <label>伽勒尔豆蔻花环</label>
+    <description>以伽勒尔豆蔻编织的冠冕花环！可催化呆呆兽开启王冠雪原分支进化。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/GalaricaWreath</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>260</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_CrackedPot</defName>
+    <label>破裂的茶壶</label>
+    <description>带有古朴裂纹的陶制茶壶！可催化来悲茶进化为怖思壶。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/CrackedPot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>240</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_ChippedPot</defName>
+    <label>缺损的茶壶</label>
+    <description>印有真品落款的古董茶壶！可催化来悲茶进化为真品怖思壶。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/ChippedPot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>280</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_UnremarkableTeacup</defName>
+    <label>凡作茶碗</label>
+    <description>温润素雅的抹茶茶碗！可催化斯魔茶进化为来悲粗茶。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/UnremarkableTeacup</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>240</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_MasterpieceTeacup</defName>
+    <label>杰作茶碗</label>
+    <description>名匠手作的传世茶碗！可催化斯魔茶进化为杰作来悲粗茶。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/MasterpieceTeacup</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>280</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PKC_EvoStoneBase">
+    <defName>PKC_MetalAlloy</defName>
+    <label>复合金属</label>
+    <description>蓝莓学院精炼的高强度合金！可催化铝钢龙进化为铝钢桥龙。</description>
+    <graphicData>
+      <texPath>Things/Item/RimPoke/MetalAlloy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases><MarketValue>320</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 催化进化</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEvoStone" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_TealMask</defName>
+    <label>碧草面具</label>
+    <description>厄诡椪的碧草面具！可单格携带，携带期间草属性招式威力额外 ×1.22 并呼应「面影辉映」。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/TealMask</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>420</MarketValue><Mass>0.30</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_WellspringMask</defName>
+    <label>水井面具</label>
+    <description>厄诡椪的水井面具！可单格携带，携带期间水属性招式威力额外 ×1.22。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/WellspringMask</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>420</MarketValue><Mass>0.30</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_HearthflameMask</defName>
+    <label>火灶面具</label>
+    <description>厄诡椪的火灶面具！可单格携带，携带期间火属性招式威力额外 ×1.22。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/HearthflameMask</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>420</MarketValue><Mass>0.30</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CornerstoneMask</defName>
+    <label>础石面具</label>
+    <description>厄诡椪的础石面具！可单格携带，携带期间岩石属性招式威力额外 ×1.22。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CornerstoneMask</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>420</MarketValue><Mass>0.30</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CoverFossil</defName>
+    <label>背盖化石</label>
+    <description>合众地区远古海龟的完整甲壳化石！可在古生物化石复活机中唤醒【原盖海龟】！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CoverFossil</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>450</MarketValue><Mass>1.20</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>唤醒 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>120</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectReviveFossil"><fossilSpeciesDefs><li>PKC_Tirtouga</li></fossilSpeciesDefs></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_BoosterEnergy</defName>
+    <label>驱劲能量</label>
+    <description>蕴含第零区奇异能量的晶体胶囊！携带后激发悖谬/潜能共鸣，所有攻击招式威力提升 ×1.25！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BoosterEnergy</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CovertCloak</defName>
+    <label>密探斗篷</label>
+    <description>隔绝异能波动的隐秘披风！携带期间免疫敌方招式附带的追加异常与削弱。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CovertCloak</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>340</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ClearAmulet</defName>
+    <label>清净坠饰</label>
+    <description>晶莹剔透的净心护符！携带期间彻底防止自身能力被敌方威吓或减益招式降低。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ClearAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>350</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_EjectButton</defName>
+    <label>逃脱按键</label>
+    <description>本土化紧急脱战按键！携带者受重击时触发应急防卫与加速脱离。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/EjectButton</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>280</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_EjectPack</defName>
+    <label>避难背包</label>
+    <description>本土化战术撤离背包！能力受压制时提供迅速机动力以重整阵型。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/EjectPack</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>290</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_RedCard</defName>
+    <label>红牌</label>
+    <description>警示红牌！受击时震慑并击退贴身攻击的敌方目标。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RedCard</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>280</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ElectricSeed</defName>
+    <label>电气种子</label>
+    <description>共鸣电气场地的蓄电种子！在电气场地或雷暴中大幅强化防御护体。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ElectricSeed</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_GrassySeed</defName>
+    <label>青草种子</label>
+    <description>共鸣青草场地的生机种子！在青草场地或森林中强化物理防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GrassySeed</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_MistySeed</defName>
+    <label>薄雾种子</label>
+    <description>共鸣薄雾场地的柔雾种子！在薄雾场地中强化特殊防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MistySeed</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PsychicSeed</defName>
+    <label>精神种子</label>
+    <description>共鸣精神场地的念力种子！在精神场地中强化特殊防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PsychicSeed</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ThroatSpray</defName>
+    <label>喉咙喷雾</label>
+    <description>润喉扩音喷雾！携带期间大幅增幅特殊招式与声音招式威力 ×1.20。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ThroatSpray</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>310</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_LoadedDice</defName>
+    <label>机变骰子</label>
+    <description>灌铅战术骰子！携带期间连续多段攻击稳定性飙升，招式综合威力提升 ×1.18！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/LoadedDice</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>360</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PunchingGlove</defName>
+    <label>拳击手套</label>
+    <description>格斗冠军护拳手套！携带期间物理与拳类招式威力提升 ×1.18 且规避部分反伤。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PunchingGlove</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>340</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PowerHerb</defName>
+    <label>力量香草</label>
+    <description>凝聚太阳灵气的力量香草！大幅缩短蓄力大招前摇并使攻击威力提升 ×1.16。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PowerHerb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>310</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_WhiteHerb</defName>
+    <label>白色香草</label>
+    <description>纯白净化香草！携带期间自动中和并恢复被削弱的战斗能力。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/WhiteHerb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>260</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_MentalHerb</defName>
+    <label>心灵香草</label>
+    <description>宁神静气的心灵香草！可解除挑衅、混乱与精神干扰异常。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MentalHerb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>260</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_TerrainExtender</defName>
+    <label>大地膜</label>
+    <description>凝聚大地脉络的能量薄膜！延长己方展开的四大场地持续时间。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/TerrainExtender</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>320</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_GripClaw</defName>
+    <label>紧缠钩爪</label>
+    <description>带倒钩的束缚爪套！强化缠绕、漩涡、流沙等持续束缚招式的压制力。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GripClaw</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>290</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_BindingBand</defName>
+    <label>束缚带</label>
+    <description>高弹力战术束缚带！显著强化持续束缚类技能的每跳侵蚀伤害。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BindingBand</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>290</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_IronBall</defName>
+    <label>铁球</label>
+    <description>沉重无比的精铁镇压球！降低移速但令携带者稳扎大地、增强重压抗性。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/IronBall</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>240</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_LaggingTail</defName>
+    <label>后攻之尾</label>
+    <description>沉甸甸的配重尾巴！适合后手反击战术与空间阵地队配置。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/LaggingTail</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_StickyBarb</defName>
+    <label>附着针</label>
+    <description>带有粘性毒刺的荆棘针！遭遇近战接触时反刺敌方目标。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/StickyBarb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>260</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_FlyingGem</defName>
+    <label>飞行宝石</label>
+    <description>蕴含澄澈疾风之力的结晶宝石！携带期间飞行属性招式威力大幅提升 ×1.35！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/FlyingGem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>320</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_BurnDrive</defName>
+    <label>火焰卡带</label>
+    <description>盖诺赛克特专用火焰卡带！携带期间火属性招式与科技光炮威力提升 ×1.25！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BurnDrive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ShockDrive</defName>
+    <label>闪电卡带</label>
+    <description>盖诺赛克特专用闪电卡带！携带期间电属性招式与科技光炮威力提升 ×1.25！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ShockDrive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ChillDrive</defName>
+    <label>冰冻卡带</label>
+    <description>盖诺赛克特专用冰冻卡带！携带期间冰属性招式与科技光炮威力提升 ×1.25！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ChillDrive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_DouseDrive</defName>
+    <label>水流卡带</label>
+    <description>盖诺赛克特专用水流卡带！携带期间水属性招式与科技光炮威力提升 ×1.25！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>10</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/DouseDrive</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.25</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_FigyBerry</defName>
+    <label>异奇果</label>
+    <description>火辣半血大回复果！生命危机时自动吞食回复大量伤势。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/FigyBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_WikiBerry</defName>
+    <label>勿花果</label>
+    <description>涩香半血大回复果！生命危机时自动吞食回复大量伤势。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/WikiBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_MagoBerry</defName>
+    <label>芒芒果</label>
+    <description>甜润半血大回复果！生命危机时自动吞食回复大量伤势。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MagoBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_AguavBerry</defName>
+    <label>乐芭果</label>
+    <description>清苦半血大回复果！生命危机时自动吞食回复大量伤势。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/AguavBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_IapapaBerry</defName>
+    <label>芭亚果</label>
+    <description>酸爽半血大回复果！生命危机时自动吞食回复大量伤势。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/IapapaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_OccaBerry</defName>
+    <label>巧可果</label>
+    <description>火系克星抗性果！携带时遭到效果绝佳的【火】属性命中，自动吞食令该击伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/OccaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_PasshoBerry</defName>
+    <label>千香果</label>
+    <description>水系克星抗性果！携带时遭到效果绝佳的【水】属性命中，自动吞食令该击伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PasshoBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_WacanBerry</defName>
+    <label>烛木果</label>
+    <description>电系克星抗性果！携带时遭到效果绝佳的【电】属性命中，自动吞食令该击伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/WacanBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_RindoBerry</defName>
+    <label>罗子果</label>
+    <description>草系克星抗性果！携带时遭到效果绝佳的【草】属性命中，自动吞食令该击伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RindoBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_KebiaBerry</defName>
+    <label>通通果</label>
+    <description>毒系克星抗性果（福禄/通通果）！携带时遭到效果绝佳的【毒】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/KebiaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_CobaBerry</defName>
+    <label>棱瓜果</label>
+    <description>飞行克星抗性果！携带时遭到效果绝佳的【飞行】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CobaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_PayapaBerry</defName>
+    <label>福禄果</label>
+    <description>超能力克星抗性果！携带时遭到效果绝佳的【超能力】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PayapaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_TangaBerry</defName>
+    <label>扁樱果</label>
+    <description>虫系克星抗性果！携带时遭到效果绝佳的【虫】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/TangaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_ChartiBerry</defName>
+    <label>草蚕果</label>
+    <description>岩石克星抗性果！携带时遭到效果绝佳的【岩石】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ChartiBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_KasibBerry</defName>
+    <label>佛手果</label>
+    <description>幽灵克星抗性果！携带时遭到效果绝佳的【幽灵】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/KasibBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_HabanBerry</defName>
+    <label>莓榴果</label>
+    <description>龙系克星抗性果！携带时遭到效果绝佳的【龙】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/HabanBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_ColburBerry</defName>
+    <label>刺耳果</label>
+    <description>恶系克星抗性果！携带时遭到效果绝佳的【恶】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ColburBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_BabiriBerry</defName>
+    <label>霹雳果</label>
+    <description>钢系克星抗性果！携带时遭到效果绝佳的【钢】属性命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BabiriBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_ChilanBerry</defName>
+    <label>灯浆果</label>
+    <description>一般属性抗性果！携带时遭到【一般】属性高威招式命中，自动吞食令伤害减半！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ChilanBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>45</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_GanlonBerry</defName>
+    <label>龙睛果</label>
+    <description>危机防御强化果！血量危急时自动吞食大幅提升物理防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GanlonBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>65</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_SalacBerry</defName>
+    <label>沙鳞果</label>
+    <description>危机加速果！血量危急时自动吞食大幅提升移动与出手速度。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SalacBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>65</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_PetayaBerry</defName>
+    <label>龙火果</label>
+    <description>危机特攻强化果！血量危急时自动吞食大幅提升特殊攻击。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PetayaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>65</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_ApicotBerry</defName>
+    <label>杏仔果</label>
+    <description>危机特防强化果！血量危急时自动吞食大幅提升特殊防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ApicotBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>65</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_LansatBerry</defName>
+    <label>兰萨果</label>
+    <description>传奇会心危机果！血量危急时大幅提升全招式要害暴击率。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/LansatBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>78</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_StarfBerry</defName>
+    <label>星桃果</label>
+    <description>星辰潜能果！血量危急时大幅激发随机核心能力暴涨。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/StarfBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>85</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_CustapBerry</defName>
+    <label>释陀果</label>
+    <description>先制反击果！血量危急时抢占先机迅速施放下一招。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CustapBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>72</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_JabocaBerry</defName>
+    <label>嘉珍果</label>
+    <description>物理反震果！承受物理攻击时对袭击者造成反震伤害。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/JabocaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>68</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_RowapBerry</defName>
+    <label>雾莲果</label>
+    <description>特殊反震果！承受特殊攻击时对袭击者造成反震伤害。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RowapBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>68</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_KeeBerry</defName>
+    <label>亚开果</label>
+    <description>受击固防果！承受物理攻击后立刻提升自身物理防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/KeeBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>64</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_MarangaBerry</defName>
+    <label>香罗果</label>
+    <description>受击固抗果！承受特殊攻击后立刻提升自身特殊防御。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MarangaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>64</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>40</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_PomegBerry</defName>
+    <label>榴石果</label>
+    <description>清空【生命 HP】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PomegBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>0</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_KelpsyBerry</defName>
+    <label>藻根果</label>
+    <description>清空【物攻 Atk】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/KelpsyBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>1</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_QualotBerry</defName>
+    <label>比巴果</label>
+    <description>清空【物防 Def】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/QualotBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>2</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_HondewBerry</defName>
+    <label>哈密果</label>
+    <description>清空【特攻 SpA】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/HondewBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>3</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_GrepaBerry</defName>
+    <label>葡葡果</label>
+    <description>清空【特防 SpD】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GrepaBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>4</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>PKC_TamatoBerry</defName>
+    <label>茄番果</label>
+    <description>清空【速度 Spe】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>75</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/TamatoBerry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass><Nutrition>0.06</Nutrition></statBases>
+    <ingestible><foodType>VegetableOrFruit</foodType><preferability>RawTasty</preferability></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喂食 {0_label} 清点努力值</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>clear_ev</careMode><statIndex>5</statIndex><amount>10</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+      <socialPropernessMatters>true</socialPropernessMatters>
+</ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_RageCandyBar</defName>
+    <label>愤怒馒头</label>
+    <description>城都卡吉镇名产点心！酥香可口，既能充饥提振心情，也能清除伙伴异常状态。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RageCandyBar</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>36</MarketValue><Mass>0.25</Mass><Nutrition>0.55</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_LavaCookie</defName>
+    <label>釜炎仙贝</label>
+    <description>丰缘釜炎镇温泉名点！温暖辛香，富含营养并舒缓身心异常。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/LavaCookie</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>38</MarketValue><Mass>0.25</Mass><Nutrition>0.55</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_OldGateau</defName>
+    <label>森之羊羹</label>
+    <description>神奥百代森林秘传甜点！细腻绵密，能迅速安抚疲惫与负面状态。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/OldGateau</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>40</MarketValue><Mass>0.25</Mass><Nutrition>0.6</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_Casteliacone</defName>
+    <label>飞云冰淇淋</label>
+    <description>合众飞云市人气甜筒！炎夏食用清凉舒爽，瞬间驱散燥热与异常。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/Casteliacone</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>42</MarketValue><Mass>0.25</Mass><Nutrition>0.58</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_LumioseGalette</defName>
+    <label>密阿雷格雷派饼</label>
+    <description>卡洛斯密阿雷市法式薄饼！色泽金黄，高营养且极具仪式感。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/LumioseGalette</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>44</MarketValue><Mass>0.25</Mass><Nutrition>0.68</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_BigMalasada</defName>
+    <label>大马拉萨达</label>
+    <description>阿罗拉热卖油炸甜面包！外酥里嫩，深受殖民者与宝可梦伙伴喜爱。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BigMalasada</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>44</MarketValue><Mass>0.25</Mass><Nutrition>0.72</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_GalaricaCurry</defName>
+    <label>伽勒尔豆蔻咖喱</label>
+    <description>加入珍稀伽勒尔豆蔻慢炖的浓郁咖喱！极高营养与饱腹感，暖胃又提神。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GalaricaCurry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>58</MarketValue><Mass>0.25</Mass><Nutrition>0.95</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_RedNectar</defName>
+    <label>红莲花蜜</label>
+    <description>阿罗拉乌拉乌拉花园采集的鲜红花蜜！甘甜芬芳，既可疗愈伙伴，也可令己方「花舞鸟」切换为火/飞行系的【热辣热辣风格】。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RedNectar</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>48</MarketValue><Mass>0.25</Mass><Nutrition>0.35</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>奉上 {0_label}（疗愈/花舞鸟热辣风格）</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="RimPoke.CompProperties_UseEffectFormRelic"><relicKind>nectar_red</relicKind></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>PKC_SweetHoney</defName>
+    <label>甜甜蜜</label>
+    <description>三蜜蜂酝酿的醇香甜甜蜜！极佳的烹饪调料与树果饮品增甜原料。</description>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SweetHoney</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>28</MarketValue><Mass>0.25</Mass><Nutrition>0.3</Nutrition></statBases>
+    <ingestible><foodType>Meal</foodType><preferability>MealFine</preferability><joy>0.12</joy><joyKind>Gluttonous</joyKind></ingestible>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>分享 {0_label} 疗愈伙伴</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>35</healAmount><tendQuality>0.9</tendQuality><cureStatuses>true</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_MaxPotion</defName>
+    <label>全满药</label>
+    <description>最高效的单体回复喷雾！瞬间将己方宝可梦或殖民者的非永久性外伤全部治愈至满血！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MaxPotion</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>82</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>外敷 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_AllyPawn</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectHeal"><healAmount>999</healAmount><tendQuality>1.0</tendQuality><cureStatuses>false</cureStatuses></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_Ether</defName>
+    <label>PP 单项回复剂</label>
+    <description>蕴含灵力结晶的恢复饮剂！使用后立刻刷新宝可梦当前冷却中的主动招式。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/Ether</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>55</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>pp_restore</careMode><statIndex>0</statIndex><amount>1</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PPUp</defName>
+    <label>PP 提升剂</label>
+    <description>珍贵招式潜能强化剂！刷新冷却并使宝可梦招式威力淬炼 +1 阶，同时注入实战经验！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PPUp</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>180</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>pp_boost</careMode><statIndex>0</statIndex><amount>1</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PPMax</defName>
+    <label>PP 极限提升剂</label>
+    <description>顶级招式极限淬炼剂！刷新冷却并一口气提升宝可梦招式威力淬炼 +2 阶与海量经验！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PPMax</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>460</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>pp_boost</careMode><statIndex>0</statIndex><amount>3</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_RevivalHerb</defName>
+    <label>复活草</label>
+    <description>良药苦口的深山复活草！成本低廉却能令重伤倒地的伙伴完全复苏并净化异常（因极苦略降亲密）。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/RevivalHerb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>95</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>bitter_revive</careMode><statIndex>0</statIndex><amount>999</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_EnergyRoot</defName>
+    <label>精力根</label>
+    <description>高性价比苦味药根！可迅速修复大量外伤，适合早期医疗紧张的边缘营地（略降亲密）。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/EnergyRoot</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>34</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>bitter_heal</careMode><statIndex>0</statIndex><amount>160</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_EnergyPowder</defName>
+    <label>力量粉</label>
+    <description>廉价古法苦味草药粉！能快速止血疗伤，是伤药的实用平替（略降亲密）。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/EnergyPowder</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>18</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>bitter_heal</careMode><statIndex>0</statIndex><amount>65</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_HealPowder</defName>
+    <label>万能粉</label>
+    <description>古法清毒苦药粉！一次性清除麻痹、中毒、灼伤、睡眠与冰冻全部异常（略降亲密）。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/HealPowder</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>28</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>bitter_cure</careMode><statIndex>0</statIndex><amount>0</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_HealthFeather</defName>
+    <label>体力之羽</label>
+    <description>轻盈翠绿的培育羽毛！精准为宝可梦增加 +2【生命 HP】努力值，适合满努力值精细配点。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/HealthFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>0</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_MuscleFeather</defName>
+    <label>肌力之羽</label>
+    <description>火红轻盈的培育羽毛！精准为宝可梦增加 +2【物攻 Atk】努力值。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/MuscleFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>1</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_ResistFeather</defName>
+    <label>抵抗之羽</label>
+    <description>琥珀轻盈的培育羽毛！精准为宝可梦增加 +2【物防 Def】努力值。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/ResistFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>2</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_GeniusFeather</defName>
+    <label>智力之羽</label>
+    <description>蔚蓝轻盈的培育羽毛！精准为宝可梦增加 +2【特攻 SpA】努力值。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GeniusFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>3</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CleverFeather</defName>
+    <label>精神之羽</label>
+    <description>紫晶轻盈的培育羽毛！精准为宝可梦增加 +2【特防 SpD】努力值。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CleverFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>4</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_SwiftFeather</defName>
+    <label>瞬发之羽</label>
+    <description>明黄轻盈的培育羽毛！精准为宝可梦增加 +2【速度 Spe】努力值。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SwiftFeather</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>22</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>对伙伴使用 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectV54Care"><careMode>feather</careMode><statIndex>5</statIndex><amount>2</amount></li>
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_Repel</defName>
+    <label>除虫喷雾</label>
+    <description>基础野外驱离喷雾！在营地周围形成温和气味屏障，驱离弱小野生宝可梦骚扰。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/Repel</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>38</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喷洒 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectMaxRepel" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_SuperRepel</defName>
+    <label>白银喷雾</label>
+    <description>进阶长效白银驱离喷雾！持续时间更久，守护农田与牧场免受野生骚扰。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SuperRepel</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>65</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>喷洒 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectMaxRepel" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_EscapeRope</defName>
+    <label>离洞绳</label>
+    <description>RimWorld 本土化紧急脱困装置！遭遇围攻或外出遇险时使用，瞬间将使用者及周围己方宝可梦安全拉回基地集结点！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/EscapeRope</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>85</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>启动 {0_label} 紧急撤回基地</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectEscapeRope" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PokeDoll</defName>
+    <label>宝可梦玩偶</label>
+    <description>可爱的皮皮造型安抚玩偶！对狂暴或敌对目标使用可温和转移其注意力并化解冲突。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PokeDoll</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>72</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>丢出 {0_label} 安抚目标</useLabel><showUseGizmo>true</showUseGizmo><useDuration>45</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectPokeDoll" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_OvalCharm</defName>
+    <label>椭圆护符</label>
+    <description>象征生命繁衍的椭圆护符！激活后令全营地宝可梦亲密度与繁育活力大幅提升！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/OvalCharm</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>680</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>激活 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectCampCharm"><charmKind>oval</charmKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CatchingCharm</defName>
+    <label>捕捉护符</label>
+    <description>联盟颁发的捕手荣耀护符！激活后提振全营地伙伴协同默契与收服士气！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CatchingCharm</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>680</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>激活 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectCampCharm"><charmKind>catching</charmKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_SootheBell</defName>
+    <label>安抚之铃</label>
+    <description>音色柔和的银金小铃铛！可单格携带，让伙伴心情安宁、亲密度成长更加顺畅。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SootheBell</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>260</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>令伙伴携带 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>50</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_TamePokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectEquipHeldItem" />
+      <li Class="CompProperties_UseEffect"><compClass>RimPoke.CompUseEffect_ConsumeOne</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_PokeFlute</defName>
+    <label>宝可梦笛</label>
+    <description>吹奏悠扬旋律的古雅长笛！一键唤醒全地图所有陷入催眠/沉睡的己方宝可梦与殖民者！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>25</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/PokeFlute</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <statBases><MarketValue>360</MarketValue><Mass>0.15</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>吹奏 {0_label}</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectPokeFlute" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_DowsingMachine</defName>
+    <label>探宝器</label>
+    <description>RimWorld 本土化地下寻宝雷达！点击扫描即可在营地周边发掘隐藏的白银、进化石、金珠或古生物化石！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/DowsingMachine</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>420</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>启动 {0_label} 扫描地下宝物</useLabel><showUseGizmo>true</showUseGizmo><useDuration>90</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectDowsingMachine" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_OldRod</defName>
+    <label>破旧钓竿</label>
+    <description>入门级木柄钓竿！在营地垂钓可引来鲤鱼王、蚊香蝌蚪等常见水系野生宝可梦。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/OldRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>95</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>挥动 {0_label} 垂钓水系宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>90</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectFishingRod"><rodTier>1</rodTier></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_GoodRod</defName>
+    <label>好钓竿</label>
+    <description>精制碳纤维进阶钓竿！垂钓可引来海星星、大舌贝、墨海马、轻飘飘等中阶水系伙伴。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/GoodRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>220</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>挥动 {0_label} 垂钓水系宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>90</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectFishingRod"><rodTier>2</rodTier></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_SuperRod</defName>
+    <label>厉害钓竿</label>
+    <description>大师级合金钓竿！垂钓有机会引来迷你龙、丑丑鱼、暴鲤龙、拉普拉斯、原盖海龟与鳃鱼海兽！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/SuperRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>440</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>挥动 {0_label} 垂钓水系宝可梦</useLabel><showUseGizmo>true</showUseGizmo><useDuration>90</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectFishingRod"><rodTier>3</rodTier></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_CaptureStyler</defName>
+    <label>护林员捕捉器</label>
+    <description>宝可梦护林员专用捕获陀螺仪！对野生宝可梦使用可建立温和共鸣并高倍率收服（倍率 ×2.4）！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/CaptureStyler</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>460</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>使用 {0_label} 共鸣收服</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="CompProperties_Targetable"><compClass>RimPoke.CompTargetable_WildPokemon</compClass></li>
+      <li Class="RimPoke.CompProperties_TargetEffectCapture"><ballMultiplier>2.4</ballMultiplier><guaranteedCapture>false</guaranteedCapture></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_BadgeCase</defName>
+    <label>徽章盒</label>
+    <description>收藏历代道馆荣耀徽章的丝绒礼盒！展示复盘可鼓舞全营地伙伴获得经验与信赖。</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/BadgeCase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>320</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>展示 {0_label} 鼓舞营地</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectCampCharm"><charmKind>catching</charmKind></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PKC_VsRecorder</defName>
+    <label>对战记录仪</label>
+    <description>联盟战术对战复盘终端！激活后为全营地宝可梦复盘战例，集体注入 +260 实战经验！</description>
+    <thingCategories><li>PKC_PokeItems</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <stackLimit>5</stackLimit>
+    <graphicData><texPath>Things/Item/RimPoke/VsRecorder</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.90</drawSize></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.45</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>启动 {0_label} 复盘特训</useLabel><showUseGizmo>true</showUseGizmo><useDuration>60</useDuration></li>
+      <li Class="RimPoke.CompProperties_UseEffectCampCharm"><charmKind>battle_record</charmKind></li>
+    </comps>
+  </ThingDef>
+
+</Defs>

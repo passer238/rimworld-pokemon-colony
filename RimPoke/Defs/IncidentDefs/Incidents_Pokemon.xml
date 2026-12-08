@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <IncidentDef>
+    <defName>PKC_WildPokemonMigration</defName>
+    <label>野生宝可梦群迁徙</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_PokemonMigration</workerClass>
+    <baseChance>1.4</baseChance>
+    <minRefireDays>5</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_LegendaryPokemonArrival</defName>
+    <label>传说宝可梦降临</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_LegendaryPokemon</workerClass>
+    <baseChance>0.35</baseChance>
+    <minRefireDays>18</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_EvilTeamRaid</defName>
+    <label>邪恶组织突袭</label>
+    <category>ThreatBig</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_EvilTeamRaid</workerClass>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>350</minThreatPoints>
+    <baseChance>1.3</baseChance>
+    <minRefireDays>8</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_PokemonMassOutbreak</defName>
+    <label>野生宝可梦大量出现</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_MassOutbreak</workerClass>
+    <baseChance>0.95</baseChance>
+    <minRefireDays>10</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_AlphaPokemonEncounter</defName>
+    <label>霸主宝可梦现身</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_AlphaEncounter</workerClass>
+    <baseChance>0.75</baseChance>
+    <minRefireDays>12</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_LeagueCommission</defName>
+    <label>宝可梦联盟新委托送达</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_LeagueCommission</workerClass>
+    <baseChance>1.1</baseChance>
+    <minRefireDays>7</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_RaidDenSpawn</defName>
+    <label>太晶极巨巢穴涌现</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_RaidDenSpawn</workerClass>
+    <baseChance>0.85</baseChance>
+    <minRefireDays>11</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_UltraWormhole</defName>
+    <label>究极之洞异界裂隙</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_UltraWormhole</workerClass>
+    <baseChance>0.55</baseChance>
+    <minRefireDays>16</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_LegendaryWeatherEvent</defName>
+    <label>超古代神兽天象过境</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_LegendaryWeatherEvent</workerClass>
+    <baseChance>0.45</baseChance>
+    <minRefireDays>18</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_PokerusOutbreak</defName>
+    <label>稀有宝可梦病毒觉醒</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_PokerusOutbreak</workerClass>
+    <baseChance>0.50</baseChance>
+    <minRefireDays>20</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>PKC_InjuredPokemonRefuge</defName>
+    <label>受伤宝可梦逃入营地求援</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimPoke.IncidentWorker_InjuredPokemonRefuge</workerClass>
+    <baseChance>0.95</baseChance>
+    <minRefireDays>10</minRefireDays>
+  </IncidentDef>
+
+</Defs>

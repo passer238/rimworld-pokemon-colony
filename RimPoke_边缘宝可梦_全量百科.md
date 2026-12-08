@@ -1,6 +1,6 @@
 # 《RimPoke 边缘宝可梦》v6.4.1 原版与全量百科大全
 
-> 本文档由 [tools/export_full_md_wiki.mjs](./tools/export_full_md_wiki.mjs) 从 Mod 正式 XML 定义与核心源码全量自动抽取生成，一字不漏覆盖**宝可梦正作原版体系**（1025 只全世代宝可梦、849 招式、314 特性、129 关道馆联盟、25 性格、18×18 属性克制矩阵、79 Mega / 30 超极巨 / 38 Z招式 / 太晶化）与**环世界开拓营地扩展体系**（343 物品、48 建筑、15 植物、8 地形、317 合成配方、18 研究科技树、85 状态、11 想法、4 剧本、5 派系、11 事件、4 商队、6 首 BGM、26 项设置与全部生态连携机制）。
+> 本文档由 [tools/export_full_md_wiki.mjs](./tools/export_full_md_wiki.mjs) 从 Mod 正式 XML 定义与核心源码全量自动抽取生成，一字不漏覆盖**宝可梦正作原版体系**（1025 只全世代宝可梦、849 招式、314 特性、129 关道馆联盟、25 性格、18×18 属性克制矩阵、79 Mega / 30 超极巨 / 38 Z招式 / 太晶化）与**环世界边缘营地扩展体系**（343 物品、48 建筑、15 植物、8 地形、317 合成配方、18 研究科技树、85 状态、11 想法、4 剧本、5 派系、11 事件、4 商队、6 首 BGM、26 项设置与全部生态连携机制）。
 
 ## 全局基础资料（Infobox）
 
@@ -26,7 +26,7 @@
   - [1.6 全部 314 个宝可梦正作特性完整图鉴](#16-全部-314-个宝可梦正作特性完整图鉴)
   - [1.7 九大地区 129 场正作道馆 / 联盟完整阵容录](#17-九大地区-129-场正作道馆--联盟完整阵容录)
   - [1.8 正作经典宝可梦道具与经典设施分类录](#18-正作经典宝可梦道具与经典设施分类录)
-- **第二编：环世界开拓营地扩展体系全录**
+- **第二编：环世界边缘营地扩展体系全录**
   - [2.1 全部 343 件模组物品完整总表](#21-全部-343-件模组物品完整总表)
   - [2.2 全部 48 座营地建筑完整总表](#22-全部-48-座营地建筑完整总表)
   - [2.3 全部 15 种树果植物与 8 种地面铺砖完整表](#23-全部-15-种树果植物与-8-种地面铺砖完整表)
@@ -2712,412 +2712,412 @@
 - **树果与饮品美食（61 项）**：橙橙果(`PKC_OranBerry`)、文柚果(`PKC_SitrusBerry`)、树果汁(`PKC_BerryJuice`)、营地树果干粮(`PKC_DriedRation`)、哞哞鲜奶(`PKC_MoomooMilk`)、樱子果(`PKC_CheriBerry`)、零余果(`PKC_ChestoBerry`)、桃桃果(`PKC_PechaBerry`)、木子果(`PKC_LumBerry`)、苹野果(`PKC_LeppaBerry`)、清点秘果(`PKC_ResetEvBerry`)、莓莓果(`PKC_RawstBerry`)、利木果(`PKC_AspearBerry`)、雅驼果(`PKC_YacheBerry`)、腰木果(`PKC_ShucaBerry`)、洛玫果(`PKC_RoseliBerry`)、莲蒲果(`PKC_ChopleBerry`)、枝荔果(`PKC_LiechiBerry`)、帕底亚秘传·闪光三明治(`PKC_Sandwich_Sparkling`)、帕底亚风味·捕获三明治(`PKC_Sandwich_Catching`)、帕底亚高能·经验三明治(`PKC_Sandwich_Exp`)、帕底亚探索·掉宝三明治(`PKC_Sandwich_ItemDrop`)、帕底亚诱香·遭遇三明治(`PKC_Sandwich_Encounter`)、树果活力饮(`PKC_BerryVitalityDrink`)、莓果糖饰(`PKC_BerrySweet`)、异奇果(`PKC_FigyBerry`)、勿花果(`PKC_WikiBerry`)、芒芒果(`PKC_MagoBerry`)、乐芭果(`PKC_AguavBerry`)、芭亚果(`PKC_IapapaBerry`)、巧可果(`PKC_OccaBerry`)、千香果(`PKC_PasshoBerry`)、烛木果(`PKC_WacanBerry`)、罗子果(`PKC_RindoBerry`)、通通果(`PKC_KebiaBerry`)、棱瓜果(`PKC_CobaBerry`)、福禄果(`PKC_PayapaBerry`)、扁樱果(`PKC_TangaBerry`)、草蚕果(`PKC_ChartiBerry`)、佛手果(`PKC_KasibBerry`)、莓榴果(`PKC_HabanBerry`)、刺耳果(`PKC_ColburBerry`)、霹雳果(`PKC_BabiriBerry`)、灯浆果(`PKC_ChilanBerry`)、龙睛果(`PKC_GanlonBerry`)、沙鳞果(`PKC_SalacBerry`)、龙火果(`PKC_PetayaBerry`)、杏仔果(`PKC_ApicotBerry`)、兰萨果(`PKC_LansatBerry`)、星桃果(`PKC_StarfBerry`)、释陀果(`PKC_CustapBerry`)、嘉珍果(`PKC_JabocaBerry`)、雾莲果(`PKC_RowapBerry`)、亚开果(`PKC_KeeBerry`)、香罗果(`PKC_MarangaBerry`)、榴石果(`PKC_PomegBerry`)、藻根果(`PKC_KelpsyBerry`)、比巴果(`PKC_QualotBerry`)、哈密果(`PKC_HondewBerry`)、葡葡果(`PKC_GrepaBerry`)、茄番果(`PKC_TamatoBerry`)
 - **历代爆发与神兽秘宝（4 项）**：超级进化钥石(`PKC_MegaStone`)、太晶调和珠(`PKC_TeraOrb`)、Z 强力手环(`PKC_ZRing`)、记忆存储中枢(`PKC_SilvallyMemoryHub`)
 - **训练家装备与防护（8 项）**：金属膜(`PKC_MetalCoat`)、宝可梦训练家鸭舌帽(`PKC_TrainerCap`)、护林员探险风衣(`PKC_RangerCoat`)、大木研究所白大褂(`PKC_ResearcherCoat`)、训练家共鸣腕环(`PKC_SynergyBracelet`)、波导训练家指挥哨(`PKC_AuraCommandWhistle`)、宝可梦丝绸防护大衣(`PKC_SilkTrainerCoat`)、护林员捕捉器(`PKC_CaptureStyler`)
-- **正作标志性功能建筑**：**孤岛道馆**(`PKC_IslandGym`：开拓营地最高规格的标志性道馆殿堂。为周围 10 格己方成员赋予「孤岛道馆荣耀」鼓舞，且可主动开启初/中/高三阶道馆试炼挑战，击退来袭试炼战队即可空投赢取道馆徽章、神奇糖果、进化石与大师球！)；**宝可梦电脑箱**(`PKC_PokemonPC`：正辉开发的营地联网宝可梦寄存终端！最多可将 1200 只己方宝可梦安全传送存放在电脑盒子里（零粮食消耗、零地图性能占用），支持检索提取与全箱一键满血恢复。)；**宝可梦中心回复机**(`PKC_HealingMachine`：宝可梦中心标志性的六槽一键治愈机！通电点击按钮可瞬间治愈周围 9 格内的所有己方宝可梦（包括濒死倒地状态与精灵球内部的伙伴），并净化麻痹/睡眠/灼伤/冰冻/剧毒/挑衅/灭亡诅咒/濒死/威吓/中毒/失血等异常与刷新招式冷却！)；**宝可梦培育屋**(`PKC_PokemonDayCare`：温馨舒适的宝可梦繁育基地！可放入 2 只同物种、同属性蛋群或含「百变怪」在内的己方常规宝可梦定期产下宝可梦蛋，传承双亲高潜力值（IV）与更高闪光诞生率！)；**古生物化石复活机**(`PKC_FossilReviver`：得文制造风格的基因重塑分析舱！可直接读取并复原全地图任意【古生物化石】，稳定唤醒 Lv.18、自带随机 4 项完美 31 个体值且闪光几率翻倍的远古精锐宝可梦（附近 12 格内有穿着「大木研究所白大褂」的学者时更额外晋升至 5V）！)；**洛托姆家电转换柜**(`PKC_RotomApplianceRack`：专供【洛托姆】附身切换的秘密家电展示架（内嵌微波炉、洗衣机、冰箱、电风扇与割草机模块）！可令己方洛托姆自由切换 6 种属性与战力形态，并立即领悟过热/水炮/暴风雪/空气之刃/飞叶风暴！)；**幻兽陨石形态祭坛**(`PKC_MythicFormAltar`：融合宇宙陨石星晶、葛拉西蒂亚花环、白金宝玉与惩戒之壶能量的神秘祭坛！选中即可为己方的【代欧奇希斯】【谢米】【骑拉帝纳】【胡帕】【美洛耶塔】自由调谐官方专属形态与招牌大招！)
+- **正作标志性功能建筑**：**孤岛道馆**(`PKC_IslandGym`：边缘营地最高规格的标志性道馆殿堂。为周围 10 格己方成员赋予「孤岛道馆荣耀」鼓舞，且可主动开启初/中/高三阶道馆试炼挑战，击退来袭试炼战队即可空投赢取道馆徽章、神奇糖果、进化石与大师球！)；**宝可梦电脑箱**(`PKC_PokemonPC`：正辉开发的营地联网宝可梦寄存终端！最多可将 1200 只己方宝可梦安全传送存放在电脑盒子里（零粮食消耗、零地图性能占用），支持检索提取与全箱一键满血恢复。)；**宝可梦中心回复机**(`PKC_HealingMachine`：宝可梦中心标志性的六槽一键治愈机！通电点击按钮可瞬间治愈周围 9 格内的所有己方宝可梦（包括濒死倒地状态与精灵球内部的伙伴），并净化麻痹/睡眠/灼伤/冰冻/剧毒/挑衅/灭亡诅咒/濒死/威吓/中毒/失血等异常与刷新招式冷却！)；**宝可梦培育屋**(`PKC_PokemonDayCare`：温馨舒适的宝可梦繁育基地！可放入 2 只同物种、同属性蛋群或含「百变怪」在内的己方常规宝可梦定期产下宝可梦蛋，传承双亲高潜力值（IV）与更高闪光诞生率！)；**古生物化石复活机**(`PKC_FossilReviver`：得文制造风格的基因重塑分析舱！可直接读取并复原全地图任意【古生物化石】，稳定唤醒 Lv.18、自带随机 4 项完美 31 个体值且闪光几率翻倍的远古精锐宝可梦（附近 12 格内有穿着「大木研究所白大褂」的学者时更额外晋升至 5V）！)；**洛托姆家电转换柜**(`PKC_RotomApplianceRack`：专供【洛托姆】附身切换的秘密家电展示架（内嵌微波炉、洗衣机、冰箱、电风扇与割草机模块）！可令己方洛托姆自由切换 6 种属性与战力形态，并立即领悟过热/水炮/暴风雪/空气之刃/飞叶风暴！)；**幻兽陨石形态祭坛**(`PKC_MythicFormAltar`：融合宇宙陨石星晶、葛拉西蒂亚花环、白金宝玉与惩戒之壶能量的神秘祭坛！选中即可为己方的【代欧奇希斯】【谢米】【骑拉帝纳】【胡帕】【美洛耶塔】自由调谐官方专属形态与招牌大招！)
 
 ---
 
-# 第二编：环世界开拓营地扩展体系全录
+# 第二编：环世界边缘营地扩展体系全录
 
 ## 2.1 全部 343 件模组物品完整总表
 
 | 图标 | 中文名 | DefName | 细分类别 | 市场价(银) | 附加数值 | 详细说明 |
 |---|---|---|---|---:|---|---|
-| ![精灵球](./PokemonColony/Textures/Things/Item/PokemonColony/PokeBall.png) | **精灵球** | `PKC_PokeBall` | 精灵球与捕获 | 35 | 捕获×1 | 用于收服野生宝可梦的基础胶囊装置。选中后点击使用，即可指挥殖民者向目标野生宝可梦投掷捕捉（目标受伤或倒地时成功率显著提高）。 |
-| ![超级球](./PokemonColony/Textures/Things/Item/PokemonColony/GreatBall.png) | **超级球** | `PKC_GreatBall` | 精灵球与捕获 | 75 | 捕获×1.6 | 性能优于普通精灵球的进阶捕捉球（捕捉倍率 1.6 倍），且成功收服后能顺带建立基础服从。 |
-| ![高级球](./PokemonColony/Textures/Things/Item/PokemonColony/UltraBall.png) | **高级球** | `PKC_UltraBall` | 精灵球与捕获 | 150 | 捕获×2.4 | 专门针对高阶强力野生宝可梦研制的高性能捕捉球（捕捉倍率 2.4 倍），可轻松应对道馆级稀有品种。 |
-| ![大师球](./PokemonColony/Textures/Things/Item/PokemonColony/MasterBall.png) | **大师球** | `PKC_MasterBall` | 精灵球与捕获 | 1200 | 捕获×10(必中) | 最高工艺打造的传说级精灵球，拥有 100% 必中捕获性能，可必定收服任何野生或来袭的宝可梦。 |
-| ![伤药](./PokemonColony/Textures/Things/Item/PokemonColony/Potion.png) | **伤药** | `PKC_Potion` | 医疗培育与消耗品 | 16 | — | 《开拓营地》基础喷雾伤药。既可用于常规医疗包扎，也支持直接右键对己方殖民者或宝可梦外敷，立即止血愈合部分创伤并加快恢复。 |
-| ![好伤药](./PokemonColony/Textures/Things/Item/PokemonColony/SuperPotion.png) | **好伤药** | `PKC_SuperPotion` | 医疗培育与消耗品 | 30 | — | 经草药调剂台精炼的高效外敷伤药，止血与创伤修复效果显著提升，适合重伤抢救。 |
-| ![厉害伤药](./PokemonColony/Textures/Things/Item/PokemonColony/HyperPotion.png) | **厉害伤药** | `PKC_HyperPotion` | 医疗培育与消耗品 | 52 | — | 采用调配文柚果精华与高效医药调配而成，能快速治愈大面积严重外伤。 |
-| ![全复药](./PokemonColony/Textures/Things/Item/PokemonColony/FullRestore.png) | **全复药** | `PKC_FullRestore` | 进化秘宝、携带物与化石 | 95 | — | 最高品级的营地救急药剂，外敷使用可一次性愈合全部非永久性伤势，并彻底清除电磁麻痹、催眠孢子与中毒状态。 |
-| ![橙橙果](./PokemonColony/Textures/Things/Item/PokemonColony/OranBerry.png) | **橙橙果** | `PKC_OranBerry` | 树果与饮品美食 | 2.5 | 营养0.08 | 清甜多汁的蓝色树果，可直接生食充饥，也是榨汁、配药以及填充野生宝可梦吸引装置的基础材料。 |
-| ![文柚果](./PokemonColony/Textures/Things/Item/PokemonColony/SitrusBerry.png) | **文柚果** | `PKC_SitrusBerry` | 树果与饮品美食 | 4.8 | 营养0.14 | 营养远超普通浆果的金黄色大树果，生食口感极佳，亦是高效调配进阶伤药与果饮的关键果实。 |
-| ![树果汁](./PokemonColony/Textures/Things/Item/PokemonColony/BerryJuice.png) | **树果汁** | `PKC_BerryJuice` | 树果与饮品美食 | 18 | 营养0.45 | 由树果榨汁机鲜榨调制的清爽果饮，甘甜滋润、便于携带，饮用后让人心情愉悦。 |
-| ![营地树果干粮](./PokemonColony/Textures/Things/Item/PokemonColony/DriedRation.png) | **营地树果干粮** | `PKC_DriedRation` | 树果与饮品美食 | 12 | 营养0.45 | 通过晒果架自然风干的树果干粮，无需燃料即可大批量制备，久放不易腐坏，适合全岛伙伴日常饱腹。 |
-| ![哞哞鲜奶](./PokemonColony/Textures/Things/Item/PokemonColony/MoomooMilk.png) | **哞哞鲜奶** | `PKC_MoomooMilk` | 树果与饮品美食 | 6.5 | 营养0.15 | 大奶罐定期产出的醇香鲜奶，营养丰富、可生饮亦可作为高品质烹饪食材。 |
-| ![吉利营养蛋](./PokemonColony/Textures/Things/Item/PokemonColony/LuckyEggFood.png) | **吉利营养蛋** | `PKC_LuckyEggFood` | 进化秘宝、携带物与化石 | 22 | 营养0.35 | 吉利蛋温柔产下的营养宝可梦蛋，味道香甜无比，可提供可观营养并舒缓身心。 |
-| ![神奇糖果](./PokemonColony/Textures/Things/Item/PokemonColony/RareCandy.png) | **神奇糖果** | `PKC_RareCandy` | 医疗培育与消耗品 | 120 | — | 凝聚能量的神奇糖果。直接对己方宝可梦使用可使其立刻提升 5 级，快速解锁等级进化！ |
-| ![火之石](./PokemonColony/Textures/Things/Item/PokemonColony/FireStone.png) | **火之石** | `PKC_FireStone` | 进化秘宝、携带物与化石 | 220 | — | 蕴含炽热火属性能量的晶石。对伊布、六尾、卡蒂狗使用，可使其立刻进化为火伊布、九尾或风速狗。 |
-| ![水之石](./PokemonColony/Textures/Things/Item/PokemonColony/WaterStone.png) | **水之石** | `PKC_WaterStone` | 进化秘宝、携带物与化石 | 220 | — | 泛着澄澈碧蓝光泽的晶石。对伊布使用，可使其立刻进化为水伊布。 |
-| ![雷之石](./PokemonColony/Textures/Things/Item/PokemonColony/ThunderStone.png) | **雷之石** | `PKC_ThunderStone` | 进化秘宝、携带物与化石 | 220 | — | 跃动着明黄色电弧的奇异矿石。对皮卡丘、伊布使用，可使其立刻进化为雷丘或雷伊布。 |
-| ![叶之石](./PokemonColony/Textures/Things/Item/PokemonColony/LeafStone.png) | **叶之石** | `PKC_LeafStone` | 进化秘宝、携带物与化石 | 220 | — | 透着翠绿叶脉光泽的晶石。可催化伊布（叶伊布）、臭臭花、口呆花、蛋蛋、长鼻叶、花椰猴等草系宝可梦进化。 |
-| ![月之石](./PokemonColony/Textures/Things/Item/PokemonColony/MoonStone.png) | **月之石** | `PKC_MoonStone` | 进化秘宝、携带物与化石 | 220 | — | 吸收了夜空星月光辉的深色奇石。可使皮皮、胖丁、尼多娜、尼多力诺、向尾喵、食梦梦等宝可梦进化。 |
-| ![日之石](./PokemonColony/Textures/Things/Item/PokemonColony/SunStone.png) | **日之石** | `PKC_SunStone` | 进化秘宝、携带物与化石 | 220 | — | 如同烈日般暖意洋溢的红色矿石。可使臭臭花（美丽花）、向日种子、木棉球、百合根娃娃、伞电蜥等宝可梦进化。 |
-| ![冰之石](./PokemonColony/Textures/Things/Item/PokemonColony/IceStone.png) | **冰之石** | `PKC_IceStone` | 进化秘宝、携带物与化石 | 220 | — | 寒意晶莹却永不融化的冰蓝矿石。可催化伊布（冰伊布）、达摩狒狒或小山猪等寒系分支、浩大鲸等宝可梦进化。 |
-| ![光之石](./PokemonColony/Textures/Things/Item/PokemonColony/ShinyStone.png) | **光之石** | `PKC_ShinyStone` | 进化秘宝、携带物与化石 | 220 | — | 散发柔和圣洁光辉的珍稀进化石。可催化波克基古、毒蔷薇、泡沫栗鼠、花叶蒂等宝可梦进化。 |
-| ![暗之石](./PokemonColony/Textures/Things/Item/PokemonColony/DuskStone.png) | **暗之石** | `PKC_DuskStone` | 进化秘宝、携带物与化石 | 220 | — | 深邃如夜色的暗影晶石。可催化黑暗鸦、梦妖、灯火幽灵、双剑鞘等幽灵或恶系宝可梦进化。 |
-| ![觉醒之石](./PokemonColony/Textures/Things/Item/PokemonColony/DawnStone.png) | **觉醒之石** | `PKC_DawnStone` | 进化秘宝、携带物与化石 | 220 | — | 宛如晨曦瞳孔的觉醒晶石。可催化奇鲁莉安（艾路雷朵）与雪童子（雪妖女）开启特殊分支进化。 |
-| ![连接绳](./PokemonColony/Textures/Things/Item/PokemonColony/LinkingCord.png) | **连接绳** | `PKC_LinkingCord` | 进化秘宝、携带物与化石 | 220 | — | 模拟远古通信能量波动的连接装置。直接对勇基拉、豪力、隆隆石、鬼斯通、飞天螳螂、大岩蛇等全部 29 种通信进化宝可梦使用，无需联机即可完成终极进化！ |
-| ![孤岛道馆徽章](./PokemonColony/Textures/Things/Item/PokemonColony/GymBadge.png) | **孤岛道馆徽章** | `PKC_GymBadge` | 进化秘宝、携带物与化石 | 380 | — | 战胜孤岛道馆试炼战队后获得的纯金荣誉徽章，象征营地已具备挑战联盟的硬核实力，价值不菲。 |
-| ![纪念球](./PokemonColony/Textures/Things/Item/PokemonColony/PremierBall.png) | **纪念球** | `PKC_PremierBall` | 精灵球与捕获 | 55 | 捕获×1.25 | 为了纪念特别活动而打造的纯白珍稀精灵球（捕捉倍率 1.25 倍），收服成功后能额外大幅提升宝可梦初始亲密度。 |
-| ![巢穴球](./PokemonColony/Textures/Things/Item/PokemonColony/NestBall.png) | **巢穴球** | `PKC_NestBall` | 精灵球与捕获 | 65 | 捕获×1.3 | 面向低等级幼年期宝可梦的特制捕获球：当目标等级不超过 Lv.15 时捕获效率骤增至 2.2 倍！ |
-| ![捕网球](./PokemonColony/Textures/Things/Item/PokemonColony/NetBall.png) | **捕网球** | `PKC_NetBall` | 精灵球与捕获 | 80 | 捕获×1.2 | 缠绕特制聚能网纹的捕获球：对于「水」系或「虫」系宝可梦拥有高达 2.2 倍的特化捕捉加成！ |
-| ![黑暗球](./PokemonColony/Textures/Things/Item/PokemonColony/DuskBall.png) | **黑暗球** | `PKC_DuskBall` | 精灵球与捕获 | 90 | 捕获×1.25 | 夜行性捕捉神器！当夜晚（19点~次日6点）或室内暗影环境中投掷时，发挥高达 2.2 倍的超强捕获加成。 |
-| ![先机球](./PokemonColony/Textures/Things/Item/PokemonColony/QuickBall.png) | **先机球** | `PKC_QuickBall` | 精灵球与捕获 | 115 | 捕获×1.3 | 初遇突袭利器！面对满血或未大幅受伤（生命值 ≥ 90%）的野生宝可梦直接投掷，立获 2.4 倍惊人捕捉倍率！ |
-| ![治愈球](./PokemonColony/Textures/Things/Item/PokemonColony/HealBall.png) | **治愈球** | `PKC_HealBall` | 精灵球与捕获 | 85 | 捕获×1.4 | 蕴含柔和治愈能量的粉色精灵球（捕捉倍率 1.4 倍）：成功收服后立即彻底愈合目标伤势，并赋予大幅度初始亲密度！ |
-| ![樱子果](./PokemonColony/Textures/Things/Item/PokemonColony/CheriBerry.png) | **樱子果** | `PKC_CheriBerry` | 树果与饮品美食 | 18 | — | 火红辛香的解麻灵果！可立即驱散伙伴或殖民者身上的「电磁麻痹」状态，并提升亲密度。 |
-| ![零余果](./PokemonColony/Textures/Things/Item/PokemonColony/ChestoBerry.png) | **零余果** | `PKC_ChestoBerry` | 树果与饮品美食 | 18 | — | 干爽提神的深蓝果实！能迅速唤醒陷入「催眠孢子」昏睡状态的友军伙伴并提升亲密度。 |
-| ![桃桃果](./PokemonColony/Textures/Things/Item/PokemonColony/PechaBerry.png) | **桃桃果** | `PKC_PechaBerry` | 树果与饮品美食 | 20 | — | 清甜蜜桃般粉嫩的解毒圣果！对中毒友军使用可直接清除毒素积聚（ToxicBuildup）并略微回复体魄。 |
-| ![木子果](./PokemonColony/Textures/Things/Item/PokemonColony/LumBerry.png) | **木子果** | `PKC_LumBerry` | 树果与饮品美食 | 48 | — | 万能奇迹树果！一次性彻底净化麻痹、昏睡、灼伤、极寒冻伤与毒素沉积全部异常状态，兼顾疗伤与大幅提升亲密。 |
-| ![苹野果](./PokemonColony/Textures/Things/Item/PokemonColony/LeppaBerry.png) | **苹野果** | `PKC_LeppaBerry` | 树果与饮品美食 | 45 | — | 能快速充盈招式灵力的红色神果！对己方宝可梦喂食可瞬间重置其元素招式与神兽奥义冷却，并赠送大量实战经验！ |
-| ![美味水](./PokemonColony/Textures/Things/Item/PokemonColony/FreshWater.png) | **美味水** | `PKC_FreshWater` | 进化秘宝、携带物与化石 | 18 | 营养0.25 | 取自纯净火山深层岩隙的矿泉饮品，甘洌爽口，可直接饮用也可喂给伙伴回复轻伤与亲密度。 |
-| ![劲爽汽水](./PokemonColony/Textures/Things/Item/PokemonColony/SodaPop.png) | **劲爽汽水** | `PKC_SodaPop` | 进化秘宝、携带物与化石 | 26 | 营养0.32 | 冒泡跳跃的树果碳酸苏打饮品，喝下去令人神清气爽，还可为伙伴回复较重外伤并增添热情。 |
-| ![果汁牛奶](./PokemonColony/Textures/Things/Item/PokemonColony/Lemonade.png) | **果汁牛奶** | `PKC_Lemonade` | 进化秘宝、携带物与化石 | 38 | 营养0.48 | 用文柚果、鲜奶与树果精华特调的营养甜饮，滋补强身且风味极佳，能高效治愈创伤与提振亲密。 |
-| ![冠军联盟便当](./PokemonColony/Textures/Things/Item/PokemonColony/LeagueBento.png) | **冠军联盟便当** | `PKC_LeagueBento` | 进化秘宝、携带物与化石 | 75 | 营养1 | 模仿九大地区冠军厨房配方制作的豪华双拼便当！极高营养与愉悦度，喂食伙伴能治愈伤口、驱除异常、授予特训亢奋并激增亲密度！ |
-| ![活力碎片](./PokemonColony/Textures/Things/Item/PokemonColony/Revive.png) | **活力碎片** | `PKC_Revive` | 医疗培育与消耗品 | 68 | — | 急救结晶药物！用于对倒地昏迷的宝可梦或殖民者急救，瞬间处理全部出血创口、净化异常并使伤势恢复约半。 |
-| ![活力块](./PokemonColony/Textures/Things/Item/PokemonColony/MaxRevive.png) | **活力块** | `PKC_MaxRevive` | 医疗培育与消耗品 | 145 | — | 最高规格的战场复苏圣药！能立即将重伤倒地的友军或宝可梦全部外伤与异常一次性彻底修复至完全健康！ |
-| ![吃剩的东西](./PokemonColony/Textures/Things/Item/PokemonColony/Leftovers.png) | **吃剩的东西** | `PKC_Leftovers` | 进化秘宝、携带物与化石 | 280 | — | 宝可梦携带秘宝！对伙伴使用后永久赋予「携带·吃剩的东西」生态buff，在日常与战斗中不断自我治愈轻微伤势。 |
-| ![幸运蛋](./PokemonColony/Textures/Things/Item/PokemonColony/LuckyEggCharm.png) | **幸运蛋** | `PKC_LuckyEggCharm` | 进化秘宝、携带物与化石 | 320 | — | 充满祝福能量的珍稀护蛋！对宝可梦使用后赋予「携带·幸运蛋」状态，每刻自然成长经验翻倍增长，大幅加快进化步伐。 |
-| ![极品木炭](./PokemonColony/Textures/Things/Item/PokemonColony/Charcoal.png) | **极品木炭** | `PKC_Charcoal` | 进化秘宝、携带物与化石 | 240 | — | 蕴藏炎之气息的特制携带燃料！对宝可梦使用后激发「属性共鸣强化」，使远程元素招式威力永久提高 20%。 |
-| ![神秘水滴](./PokemonColony/Textures/Things/Item/PokemonColony/MysticWater.png) | **神秘水滴** | `PKC_MysticWater` | 进化秘宝、携带物与化石 | 240 | — | 凝结了大海潮汐灵气的滴水宝玉！对宝可梦使用后赋予「属性共鸣强化」，远程元素招式最终威力提高 20%。 |
-| ![强力磁铁](./PokemonColony/Textures/Things/Item/PokemonColony/Magnet.png) | **强力磁铁** | `PKC_Magnet` | 进化秘宝、携带物与化石 | 240 | — | 涌动着强电磁感应波纹的稀有磁石！对宝可梦使用后激活「属性共鸣强化」，元素招式威力提升 20%。 |
-| ![奇迹种子](./PokemonColony/Textures/Things/Item/PokemonColony/MiracleSeed.png) | **奇迹种子** | `PKC_MiracleSeed` | 进化秘宝、携带物与化石 | 240 | — | 蕴含森罗万象生机的翠绿古种！对宝可梦使用后赋予「属性共鸣强化」，元素招式伤害永久提升 20%。 |
-| ![护符金币](./PokemonColony/Textures/Things/Item/PokemonColony/AmuletCoin.png) | **护符金币** | `PKC_AmuletCoin` | 进化秘宝、携带物与化石 | 420 | — | 带来财运与士气的纯金护符，既可高价出售，亦可直接使用激励伙伴或殖民者获得专注鼓舞并增加亲密度。 |
-| ![闪耀护符](./PokemonColony/Textures/Things/Item/PokemonColony/ShinyCharm.png) | **闪耀护符** | `PKC_ShinyCharm` | 进化秘宝、携带物与化石 | 1800 | — | 集结九大地区图鉴之魂铸就的传奇级护身符！点击让任意殖民者激活使用后，永久将全营地【★ 闪光宝可梦】诞生概率按当前设置大幅提升（默认 1/256 → 约 1/64；若把设置滑块调为 1/50，则提升至 1/12）！ |
-| ![巨大金珠](./PokemonColony/Textures/Things/Item/PokemonColony/Nugget.png) | **巨大金珠** | `PKC_Nugget` | 进化秘宝、携带物与化石 | 320 | — | 纯度极高的闪亮黄金丸块，深受宝可梦商队与矿石商人青睐，可在珍宝鉴定台折兑大量白银与稀缺补给。 |
-| ![星星碎片](./PokemonColony/Textures/Things/Item/PokemonColony/StarPiece.png) | **星星碎片** | `PKC_StarPiece` | 进化秘宝、携带物与化石 | 480 | — | 陨落星辰遗留的红宝石晶块，闪烁梦幻光晕，价格昂贵，也是珍宝鉴定台与闪耀护符的核心珍品材料。 |
-| ![心之鳞片](./PokemonColony/Textures/Things/Item/PokemonColony/HeartScale.png) | **心之鳞片** | `PKC_HeartScale` | 进化秘宝、携带物与化石 | 180 | — | 呈优雅心形的虹彩古鳞！赠送给己方宝可梦可开启「招式回忆」窗口，补学本形态回忆技与用进化石提前进化而错过的前进化形态官方升级招式；也可一键重置全体技能冷却并大幅提升亲密度与经验。 |
-| ![招式学习器](./PokemonColony/Textures/Things/Item/PokemonColony/MoveTM.png) | **招式学习器** | `PKC_MoveTM` | 进化秘宝、携带物与化石 | 220 | — | 记录着宝可梦官方招式法则的数据光盘！给己方宝可梦使用可按其本物种官方可学 TM 兼容表，直接额外领悟对应环世界原生技能（不限技能槽数量，亦可用于全体招式威力淬炼+1阶）。 |
-| ![装有宝可梦的精灵球](./PokemonColony/Textures/Things/Item/PokemonColony/FilledPokeBall.png) | **装有宝可梦的精灵球** | `PKC_FilledPokeBall` | 精灵球与捕获 | 400 | — | 内部收纳了一只完整宝可梦的便携精灵球，可随时选择空地点击「放出」唤醒参战，也可被宝可梦中心回复机直接治愈球内伙伴。 |
-| ![宝可梦蛋](./PokemonColony/Textures/Things/Item/PokemonColony/PokemonEgg.png) | **宝可梦蛋** | `PKC_PokemonEgg` | 进化秘宝、携带物与化石 | 350 | — | 散发微弱生命脉动的珍贵宝可梦蛋，放置片刻即可自动孵化出 Lv.1 初始幼体！身边有「火焰之躯」特性伙伴、火系宝可梦、火盆或温室时孵化速度 ×2.2。 |
-| ![不变之石](./PokemonColony/Textures/Things/Item/PokemonColony/Everstone.png) | **不变之石** | `PKC_Everstone` | 进化秘宝、携带物与化石 | 120 | — | 散发出奇异稳定磁场的小巧灰石。对己方宝可梦使用可佩戴或卸下「不变之石」状态，佩戴期间该伙伴将保持可爱当前形态不再等级进化。 |
-| ![超级进化钥石](./PokemonColony/Textures/Things/Item/PokemonColony/MegaStone.png) | **超级进化钥石** | `PKC_MegaStone` | 历代爆发与神兽秘宝 | 460 | — | 蕴含七彩共鸣波纹的神秘进化钥石！对可 Mega 进化的宝可梦使用可当场引爆「★ Mega 超级进化」（不受冷却限制，其他宝可梦使用亦可获得特训亢奋）。 |
-| ![重复球](./PokemonColony/Textures/Things/Item/PokemonColony/RepeatBall.png) | **重复球** | `PKC_RepeatBall` | 精灵球与捕获 | 95 | 捕获×1.3 | 内嵌图鉴共振检索芯片的特制精灵球！当目标野生宝可梦的图鉴品种已被营地收服登录过时，捕获倍率骤增至 2.5 倍！ |
-| ![计时球](./PokemonColony/Textures/Things/Item/PokemonColony/TimerBall.png) | **计时球** | `PKC_TimerBall` | 精灵球与捕获 | 105 | 捕获×1.35 | 越战越稳重的持久战专用精灵球！目标生命越残弱、身中异常状态或陷入倒地时捕获加成剧增，最高可达 2.8 倍！ |
-| ![等级球](./PokemonColony/Textures/Things/Item/PokemonColony/LevelBall.png) | **等级球** | `PKC_LevelBall` | 精灵球与捕获 | 95 | 捕获×1.3 | 以强凌弱的资深训练家宠球！当领地内己方出战宝可梦最高等级压制目标时大幅提升捕获率（等级达到目标 2 倍及以上时享受 2.5 倍加成）。 |
-| ![友友球](./PokemonColony/Textures/Things/Item/PokemonColony/FriendBall.png) | **友友球** | `PKC_FriendBall` | 精灵球与捕获 | 100 | 捕获×1.4 | 令人心情无比舒适的翠绿友好精灵球（捕捉倍率 1.4 倍）：成功收服后直接将野生宝可梦的初始亲密度拉升至 160，助阵亲密度进化与羁绊祝福！ |
-| ![生命宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/LifeOrb.png) | **生命宝珠** | `PKC_LifeOrb` | 进化秘宝、携带物与化石 | 360 | — | 经典对战单格携带道具！携带期间所有攻击招式最终伤害 ×1.30，每次主动施放攻击技时会轻度消耗少量生命（受己方濒死保护）。也可在宝可梦【招式管理 → 能力面板】随时卸下或替换。 |
-| ![讲究头带](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceBand.png) | **讲究头带** | `PKC_ChoiceBand` | 进化秘宝、携带物与化石 | 340 | — | 物攻手神器单格携带道具！携带期间宝可梦的物理攻击战力大幅提升 ×1.35，让近身猛攻或强力物攻技威力暴涨。 |
-| ![讲究眼镜](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceSpecs.png) | **讲究眼镜** | `PKC_ChoiceSpecs` | 进化秘宝、携带物与化石 | 340 | — | 特攻手核心单格携带道具！携带期间宝可梦的特殊攻击战力大幅提升 ×1.35，令远程特殊招式释放出毁灭性轰击。 |
-| ![讲究围巾](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceScarf.png) | **讲究围巾** | `PKC_ChoiceScarf` | 进化秘宝、携带物与化石 | 340 | — | 疾速游击单格携带道具！携带期间宝可梦移动速度 +0.95、近战闪避率 +10%，且全部主动招式的冷却时间缩短约 28%！ |
-| ![气势披带](./PokemonColony/Textures/Things/Item/PokemonColony/FocusSash.png) | **气势披带** | `PKC_FocusSash` | 进化秘宝、携带物与化石 | 260 | — | 免死保命一次性携带道具！宝可梦处于健康满态（生命值 ≥ 85%）遭受重击（伤害 ≥ 14）时，将瞬间爆发意志完全免疫此次致命打击并消耗碎裂！ |
-| ![突击背心](./PokemonColony/Textures/Things/Item/PokemonColony/AssaultVest.png) | **突击背心** | `PKC_AssaultVest` | 进化秘宝、携带物与化石 | 340 | — | 重装特防单格携带道具！携带期间特殊防御战力大幅提升 ×1.40，能硬抗强力元素远程炮轰；但作为代价携带期间无法使用变化类招式。 |
-| ![红线](./PokemonColony/Textures/Things/Item/PokemonColony/DestinyKnot.png) | **红线** | `PKC_DestinyKnot` | 进化秘宝、携带物与化石 | 280 | — | 孵蛋遗传核心道具！在培育屋配对繁殖时，只要任意一位亲本携带了红线，产出的宝可梦蛋便必定精准遗传双亲中的 5 项单项个体值（IV），快速打造极品 5V/6V 后代！ |
-| ![力量锻炼器](./PokemonColony/Textures/Things/Item/PokemonColony/PowerTrainingBand.png) | **力量锻炼器** | `PKC_PowerTrainingBand` | 进化秘宝、携带物与化石 | 240 | — | 高强度努力值特训手环！携带期间宝可梦每次击倒敌人所获得的全部 6 项努力值（EV）产出直接提升为 3 倍，极速练满 510 满努力值！ |
-| ![性格薄荷](./PokemonColony/Textures/Things/Item/PokemonColony/NatureMint.png) | **性格薄荷** | `PKC_NatureMint` | 进化秘宝、携带物与化石 | 260 | — | 香气清冽的特制培育薄荷！给己方宝可梦使用后，可打开性格重塑窗口在 25 种经典性格中任意切换，彻底改变五维能力修正！ |
-| ![银色王冠](./PokemonColony/Textures/Things/Item/PokemonColony/BottleCap.png) | **银色王冠** | `PKC_BottleCap` | 医疗培育与消耗品 | 320 | — | 闪耀着联盟荣耀徽记的珍贵白银瓶盖！对己方宝可梦使用可挑选任意 1 项未满个体值（IV）直接极限特训提升至满分 31 (V)！ |
-| ![金色王冠](./PokemonColony/Textures/Things/Item/PokemonColony/GoldBottleCap.png) | **金色王冠** | `PKC_GoldBottleCap` | 医疗培育与消耗品 | 980 | — | 极为稀有的纯金极限王冠！对己方宝可梦使用后直接将全部 6 项个体值（HP/物攻/物防/特攻/特防/速度）一口气全部特训至完美 6V (31)！ |
-| ![特性膏药](./PokemonColony/Textures/Things/Item/PokemonColony/AbilityPatch.png) | **特性膏药** | `PKC_AbilityPatch` | 医疗培育与消耗品 | 420 | — | 高纯生物遗传调制膏药！对己方宝可梦使用后开启特性切换面板，可自由变更本物种官方第一特性、第二特性或梦境【隐藏特性】！ |
-| ![清点秘果](./PokemonColony/Textures/Things/Item/PokemonColony/ResetEvBerry.png) | **清点秘果** | `PKC_ResetEvBerry` | 树果与饮品美食 | 35 | — | 兼具果香与舒缓效用的培育秘果！可喂食己方宝可梦以精准清空指定单项或全部 6 项努力值（EV）以便重新规划养成方向，并大幅提升 +25 亲密度！ |
-| ![营地树果咖喱](./PokemonColony/Textures/Things/Item/PokemonColony/PokeCurry.png) | **营地树果咖喱** | `PKC_PokeCurry` | 进化秘宝、携带物与化石 | 48 | 营养0.95 | 用新鲜橙橙果、鲜奶与秘制香料慢火熬煮的伽勒尔风味暖心咖喱！殖民者享用可获得丰沛美味欢愉，喂食宝可梦伙伴更能同时疗伤、增益并大涨亲密与经验！ |
-| ![高能能量方块](./PokemonColony/Textures/Things/Item/PokemonColony/PokeBlock.png) | **高能能量方块** | `PKC_PokeBlock` | 进化秘宝、携带物与化石 | 32 | 营养0.55 | 将多种树果高度压缩调和而成的芳醇脆块零食！保存极久，随手喂给宝可梦伙伴即可快速提升 +40 亲密度并获取可观实战经验！ |
-| ![太晶调和珠](./PokemonColony/Textures/Things/Item/PokemonColony/TeraOrb.png) | **太晶调和珠** | `PKC_TeraOrb` | 历代爆发与神兽秘宝 | 380 | — | 折射帕底亚晶体光芒的璀璨调和宝玉！喂食或对己方宝可梦使用后，可在 18 种属性中自由切换其「太晶属性」。 |
-| ![Z 强力手环](./PokemonColony/Textures/Things/Item/PokemonColony/ZRing.png) | **Z 强力手环** | `PKC_ZRing` | 历代爆发与神兽秘宝 | 420 | — | 阿罗拉地区流传的共鸣腕环与 Z 纯晶套装！为宝可梦携带装备后可使 Z 必杀招式威力额外提升 18% 且冷却缩减 25%（开启硬核规则时作为发动 Z 招式的必备凭证）。 |
-| ![厚底靴](./PokemonColony/Textures/Things/Item/PokemonColony/HeavyDutyBoots.png) | **厚底靴** | `PKC_HeavyDutyBoots` | 进化秘宝、携带物与化石 | 340 | — | 特制防滑绝缘厚底护靴！携带期间完全免疫「隐形岩」「撒菱」「毒菱」「黏黏网」全部场地陷阱的踩踏伤害与减速剧毒。 |
-| ![凸凸头盔](./PokemonColony/Textures/Things/Item/PokemonColony/RockyHelmet.png) | **凸凸头盔** | `PKC_RockyHelmet` | 进化秘宝、携带物与化石 | 350 | — | 布满尖锐岩石倒刺的硬壳防具！遭遇敌人近距离贴身攻击时，自动对攻击者反弹 11 点反震伤害。 |
-| ![进化奇石](./PokemonColony/Textures/Things/Item/PokemonColony/Eviolite.png) | **进化奇石** | `PKC_Eviolite` | 进化秘宝、携带物与化石 | 390 | — | 蕴含未完成进化潜能的神秘辉石！由仍可进化的宝可梦携带时，其物理防御与特殊防御双双暴涨至 1.45 倍！ |
-| ![气球](./PokemonColony/Textures/Things/Item/PokemonColony/AirBalloon.png) | **气球** | `PKC_AirBalloon` | 进化秘宝、携带物与化石 | 240 | — | 利用浮力让宝可梦悬浮离地的轻盈气球！未破损期间完全免疫地面属性招式与地表撒菱/毒菱/黏黏网；受击破损后进入短暂充气冷却恢复。 |
-| ![防尘护目镜](./PokemonColony/Textures/Things/Item/PokemonColony/SafetyGoggles.png) | **防尘护目镜** | `PKC_SafetyGoggles` | 进化秘宝、携带物与化石 | 310 | — | 全封闭工业滤光护目镜！携带期间免疫毒尘暴侵蚀，且免疫「催眠粉 / 孢子粉」类粉尘异常状态。 |
-| ![弱点保险](./PokemonColony/Textures/Things/Item/PokemonColony/WeaknessPolicy.png) | **弱点保险** | `PKC_WeaknessPolicy` | 进化秘宝、携带物与化石 | 410 | — | 逆境反杀核心单格饰品！当宝可梦被属性「效果绝佳」的招式命中后，立刻爆发剑舞物攻与特攻双重强化（附 2 小时触发冷却）。 |
-| ![达人带](./PokemonColony/Textures/Things/Item/PokemonColony/ExpertBelt.png) | **达人带** | `PKC_ExpertBelt` | 医疗培育与消耗品 | 360 | — | 格斗宗师穿戴的黑色历练腰带！施放「效果绝佳（克制）」的属性招式时，最终伤害额外提升 ×1.25。 |
-| ![贝壳之铃](./PokemonColony/Textures/Things/Item/PokemonColony/ShellBell.png) | **贝壳之铃** | `PKC_ShellBell` | 进化秘宝、携带物与化石 | 360 | — | 回荡治愈音律的海洋螺壳铃铛！每次攻击命中造成伤害后，自动抽取伤害值 22% 为自身治疗伤口（2~18 点）。 |
-| ![黑色污泥](./PokemonColony/Textures/Things/Item/PokemonColony/BlackSludge.png) | **黑色污泥** | `PKC_BlackSludge` | 进化秘宝、携带物与化石 | 280 | — | 剧毒系的专属恢复圣物！由毒属性宝可梦携带时每 250 ticks 高效自愈 7 点伤势；非毒系误带则会轻微蚀血。 |
-| ![广角镜](./PokemonColony/Textures/Things/Item/PokemonColony/WideLens.png) | **广角镜** | `PKC_WideLens` | 进化秘宝、携带物与化石 | 330 | — | 高倍率精准瞄准光学镜片！携带期间所有主动攻击招式最终稳定性与威力提升 ×1.10，远距离打击更加精准。 |
-| ![焦点镜](./PokemonColony/Textures/Things/Item/PokemonColony/ScopeLens.png) | **焦点镜** | `PKC_ScopeLens` | 进化秘宝、携带物与化石 | 350 | — | 洞察弱点要害的特制光学准镜！携带期间全部攻击招式要害暴击率大幅 +18%，完美契合狙击手等暴击流配置。 |
-| ![王者之证](./PokemonColony/Textures/Things/Item/PokemonColony/KingsRock.png) | **王者之证** | `PKC_KingsRock` | 进化秘宝、携带物与化石 | 380 | — | 兼具进化秘宝与对战畏缩的双用圣冠！携带时攻击有 15% 概率使敌人陷入畏缩硬直；亦可令呆呆兽进化为呆呆王、蚊香君进化为蚊香蛙皇。 |
-| ![火焰宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/FlameOrb.png) | **火焰宝珠** | `PKC_FlameOrb` | 进化秘宝、携带物与化石 | 320 | — | 入战即自动为携带者点燃炙热灼伤的热能宝珠！专为「毅力」「神奇鳞片」「耐热」等反制异常的特性打造，发挥 1.40× 毅力输出爆发。 |
-| ![剧毒宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/ToxicOrb.png) | **剧毒宝珠** | `PKC_ToxicOrb` | 进化秘宝、携带物与化石 | 320 | — | 入战即自动挂载可控轻度毒素的紫色毒核！配合「毒疗」特性可实现每 250 ticks 自动强效回血 9 点并免疫恶化；亦可用于「毅力」增伤。 |
-| ![节拍器](./PokemonColony/Textures/Things/Item/PokemonColony/MetronomeItem.png) | **节拍器** | `PKC_MetronomeItem` | 进化秘宝、携带物与化石 | 340 | — | 伴随连续出招节奏共鸣的战斗节拍器！连续重复使用同一招式时，每一击威力叠加 +12%（最高叠加至 +60%）。 |
-| ![光之黏土](./PokemonColony/Textures/Things/Item/PokemonColony/LightClay.png) | **光之黏土** | `PKC_LightClay` | 进化秘宝、携带物与化石 | 320 | — | 放大「反射壁」「光墙」「极光幕」防护力场的稀有荧光黏土！携带期间营地防壁与光墙减伤能力大幅再增强 10%。 |
-| ![炽热岩石](./PokemonColony/Textures/Things/Item/PokemonColony/HeatRock.png) | **炽热岩石** | `PKC_HeatRock` | 进化秘宝、携带物与化石 | 290 | — | 共鸣晴朗烈日威能的炽红火山石！晴朗白昼下施展火属性招式时威力额外增强 ×1.15。 |
-| ![潮湿岩石](./PokemonColony/Textures/Things/Item/PokemonColony/DampRock.png) | **潮湿岩石** | `PKC_DampRock` | 进化秘宝、携带物与化石 | 290 | — | 汇集暴雨潮气的天蓝水岩！雨雪潮湿天气下施展水属性招式时威力额外增强 ×1.15。 |
-| ![冰冷岩石](./PokemonColony/Textures/Things/Item/PokemonColony/IcyRock.png) | **冰冷岩石** | `PKC_IcyRock` | 进化秘宝、携带物与化石 | 290 | — | 散发极寒暴雪气息的晶蓝冰岩！下雪与严寒天候下施展冰属性招式时威力额外增强 ×1.15。 |
-| ![沙沙岩石](./PokemonColony/Textures/Things/Item/PokemonColony/SmoothRock.png) | **沙沙岩石** | `PKC_SmoothRock` | 进化秘宝、携带物与化石 | 290 | — | 蕴藏沙暴涡流精魄的沙金岩块！大风沙砾天候下施展岩石/地面/钢属性招式时威力额外增强 ×1.15。 |
-| ![电气球](./PokemonColony/Textures/Things/Item/PokemonColony/LightBall.png) | **电气球** | `PKC_LightBall` | 精灵球与捕获 | 480 | — | 专为【皮卡丘】打造的超级专属电气球！皮卡丘携带时物攻与特攻双双飙升至 1.85 倍，电光威力匹敌幻兽！ |
-| ![心之水滴](./PokemonColony/Textures/Things/Item/PokemonColony/SoulDew.png) | **心之水滴** | `PKC_SoulDew` | 进化秘宝、携带物与化石 | 580 | — | 蕴藏无限水都灵脉的传说晶泪！【拉帝亚斯】或【拉帝欧斯】携带时超能力/龙系招式伤害 ×1.35 且特防 ×1.25。 |
-| ![粗骨头](./PokemonColony/Textures/Things/Item/PokemonColony/ThickClub.png) | **粗骨头** | `PKC_ThickClub` | 进化秘宝、携带物与化石 | 420 | — | 专为【卡拉卡拉 / 嘎啦嘎啦】锻造的沉重骨棒！携带时物理攻击力暴涨至 1.80 倍！ |
-| ![腐朽剑盾圣器](./PokemonColony/Textures/Things/Item/PokemonColony/RustedRelic.png) | **腐朽剑盾圣器** | `PKC_RustedRelic` | 进化秘宝、携带物与化石 | 850 | — | 伽勒尔英雄苍响与藏玛然特的古老兵装结晶！【苍响】携带时物攻 ×1.45；【藏玛然特】携带时双防 ×1.45，且两者钢系技均再增强 ×1.25！ |
-| ![时空反转宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/OriginOrb.png) | **时空反转宝珠** | `PKC_OriginOrb` | 进化秘宝、携带物与化石 | 850 | — | 统合金刚、白玉与白金三宝珠之力！【帝牙卢卡 / 帕路奇亚 / 骑拉帝纳】携带时全双防 ×1.15，且本系龙/钢/水/幽灵招式伤害 ×1.35！ |
-| ![丝绸围巾](./PokemonColony/Textures/Things/Item/PokemonColony/SilkScarf.png) | **丝绸围巾** | `PKC_SilkScarf` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【一般】属性招式威力额外提升 ×1.25 |
-| ![不融冰](./PokemonColony/Textures/Things/Item/PokemonColony/NeverMeltIce.png) | **不融冰** | `PKC_NeverMeltIce` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【冰】属性招式威力额外提升 ×1.25 |
-| ![黑带](./PokemonColony/Textures/Things/Item/PokemonColony/BlackBelt.png) | **黑带** | `PKC_BlackBelt` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【格斗】属性招式威力额外提升 ×1.25 |
-| ![毒针](./PokemonColony/Textures/Things/Item/PokemonColony/PoisonBarb.png) | **毒针** | `PKC_PoisonBarb` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【毒】属性招式威力额外提升 ×1.25 |
-| ![柔软沙子](./PokemonColony/Textures/Things/Item/PokemonColony/SoftSand.png) | **柔软沙子** | `PKC_SoftSand` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【地面】属性招式威力额外提升 ×1.25 |
-| ![锐利鸟嘴](./PokemonColony/Textures/Things/Item/PokemonColony/SharpBeak.png) | **锐利鸟嘴** | `PKC_SharpBeak` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【飞行】属性招式威力额外提升 ×1.25 |
-| ![弯曲的汤匙](./PokemonColony/Textures/Things/Item/PokemonColony/TwistedSpoon.png) | **弯曲的汤匙** | `PKC_TwistedSpoon` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【超能力】属性招式威力额外提升 ×1.25 |
-| ![银粉](./PokemonColony/Textures/Things/Item/PokemonColony/SilverPowder.png) | **银粉** | `PKC_SilverPowder` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【虫】属性招式威力额外提升 ×1.25 |
-| ![硬石头](./PokemonColony/Textures/Things/Item/PokemonColony/HardStone.png) | **硬石头** | `PKC_HardStone` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【岩石】属性招式威力额外提升 ×1.25 |
-| ![咒术之符](./PokemonColony/Textures/Things/Item/PokemonColony/SpellTag.png) | **咒术之符** | `PKC_SpellTag` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【幽灵】属性招式威力额外提升 ×1.25 |
-| ![龙之牙](./PokemonColony/Textures/Things/Item/PokemonColony/DragonFang.png) | **龙之牙** | `PKC_DragonFang` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【龙】属性招式威力额外提升 ×1.25 |
-| ![黑色眼镜](./PokemonColony/Textures/Things/Item/PokemonColony/BlackGlasses.png) | **黑色眼镜** | `PKC_BlackGlasses` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【恶】属性招式威力额外提升 ×1.25 |
-| ![金属膜](./PokemonColony/Textures/Things/Item/PokemonColony/MetalCoat.png) | **金属膜** | `PKC_MetalCoat` | 训练家装备与防护 | 310 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【钢】属性招式威力额外提升 ×1.25；亦可作为进化秘宝令飞天螳螂进化为巨钳螳螂、大岩蛇进化为大钢蛇！ |
-| ![妖精之羽](./PokemonColony/Textures/Things/Item/PokemonColony/FairyFeather.png) | **妖精之羽** | `PKC_FairyFeather` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【妖精】属性招式威力额外提升 ×1.25 |
-| ![豪华球](./PokemonColony/Textures/Things/Item/PokemonColony/LuxuryBall.png) | **豪华球** | `PKC_LuxuryBall` | 精灵球与捕获 | 135 | 捕获×1.25 | 缀以华丽金纹的黑曜奢华球！被它收服的宝可梦初始亲密度大幅提高，且此后所有亲密成长永久加速 1.8 倍！ |
-| ![沉重球](./PokemonColony/Textures/Things/Item/PokemonColony/HeavyBall.png) | **沉重球** | `PKC_HeavyBall` | 精灵球与捕获 | 115 | 捕获×1.2 | 由沉重铸铁打造的捕获球！针对高血量、进化终阶、霸主或神兽等庞然大物时捕获倍率显著提升（可达 2.5 倍）！ |
-| ![潜水球](./PokemonColony/Textures/Things/Item/PokemonColony/DiveBall.png) | **潜水球** | `PKC_DiveBall` | 精灵球与捕获 | 110 | 捕获×1.15 | 专为水滨与雨夜打造的海洋胶囊！面对水系宝可梦、涉水目标或下雨天时，捕获成功率飙升至 2.4 倍！ |
-| ![速度球](./PokemonColony/Textures/Things/Item/PokemonColony/FastBall.png) | **速度球** | `PKC_FastBall` | 精灵球与捕获 | 115 | 捕获×1.2 | 特化截击敏捷猎物的闪电型精灵球！面对基础速度种族值 ≥ 95 的高速宝可梦时捕获倍率提升至 2.5 倍！ |
-| ![月亮球](./PokemonColony/Textures/Things/Item/PokemonColony/MoonBall.png) | **月亮球** | `PKC_MoonBall` | 精灵球与捕获 | 120 | 捕获×1.25 | 夜晚或遇到月光血脉宝可梦时释放银辉！面对夜晚活跃野生目标、进化系或月之石关联族谱时捕获倍率高达 2.5 倍！ |
-| ![甜蜜球](./PokemonColony/Textures/Things/Item/PokemonColony/LoveBall.png) | **甜蜜球** | `PKC_LoveBall` | 精灵球与捕获 | 120 | 捕获×1.25 | 洋溢粉色爱心的求偶球！只要己方出战或附近有同物种的异性宝可梦在场，捕获倍率激增至 2.8 倍！ |
-| ![梦境球](./PokemonColony/Textures/Things/Item/PokemonColony/DreamBall.png) | **梦境球** | `PKC_DreamBall` | 精灵球与捕获 | 130 | 捕获×1.2 | 连接梦之狭缝的梦幻粉色球！目标陷入任意睡眠状态（催眠/睡觉）时捕获倍率飙升至 3.0 倍！ |
-| ![究极球](./PokemonColony/Textures/Things/Item/PokemonColony/BeastBall.png) | **究极球** | `PKC_BeastBall` | 精灵球与捕获 | 210 | 捕获×0.9 | 以太基金会为捕获异界威胁研发的究极胶囊！针对【究极异兽 / 悖谬宝可梦】拥有高达 3.2 倍的专属高倍率（对常规宝可梦仅 0.9 倍）。 |
-| ![HP 增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/HPUp.png) | **HP 增强剂** | `PKC_HPUp` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【生命 (HP)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![攻击增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/Protein.png) | **攻击增强剂** | `PKC_Protein` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【物理攻击 (Atk)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![防御增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/Iron.png) | **防御增强剂** | `PKC_Iron` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【物理防御 (Def)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![特攻增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/Calcium.png) | **特攻增强剂** | `PKC_Calcium` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【特殊攻击 (SpA)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![特防增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/Zinc.png) | **特防增强剂** | `PKC_Zinc` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【特殊防御 (SpD)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![速度增强剂](./PokemonColony/Textures/Things/Item/PokemonColony/Carbos.png) | **速度增强剂** | `PKC_Carbos` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【敏捷速度 (Spe)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
-| ![特性胶囊](./PokemonColony/Textures/Things/Item/PokemonColony/AbilityCapsule.png) | **特性胶囊** | `PKC_AbilityCapsule` | 医疗培育与消耗品 | 260 | — | 红蓝双色生物调节胶囊！若宝可梦具备双常规特性且当前处于常规特性，使用后立即在其官方第一特性与第二特性之间自由切换！ |
-| ![经验糖果 S](./PokemonColony/Textures/Things/Item/PokemonColony/ExpCandyS.png) | **经验糖果 S** | `PKC_ExpCandyS` | 医疗培育与消耗品 | 35 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +120 点实战经验值，高效实现精准等级育成与进化。 |
-| ![经验糖果 M](./PokemonColony/Textures/Things/Item/PokemonColony/ExpCandyM.png) | **经验糖果 M** | `PKC_ExpCandyM` | 医疗培育与消耗品 | 85 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +380 点实战经验值，高效实现精准等级育成与进化。 |
-| ![经验糖果 L](./PokemonColony/Textures/Things/Item/PokemonColony/ExpCandyL.png) | **经验糖果 L** | `PKC_ExpCandyL` | 医疗培育与消耗品 | 195 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +950 点实战经验值，高效实现精准等级育成与进化。 |
-| ![经验糖果 XL](./PokemonColony/Textures/Things/Item/PokemonColony/ExpCandyXL.png) | **经验糖果 XL** | `PKC_ExpCandyXL` | 医疗培育与消耗品 | 420 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +2400 点实战经验值，高效实现精准等级育成与进化。 |
-| ![PP 全补剂](./PokemonColony/Textures/Things/Item/PokemonColony/MaxElixir.png) | **PP 全补剂** | `PKC_MaxElixir` | 进化秘宝、携带物与化石 | 145 | — | 紫金色强效灵力饮剂！对己方宝可梦使用后立刻刷新全部招式冷却、注满精力休息槽并治疗 20 点伤势！ |
-| ![解毒药](./PokemonColony/Textures/Things/Item/PokemonColony/Antidote.png) | **解毒药** | `PKC_Antidote` | 进化秘宝、携带物与化石 | 24 | — | 专门分解神经与血液毒素的便携喷雾药剂！使用后立刻清除毒素沉积与剧毒状态，并微幅恢复体力。 |
-| ![解麻药](./PokemonColony/Textures/Things/Item/PokemonColony/ParalyzeHeal.png) | **解麻药** | `PKC_ParalyzeHeal` | 进化秘宝、携带物与化石 | 24 | — | 快速舒缓高压电流引起的神经僵直！使用后立刻解除麻痹状态。 |
-| ![灼伤药](./PokemonColony/Textures/Things/Item/PokemonColony/BurnHeal.png) | **灼伤药** | `PKC_BurnHeal` | 进化秘宝、携带物与化石 | 24 | — | 清凉舒缓火伤痛楚的外用喷雾！使用后立即熄灭元素灼伤并轻柔修复患处。 |
-| ![万灵药](./PokemonColony/Textures/Things/Item/PokemonColony/FullHeal.png) | **万灵药** | `PKC_FullHeal` | 进化秘宝、携带物与化石 | 62 | — | 宝可梦联盟制式万能异常解药！一键彻底治愈麻痹、昏睡、剧毒、灼伤、冰冻、挑衅与灭亡之歌全部异常。 |
-| ![莓莓果](./PokemonColony/Textures/Things/Item/PokemonColony/RawstBerry.png) | **莓莓果** | `PKC_RawstBerry` | 树果与饮品美食 | 28 | 营养0.06 | 清冽解热的翠绿树果！携带期间如身中灼伤会自动吞食解除灼伤状态，也可随时直接装备。 |
-| ![利木果](./PokemonColony/Textures/Things/Item/PokemonColony/AspearBerry.png) | **利木果** | `PKC_AspearBerry` | 树果与饮品美食 | 28 | 营养0.06 | 蕴含暖意融冰的酸甜金果！携带期间如陷入极寒冰冻会自动吞食破除冰封。 |
-| ![雅驼果](./PokemonColony/Textures/Things/Item/PokemonColony/YacheBerry.png) | **雅驼果** | `PKC_YacheBerry` | 树果与饮品美食 | 45 | 营养0.06 | 冰系克星抗性树果！携带时若遭到【效果绝佳的冰属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
-| ![腰木果](./PokemonColony/Textures/Things/Item/PokemonColony/ShucaBerry.png) | **腰木果** | `PKC_ShucaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 地面克星抗性树果！携带时若遭到【效果绝佳的地面属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
-| ![洛玫果](./PokemonColony/Textures/Things/Item/PokemonColony/RoseliBerry.png) | **洛玫果** | `PKC_RoseliBerry` | 树果与饮品美食 | 45 | 营养0.06 | 妖精克星抗性树果！携带时若遭到【效果绝佳的妖精属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
-| ![莲蒲果](./PokemonColony/Textures/Things/Item/PokemonColony/ChopleBerry.png) | **莲蒲果** | `PKC_ChopleBerry` | 树果与饮品美食 | 45 | 营养0.06 | 格斗克星抗性树果！携带时若遭到【效果绝佳的格斗属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
-| ![枝荔果](./PokemonColony/Textures/Things/Item/PokemonColony/LiechiBerry.png) | **枝荔果** | `PKC_LiechiBerry` | 树果与饮品美食 | 68 | 营养0.06 | 危机逆转奇迹之果！携带者生命值跌破 35% 时自动吞食，瞬间全面激发物攻、特攻与速度三重强化（一次性）！ |
-| ![圣灰](./PokemonColony/Textures/Things/Item/PokemonColony/SacredAsh.png) | **圣灰** | `PKC_SacredAsh` | 进化秘宝、携带物与化石 | 1400 | — | 凤王虹光降临凝聚的究极秘宝！激活使用后立刻救起全地图所有濒死/昏迷的己方宝可梦，清除全部异常并将全伤势满额治愈！ |
-| ![黄金喷雾](./PokemonColony/Textures/Things/Item/PokemonColony/MaxRepel.png) | **黄金喷雾** | `PKC_MaxRepel` | 进化秘宝、携带物与化石 | 95 | — | 驱散弱小野生宝可梦的长效清香喷雾！激活后持续 12 小时令靠近己方营地的 Lv.25 以下野生宝可梦保持温顺远离（不驱赶霸主或已驯服目标）。 |
-| ![贝壳化石](./PokemonColony/Textures/Things/Item/PokemonColony/HelixFossil.png) | **贝壳化石** | `PKC_HelixFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【菊石兽】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![甲壳化石](./PokemonColony/Textures/Things/Item/PokemonColony/DomeFossil.png) | **甲壳化石** | `PKC_DomeFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【化石盔】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![秘密琥珀](./PokemonColony/Textures/Things/Item/PokemonColony/OldAmber.png) | **秘密琥珀** | `PKC_OldAmber` | 进化秘宝、携带物与化石 | 560 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【化石翼龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![根状化石](./PokemonColony/Textures/Things/Item/PokemonColony/RootFossil.png) | **根状化石** | `PKC_RootFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【触手百合】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![爪子化石](./PokemonColony/Textures/Things/Item/PokemonColony/ClawFossil.png) | **爪子化石** | `PKC_ClawFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【太古羽虫】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![头盖化石](./PokemonColony/Textures/Things/Item/PokemonColony/SkullFossil.png) | **头盖化石** | `PKC_SkullFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【头盖龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![盾甲化石](./PokemonColony/Textures/Things/Item/PokemonColony/ArmorFossil.png) | **盾甲化石** | `PKC_ArmorFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【盾甲龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![羽毛化石](./PokemonColony/Textures/Things/Item/PokemonColony/PlumeFossil.png) | **羽毛化石** | `PKC_PlumeFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【始祖小鸟】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![颚之化石](./PokemonColony/Textures/Things/Item/PokemonColony/JawFossil.png) | **颚之化石** | `PKC_JawFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【宝宝暴龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![鳍之化石](./PokemonColony/Textures/Things/Item/PokemonColony/SailFossil.png) | **鳍之化石** | `PKC_SailFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【冰雪龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![伽勒尔复合化石](./PokemonColony/Textures/Things/Item/PokemonColony/GalarFossil.png) | **伽勒尔复合化石** | `PKC_GalarFossil` | 进化秘宝、携带物与化石 | 560 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【雷鸟龙 / 雷鸟海兽 / 鳃鱼龙（随机）】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
-| ![护具](./PokemonColony/Textures/Things/Item/PokemonColony/Protector.png) | **护具** | `PKC_Protector` | 进化秘宝、携带物与化石 | 280 | — | 坚硬无比的橙黑重装护甲！对钻角犀兽使用可进化为【超甲狂犀】。 |
-| ![电力增幅器](./PokemonColony/Textures/Things/Item/PokemonColony/Electirizer.png) | **电力增幅器** | `PKC_Electirizer` | 进化秘宝、携带物与化石 | 280 | — | 内部封存高能电容团的储能箱！对电击兽使用可进化为【电击魔兽】。 |
-| ![熔岩增幅器](./PokemonColony/Textures/Things/Item/PokemonColony/Magmarizer.png) | **熔岩增幅器** | `PKC_Magmarizer` | 进化秘宝、携带物与化石 | 280 | — | 封存地热岩浆的核心催化匣！对鸭嘴火兽使用可进化为【鸭嘴炎兽】。 |
-| ![灵界之布](./PokemonColony/Textures/Things/Item/PokemonColony/ReaperCloth.png) | **灵界之布** | `PKC_ReaperCloth` | 进化秘宝、携带物与化石 | 280 | — | 萦绕幽冥磷火的古老裹布！对彷徨夜灵使用可进化为【黑夜魔灵】。 |
-| ![锐利之爪](./PokemonColony/Textures/Things/Item/PokemonColony/RazorClaw.png) | **锐利之爪** | `PKC_RazorClaw` | 进化秘宝、携带物与化石 | 330 | — | 寒光凛冽的双用利爪！携带期间全招式暴击率额外 +12%；对狃拉使用也可触发进化为【玛狃拉】！ |
-| ![锐利之牙](./PokemonColony/Textures/Things/Item/PokemonColony/RazorFang.png) | **锐利之牙** | `PKC_RazorFang` | 进化秘宝、携带物与化石 | 330 | — | 锯齿般锐利的双用獠牙！携带期间攻击有 12% 概率使敌方畏缩硬直；对天蝎使用也可触发进化为【天蝎王】！ |
-| ![美丽鳞片](./PokemonColony/Textures/Things/Item/PokemonColony/PrismScale.png) | **美丽鳞片** | `PKC_PrismScale` | 进化秘宝、携带物与化石 | 280 | — | 折射虹彩的幻彩鱼鳞！对丑丑鱼使用即可令其绽放绝代风华进化为【美纳斯】！ |
-| ![甜甜苹果](./PokemonColony/Textures/Things/Item/PokemonColony/SweetApple.png) | **甜甜苹果** | `PKC_SweetApple` | 进化秘宝、携带物与化石 | 280 | — | 甜香四溢的红润果核！对啃果虫使用可进化为【丰蜜龙】。 |
-| ![酸酸苹果](./PokemonColony/Textures/Things/Item/PokemonColony/TartApple.png) | **酸酸苹果** | `PKC_TartApple` | 进化秘宝、携带物与化石 | 280 | — | 酸爽劲道的青翠脆果！对啃果虫使用可进化为【苹裹龙】。 |
-| ![蜜汁苹果](./PokemonColony/Textures/Things/Item/PokemonColony/SyrupyApple.png) | **蜜汁苹果** | `PKC_SyrupyApple` | 进化秘宝、携带物与化石 | 280 | — | 挂满金色琥珀糖浆的甜蜜奇果！可令啃果虫进化为【裹蜜虫】，或进一步催化裹蜜虫进化为【蜜集大蛇】。 |
-| ![庆祝之铠](./PokemonColony/Textures/Things/Item/PokemonColony/AuspiciousArmor.png) | **庆祝之铠** | `PKC_AuspiciousArmor` | 进化秘宝、携带物与化石 | 280 | — | 帕底亚古老的炽红荣耀铠甲！对炭小侍使用可进化为【红莲铠骑】。 |
-| ![咒术之铠](./PokemonColony/Textures/Things/Item/PokemonColony/MaliciousArmor.png) | **咒术之铠** | `PKC_MaliciousArmor` | 进化秘宝、携带物与化石 | 280 | — | 萦绕怨念紫焰的战魂铠甲！对炭小侍使用可进化为【苍炎刃鬼】。 |
-| ![黑奇石](./PokemonColony/Textures/Things/Item/PokemonColony/BlackAugurite.png) | **黑奇石** | `PKC_BlackAugurite` | 进化秘宝、携带物与化石 | 280 | — | 洗翠地区出土的玻璃光泽黑曜锐石！对飞天螳螂使用即可斩铁进化为【劈斧螳螂】。 |
-| ![泥炭块](./PokemonColony/Textures/Things/Item/PokemonColony/PeatBlock.png) | **泥炭块** | `PKC_PeatBlock` | 进化秘宝、携带物与化石 | 280 | — | 富含湿地矿质与月华灵韵的黑泥块！对圈圈熊使用即可唤醒洗翠血脉进化为【月月熊】。 |
-| ![宝可梦训练家鸭舌帽](./PokemonColony/Textures/Things/Item/PokemonColony/TrainerCap.png) | **宝可梦训练家鸭舌帽** | `PKC_TrainerCap` | 训练家装备与防护 | 185 | — | 经典的红白徽记训练家鸭舌帽！戴上后赋予殖民者专业训练家的气质，大幅提升动物驯服与训练成功率（+20%）、社交影响力（+12%），并在投掷任何精灵球时额外获得 ×1.15 捕获加成！ |
-| ![护林员探险风衣](./PokemonColony/Textures/Things/Item/PokemonColony/RangerCoat.png) | **护林员探险风衣** | `PKC_RangerCoat` | 训练家装备与防护 | 380 | — | 宝可梦联盟护林员制式外勤风衣！具备极佳的野外防寒隔热性能与基础防护力，并额外提供 +0.35 移动速度与 +18% 采矿发掘效率。 |
-| ![大木研究所白大褂](./PokemonColony/Textures/Things/Item/PokemonColony/ResearcherCoat.png) | **大木研究所白大褂** | `PKC_ResearcherCoat` | 训练家装备与防护 | 390 | — | 宝可梦研究所学者专属白色实验服！穿着后研究速度 +28%、药物合成速度 +25%；站在「古生物化石复活机」12 格内主持复原仪式时，更可将复原出的化石宝可梦升级为完美 5V 个体！ |
-| ![训练家共鸣腕环](./PokemonColony/Textures/Things/Item/PokemonColony/SynergyBracelet.png) | **训练家共鸣腕环** | `PKC_SynergyBracelet` | 训练家装备与防护 | 460 | — | 佩戴于腰带功能槽的特制波导共鸣手环！佩戴者周围 10 格内的所有己方宝可梦将源源不断获取主人的心意共振：全部招式伤害额外 +10%，且定期额外滋养亲密度！ |
-| ![远程精灵球发射器](./PokemonColony/Textures/Things/Item/PokemonColony/PokeBallLauncher.png) | **远程精灵球发射器** | `PKC_PokeBallLauncher` | 精灵球与捕获 | 520 | — | 佩戴于功能带槽的高压气动投球器！殖民者装备后界面立即解锁「远程发射精灵球（24格）」技能按钮，可在安全距离之外选择营地中的任意一种精灵球直接高速射向目标野生宝可梦完成收服（不占用主手武器槽）！ |
-| ![波导训练家指挥哨](./PokemonColony/Textures/Things/Item/PokemonColony/AuraCommandWhistle.png) | **波导训练家指挥哨** | `PKC_AuraCommandWhistle` | 训练家装备与防护 | 540 | — | 蕴含波导亲和音律的黄金战术指挥哨！穿戴在功能腰带槽上时可随时吹响：①「波导集结」瞬间令所有己方伙伴切换跟随并奔向身边护主；②「波导振奋」全图治愈所有己方宝可梦 25 点伤势并赋予特训激励（冷却 6h）！ |
-| ![帕底亚秘传·闪光三明治](./PokemonColony/Textures/Things/Item/PokemonColony/SandwichSparkling.png) | **帕底亚秘传·闪光三明治** | `PKC_Sandwich_Sparkling` | 树果与饮品美食 | 320 | 营养0.9 | 加入闪耀调料烤制的黄金三明治！食用后补满饱食并全图开启 12 小时【闪光遭遇力】：期间生成的所有野生宝可梦闪光率提升至 2.5 倍！ |
-| ![帕底亚风味·捕获三明治](./PokemonColony/Textures/Things/Item/PokemonColony/SandwichCatching.png) | **帕底亚风味·捕获三明治** | `PKC_Sandwich_Catching` | 树果与饮品美食 | 190 | 营养0.9 | 散发光洁果香的双层夹心三明治！食用后补满饱食并全图开启 12 小时【捕获力 Lv.3】：所有精灵球投掷捕获得率额外提升 ×1.35！ |
-| ![帕底亚高能·经验三明治](./PokemonColony/Textures/Things/Item/PokemonColony/SandwichExp.png) | **帕底亚高能·经验三明治** | `PKC_Sandwich_Exp` | 树果与饮品美食 | 185 | 营养0.9 | 融合吉利营养蛋与鲜甜牛奶的高能三明治！食用后补满饱食并全图开启 12 小时【经验力 Lv.3】：全队宝可梦战斗与劳作经验获取 ×1.50！ |
-| ![帕底亚探索·掉宝三明治](./PokemonColony/Textures/Things/Item/PokemonColony/SandwichItemDrop.png) | **帕底亚探索·掉宝三明治** | `PKC_Sandwich_ItemDrop` | 树果与饮品美食 | 195 | 营养0.9 | 风味醇厚的冒险野餐三明治！食用后补满饱食并全图开启 12 小时【掉宝力 Lv.3】：宝可梦采矿寻化石、牧场刨宝及捡拾触发概率大幅提升！ |
-| ![帕底亚诱香·遭遇三明治](./PokemonColony/Textures/Things/Item/PokemonColony/SandwichEncounter.png) | **帕底亚诱香·遭遇三明治** | `PKC_Sandwich_Encounter` | 树果与饮品美食 | 240 | 营养0.9 | 弥漫浓郁花果甜香的野餐大三明治！激活后立刻向四周散发诱人芳香，吸引 3~5 只原生野生宝可梦（附 15% 闪光几率）温和来到营地地图！ |
-| ![宝可梦柔丝](./PokemonColony/Textures/Things/Item/PokemonColony/PokemonSilk.png) | **宝可梦柔丝** | `PKC_PokemonSilk` | 进化秘宝、携带物与化石 | 12 | — | 虫系宝可梦日常吐丝分泌出的高韧性光泽银丝。质地轻盈且自带微弱元素隔绝特性，可用于营地工坊织造高性能丝绸防护风衣。 |
-| ![宝可梦丝绸防护大衣](./PokemonColony/Textures/Things/Item/PokemonColony/SilkTrainerCoat.png) | **宝可梦丝绸防护大衣** | `PKC_SilkTrainerCoat` | 训练家装备与防护 | 620 | — | 使用宝可梦柔丝与金丝精密织造的高级训练家外衣！兼顾卓越的冷暖隔热、毒素抗性与利器钝击减伤，并小幅提高移速与驯兽成功率。 |
-| ![树果活力饮](./PokemonColony/Textures/Things/Item/PokemonColony/BerryVitalityDrink.png) | **树果活力饮** | `PKC_BerryVitalityDrink` | 树果与饮品美食 | 110 | 营养0.35 | 由大奶罐鲜奶与新鲜树果酿制的无成瘾甘醇活力特饮！兼具优良贸易价值，饮用或激活后可恢复大量娱乐值、提振心情并小幅愈合轻伤。 |
-| ![抗毒血清素](./PokemonColony/Textures/Things/Item/PokemonColony/AntidoteSerum.png) | **抗毒血清素** | `PKC_AntidoteSerum` | 医疗培育与消耗品 | 85 | — | 毒系宝可梦与营地制药台协同提纯的非杀生特种生物抗毒血清。注射后可立刻清排体内毒性积累，并大幅加速瘟疫、疟疾与感染等疾病的免疫生成进度（+35%）！ |
-| ![安神花粉](./PokemonColony/Textures/Things/Item/PokemonColony/CalmingPollen.png) | **安神花粉** | `PKC_CalmingPollen` | 医疗培育与消耗品 | 65 | — | 草系与妖精系宝可梦采集调制的温柔芳疗香粉。使用后不仅能抚平殖民者的疲惫与焦躁，还能同时舒缓并治愈周围 6 格内所有宝可梦伙伴的轻度战斗劳损！ |
-| ![狩猎球](./PokemonColony/Textures/Things/Item/PokemonColony/SafariBall.png) | **狩猎球** | `PKC_SafariBall` | 精灵球与捕获 | 95 | 捕获×1.5 | 狩猎地带经典迷彩精灵球！在温带森林、草原与荒野生态中捕获野生宝可梦效率极佳（倍率 ×1.5）。 |
-| ![竞赛球](./PokemonColony/Textures/Things/Item/PokemonColony/SportBall.png) | **竞赛球** | `PKC_SportBall` | 精灵球与捕获 | 95 | 捕获×1.5 | 捕虫大赛纪念红白精灵球！对虫系与森林敏捷宝可梦捕获加成显著（倍率 ×1.5）。 |
-| ![诱饵球](./PokemonColony/Textures/Things/Item/PokemonColony/LureBall.png) | **诱饵球** | `PKC_LureBall` | 精灵球与捕获 | 105 | 捕获×1.8 | 专为水域垂钓与滨水捕猎设计的诱饵精灵球！对水系与钓竿引出的野生宝可梦捕获率极高（倍率 ×1.8）。 |
-| ![公园球](./PokemonColony/Textures/Things/Item/PokemonColony/ParkBall.png) | **公园球** | `PKC_ParkBall` | 精灵球与捕获 | 680 | 捕获×6(必中) | 伙伴公园专用黄金纪念球！拥有极高稳定度与必中捕获效能，适合珍稀伙伴保护收容。 |
-| ![珍贵球](./PokemonColony/Textures/Things/Item/PokemonColony/CherishBall.png) | **珍贵球** | `PKC_CherishBall` | 精灵球与捕获 | 420 | 捕获×2.2 | 通体绯红的典藏级珍贵球！收服的宝可梦拥有极佳初始信赖度（倍率 ×2.2）。 |
-| ![飞梭球](./PokemonColony/Textures/Things/Item/PokemonColony/FeatherBall.png) | **飞梭球** | `PKC_FeatherBall` | 精灵球与捕获 | 110 | 捕获×1.6 | 洗翠古法轻羽精灵球！适合在开阔地形高速投掷捕捉飞行系与轻盈目标（倍率 ×1.6）。 |
-| ![飞翼球](./PokemonColony/Textures/Things/Item/PokemonColony/WingBall.png) | **飞翼球** | `PKC_WingBall` | 精灵球与捕获 | 155 | 捕获×2 | 洗翠进阶飞翼精灵球！流线羽翼造型令远距离投掷捕获稳定性大幅提升（倍率 ×2.0）。 |
-| ![喷射球](./PokemonColony/Textures/Things/Item/PokemonColony/JetBall.png) | **喷射球** | `PKC_JetBall` | 精灵球与捕获 | 230 | 捕获×2.5 | 洗翠最高规格喷射精灵球！超高速笔直飞行，轻松收服高阶高速野生目标（倍率 ×2.5）。 |
-| ![巨重球](./PokemonColony/Textures/Things/Item/PokemonColony/GigatonBall.png) | **巨重球** | `PKC_GigatonBall` | 精灵球与捕获 | 230 | 捕获×2.6 | 洗翠沉重球终极上位！以精铁铸造，针对大型、重甲与霸主级野生宝可梦发挥压倒性捕获倍率（×2.6）。 |
-| ![起源球](./PokemonColony/Textures/Things/Item/PokemonColony/OriginBall.png) | **起源球** | `PKC_OriginBall` | 精灵球与捕获 | 1500 | 捕获×10(必中) | 镌刻洗翠神奥起源纹章的神圣精灵球！拥有 100% 必中捕获力量，连时空传说神兽亦可收入囊中。 |
-| ![奇异球](./PokemonColony/Textures/Things/Item/PokemonColony/StrangeBall.png) | **奇异球** | `PKC_StrangeBall` | 精灵球与捕获 | 180 | 捕获×2.1 | 跨越时空的翡翠奇异精灵球！面对图鉴尚未登录的罕见外来宝可梦时捕获效率显著提升（倍率 ×2.1）。 |
-| ![升级数据](./PokemonColony/Textures/Things/Item/PokemonColony/Upgrade.png) | **升级数据** | `PKC_Upgrade` | 进化秘宝、携带物与化石 | 240 | — | 西尔佛公司研发的透明数据盘！可催化多边兽进化为多边兽２型。 |
-| ![可疑补丁](./PokemonColony/Textures/Things/Item/PokemonColony/DubiousDisc.png) | **可疑补丁** | `PKC_DubiousDisc` | 进化秘宝、携带物与化石 | 280 | — | 内部充斥奇异加密代码的数据盘！可催化多边兽２型进化为多边兽Ｚ。 |
-| ![深海之牙](./PokemonColony/Textures/Things/Item/PokemonColony/DeepSeaTooth.png) | **深海之牙** | `PKC_DeepSeaTooth` | 进化秘宝、携带物与化石 | 260 | — | 闪烁寒光的深海利齿！可催化珍珠贝进化为猎斑鱼。 |
-| ![深海之鳞](./PokemonColony/Textures/Things/Item/PokemonColony/DeepSeaScale.png) | **深海之鳞** | `PKC_DeepSeaScale` | 进化秘宝、携带物与化石 | 260 | — | 流淌梦幻粉彩的深海柔鳞！可催化珍珠贝进化为樱花鱼。 |
-| ![龙之鳞片](./PokemonColony/Textures/Things/Item/PokemonColony/DragonScale.png) | **龙之鳞片** | `PKC_DragonScale` | 进化秘宝、携带物与化石 | 260 | — | 坚硬而闪耀湛蓝光泽的古龙鳞片！可催化海刺龙进化为刺龙王。 |
-| ![香袋](./PokemonColony/Textures/Things/Item/PokemonColony/Sachet.png) | **香袋** | `PKC_Sachet` | 进化秘宝、携带物与化石 | 240 | — | 装满馥郁花香的粉红锦囊！可催化粉香香进化为芳香精。 |
-| ![泡沫奶油](./PokemonColony/Textures/Things/Item/PokemonColony/WhippedDream.png) | **泡沫奶油** | `PKC_WhippedDream` | 进化秘宝、携带物与化石 | 240 | — | 蓬松香甜的梦幻奶油！可催化绵绵泡芙进化为胖甜妮。 |
-| ![草莓糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/StrawberrySweet.png) | **草莓糖饰** | `PKC_StrawberrySweet` | 进化秘宝、携带物与化石 | 220 | — | 鲜红甘甜的草莓造型糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![爱心糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/LoveSweet.png) | **爱心糖饰** | `PKC_LoveSweet` | 进化秘宝、携带物与化石 | 220 | — | 浪漫粉嫩的爱心糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![莓果糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/BerrySweet.png) | **莓果糖饰** | `PKC_BerrySweet` | 树果与饮品美食 | 220 | — | 清新蓝莓造型糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![三叶草糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/CloverSweet.png) | **三叶草糖饰** | `PKC_CloverSweet` | 进化秘宝、携带物与化石 | 220 | — | 象征幸运的三叶草糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![花朵糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/FlowerSweet.png) | **花朵糖饰** | `PKC_FlowerSweet` | 进化秘宝、携带物与化石 | 220 | — | 明媚向阳的花朵糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![星星糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/StarSweet.png) | **星星糖饰** | `PKC_StarSweet` | 进化秘宝、携带物与化石 | 220 | — | 璀璨耀眼的星形糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![蝴蝶结糖饰](./PokemonColony/Textures/Things/Item/PokemonColony/RibbonSweet.png) | **蝴蝶结糖饰** | `PKC_RibbonSweet` | 进化秘宝、携带物与化石 | 220 | — | 典雅精致的蝴蝶结糖饰！可催化小仙奶进化为霜奶仙。 |
-| ![伽勒尔豆蔻手环](./PokemonColony/Textures/Things/Item/PokemonColony/GalaricaCuff.png) | **伽勒尔豆蔻手环** | `PKC_GalaricaCuff` | 进化秘宝、携带物与化石 | 260 | — | 以伽勒尔豆蔻枝条编织的手环！可催化呆呆兽开启铠岛分支进化。 |
-| ![伽勒尔豆蔻花环](./PokemonColony/Textures/Things/Item/PokemonColony/GalaricaWreath.png) | **伽勒尔豆蔻花环** | `PKC_GalaricaWreath` | 进化秘宝、携带物与化石 | 260 | — | 以伽勒尔豆蔻编织的冠冕花环！可催化呆呆兽开启王冠雪原分支进化。 |
-| ![破裂的茶壶](./PokemonColony/Textures/Things/Item/PokemonColony/CrackedPot.png) | **破裂的茶壶** | `PKC_CrackedPot` | 进化秘宝、携带物与化石 | 240 | — | 带有古朴裂纹的陶制茶壶！可催化来悲茶进化为怖思壶。 |
-| ![缺损的茶壶](./PokemonColony/Textures/Things/Item/PokemonColony/ChippedPot.png) | **缺损的茶壶** | `PKC_ChippedPot` | 进化秘宝、携带物与化石 | 280 | — | 印有真品落款的古董茶壶！可催化来悲茶进化为真品怖思壶。 |
-| ![凡作茶碗](./PokemonColony/Textures/Things/Item/PokemonColony/UnremarkableTeacup.png) | **凡作茶碗** | `PKC_UnremarkableTeacup` | 进化秘宝、携带物与化石 | 240 | — | 温润素雅的抹茶茶碗！可催化斯魔茶进化为来悲粗茶。 |
-| ![杰作茶碗](./PokemonColony/Textures/Things/Item/PokemonColony/MasterpieceTeacup.png) | **杰作茶碗** | `PKC_MasterpieceTeacup` | 进化秘宝、携带物与化石 | 280 | — | 名匠手作的传世茶碗！可催化斯魔茶进化为杰作来悲粗茶。 |
-| ![复合金属](./PokemonColony/Textures/Things/Item/PokemonColony/MetalAlloy.png) | **复合金属** | `PKC_MetalAlloy` | 进化秘宝、携带物与化石 | 320 | — | 蓝莓学院精炼的高强度合金！可催化铝钢龙进化为铝钢桥龙。 |
-| ![碧草面具](./PokemonColony/Textures/Things/Item/PokemonColony/TealMask.png) | **碧草面具** | `PKC_TealMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的碧草面具！可单格携带，携带期间草属性招式威力额外 ×1.22 并呼应「面影辉映」。 |
-| ![水井面具](./PokemonColony/Textures/Things/Item/PokemonColony/WellspringMask.png) | **水井面具** | `PKC_WellspringMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的水井面具！可单格携带，携带期间水属性招式威力额外 ×1.22。 |
-| ![火灶面具](./PokemonColony/Textures/Things/Item/PokemonColony/HearthflameMask.png) | **火灶面具** | `PKC_HearthflameMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的火灶面具！可单格携带，携带期间火属性招式威力额外 ×1.22。 |
-| ![础石面具](./PokemonColony/Textures/Things/Item/PokemonColony/CornerstoneMask.png) | **础石面具** | `PKC_CornerstoneMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的础石面具！可单格携带，携带期间岩石属性招式威力额外 ×1.22。 |
-| ![背盖化石](./PokemonColony/Textures/Things/Item/PokemonColony/CoverFossil.png) | **背盖化石** | `PKC_CoverFossil` | 进化秘宝、携带物与化石 | 450 | — | 合众地区远古海龟的完整甲壳化石！可在古生物化石复活机中唤醒【原盖海龟】！ |
-| ![驱劲能量](./PokemonColony/Textures/Things/Item/PokemonColony/BoosterEnergy.png) | **驱劲能量** | `PKC_BoosterEnergy` | 进化秘宝、携带物与化石 | 380 | — | 蕴含第零区奇异能量的晶体胶囊！携带后激发悖谬/潜能共鸣，所有攻击招式威力提升 ×1.25！ |
-| ![密探斗篷](./PokemonColony/Textures/Things/Item/PokemonColony/CovertCloak.png) | **密探斗篷** | `PKC_CovertCloak` | 进化秘宝、携带物与化石 | 340 | — | 隔绝异能波动的隐秘披风！携带期间免疫敌方招式附带的追加异常与削弱。 |
-| ![清净坠饰](./PokemonColony/Textures/Things/Item/PokemonColony/ClearAmulet.png) | **清净坠饰** | `PKC_ClearAmulet` | 进化秘宝、携带物与化石 | 350 | — | 晶莹剔透的净心护符！携带期间彻底防止自身能力被敌方威吓或减益招式降低。 |
-| ![逃脱按键](./PokemonColony/Textures/Things/Item/PokemonColony/EjectButton.png) | **逃脱按键** | `PKC_EjectButton` | 进化秘宝、携带物与化石 | 280 | — | 本土化紧急脱战按键！携带者受重击时触发应急防卫与加速脱离。 |
-| ![避难背包](./PokemonColony/Textures/Things/Item/PokemonColony/EjectPack.png) | **避难背包** | `PKC_EjectPack` | 进化秘宝、携带物与化石 | 290 | — | 本土化战术撤离背包！能力受压制时提供迅速机动力以重整阵型。 |
-| ![红牌](./PokemonColony/Textures/Things/Item/PokemonColony/RedCard.png) | **红牌** | `PKC_RedCard` | 进化秘宝、携带物与化石 | 280 | — | 警示红牌！受击时震慑并击退贴身攻击的敌方目标。 |
-| ![电气种子](./PokemonColony/Textures/Things/Item/PokemonColony/ElectricSeed.png) | **电气种子** | `PKC_ElectricSeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣电气场地的蓄电种子！在电气场地或雷暴中大幅强化防御护体。 |
-| ![青草种子](./PokemonColony/Textures/Things/Item/PokemonColony/GrassySeed.png) | **青草种子** | `PKC_GrassySeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣青草场地的生机种子！在青草场地或森林中强化物理防御。 |
-| ![薄雾种子](./PokemonColony/Textures/Things/Item/PokemonColony/MistySeed.png) | **薄雾种子** | `PKC_MistySeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣薄雾场地的柔雾种子！在薄雾场地中强化特殊防御。 |
-| ![精神种子](./PokemonColony/Textures/Things/Item/PokemonColony/PsychicSeed.png) | **精神种子** | `PKC_PsychicSeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣精神场地的念力种子！在精神场地中强化特殊防御。 |
-| ![喉咙喷雾](./PokemonColony/Textures/Things/Item/PokemonColony/ThroatSpray.png) | **喉咙喷雾** | `PKC_ThroatSpray` | 进化秘宝、携带物与化石 | 310 | — | 润喉扩音喷雾！携带期间大幅增幅特殊招式与声音招式威力 ×1.20。 |
-| ![机变骰子](./PokemonColony/Textures/Things/Item/PokemonColony/LoadedDice.png) | **机变骰子** | `PKC_LoadedDice` | 进化秘宝、携带物与化石 | 360 | — | 灌铅战术骰子！携带期间连续多段攻击稳定性飙升，招式综合威力提升 ×1.18！ |
-| ![拳击手套](./PokemonColony/Textures/Things/Item/PokemonColony/PunchingGlove.png) | **拳击手套** | `PKC_PunchingGlove` | 进化秘宝、携带物与化石 | 340 | — | 格斗冠军护拳手套！携带期间物理与拳类招式威力提升 ×1.18 且规避部分反伤。 |
-| ![力量香草](./PokemonColony/Textures/Things/Item/PokemonColony/PowerHerb.png) | **力量香草** | `PKC_PowerHerb` | 进化秘宝、携带物与化石 | 310 | — | 凝聚太阳灵气的力量香草！大幅缩短蓄力大招前摇并使攻击威力提升 ×1.16。 |
-| ![白色香草](./PokemonColony/Textures/Things/Item/PokemonColony/WhiteHerb.png) | **白色香草** | `PKC_WhiteHerb` | 进化秘宝、携带物与化石 | 260 | — | 纯白净化香草！携带期间自动中和并恢复被削弱的战斗能力。 |
-| ![心灵香草](./PokemonColony/Textures/Things/Item/PokemonColony/MentalHerb.png) | **心灵香草** | `PKC_MentalHerb` | 进化秘宝、携带物与化石 | 260 | — | 宁神静气的心灵香草！可解除挑衅、混乱与精神干扰异常。 |
-| ![大地膜](./PokemonColony/Textures/Things/Item/PokemonColony/TerrainExtender.png) | **大地膜** | `PKC_TerrainExtender` | 进化秘宝、携带物与化石 | 320 | — | 凝聚大地脉络的能量薄膜！延长己方展开的四大场地持续时间。 |
-| ![紧缠钩爪](./PokemonColony/Textures/Things/Item/PokemonColony/GripClaw.png) | **紧缠钩爪** | `PKC_GripClaw` | 进化秘宝、携带物与化石 | 290 | — | 带倒钩的束缚爪套！强化缠绕、漩涡、流沙等持续束缚招式的压制力。 |
-| ![束缚带](./PokemonColony/Textures/Things/Item/PokemonColony/BindingBand.png) | **束缚带** | `PKC_BindingBand` | 进化秘宝、携带物与化石 | 290 | — | 高弹力战术束缚带！显著强化持续束缚类技能的每跳侵蚀伤害。 |
-| ![铁球](./PokemonColony/Textures/Things/Item/PokemonColony/IronBall.png) | **铁球** | `PKC_IronBall` | 精灵球与捕获 | 240 | — | 沉重无比的精铁镇压球！降低移速但令携带者稳扎大地、增强重压抗性。 |
-| ![后攻之尾](./PokemonColony/Textures/Things/Item/PokemonColony/LaggingTail.png) | **后攻之尾** | `PKC_LaggingTail` | 进化秘宝、携带物与化石 | 220 | — | 沉甸甸的配重尾巴！适合后手反击战术与空间阵地队配置。 |
-| ![附着针](./PokemonColony/Textures/Things/Item/PokemonColony/StickyBarb.png) | **附着针** | `PKC_StickyBarb` | 进化秘宝、携带物与化石 | 260 | — | 带有粘性毒刺的荆棘针！遭遇近战接触时反刺敌方目标。 |
-| ![飞行宝石](./PokemonColony/Textures/Things/Item/PokemonColony/FlyingGem.png) | **飞行宝石** | `PKC_FlyingGem` | 进化秘宝、携带物与化石 | 320 | — | 蕴含澄澈疾风之力的结晶宝石！携带期间飞行属性招式威力大幅提升 ×1.35！ |
-| ![火焰卡带](./PokemonColony/Textures/Things/Item/PokemonColony/BurnDrive.png) | **火焰卡带** | `PKC_BurnDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用火焰卡带！携带期间火属性招式与科技光炮威力提升 ×1.25！ |
-| ![闪电卡带](./PokemonColony/Textures/Things/Item/PokemonColony/ShockDrive.png) | **闪电卡带** | `PKC_ShockDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用闪电卡带！携带期间电属性招式与科技光炮威力提升 ×1.25！ |
-| ![冰冻卡带](./PokemonColony/Textures/Things/Item/PokemonColony/ChillDrive.png) | **冰冻卡带** | `PKC_ChillDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用冰冻卡带！携带期间冰属性招式与科技光炮威力提升 ×1.25！ |
-| ![水流卡带](./PokemonColony/Textures/Things/Item/PokemonColony/DouseDrive.png) | **水流卡带** | `PKC_DouseDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用水流卡带！携带期间水属性招式与科技光炮威力提升 ×1.25！ |
-| ![异奇果](./PokemonColony/Textures/Things/Item/PokemonColony/FigyBerry.png) | **异奇果** | `PKC_FigyBerry` | 树果与饮品美食 | 42 | 营养0.06 | 火辣半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![勿花果](./PokemonColony/Textures/Things/Item/PokemonColony/WikiBerry.png) | **勿花果** | `PKC_WikiBerry` | 树果与饮品美食 | 42 | 营养0.06 | 涩香半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![芒芒果](./PokemonColony/Textures/Things/Item/PokemonColony/MagoBerry.png) | **芒芒果** | `PKC_MagoBerry` | 树果与饮品美食 | 42 | 营养0.06 | 甜润半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![乐芭果](./PokemonColony/Textures/Things/Item/PokemonColony/AguavBerry.png) | **乐芭果** | `PKC_AguavBerry` | 树果与饮品美食 | 42 | 营养0.06 | 清苦半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![芭亚果](./PokemonColony/Textures/Things/Item/PokemonColony/IapapaBerry.png) | **芭亚果** | `PKC_IapapaBerry` | 树果与饮品美食 | 42 | 营养0.06 | 酸爽半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![巧可果](./PokemonColony/Textures/Things/Item/PokemonColony/OccaBerry.png) | **巧可果** | `PKC_OccaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 火系克星抗性果！携带时遭到效果绝佳的【火】属性命中，自动吞食令该击伤害减半！ |
-| ![千香果](./PokemonColony/Textures/Things/Item/PokemonColony/PasshoBerry.png) | **千香果** | `PKC_PasshoBerry` | 树果与饮品美食 | 45 | 营养0.06 | 水系克星抗性果！携带时遭到效果绝佳的【水】属性命中，自动吞食令该击伤害减半！ |
-| ![烛木果](./PokemonColony/Textures/Things/Item/PokemonColony/WacanBerry.png) | **烛木果** | `PKC_WacanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 电系克星抗性果！携带时遭到效果绝佳的【电】属性命中，自动吞食令该击伤害减半！ |
-| ![罗子果](./PokemonColony/Textures/Things/Item/PokemonColony/RindoBerry.png) | **罗子果** | `PKC_RindoBerry` | 树果与饮品美食 | 45 | 营养0.06 | 草系克星抗性果！携带时遭到效果绝佳的【草】属性命中，自动吞食令该击伤害减半！ |
-| ![通通果](./PokemonColony/Textures/Things/Item/PokemonColony/KebiaBerry.png) | **通通果** | `PKC_KebiaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 毒系克星抗性果（福禄/通通果）！携带时遭到效果绝佳的【毒】属性命中，自动吞食令伤害减半！ |
-| ![棱瓜果](./PokemonColony/Textures/Things/Item/PokemonColony/CobaBerry.png) | **棱瓜果** | `PKC_CobaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 飞行克星抗性果！携带时遭到效果绝佳的【飞行】属性命中，自动吞食令伤害减半！ |
-| ![福禄果](./PokemonColony/Textures/Things/Item/PokemonColony/PayapaBerry.png) | **福禄果** | `PKC_PayapaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 超能力克星抗性果！携带时遭到效果绝佳的【超能力】属性命中，自动吞食令伤害减半！ |
-| ![扁樱果](./PokemonColony/Textures/Things/Item/PokemonColony/TangaBerry.png) | **扁樱果** | `PKC_TangaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 虫系克星抗性果！携带时遭到效果绝佳的【虫】属性命中，自动吞食令伤害减半！ |
-| ![草蚕果](./PokemonColony/Textures/Things/Item/PokemonColony/ChartiBerry.png) | **草蚕果** | `PKC_ChartiBerry` | 树果与饮品美食 | 45 | 营养0.06 | 岩石克星抗性果！携带时遭到效果绝佳的【岩石】属性命中，自动吞食令伤害减半！ |
-| ![佛手果](./PokemonColony/Textures/Things/Item/PokemonColony/KasibBerry.png) | **佛手果** | `PKC_KasibBerry` | 树果与饮品美食 | 45 | 营养0.06 | 幽灵克星抗性果！携带时遭到效果绝佳的【幽灵】属性命中，自动吞食令伤害减半！ |
-| ![莓榴果](./PokemonColony/Textures/Things/Item/PokemonColony/HabanBerry.png) | **莓榴果** | `PKC_HabanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 龙系克星抗性果！携带时遭到效果绝佳的【龙】属性命中，自动吞食令伤害减半！ |
-| ![刺耳果](./PokemonColony/Textures/Things/Item/PokemonColony/ColburBerry.png) | **刺耳果** | `PKC_ColburBerry` | 树果与饮品美食 | 45 | 营养0.06 | 恶系克星抗性果！携带时遭到效果绝佳的【恶】属性命中，自动吞食令伤害减半！ |
-| ![霹雳果](./PokemonColony/Textures/Things/Item/PokemonColony/BabiriBerry.png) | **霹雳果** | `PKC_BabiriBerry` | 树果与饮品美食 | 45 | 营养0.06 | 钢系克星抗性果！携带时遭到效果绝佳的【钢】属性命中，自动吞食令伤害减半！ |
-| ![灯浆果](./PokemonColony/Textures/Things/Item/PokemonColony/ChilanBerry.png) | **灯浆果** | `PKC_ChilanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 一般属性抗性果！携带时遭到【一般】属性高威招式命中，自动吞食令伤害减半！ |
-| ![龙睛果](./PokemonColony/Textures/Things/Item/PokemonColony/GanlonBerry.png) | **龙睛果** | `PKC_GanlonBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机防御强化果！血量危急时自动吞食大幅提升物理防御。 |
-| ![沙鳞果](./PokemonColony/Textures/Things/Item/PokemonColony/SalacBerry.png) | **沙鳞果** | `PKC_SalacBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机加速果！血量危急时自动吞食大幅提升移动与出手速度。 |
-| ![龙火果](./PokemonColony/Textures/Things/Item/PokemonColony/PetayaBerry.png) | **龙火果** | `PKC_PetayaBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机特攻强化果！血量危急时自动吞食大幅提升特殊攻击。 |
-| ![杏仔果](./PokemonColony/Textures/Things/Item/PokemonColony/ApicotBerry.png) | **杏仔果** | `PKC_ApicotBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机特防强化果！血量危急时自动吞食大幅提升特殊防御。 |
-| ![兰萨果](./PokemonColony/Textures/Things/Item/PokemonColony/LansatBerry.png) | **兰萨果** | `PKC_LansatBerry` | 树果与饮品美食 | 78 | 营养0.06 | 传奇会心危机果！血量危急时大幅提升全招式要害暴击率。 |
-| ![星桃果](./PokemonColony/Textures/Things/Item/PokemonColony/StarfBerry.png) | **星桃果** | `PKC_StarfBerry` | 树果与饮品美食 | 85 | 营养0.06 | 星辰潜能果！血量危急时大幅激发随机核心能力暴涨。 |
-| ![释陀果](./PokemonColony/Textures/Things/Item/PokemonColony/CustapBerry.png) | **释陀果** | `PKC_CustapBerry` | 树果与饮品美食 | 72 | 营养0.06 | 先制反击果！血量危急时抢占先机迅速施放下一招。 |
-| ![嘉珍果](./PokemonColony/Textures/Things/Item/PokemonColony/JabocaBerry.png) | **嘉珍果** | `PKC_JabocaBerry` | 树果与饮品美食 | 68 | 营养0.06 | 物理反震果！承受物理攻击时对袭击者造成反震伤害。 |
-| ![雾莲果](./PokemonColony/Textures/Things/Item/PokemonColony/RowapBerry.png) | **雾莲果** | `PKC_RowapBerry` | 树果与饮品美食 | 68 | 营养0.06 | 特殊反震果！承受特殊攻击时对袭击者造成反震伤害。 |
-| ![亚开果](./PokemonColony/Textures/Things/Item/PokemonColony/KeeBerry.png) | **亚开果** | `PKC_KeeBerry` | 树果与饮品美食 | 64 | 营养0.06 | 受击固防果！承受物理攻击后立刻提升自身物理防御。 |
-| ![香罗果](./PokemonColony/Textures/Things/Item/PokemonColony/MarangaBerry.png) | **香罗果** | `PKC_MarangaBerry` | 树果与饮品美食 | 64 | 营养0.06 | 受击固抗果！承受特殊攻击后立刻提升自身特殊防御。 |
-| ![榴石果](./PokemonColony/Textures/Things/Item/PokemonColony/PomegBerry.png) | **榴石果** | `PKC_PomegBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【生命 HP】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![藻根果](./PokemonColony/Textures/Things/Item/PokemonColony/KelpsyBerry.png) | **藻根果** | `PKC_KelpsyBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【物攻 Atk】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![比巴果](./PokemonColony/Textures/Things/Item/PokemonColony/QualotBerry.png) | **比巴果** | `PKC_QualotBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【物防 Def】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![哈密果](./PokemonColony/Textures/Things/Item/PokemonColony/HondewBerry.png) | **哈密果** | `PKC_HondewBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【特攻 SpA】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![葡葡果](./PokemonColony/Textures/Things/Item/PokemonColony/GrepaBerry.png) | **葡葡果** | `PKC_GrepaBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【特防 SpD】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![茄番果](./PokemonColony/Textures/Things/Item/PokemonColony/TamatoBerry.png) | **茄番果** | `PKC_TamatoBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【速度 Spe】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
-| ![愤怒馒头](./PokemonColony/Textures/Things/Item/PokemonColony/RageCandyBar.png) | **愤怒馒头** | `PKC_RageCandyBar` | 医疗培育与消耗品 | 36 | 营养0.55 | 城都卡吉镇名产点心！酥香可口，既能充饥提振心情，也能清除伙伴异常状态。 |
-| ![釜炎仙贝](./PokemonColony/Textures/Things/Item/PokemonColony/LavaCookie.png) | **釜炎仙贝** | `PKC_LavaCookie` | 进化秘宝、携带物与化石 | 38 | 营养0.55 | 丰缘釜炎镇温泉名点！温暖辛香，富含营养并舒缓身心异常。 |
-| ![森之羊羹](./PokemonColony/Textures/Things/Item/PokemonColony/OldGateau.png) | **森之羊羹** | `PKC_OldGateau` | 进化秘宝、携带物与化石 | 40 | 营养0.6 | 神奥百代森林秘传甜点！细腻绵密，能迅速安抚疲惫与负面状态。 |
-| ![飞云冰淇淋](./PokemonColony/Textures/Things/Item/PokemonColony/Casteliacone.png) | **飞云冰淇淋** | `PKC_Casteliacone` | 进化秘宝、携带物与化石 | 42 | 营养0.58 | 合众飞云市人气甜筒！炎夏食用清凉舒爽，瞬间驱散燥热与异常。 |
-| ![密阿雷格雷派饼](./PokemonColony/Textures/Things/Item/PokemonColony/LumioseGalette.png) | **密阿雷格雷派饼** | `PKC_LumioseGalette` | 进化秘宝、携带物与化石 | 44 | 营养0.68 | 卡洛斯密阿雷市法式薄饼！色泽金黄，高营养且极具仪式感。 |
-| ![大马拉萨达](./PokemonColony/Textures/Things/Item/PokemonColony/BigMalasada.png) | **大马拉萨达** | `PKC_BigMalasada` | 进化秘宝、携带物与化石 | 44 | 营养0.72 | 阿罗拉热卖油炸甜面包！外酥里嫩，深受殖民者与宝可梦伙伴喜爱。 |
-| ![伽勒尔豆蔻咖喱](./PokemonColony/Textures/Things/Item/PokemonColony/GalaricaCurry.png) | **伽勒尔豆蔻咖喱** | `PKC_GalaricaCurry` | 进化秘宝、携带物与化石 | 58 | 营养0.95 | 加入珍稀伽勒尔豆蔻慢炖的浓郁咖喱！极高营养与饱腹感，暖胃又提神。 |
-| ![红莲花蜜](./PokemonColony/Textures/Things/Item/PokemonColony/RedNectar.png) | **红莲花蜜** | `PKC_RedNectar` | 进化秘宝、携带物与化石 | 48 | 营养0.35 | 阿罗拉乌拉乌拉花园采集的鲜红花蜜！甘甜芬芳，既可疗愈伙伴，也可令己方「花舞鸟」切换为火/飞行系的【热辣热辣风格】。 |
-| ![甜甜蜜](./PokemonColony/Textures/Things/Item/PokemonColony/SweetHoney.png) | **甜甜蜜** | `PKC_SweetHoney` | 进化秘宝、携带物与化石 | 28 | 营养0.3 | 三蜜蜂酝酿的醇香甜甜蜜！极佳的烹饪调料与树果饮品增甜原料。 |
-| ![全满药](./PokemonColony/Textures/Things/Item/PokemonColony/MaxPotion.png) | **全满药** | `PKC_MaxPotion` | 医疗培育与消耗品 | 82 | — | 最高效的单体回复喷雾！瞬间将己方宝可梦或殖民者的非永久性外伤全部治愈至满血！ |
-| ![PP 单项回复剂](./PokemonColony/Textures/Things/Item/PokemonColony/Ether.png) | **PP 单项回复剂** | `PKC_Ether` | 进化秘宝、携带物与化石 | 55 | — | 蕴含灵力结晶的恢复饮剂！使用后立刻刷新宝可梦当前冷却中的主动招式。 |
-| ![PP 提升剂](./PokemonColony/Textures/Things/Item/PokemonColony/PPUp.png) | **PP 提升剂** | `PKC_PPUp` | 进化秘宝、携带物与化石 | 180 | — | 珍贵招式潜能强化剂！刷新冷却并使宝可梦招式威力淬炼 +1 阶，同时注入实战经验！ |
-| ![PP 极限提升剂](./PokemonColony/Textures/Things/Item/PokemonColony/PPMax.png) | **PP 极限提升剂** | `PKC_PPMax` | 进化秘宝、携带物与化石 | 460 | — | 顶级招式极限淬炼剂！刷新冷却并一口气提升宝可梦招式威力淬炼 +2 阶与海量经验！ |
-| ![复活草](./PokemonColony/Textures/Things/Item/PokemonColony/RevivalHerb.png) | **复活草** | `PKC_RevivalHerb` | 进化秘宝、携带物与化石 | 95 | — | 良药苦口的深山复活草！成本低廉却能令重伤倒地的伙伴完全复苏并净化异常（因极苦略降亲密）。 |
-| ![精力根](./PokemonColony/Textures/Things/Item/PokemonColony/EnergyRoot.png) | **精力根** | `PKC_EnergyRoot` | 进化秘宝、携带物与化石 | 34 | — | 高性价比苦味药根！可迅速修复大量外伤，适合早期医疗紧张的开拓营地（略降亲密）。 |
-| ![力量粉](./PokemonColony/Textures/Things/Item/PokemonColony/EnergyPowder.png) | **力量粉** | `PKC_EnergyPowder` | 进化秘宝、携带物与化石 | 18 | — | 廉价古法苦味草药粉！能快速止血疗伤，是伤药的实用平替（略降亲密）。 |
-| ![万能粉](./PokemonColony/Textures/Things/Item/PokemonColony/HealPowder.png) | **万能粉** | `PKC_HealPowder` | 进化秘宝、携带物与化石 | 28 | — | 古法清毒苦药粉！一次性清除麻痹、中毒、灼伤、睡眠与冰冻全部异常（略降亲密）。 |
-| ![体力之羽](./PokemonColony/Textures/Things/Item/PokemonColony/HealthFeather.png) | **体力之羽** | `PKC_HealthFeather` | 进化秘宝、携带物与化石 | 22 | — | 轻盈翠绿的培育羽毛！精准为宝可梦增加 +2【生命 HP】努力值，适合满努力值精细配点。 |
-| ![肌力之羽](./PokemonColony/Textures/Things/Item/PokemonColony/MuscleFeather.png) | **肌力之羽** | `PKC_MuscleFeather` | 进化秘宝、携带物与化石 | 22 | — | 火红轻盈的培育羽毛！精准为宝可梦增加 +2【物攻 Atk】努力值。 |
-| ![抵抗之羽](./PokemonColony/Textures/Things/Item/PokemonColony/ResistFeather.png) | **抵抗之羽** | `PKC_ResistFeather` | 进化秘宝、携带物与化石 | 22 | — | 琥珀轻盈的培育羽毛！精准为宝可梦增加 +2【物防 Def】努力值。 |
-| ![智力之羽](./PokemonColony/Textures/Things/Item/PokemonColony/GeniusFeather.png) | **智力之羽** | `PKC_GeniusFeather` | 进化秘宝、携带物与化石 | 22 | — | 蔚蓝轻盈的培育羽毛！精准为宝可梦增加 +2【特攻 SpA】努力值。 |
-| ![精神之羽](./PokemonColony/Textures/Things/Item/PokemonColony/CleverFeather.png) | **精神之羽** | `PKC_CleverFeather` | 进化秘宝、携带物与化石 | 22 | — | 紫晶轻盈的培育羽毛！精准为宝可梦增加 +2【特防 SpD】努力值。 |
-| ![瞬发之羽](./PokemonColony/Textures/Things/Item/PokemonColony/SwiftFeather.png) | **瞬发之羽** | `PKC_SwiftFeather` | 进化秘宝、携带物与化石 | 22 | — | 明黄轻盈的培育羽毛！精准为宝可梦增加 +2【速度 Spe】努力值。 |
-| ![除虫喷雾](./PokemonColony/Textures/Things/Item/PokemonColony/Repel.png) | **除虫喷雾** | `PKC_Repel` | 进化秘宝、携带物与化石 | 38 | — | 基础野外驱离喷雾！在营地周围形成温和气味屏障，驱离弱小野生宝可梦骚扰。 |
-| ![白银喷雾](./PokemonColony/Textures/Things/Item/PokemonColony/SuperRepel.png) | **白银喷雾** | `PKC_SuperRepel` | 进化秘宝、携带物与化石 | 65 | — | 进阶长效白银驱离喷雾！持续时间更久，守护农田与牧场免受野生骚扰。 |
-| ![离洞绳](./PokemonColony/Textures/Things/Item/PokemonColony/EscapeRope.png) | **离洞绳** | `PKC_EscapeRope` | 进化秘宝、携带物与化石 | 85 | — | RimWorld 本土化紧急脱困装置！遭遇围攻或外出遇险时使用，瞬间将使用者及周围己方宝可梦安全拉回基地集结点！ |
-| ![宝可梦玩偶](./PokemonColony/Textures/Things/Item/PokemonColony/PokeDoll.png) | **宝可梦玩偶** | `PKC_PokeDoll` | 进化秘宝、携带物与化石 | 72 | — | 可爱的皮皮造型安抚玩偶！对狂暴或敌对目标使用可温和转移其注意力并化解冲突。 |
-| ![椭圆护符](./PokemonColony/Textures/Things/Item/PokemonColony/OvalCharm.png) | **椭圆护符** | `PKC_OvalCharm` | 进化秘宝、携带物与化石 | 680 | — | 象征生命繁衍的椭圆护符！激活后令全营地宝可梦亲密度与繁育活力大幅提升！ |
-| ![捕捉护符](./PokemonColony/Textures/Things/Item/PokemonColony/CatchingCharm.png) | **捕捉护符** | `PKC_CatchingCharm` | 进化秘宝、携带物与化石 | 680 | — | 联盟颁发的捕手荣耀护符！激活后提振全营地伙伴协同默契与收服士气！ |
-| ![安抚之铃](./PokemonColony/Textures/Things/Item/PokemonColony/SootheBell.png) | **安抚之铃** | `PKC_SootheBell` | 进化秘宝、携带物与化石 | 260 | — | 音色柔和的银金小铃铛！可单格携带，让伙伴心情安宁、亲密度成长更加顺畅。 |
-| ![宝可梦笛](./PokemonColony/Textures/Things/Item/PokemonColony/PokeFlute.png) | **宝可梦笛** | `PKC_PokeFlute` | 进化秘宝、携带物与化石 | 360 | — | 吹奏悠扬旋律的古雅长笛！一键唤醒全地图所有陷入催眠/沉睡的己方宝可梦与殖民者！ |
-| ![探宝器](./PokemonColony/Textures/Things/Item/PokemonColony/DowsingMachine.png) | **探宝器** | `PKC_DowsingMachine` | 进化秘宝、携带物与化石 | 420 | — | RimWorld 本土化地下寻宝雷达！点击扫描即可在营地周边发掘隐藏的白银、进化石、金珠或古生物化石！ |
-| ![破旧钓竿](./PokemonColony/Textures/Things/Item/PokemonColony/OldRod.png) | **破旧钓竿** | `PKC_OldRod` | 进化秘宝、携带物与化石 | 95 | — | 入门级木柄钓竿！在营地垂钓可引来鲤鱼王、蚊香蝌蚪等常见水系野生宝可梦。 |
-| ![好钓竿](./PokemonColony/Textures/Things/Item/PokemonColony/GoodRod.png) | **好钓竿** | `PKC_GoodRod` | 进化秘宝、携带物与化石 | 220 | — | 精制碳纤维进阶钓竿！垂钓可引来海星星、大舌贝、墨海马、轻飘飘等中阶水系伙伴。 |
-| ![厉害钓竿](./PokemonColony/Textures/Things/Item/PokemonColony/SuperRod.png) | **厉害钓竿** | `PKC_SuperRod` | 进化秘宝、携带物与化石 | 440 | — | 大师级合金钓竿！垂钓有机会引来迷你龙、丑丑鱼、暴鲤龙、拉普拉斯、原盖海龟与鳃鱼海兽！ |
-| ![护林员捕捉器](./PokemonColony/Textures/Things/Item/PokemonColony/CaptureStyler.png) | **护林员捕捉器** | `PKC_CaptureStyler` | 训练家装备与防护 | 460 | 捕获×2.4 | 宝可梦护林员专用捕获陀螺仪！对野生宝可梦使用可建立温和共鸣并高倍率收服（倍率 ×2.4）！ |
-| ![徽章盒](./PokemonColony/Textures/Things/Item/PokemonColony/BadgeCase.png) | **徽章盒** | `PKC_BadgeCase` | 进化秘宝、携带物与化石 | 320 | — | 收藏历代道馆荣耀徽章的丝绒礼盒！展示复盘可鼓舞全营地伙伴获得经验与信赖。 |
-| ![对战记录仪](./PokemonColony/Textures/Things/Item/PokemonColony/VsRecorder.png) | **对战记录仪** | `PKC_VsRecorder` | 进化秘宝、携带物与化石 | 380 | — | 联盟战术对战复盘终端！激活后为全营地宝可梦复盘战例，集体注入 +260 实战经验！ |
-| ![基因之楔](./PokemonColony/Textures/Things/Item/PokemonColony/DNASplicers.png) | **基因之楔** | `PKC_DNASplicers` | 进化秘宝、携带物与化石 | 1800 | — | 蕴含合众双龙远古基因共鸣的神秘楔子。使用后可令地图中己方「酋雷姆」与「莱希拉姆」或「捷克罗姆」完成无损合体（变为焰白酋雷姆/暗黑酋雷姆），亦可随时解除合体并完好归还副体（可重复使用）。选中物品后可直接点击「基因之楔：合体 / 分离」按钮，或右键选择「基因之楔：打开合体 / 分离菜单」；无需小人寻路。 |
-| ![奈克洛合体器](./PokemonColony/Textures/Things/Item/PokemonColony/NecroFuser.png) | **奈克洛合体器** | `PKC_NecroFuser` | 进化秘宝、携带物与化石 | 1800 | — | 融合太阳与月亮光辉的阿罗拉究极棱镜装置（整合太阳合体器与月亮合体器）。使用后可令地图中己方「奈克洛兹玛」与「索尔迦雷欧」或「露奈雅拉」完成无损合体（变为黄昏之鬃/拂晓之翼），亦可随时解除合体（可重复使用）。选中物品后可直接点击「奈克洛合体器：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。 |
-| ![牵绊缰绳](./PokemonColony/Textures/Things/Item/PokemonColony/ReinsOfUnity.png) | **牵绊缰绳** | `PKC_ReinsOfUnity` | 进化秘宝、携带物与化石 | 1800 | — | 由丰饶之王与爱马共同编织的光辉缰绳。使用后可令地图中己方「蕾冠王」与「雪暴马」或「灵幽马」完成无损骑乘合体（变为骑白马/骑黑马的蕾冠王），亦可随时解除合体并完好归还爱马（可重复使用）。选中物品后可直接点击「牵绊缰绳：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。 |
-| ![现形镜](./PokemonColony/Textures/Things/Item/PokemonColony/RevealGlass.png) | **现形镜** | `PKC_RevealGlass` | 进化秘宝、携带物与化石 | 950 | — | 映照出风雷大地与爱恋真容的远古神镜。使用后可令己方「龙卷云、雷电云、土地云、眷恋云」在化身形态与灵兽形态间自由切换，并同步变换专属特性与战力倾向（可重复使用）。 |
-| ![创世石板矩阵](./PokemonColony/Textures/Things/Item/PokemonColony/ArceusPlateMatrix.png) | **创世石板矩阵** | `PKC_ArceusPlateMatrix` | 进化秘宝、携带物与化石 | 2200 | — | 收录创世神全部 18 种属性石板波动的矩阵盘。使用后可为己方「阿尔宙斯」自由切换任意常驻属性形态，并同步改变招牌技【制裁光砾】的招式属性（可重复使用）。 |
-| ![记忆存储中枢](./PokemonColony/Textures/Things/Item/PokemonColony/SilvallyMemoryHub.png) | **记忆存储中枢** | `PKC_SilvallyMemoryHub` | 历代爆发与神兽秘宝 | 1100 | — | 以太基金会研制的 18 属性 AR 系统存储碟整合中枢。使用后可为己方「银伴战兽」自由切换任意常驻属性形态，并同步改变招牌技【多属性攻击】的招式属性（可重复使用）。 |
-| ![噼啪黄花蜜](./PokemonColony/Textures/Things/Item/PokemonColony/YellowNectar.png) | **噼啪黄花蜜** | `PKC_YellowNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉美乐美乐花园采集的明黄花蜜！可令己方「花舞鸟」切换为电/飞行系的【啪滋啪滋风格】，并使【觉醒之舞】同步变为电属性。 |
-| ![呼拉粉花蜜](./PokemonColony/Textures/Things/Item/PokemonColony/PinkNectar.png) | **呼拉粉花蜜** | `PKC_PinkNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉阿卡拉皇家大道花田采集的柔粉花蜜！可令己方「花舞鸟」切换为超能力/飞行系的【呼拉呼拉风格】，并使【觉醒之舞】同步变为超能力属性。 |
-| ![轻盈紫花蜜](./PokemonColony/Textures/Things/Item/PokemonColony/PurpleNectar.png) | **轻盈紫花蜜** | `PKC_PurpleNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉波尼花园采集的幽紫花蜜！可令己方「花舞鸟」切换为幽灵/飞行系的【轻盈轻盈风格】，并使【觉醒之舞】同步变为幽灵属性。 |
-| ![密阿雷造型剪刀](./PokemonColony/Textures/Things/Item/PokemonColony/FurfrouShears.png) | **密阿雷造型剪刀** | `PKC_FurfrouShears` | 进化秘宝、携带物与化石 | 320 | — | 卡洛斯密阿雷市高档沙龙定制的宠物美容剪刀。可为己方「多丽米亚」修剪 9 种官方华丽造型（心形/星形/菱形/淑女/贵妇/绅士/女王/歌舞伎/国王），华丽造型能令周边殖民者心旷神怡（可重复使用）。 |
-| ![换装皮卡丘礼箱](./PokemonColony/Textures/Things/Item/PokemonColony/CosplayPikachuTrunk.png) | **换装皮卡丘礼箱** | `PKC_CosplayPikachuTrunk` | 进化秘宝、携带物与化石 | 480 | — | 丰缘华丽大赛专属服装礼箱！使用后可为己方「皮卡丘」换上摇滚/贵妇/偶像/博士/假面摔角手等 6 种换装形态，并立即领悟对应的招牌招式（彗星拳/冰柱坠击/吸取之吻/电气场地/飞身重压）（可重复使用）。 |
+| ![精灵球](./RimPoke/Textures/Things/Item/RimPoke/PokeBall.png) | **精灵球** | `PKC_PokeBall` | 精灵球与捕获 | 35 | 捕获×1 | 用于收服野生宝可梦的基础胶囊装置。选中后点击使用，即可指挥殖民者向目标野生宝可梦投掷捕捉（目标受伤或倒地时成功率显著提高）。 |
+| ![超级球](./RimPoke/Textures/Things/Item/RimPoke/GreatBall.png) | **超级球** | `PKC_GreatBall` | 精灵球与捕获 | 75 | 捕获×1.6 | 性能优于普通精灵球的进阶捕捉球（捕捉倍率 1.6 倍），且成功收服后能顺带建立基础服从。 |
+| ![高级球](./RimPoke/Textures/Things/Item/RimPoke/UltraBall.png) | **高级球** | `PKC_UltraBall` | 精灵球与捕获 | 150 | 捕获×2.4 | 专门针对高阶强力野生宝可梦研制的高性能捕捉球（捕捉倍率 2.4 倍），可轻松应对道馆级稀有品种。 |
+| ![大师球](./RimPoke/Textures/Things/Item/RimPoke/MasterBall.png) | **大师球** | `PKC_MasterBall` | 精灵球与捕获 | 1200 | 捕获×10(必中) | 最高工艺打造的传说级精灵球，拥有 100% 必中捕获性能，可必定收服任何野生或来袭的宝可梦。 |
+| ![伤药](./RimPoke/Textures/Things/Item/RimPoke/Potion.png) | **伤药** | `PKC_Potion` | 医疗培育与消耗品 | 16 | — | 《边缘营地》基础喷雾伤药。既可用于常规医疗包扎，也支持直接右键对己方殖民者或宝可梦外敷，立即止血愈合部分创伤并加快恢复。 |
+| ![好伤药](./RimPoke/Textures/Things/Item/RimPoke/SuperPotion.png) | **好伤药** | `PKC_SuperPotion` | 医疗培育与消耗品 | 30 | — | 经草药调剂台精炼的高效外敷伤药，止血与创伤修复效果显著提升，适合重伤抢救。 |
+| ![厉害伤药](./RimPoke/Textures/Things/Item/RimPoke/HyperPotion.png) | **厉害伤药** | `PKC_HyperPotion` | 医疗培育与消耗品 | 52 | — | 采用调配文柚果精华与高效医药调配而成，能快速治愈大面积严重外伤。 |
+| ![全复药](./RimPoke/Textures/Things/Item/RimPoke/FullRestore.png) | **全复药** | `PKC_FullRestore` | 进化秘宝、携带物与化石 | 95 | — | 最高品级的营地救急药剂，外敷使用可一次性愈合全部非永久性伤势，并彻底清除电磁麻痹、催眠孢子与中毒状态。 |
+| ![橙橙果](./RimPoke/Textures/Things/Item/RimPoke/OranBerry.png) | **橙橙果** | `PKC_OranBerry` | 树果与饮品美食 | 2.5 | 营养0.08 | 清甜多汁的蓝色树果，可直接生食充饥，也是榨汁、配药以及填充野生宝可梦吸引装置的基础材料。 |
+| ![文柚果](./RimPoke/Textures/Things/Item/RimPoke/SitrusBerry.png) | **文柚果** | `PKC_SitrusBerry` | 树果与饮品美食 | 4.8 | 营养0.14 | 营养远超普通浆果的金黄色大树果，生食口感极佳，亦是高效调配进阶伤药与果饮的关键果实。 |
+| ![树果汁](./RimPoke/Textures/Things/Item/RimPoke/BerryJuice.png) | **树果汁** | `PKC_BerryJuice` | 树果与饮品美食 | 18 | 营养0.45 | 由树果榨汁机鲜榨调制的清爽果饮，甘甜滋润、便于携带，饮用后让人心情愉悦。 |
+| ![营地树果干粮](./RimPoke/Textures/Things/Item/RimPoke/DriedRation.png) | **营地树果干粮** | `PKC_DriedRation` | 树果与饮品美食 | 12 | 营养0.45 | 通过晒果架自然风干的树果干粮，无需燃料即可大批量制备，久放不易腐坏，适合全岛伙伴日常饱腹。 |
+| ![哞哞鲜奶](./RimPoke/Textures/Things/Item/RimPoke/MoomooMilk.png) | **哞哞鲜奶** | `PKC_MoomooMilk` | 树果与饮品美食 | 6.5 | 营养0.15 | 大奶罐定期产出的醇香鲜奶，营养丰富、可生饮亦可作为高品质烹饪食材。 |
+| ![吉利营养蛋](./RimPoke/Textures/Things/Item/RimPoke/LuckyEggFood.png) | **吉利营养蛋** | `PKC_LuckyEggFood` | 进化秘宝、携带物与化石 | 22 | 营养0.35 | 吉利蛋温柔产下的营养宝可梦蛋，味道香甜无比，可提供可观营养并舒缓身心。 |
+| ![神奇糖果](./RimPoke/Textures/Things/Item/RimPoke/RareCandy.png) | **神奇糖果** | `PKC_RareCandy` | 医疗培育与消耗品 | 120 | — | 凝聚能量的神奇糖果。直接对己方宝可梦使用可使其立刻提升 5 级，快速解锁等级进化！ |
+| ![火之石](./RimPoke/Textures/Things/Item/RimPoke/FireStone.png) | **火之石** | `PKC_FireStone` | 进化秘宝、携带物与化石 | 220 | — | 蕴含炽热火属性能量的晶石。对伊布、六尾、卡蒂狗使用，可使其立刻进化为火伊布、九尾或风速狗。 |
+| ![水之石](./RimPoke/Textures/Things/Item/RimPoke/WaterStone.png) | **水之石** | `PKC_WaterStone` | 进化秘宝、携带物与化石 | 220 | — | 泛着澄澈碧蓝光泽的晶石。对伊布使用，可使其立刻进化为水伊布。 |
+| ![雷之石](./RimPoke/Textures/Things/Item/RimPoke/ThunderStone.png) | **雷之石** | `PKC_ThunderStone` | 进化秘宝、携带物与化石 | 220 | — | 跃动着明黄色电弧的奇异矿石。对皮卡丘、伊布使用，可使其立刻进化为雷丘或雷伊布。 |
+| ![叶之石](./RimPoke/Textures/Things/Item/RimPoke/LeafStone.png) | **叶之石** | `PKC_LeafStone` | 进化秘宝、携带物与化石 | 220 | — | 透着翠绿叶脉光泽的晶石。可催化伊布（叶伊布）、臭臭花、口呆花、蛋蛋、长鼻叶、花椰猴等草系宝可梦进化。 |
+| ![月之石](./RimPoke/Textures/Things/Item/RimPoke/MoonStone.png) | **月之石** | `PKC_MoonStone` | 进化秘宝、携带物与化石 | 220 | — | 吸收了夜空星月光辉的深色奇石。可使皮皮、胖丁、尼多娜、尼多力诺、向尾喵、食梦梦等宝可梦进化。 |
+| ![日之石](./RimPoke/Textures/Things/Item/RimPoke/SunStone.png) | **日之石** | `PKC_SunStone` | 进化秘宝、携带物与化石 | 220 | — | 如同烈日般暖意洋溢的红色矿石。可使臭臭花（美丽花）、向日种子、木棉球、百合根娃娃、伞电蜥等宝可梦进化。 |
+| ![冰之石](./RimPoke/Textures/Things/Item/RimPoke/IceStone.png) | **冰之石** | `PKC_IceStone` | 进化秘宝、携带物与化石 | 220 | — | 寒意晶莹却永不融化的冰蓝矿石。可催化伊布（冰伊布）、达摩狒狒或小山猪等寒系分支、浩大鲸等宝可梦进化。 |
+| ![光之石](./RimPoke/Textures/Things/Item/RimPoke/ShinyStone.png) | **光之石** | `PKC_ShinyStone` | 进化秘宝、携带物与化石 | 220 | — | 散发柔和圣洁光辉的珍稀进化石。可催化波克基古、毒蔷薇、泡沫栗鼠、花叶蒂等宝可梦进化。 |
+| ![暗之石](./RimPoke/Textures/Things/Item/RimPoke/DuskStone.png) | **暗之石** | `PKC_DuskStone` | 进化秘宝、携带物与化石 | 220 | — | 深邃如夜色的暗影晶石。可催化黑暗鸦、梦妖、灯火幽灵、双剑鞘等幽灵或恶系宝可梦进化。 |
+| ![觉醒之石](./RimPoke/Textures/Things/Item/RimPoke/DawnStone.png) | **觉醒之石** | `PKC_DawnStone` | 进化秘宝、携带物与化石 | 220 | — | 宛如晨曦瞳孔的觉醒晶石。可催化奇鲁莉安（艾路雷朵）与雪童子（雪妖女）开启特殊分支进化。 |
+| ![连接绳](./RimPoke/Textures/Things/Item/RimPoke/LinkingCord.png) | **连接绳** | `PKC_LinkingCord` | 进化秘宝、携带物与化石 | 220 | — | 模拟远古通信能量波动的连接装置。直接对勇基拉、豪力、隆隆石、鬼斯通、飞天螳螂、大岩蛇等全部 29 种通信进化宝可梦使用，无需联机即可完成终极进化！ |
+| ![孤岛道馆徽章](./RimPoke/Textures/Things/Item/RimPoke/GymBadge.png) | **孤岛道馆徽章** | `PKC_GymBadge` | 进化秘宝、携带物与化石 | 380 | — | 战胜孤岛道馆试炼战队后获得的纯金荣誉徽章，象征营地已具备挑战联盟的硬核实力，价值不菲。 |
+| ![纪念球](./RimPoke/Textures/Things/Item/RimPoke/PremierBall.png) | **纪念球** | `PKC_PremierBall` | 精灵球与捕获 | 55 | 捕获×1.25 | 为了纪念特别活动而打造的纯白珍稀精灵球（捕捉倍率 1.25 倍），收服成功后能额外大幅提升宝可梦初始亲密度。 |
+| ![巢穴球](./RimPoke/Textures/Things/Item/RimPoke/NestBall.png) | **巢穴球** | `PKC_NestBall` | 精灵球与捕获 | 65 | 捕获×1.3 | 面向低等级幼年期宝可梦的特制捕获球：当目标等级不超过 Lv.15 时捕获效率骤增至 2.2 倍！ |
+| ![捕网球](./RimPoke/Textures/Things/Item/RimPoke/NetBall.png) | **捕网球** | `PKC_NetBall` | 精灵球与捕获 | 80 | 捕获×1.2 | 缠绕特制聚能网纹的捕获球：对于「水」系或「虫」系宝可梦拥有高达 2.2 倍的特化捕捉加成！ |
+| ![黑暗球](./RimPoke/Textures/Things/Item/RimPoke/DuskBall.png) | **黑暗球** | `PKC_DuskBall` | 精灵球与捕获 | 90 | 捕获×1.25 | 夜行性捕捉神器！当夜晚（19点~次日6点）或室内暗影环境中投掷时，发挥高达 2.2 倍的超强捕获加成。 |
+| ![先机球](./RimPoke/Textures/Things/Item/RimPoke/QuickBall.png) | **先机球** | `PKC_QuickBall` | 精灵球与捕获 | 115 | 捕获×1.3 | 初遇突袭利器！面对满血或未大幅受伤（生命值 ≥ 90%）的野生宝可梦直接投掷，立获 2.4 倍惊人捕捉倍率！ |
+| ![治愈球](./RimPoke/Textures/Things/Item/RimPoke/HealBall.png) | **治愈球** | `PKC_HealBall` | 精灵球与捕获 | 85 | 捕获×1.4 | 蕴含柔和治愈能量的粉色精灵球（捕捉倍率 1.4 倍）：成功收服后立即彻底愈合目标伤势，并赋予大幅度初始亲密度！ |
+| ![樱子果](./RimPoke/Textures/Things/Item/RimPoke/CheriBerry.png) | **樱子果** | `PKC_CheriBerry` | 树果与饮品美食 | 18 | — | 火红辛香的解麻灵果！可立即驱散伙伴或殖民者身上的「电磁麻痹」状态，并提升亲密度。 |
+| ![零余果](./RimPoke/Textures/Things/Item/RimPoke/ChestoBerry.png) | **零余果** | `PKC_ChestoBerry` | 树果与饮品美食 | 18 | — | 干爽提神的深蓝果实！能迅速唤醒陷入「催眠孢子」昏睡状态的友军伙伴并提升亲密度。 |
+| ![桃桃果](./RimPoke/Textures/Things/Item/RimPoke/PechaBerry.png) | **桃桃果** | `PKC_PechaBerry` | 树果与饮品美食 | 20 | — | 清甜蜜桃般粉嫩的解毒圣果！对中毒友军使用可直接清除毒素积聚（ToxicBuildup）并略微回复体魄。 |
+| ![木子果](./RimPoke/Textures/Things/Item/RimPoke/LumBerry.png) | **木子果** | `PKC_LumBerry` | 树果与饮品美食 | 48 | — | 万能奇迹树果！一次性彻底净化麻痹、昏睡、灼伤、极寒冻伤与毒素沉积全部异常状态，兼顾疗伤与大幅提升亲密。 |
+| ![苹野果](./RimPoke/Textures/Things/Item/RimPoke/LeppaBerry.png) | **苹野果** | `PKC_LeppaBerry` | 树果与饮品美食 | 45 | — | 能快速充盈招式灵力的红色神果！对己方宝可梦喂食可瞬间重置其元素招式与神兽奥义冷却，并赠送大量实战经验！ |
+| ![美味水](./RimPoke/Textures/Things/Item/RimPoke/FreshWater.png) | **美味水** | `PKC_FreshWater` | 进化秘宝、携带物与化石 | 18 | 营养0.25 | 取自纯净火山深层岩隙的矿泉饮品，甘洌爽口，可直接饮用也可喂给伙伴回复轻伤与亲密度。 |
+| ![劲爽汽水](./RimPoke/Textures/Things/Item/RimPoke/SodaPop.png) | **劲爽汽水** | `PKC_SodaPop` | 进化秘宝、携带物与化石 | 26 | 营养0.32 | 冒泡跳跃的树果碳酸苏打饮品，喝下去令人神清气爽，还可为伙伴回复较重外伤并增添热情。 |
+| ![果汁牛奶](./RimPoke/Textures/Things/Item/RimPoke/Lemonade.png) | **果汁牛奶** | `PKC_Lemonade` | 进化秘宝、携带物与化石 | 38 | 营养0.48 | 用文柚果、鲜奶与树果精华特调的营养甜饮，滋补强身且风味极佳，能高效治愈创伤与提振亲密。 |
+| ![冠军联盟便当](./RimPoke/Textures/Things/Item/RimPoke/LeagueBento.png) | **冠军联盟便当** | `PKC_LeagueBento` | 进化秘宝、携带物与化石 | 75 | 营养1 | 模仿九大地区冠军厨房配方制作的豪华双拼便当！极高营养与愉悦度，喂食伙伴能治愈伤口、驱除异常、授予特训亢奋并激增亲密度！ |
+| ![活力碎片](./RimPoke/Textures/Things/Item/RimPoke/Revive.png) | **活力碎片** | `PKC_Revive` | 医疗培育与消耗品 | 68 | — | 急救结晶药物！用于对倒地昏迷的宝可梦或殖民者急救，瞬间处理全部出血创口、净化异常并使伤势恢复约半。 |
+| ![活力块](./RimPoke/Textures/Things/Item/RimPoke/MaxRevive.png) | **活力块** | `PKC_MaxRevive` | 医疗培育与消耗品 | 145 | — | 最高规格的战场复苏圣药！能立即将重伤倒地的友军或宝可梦全部外伤与异常一次性彻底修复至完全健康！ |
+| ![吃剩的东西](./RimPoke/Textures/Things/Item/RimPoke/Leftovers.png) | **吃剩的东西** | `PKC_Leftovers` | 进化秘宝、携带物与化石 | 280 | — | 宝可梦携带秘宝！对伙伴使用后永久赋予「携带·吃剩的东西」生态buff，在日常与战斗中不断自我治愈轻微伤势。 |
+| ![幸运蛋](./RimPoke/Textures/Things/Item/RimPoke/LuckyEggCharm.png) | **幸运蛋** | `PKC_LuckyEggCharm` | 进化秘宝、携带物与化石 | 320 | — | 充满祝福能量的珍稀护蛋！对宝可梦使用后赋予「携带·幸运蛋」状态，每刻自然成长经验翻倍增长，大幅加快进化步伐。 |
+| ![极品木炭](./RimPoke/Textures/Things/Item/RimPoke/Charcoal.png) | **极品木炭** | `PKC_Charcoal` | 进化秘宝、携带物与化石 | 240 | — | 蕴藏炎之气息的特制携带燃料！对宝可梦使用后激发「属性共鸣强化」，使远程元素招式威力永久提高 20%。 |
+| ![神秘水滴](./RimPoke/Textures/Things/Item/RimPoke/MysticWater.png) | **神秘水滴** | `PKC_MysticWater` | 进化秘宝、携带物与化石 | 240 | — | 凝结了大海潮汐灵气的滴水宝玉！对宝可梦使用后赋予「属性共鸣强化」，远程元素招式最终威力提高 20%。 |
+| ![强力磁铁](./RimPoke/Textures/Things/Item/RimPoke/Magnet.png) | **强力磁铁** | `PKC_Magnet` | 进化秘宝、携带物与化石 | 240 | — | 涌动着强电磁感应波纹的稀有磁石！对宝可梦使用后激活「属性共鸣强化」，元素招式威力提升 20%。 |
+| ![奇迹种子](./RimPoke/Textures/Things/Item/RimPoke/MiracleSeed.png) | **奇迹种子** | `PKC_MiracleSeed` | 进化秘宝、携带物与化石 | 240 | — | 蕴含森罗万象生机的翠绿古种！对宝可梦使用后赋予「属性共鸣强化」，元素招式伤害永久提升 20%。 |
+| ![护符金币](./RimPoke/Textures/Things/Item/RimPoke/AmuletCoin.png) | **护符金币** | `PKC_AmuletCoin` | 进化秘宝、携带物与化石 | 420 | — | 带来财运与士气的纯金护符，既可高价出售，亦可直接使用激励伙伴或殖民者获得专注鼓舞并增加亲密度。 |
+| ![闪耀护符](./RimPoke/Textures/Things/Item/RimPoke/ShinyCharm.png) | **闪耀护符** | `PKC_ShinyCharm` | 进化秘宝、携带物与化石 | 1800 | — | 集结九大地区图鉴之魂铸就的传奇级护身符！点击让任意殖民者激活使用后，永久将全营地【★ 闪光宝可梦】诞生概率按当前设置大幅提升（默认 1/256 → 约 1/64；若把设置滑块调为 1/50，则提升至 1/12）！ |
+| ![巨大金珠](./RimPoke/Textures/Things/Item/RimPoke/Nugget.png) | **巨大金珠** | `PKC_Nugget` | 进化秘宝、携带物与化石 | 320 | — | 纯度极高的闪亮黄金丸块，深受宝可梦商队与矿石商人青睐，可在珍宝鉴定台折兑大量白银与稀缺补给。 |
+| ![星星碎片](./RimPoke/Textures/Things/Item/RimPoke/StarPiece.png) | **星星碎片** | `PKC_StarPiece` | 进化秘宝、携带物与化石 | 480 | — | 陨落星辰遗留的红宝石晶块，闪烁梦幻光晕，价格昂贵，也是珍宝鉴定台与闪耀护符的核心珍品材料。 |
+| ![心之鳞片](./RimPoke/Textures/Things/Item/RimPoke/HeartScale.png) | **心之鳞片** | `PKC_HeartScale` | 进化秘宝、携带物与化石 | 180 | — | 呈优雅心形的虹彩古鳞！赠送给己方宝可梦可开启「招式回忆」窗口，补学本形态回忆技与用进化石提前进化而错过的前进化形态官方升级招式；也可一键重置全体技能冷却并大幅提升亲密度与经验。 |
+| ![招式学习器](./RimPoke/Textures/Things/Item/RimPoke/MoveTM.png) | **招式学习器** | `PKC_MoveTM` | 进化秘宝、携带物与化石 | 220 | — | 记录着宝可梦官方招式法则的数据光盘！给己方宝可梦使用可按其本物种官方可学 TM 兼容表，直接额外领悟对应环世界原生技能（不限技能槽数量，亦可用于全体招式威力淬炼+1阶）。 |
+| ![装有宝可梦的精灵球](./RimPoke/Textures/Things/Item/RimPoke/FilledPokeBall.png) | **装有宝可梦的精灵球** | `PKC_FilledPokeBall` | 精灵球与捕获 | 400 | — | 内部收纳了一只完整宝可梦的便携精灵球，可随时选择空地点击「放出」唤醒参战，也可被宝可梦中心回复机直接治愈球内伙伴。 |
+| ![宝可梦蛋](./RimPoke/Textures/Things/Item/RimPoke/PokemonEgg.png) | **宝可梦蛋** | `PKC_PokemonEgg` | 进化秘宝、携带物与化石 | 350 | — | 散发微弱生命脉动的珍贵宝可梦蛋，放置片刻即可自动孵化出 Lv.1 初始幼体！身边有「火焰之躯」特性伙伴、火系宝可梦、火盆或温室时孵化速度 ×2.2。 |
+| ![不变之石](./RimPoke/Textures/Things/Item/RimPoke/Everstone.png) | **不变之石** | `PKC_Everstone` | 进化秘宝、携带物与化石 | 120 | — | 散发出奇异稳定磁场的小巧灰石。对己方宝可梦使用可佩戴或卸下「不变之石」状态，佩戴期间该伙伴将保持可爱当前形态不再等级进化。 |
+| ![超级进化钥石](./RimPoke/Textures/Things/Item/RimPoke/MegaStone.png) | **超级进化钥石** | `PKC_MegaStone` | 历代爆发与神兽秘宝 | 460 | — | 蕴含七彩共鸣波纹的神秘进化钥石！对可 Mega 进化的宝可梦使用可当场引爆「★ Mega 超级进化」（不受冷却限制，其他宝可梦使用亦可获得特训亢奋）。 |
+| ![重复球](./RimPoke/Textures/Things/Item/RimPoke/RepeatBall.png) | **重复球** | `PKC_RepeatBall` | 精灵球与捕获 | 95 | 捕获×1.3 | 内嵌图鉴共振检索芯片的特制精灵球！当目标野生宝可梦的图鉴品种已被营地收服登录过时，捕获倍率骤增至 2.5 倍！ |
+| ![计时球](./RimPoke/Textures/Things/Item/RimPoke/TimerBall.png) | **计时球** | `PKC_TimerBall` | 精灵球与捕获 | 105 | 捕获×1.35 | 越战越稳重的持久战专用精灵球！目标生命越残弱、身中异常状态或陷入倒地时捕获加成剧增，最高可达 2.8 倍！ |
+| ![等级球](./RimPoke/Textures/Things/Item/RimPoke/LevelBall.png) | **等级球** | `PKC_LevelBall` | 精灵球与捕获 | 95 | 捕获×1.3 | 以强凌弱的资深训练家宠球！当领地内己方出战宝可梦最高等级压制目标时大幅提升捕获率（等级达到目标 2 倍及以上时享受 2.5 倍加成）。 |
+| ![友友球](./RimPoke/Textures/Things/Item/RimPoke/FriendBall.png) | **友友球** | `PKC_FriendBall` | 精灵球与捕获 | 100 | 捕获×1.4 | 令人心情无比舒适的翠绿友好精灵球（捕捉倍率 1.4 倍）：成功收服后直接将野生宝可梦的初始亲密度拉升至 160，助阵亲密度进化与羁绊祝福！ |
+| ![生命宝珠](./RimPoke/Textures/Things/Item/RimPoke/LifeOrb.png) | **生命宝珠** | `PKC_LifeOrb` | 进化秘宝、携带物与化石 | 360 | — | 经典对战单格携带道具！携带期间所有攻击招式最终伤害 ×1.30，每次主动施放攻击技时会轻度消耗少量生命（受己方濒死保护）。也可在宝可梦【招式管理 → 能力面板】随时卸下或替换。 |
+| ![讲究头带](./RimPoke/Textures/Things/Item/RimPoke/ChoiceBand.png) | **讲究头带** | `PKC_ChoiceBand` | 进化秘宝、携带物与化石 | 340 | — | 物攻手神器单格携带道具！携带期间宝可梦的物理攻击战力大幅提升 ×1.35，让近身猛攻或强力物攻技威力暴涨。 |
+| ![讲究眼镜](./RimPoke/Textures/Things/Item/RimPoke/ChoiceSpecs.png) | **讲究眼镜** | `PKC_ChoiceSpecs` | 进化秘宝、携带物与化石 | 340 | — | 特攻手核心单格携带道具！携带期间宝可梦的特殊攻击战力大幅提升 ×1.35，令远程特殊招式释放出毁灭性轰击。 |
+| ![讲究围巾](./RimPoke/Textures/Things/Item/RimPoke/ChoiceScarf.png) | **讲究围巾** | `PKC_ChoiceScarf` | 进化秘宝、携带物与化石 | 340 | — | 疾速游击单格携带道具！携带期间宝可梦移动速度 +0.95、近战闪避率 +10%，且全部主动招式的冷却时间缩短约 28%！ |
+| ![气势披带](./RimPoke/Textures/Things/Item/RimPoke/FocusSash.png) | **气势披带** | `PKC_FocusSash` | 进化秘宝、携带物与化石 | 260 | — | 免死保命一次性携带道具！宝可梦处于健康满态（生命值 ≥ 85%）遭受重击（伤害 ≥ 14）时，将瞬间爆发意志完全免疫此次致命打击并消耗碎裂！ |
+| ![突击背心](./RimPoke/Textures/Things/Item/RimPoke/AssaultVest.png) | **突击背心** | `PKC_AssaultVest` | 进化秘宝、携带物与化石 | 340 | — | 重装特防单格携带道具！携带期间特殊防御战力大幅提升 ×1.40，能硬抗强力元素远程炮轰；但作为代价携带期间无法使用变化类招式。 |
+| ![红线](./RimPoke/Textures/Things/Item/RimPoke/DestinyKnot.png) | **红线** | `PKC_DestinyKnot` | 进化秘宝、携带物与化石 | 280 | — | 孵蛋遗传核心道具！在培育屋配对繁殖时，只要任意一位亲本携带了红线，产出的宝可梦蛋便必定精准遗传双亲中的 5 项单项个体值（IV），快速打造极品 5V/6V 后代！ |
+| ![力量锻炼器](./RimPoke/Textures/Things/Item/RimPoke/PowerTrainingBand.png) | **力量锻炼器** | `PKC_PowerTrainingBand` | 进化秘宝、携带物与化石 | 240 | — | 高强度努力值特训手环！携带期间宝可梦每次击倒敌人所获得的全部 6 项努力值（EV）产出直接提升为 3 倍，极速练满 510 满努力值！ |
+| ![性格薄荷](./RimPoke/Textures/Things/Item/RimPoke/NatureMint.png) | **性格薄荷** | `PKC_NatureMint` | 进化秘宝、携带物与化石 | 260 | — | 香气清冽的特制培育薄荷！给己方宝可梦使用后，可打开性格重塑窗口在 25 种经典性格中任意切换，彻底改变五维能力修正！ |
+| ![银色王冠](./RimPoke/Textures/Things/Item/RimPoke/BottleCap.png) | **银色王冠** | `PKC_BottleCap` | 医疗培育与消耗品 | 320 | — | 闪耀着联盟荣耀徽记的珍贵白银瓶盖！对己方宝可梦使用可挑选任意 1 项未满个体值（IV）直接极限特训提升至满分 31 (V)！ |
+| ![金色王冠](./RimPoke/Textures/Things/Item/RimPoke/GoldBottleCap.png) | **金色王冠** | `PKC_GoldBottleCap` | 医疗培育与消耗品 | 980 | — | 极为稀有的纯金极限王冠！对己方宝可梦使用后直接将全部 6 项个体值（HP/物攻/物防/特攻/特防/速度）一口气全部特训至完美 6V (31)！ |
+| ![特性膏药](./RimPoke/Textures/Things/Item/RimPoke/AbilityPatch.png) | **特性膏药** | `PKC_AbilityPatch` | 医疗培育与消耗品 | 420 | — | 高纯生物遗传调制膏药！对己方宝可梦使用后开启特性切换面板，可自由变更本物种官方第一特性、第二特性或梦境【隐藏特性】！ |
+| ![清点秘果](./RimPoke/Textures/Things/Item/RimPoke/ResetEvBerry.png) | **清点秘果** | `PKC_ResetEvBerry` | 树果与饮品美食 | 35 | — | 兼具果香与舒缓效用的培育秘果！可喂食己方宝可梦以精准清空指定单项或全部 6 项努力值（EV）以便重新规划养成方向，并大幅提升 +25 亲密度！ |
+| ![营地树果咖喱](./RimPoke/Textures/Things/Item/RimPoke/PokeCurry.png) | **营地树果咖喱** | `PKC_PokeCurry` | 进化秘宝、携带物与化石 | 48 | 营养0.95 | 用新鲜橙橙果、鲜奶与秘制香料慢火熬煮的伽勒尔风味暖心咖喱！殖民者享用可获得丰沛美味欢愉，喂食宝可梦伙伴更能同时疗伤、增益并大涨亲密与经验！ |
+| ![高能能量方块](./RimPoke/Textures/Things/Item/RimPoke/PokeBlock.png) | **高能能量方块** | `PKC_PokeBlock` | 进化秘宝、携带物与化石 | 32 | 营养0.55 | 将多种树果高度压缩调和而成的芳醇脆块零食！保存极久，随手喂给宝可梦伙伴即可快速提升 +40 亲密度并获取可观实战经验！ |
+| ![太晶调和珠](./RimPoke/Textures/Things/Item/RimPoke/TeraOrb.png) | **太晶调和珠** | `PKC_TeraOrb` | 历代爆发与神兽秘宝 | 380 | — | 折射帕底亚晶体光芒的璀璨调和宝玉！喂食或对己方宝可梦使用后，可在 18 种属性中自由切换其「太晶属性」。 |
+| ![Z 强力手环](./RimPoke/Textures/Things/Item/RimPoke/ZRing.png) | **Z 强力手环** | `PKC_ZRing` | 历代爆发与神兽秘宝 | 420 | — | 阿罗拉地区流传的共鸣腕环与 Z 纯晶套装！为宝可梦携带装备后可使 Z 必杀招式威力额外提升 18% 且冷却缩减 25%（开启硬核规则时作为发动 Z 招式的必备凭证）。 |
+| ![厚底靴](./RimPoke/Textures/Things/Item/RimPoke/HeavyDutyBoots.png) | **厚底靴** | `PKC_HeavyDutyBoots` | 进化秘宝、携带物与化石 | 340 | — | 特制防滑绝缘厚底护靴！携带期间完全免疫「隐形岩」「撒菱」「毒菱」「黏黏网」全部场地陷阱的踩踏伤害与减速剧毒。 |
+| ![凸凸头盔](./RimPoke/Textures/Things/Item/RimPoke/RockyHelmet.png) | **凸凸头盔** | `PKC_RockyHelmet` | 进化秘宝、携带物与化石 | 350 | — | 布满尖锐岩石倒刺的硬壳防具！遭遇敌人近距离贴身攻击时，自动对攻击者反弹 11 点反震伤害。 |
+| ![进化奇石](./RimPoke/Textures/Things/Item/RimPoke/Eviolite.png) | **进化奇石** | `PKC_Eviolite` | 进化秘宝、携带物与化石 | 390 | — | 蕴含未完成进化潜能的神秘辉石！由仍可进化的宝可梦携带时，其物理防御与特殊防御双双暴涨至 1.45 倍！ |
+| ![气球](./RimPoke/Textures/Things/Item/RimPoke/AirBalloon.png) | **气球** | `PKC_AirBalloon` | 进化秘宝、携带物与化石 | 240 | — | 利用浮力让宝可梦悬浮离地的轻盈气球！未破损期间完全免疫地面属性招式与地表撒菱/毒菱/黏黏网；受击破损后进入短暂充气冷却恢复。 |
+| ![防尘护目镜](./RimPoke/Textures/Things/Item/RimPoke/SafetyGoggles.png) | **防尘护目镜** | `PKC_SafetyGoggles` | 进化秘宝、携带物与化石 | 310 | — | 全封闭工业滤光护目镜！携带期间免疫毒尘暴侵蚀，且免疫「催眠粉 / 孢子粉」类粉尘异常状态。 |
+| ![弱点保险](./RimPoke/Textures/Things/Item/RimPoke/WeaknessPolicy.png) | **弱点保险** | `PKC_WeaknessPolicy` | 进化秘宝、携带物与化石 | 410 | — | 逆境反杀核心单格饰品！当宝可梦被属性「效果绝佳」的招式命中后，立刻爆发剑舞物攻与特攻双重强化（附 2 小时触发冷却）。 |
+| ![达人带](./RimPoke/Textures/Things/Item/RimPoke/ExpertBelt.png) | **达人带** | `PKC_ExpertBelt` | 医疗培育与消耗品 | 360 | — | 格斗宗师穿戴的黑色历练腰带！施放「效果绝佳（克制）」的属性招式时，最终伤害额外提升 ×1.25。 |
+| ![贝壳之铃](./RimPoke/Textures/Things/Item/RimPoke/ShellBell.png) | **贝壳之铃** | `PKC_ShellBell` | 进化秘宝、携带物与化石 | 360 | — | 回荡治愈音律的海洋螺壳铃铛！每次攻击命中造成伤害后，自动抽取伤害值 22% 为自身治疗伤口（2~18 点）。 |
+| ![黑色污泥](./RimPoke/Textures/Things/Item/RimPoke/BlackSludge.png) | **黑色污泥** | `PKC_BlackSludge` | 进化秘宝、携带物与化石 | 280 | — | 剧毒系的专属恢复圣物！由毒属性宝可梦携带时每 250 ticks 高效自愈 7 点伤势；非毒系误带则会轻微蚀血。 |
+| ![广角镜](./RimPoke/Textures/Things/Item/RimPoke/WideLens.png) | **广角镜** | `PKC_WideLens` | 进化秘宝、携带物与化石 | 330 | — | 高倍率精准瞄准光学镜片！携带期间所有主动攻击招式最终稳定性与威力提升 ×1.10，远距离打击更加精准。 |
+| ![焦点镜](./RimPoke/Textures/Things/Item/RimPoke/ScopeLens.png) | **焦点镜** | `PKC_ScopeLens` | 进化秘宝、携带物与化石 | 350 | — | 洞察弱点要害的特制光学准镜！携带期间全部攻击招式要害暴击率大幅 +18%，完美契合狙击手等暴击流配置。 |
+| ![王者之证](./RimPoke/Textures/Things/Item/RimPoke/KingsRock.png) | **王者之证** | `PKC_KingsRock` | 进化秘宝、携带物与化石 | 380 | — | 兼具进化秘宝与对战畏缩的双用圣冠！携带时攻击有 15% 概率使敌人陷入畏缩硬直；亦可令呆呆兽进化为呆呆王、蚊香君进化为蚊香蛙皇。 |
+| ![火焰宝珠](./RimPoke/Textures/Things/Item/RimPoke/FlameOrb.png) | **火焰宝珠** | `PKC_FlameOrb` | 进化秘宝、携带物与化石 | 320 | — | 入战即自动为携带者点燃炙热灼伤的热能宝珠！专为「毅力」「神奇鳞片」「耐热」等反制异常的特性打造，发挥 1.40× 毅力输出爆发。 |
+| ![剧毒宝珠](./RimPoke/Textures/Things/Item/RimPoke/ToxicOrb.png) | **剧毒宝珠** | `PKC_ToxicOrb` | 进化秘宝、携带物与化石 | 320 | — | 入战即自动挂载可控轻度毒素的紫色毒核！配合「毒疗」特性可实现每 250 ticks 自动强效回血 9 点并免疫恶化；亦可用于「毅力」增伤。 |
+| ![节拍器](./RimPoke/Textures/Things/Item/RimPoke/MetronomeItem.png) | **节拍器** | `PKC_MetronomeItem` | 进化秘宝、携带物与化石 | 340 | — | 伴随连续出招节奏共鸣的战斗节拍器！连续重复使用同一招式时，每一击威力叠加 +12%（最高叠加至 +60%）。 |
+| ![光之黏土](./RimPoke/Textures/Things/Item/RimPoke/LightClay.png) | **光之黏土** | `PKC_LightClay` | 进化秘宝、携带物与化石 | 320 | — | 放大「反射壁」「光墙」「极光幕」防护力场的稀有荧光黏土！携带期间营地防壁与光墙减伤能力大幅再增强 10%。 |
+| ![炽热岩石](./RimPoke/Textures/Things/Item/RimPoke/HeatRock.png) | **炽热岩石** | `PKC_HeatRock` | 进化秘宝、携带物与化石 | 290 | — | 共鸣晴朗烈日威能的炽红火山石！晴朗白昼下施展火属性招式时威力额外增强 ×1.15。 |
+| ![潮湿岩石](./RimPoke/Textures/Things/Item/RimPoke/DampRock.png) | **潮湿岩石** | `PKC_DampRock` | 进化秘宝、携带物与化石 | 290 | — | 汇集暴雨潮气的天蓝水岩！雨雪潮湿天气下施展水属性招式时威力额外增强 ×1.15。 |
+| ![冰冷岩石](./RimPoke/Textures/Things/Item/RimPoke/IcyRock.png) | **冰冷岩石** | `PKC_IcyRock` | 进化秘宝、携带物与化石 | 290 | — | 散发极寒暴雪气息的晶蓝冰岩！下雪与严寒天候下施展冰属性招式时威力额外增强 ×1.15。 |
+| ![沙沙岩石](./RimPoke/Textures/Things/Item/RimPoke/SmoothRock.png) | **沙沙岩石** | `PKC_SmoothRock` | 进化秘宝、携带物与化石 | 290 | — | 蕴藏沙暴涡流精魄的沙金岩块！大风沙砾天候下施展岩石/地面/钢属性招式时威力额外增强 ×1.15。 |
+| ![电气球](./RimPoke/Textures/Things/Item/RimPoke/LightBall.png) | **电气球** | `PKC_LightBall` | 精灵球与捕获 | 480 | — | 专为【皮卡丘】打造的超级专属电气球！皮卡丘携带时物攻与特攻双双飙升至 1.85 倍，电光威力匹敌幻兽！ |
+| ![心之水滴](./RimPoke/Textures/Things/Item/RimPoke/SoulDew.png) | **心之水滴** | `PKC_SoulDew` | 进化秘宝、携带物与化石 | 580 | — | 蕴藏无限水都灵脉的传说晶泪！【拉帝亚斯】或【拉帝欧斯】携带时超能力/龙系招式伤害 ×1.35 且特防 ×1.25。 |
+| ![粗骨头](./RimPoke/Textures/Things/Item/RimPoke/ThickClub.png) | **粗骨头** | `PKC_ThickClub` | 进化秘宝、携带物与化石 | 420 | — | 专为【卡拉卡拉 / 嘎啦嘎啦】锻造的沉重骨棒！携带时物理攻击力暴涨至 1.80 倍！ |
+| ![腐朽剑盾圣器](./RimPoke/Textures/Things/Item/RimPoke/RustedRelic.png) | **腐朽剑盾圣器** | `PKC_RustedRelic` | 进化秘宝、携带物与化石 | 850 | — | 伽勒尔英雄苍响与藏玛然特的古老兵装结晶！【苍响】携带时物攻 ×1.45；【藏玛然特】携带时双防 ×1.45，且两者钢系技均再增强 ×1.25！ |
+| ![时空反转宝珠](./RimPoke/Textures/Things/Item/RimPoke/OriginOrb.png) | **时空反转宝珠** | `PKC_OriginOrb` | 进化秘宝、携带物与化石 | 850 | — | 统合金刚、白玉与白金三宝珠之力！【帝牙卢卡 / 帕路奇亚 / 骑拉帝纳】携带时全双防 ×1.15，且本系龙/钢/水/幽灵招式伤害 ×1.35！ |
+| ![丝绸围巾](./RimPoke/Textures/Things/Item/RimPoke/SilkScarf.png) | **丝绸围巾** | `PKC_SilkScarf` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【一般】属性招式威力额外提升 ×1.25 |
+| ![不融冰](./RimPoke/Textures/Things/Item/RimPoke/NeverMeltIce.png) | **不融冰** | `PKC_NeverMeltIce` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【冰】属性招式威力额外提升 ×1.25 |
+| ![黑带](./RimPoke/Textures/Things/Item/RimPoke/BlackBelt.png) | **黑带** | `PKC_BlackBelt` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【格斗】属性招式威力额外提升 ×1.25 |
+| ![毒针](./RimPoke/Textures/Things/Item/RimPoke/PoisonBarb.png) | **毒针** | `PKC_PoisonBarb` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【毒】属性招式威力额外提升 ×1.25 |
+| ![柔软沙子](./RimPoke/Textures/Things/Item/RimPoke/SoftSand.png) | **柔软沙子** | `PKC_SoftSand` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【地面】属性招式威力额外提升 ×1.25 |
+| ![锐利鸟嘴](./RimPoke/Textures/Things/Item/RimPoke/SharpBeak.png) | **锐利鸟嘴** | `PKC_SharpBeak` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【飞行】属性招式威力额外提升 ×1.25 |
+| ![弯曲的汤匙](./RimPoke/Textures/Things/Item/RimPoke/TwistedSpoon.png) | **弯曲的汤匙** | `PKC_TwistedSpoon` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【超能力】属性招式威力额外提升 ×1.25 |
+| ![银粉](./RimPoke/Textures/Things/Item/RimPoke/SilverPowder.png) | **银粉** | `PKC_SilverPowder` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【虫】属性招式威力额外提升 ×1.25 |
+| ![硬石头](./RimPoke/Textures/Things/Item/RimPoke/HardStone.png) | **硬石头** | `PKC_HardStone` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【岩石】属性招式威力额外提升 ×1.25 |
+| ![咒术之符](./RimPoke/Textures/Things/Item/RimPoke/SpellTag.png) | **咒术之符** | `PKC_SpellTag` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【幽灵】属性招式威力额外提升 ×1.25 |
+| ![龙之牙](./RimPoke/Textures/Things/Item/RimPoke/DragonFang.png) | **龙之牙** | `PKC_DragonFang` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【龙】属性招式威力额外提升 ×1.25 |
+| ![黑色眼镜](./RimPoke/Textures/Things/Item/RimPoke/BlackGlasses.png) | **黑色眼镜** | `PKC_BlackGlasses` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【恶】属性招式威力额外提升 ×1.25 |
+| ![金属膜](./RimPoke/Textures/Things/Item/RimPoke/MetalCoat.png) | **金属膜** | `PKC_MetalCoat` | 训练家装备与防护 | 310 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【钢】属性招式威力额外提升 ×1.25；亦可作为进化秘宝令飞天螳螂进化为巨钳螳螂、大岩蛇进化为大钢蛇！ |
+| ![妖精之羽](./RimPoke/Textures/Things/Item/RimPoke/FairyFeather.png) | **妖精之羽** | `PKC_FairyFeather` | 进化秘宝、携带物与化石 | 280 | — | 经典单格属性增强秘宝！宝可梦携带期间，所有【妖精】属性招式威力额外提升 ×1.25 |
+| ![豪华球](./RimPoke/Textures/Things/Item/RimPoke/LuxuryBall.png) | **豪华球** | `PKC_LuxuryBall` | 精灵球与捕获 | 135 | 捕获×1.25 | 缀以华丽金纹的黑曜奢华球！被它收服的宝可梦初始亲密度大幅提高，且此后所有亲密成长永久加速 1.8 倍！ |
+| ![沉重球](./RimPoke/Textures/Things/Item/RimPoke/HeavyBall.png) | **沉重球** | `PKC_HeavyBall` | 精灵球与捕获 | 115 | 捕获×1.2 | 由沉重铸铁打造的捕获球！针对高血量、进化终阶、霸主或神兽等庞然大物时捕获倍率显著提升（可达 2.5 倍）！ |
+| ![潜水球](./RimPoke/Textures/Things/Item/RimPoke/DiveBall.png) | **潜水球** | `PKC_DiveBall` | 精灵球与捕获 | 110 | 捕获×1.15 | 专为水滨与雨夜打造的海洋胶囊！面对水系宝可梦、涉水目标或下雨天时，捕获成功率飙升至 2.4 倍！ |
+| ![速度球](./RimPoke/Textures/Things/Item/RimPoke/FastBall.png) | **速度球** | `PKC_FastBall` | 精灵球与捕获 | 115 | 捕获×1.2 | 特化截击敏捷猎物的闪电型精灵球！面对基础速度种族值 ≥ 95 的高速宝可梦时捕获倍率提升至 2.5 倍！ |
+| ![月亮球](./RimPoke/Textures/Things/Item/RimPoke/MoonBall.png) | **月亮球** | `PKC_MoonBall` | 精灵球与捕获 | 120 | 捕获×1.25 | 夜晚或遇到月光血脉宝可梦时释放银辉！面对夜晚活跃野生目标、进化系或月之石关联族谱时捕获倍率高达 2.5 倍！ |
+| ![甜蜜球](./RimPoke/Textures/Things/Item/RimPoke/LoveBall.png) | **甜蜜球** | `PKC_LoveBall` | 精灵球与捕获 | 120 | 捕获×1.25 | 洋溢粉色爱心的求偶球！只要己方出战或附近有同物种的异性宝可梦在场，捕获倍率激增至 2.8 倍！ |
+| ![梦境球](./RimPoke/Textures/Things/Item/RimPoke/DreamBall.png) | **梦境球** | `PKC_DreamBall` | 精灵球与捕获 | 130 | 捕获×1.2 | 连接梦之狭缝的梦幻粉色球！目标陷入任意睡眠状态（催眠/睡觉）时捕获倍率飙升至 3.0 倍！ |
+| ![究极球](./RimPoke/Textures/Things/Item/RimPoke/BeastBall.png) | **究极球** | `PKC_BeastBall` | 精灵球与捕获 | 210 | 捕获×0.9 | 以太基金会为捕获异界威胁研发的究极胶囊！针对【究极异兽 / 悖谬宝可梦】拥有高达 3.2 倍的专属高倍率（对常规宝可梦仅 0.9 倍）。 |
+| ![HP 增强剂](./RimPoke/Textures/Things/Item/RimPoke/HPUp.png) | **HP 增强剂** | `PKC_HPUp` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【生命 (HP)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![攻击增强剂](./RimPoke/Textures/Things/Item/RimPoke/Protein.png) | **攻击增强剂** | `PKC_Protein` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【物理攻击 (Atk)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![防御增强剂](./RimPoke/Textures/Things/Item/RimPoke/Iron.png) | **防御增强剂** | `PKC_Iron` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【物理防御 (Def)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![特攻增强剂](./RimPoke/Textures/Things/Item/RimPoke/Calcium.png) | **特攻增强剂** | `PKC_Calcium` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【特殊攻击 (SpA)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![特防增强剂](./RimPoke/Textures/Things/Item/RimPoke/Zinc.png) | **特防增强剂** | `PKC_Zinc` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【特殊防御 (SpD)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![速度增强剂](./RimPoke/Textures/Things/Item/RimPoke/Carbos.png) | **速度增强剂** | `PKC_Carbos` | 进化秘宝、携带物与化石 | 78 | — | 官方高纯努力值营养剂！使用后直接为宝可梦的【敏捷速度 (Spe)】增加 +10 努力值（EV），受单项 252 / 总和 510 上限约束并提升亲密。 |
+| ![特性胶囊](./RimPoke/Textures/Things/Item/RimPoke/AbilityCapsule.png) | **特性胶囊** | `PKC_AbilityCapsule` | 医疗培育与消耗品 | 260 | — | 红蓝双色生物调节胶囊！若宝可梦具备双常规特性且当前处于常规特性，使用后立即在其官方第一特性与第二特性之间自由切换！ |
+| ![经验糖果 S](./RimPoke/Textures/Things/Item/RimPoke/ExpCandyS.png) | **经验糖果 S** | `PKC_ExpCandyS` | 医疗培育与消耗品 | 35 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +120 点实战经验值，高效实现精准等级育成与进化。 |
+| ![经验糖果 M](./RimPoke/Textures/Things/Item/RimPoke/ExpCandyM.png) | **经验糖果 M** | `PKC_ExpCandyM` | 医疗培育与消耗品 | 85 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +380 点实战经验值，高效实现精准等级育成与进化。 |
+| ![经验糖果 L](./RimPoke/Textures/Things/Item/RimPoke/ExpCandyL.png) | **经验糖果 L** | `PKC_ExpCandyL` | 医疗培育与消耗品 | 195 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +950 点实战经验值，高效实现精准等级育成与进化。 |
+| ![经验糖果 XL](./RimPoke/Textures/Things/Item/RimPoke/ExpCandyXL.png) | **经验糖果 XL** | `PKC_ExpCandyXL` | 医疗培育与消耗品 | 420 | — | 高调配结晶经验糖果！喂食己方宝可梦可立即注入 +2400 点实战经验值，高效实现精准等级育成与进化。 |
+| ![PP 全补剂](./RimPoke/Textures/Things/Item/RimPoke/MaxElixir.png) | **PP 全补剂** | `PKC_MaxElixir` | 进化秘宝、携带物与化石 | 145 | — | 紫金色强效灵力饮剂！对己方宝可梦使用后立刻刷新全部招式冷却、注满精力休息槽并治疗 20 点伤势！ |
+| ![解毒药](./RimPoke/Textures/Things/Item/RimPoke/Antidote.png) | **解毒药** | `PKC_Antidote` | 进化秘宝、携带物与化石 | 24 | — | 专门分解神经与血液毒素的便携喷雾药剂！使用后立刻清除毒素沉积与剧毒状态，并微幅恢复体力。 |
+| ![解麻药](./RimPoke/Textures/Things/Item/RimPoke/ParalyzeHeal.png) | **解麻药** | `PKC_ParalyzeHeal` | 进化秘宝、携带物与化石 | 24 | — | 快速舒缓高压电流引起的神经僵直！使用后立刻解除麻痹状态。 |
+| ![灼伤药](./RimPoke/Textures/Things/Item/RimPoke/BurnHeal.png) | **灼伤药** | `PKC_BurnHeal` | 进化秘宝、携带物与化石 | 24 | — | 清凉舒缓火伤痛楚的外用喷雾！使用后立即熄灭元素灼伤并轻柔修复患处。 |
+| ![万灵药](./RimPoke/Textures/Things/Item/RimPoke/FullHeal.png) | **万灵药** | `PKC_FullHeal` | 进化秘宝、携带物与化石 | 62 | — | 宝可梦联盟制式万能异常解药！一键彻底治愈麻痹、昏睡、剧毒、灼伤、冰冻、挑衅与灭亡之歌全部异常。 |
+| ![莓莓果](./RimPoke/Textures/Things/Item/RimPoke/RawstBerry.png) | **莓莓果** | `PKC_RawstBerry` | 树果与饮品美食 | 28 | 营养0.06 | 清冽解热的翠绿树果！携带期间如身中灼伤会自动吞食解除灼伤状态，也可随时直接装备。 |
+| ![利木果](./RimPoke/Textures/Things/Item/RimPoke/AspearBerry.png) | **利木果** | `PKC_AspearBerry` | 树果与饮品美食 | 28 | 营养0.06 | 蕴含暖意融冰的酸甜金果！携带期间如陷入极寒冰冻会自动吞食破除冰封。 |
+| ![雅驼果](./RimPoke/Textures/Things/Item/RimPoke/YacheBerry.png) | **雅驼果** | `PKC_YacheBerry` | 树果与饮品美食 | 45 | 营养0.06 | 冰系克星抗性树果！携带时若遭到【效果绝佳的冰属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
+| ![腰木果](./RimPoke/Textures/Things/Item/RimPoke/ShucaBerry.png) | **腰木果** | `PKC_ShucaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 地面克星抗性树果！携带时若遭到【效果绝佳的地面属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
+| ![洛玫果](./RimPoke/Textures/Things/Item/RimPoke/RoseliBerry.png) | **洛玫果** | `PKC_RoseliBerry` | 树果与饮品美食 | 45 | 营养0.06 | 妖精克星抗性树果！携带时若遭到【效果绝佳的妖精属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
+| ![莲蒲果](./RimPoke/Textures/Things/Item/RimPoke/ChopleBerry.png) | **莲蒲果** | `PKC_ChopleBerry` | 树果与饮品美食 | 45 | 营养0.06 | 格斗克星抗性树果！携带时若遭到【效果绝佳的格斗属性】招式命中，自动吞食并将该击伤害直接减半（一次性）！ |
+| ![枝荔果](./RimPoke/Textures/Things/Item/RimPoke/LiechiBerry.png) | **枝荔果** | `PKC_LiechiBerry` | 树果与饮品美食 | 68 | 营养0.06 | 危机逆转奇迹之果！携带者生命值跌破 35% 时自动吞食，瞬间全面激发物攻、特攻与速度三重强化（一次性）！ |
+| ![圣灰](./RimPoke/Textures/Things/Item/RimPoke/SacredAsh.png) | **圣灰** | `PKC_SacredAsh` | 进化秘宝、携带物与化石 | 1400 | — | 凤王虹光降临凝聚的究极秘宝！激活使用后立刻救起全地图所有濒死/昏迷的己方宝可梦，清除全部异常并将全伤势满额治愈！ |
+| ![黄金喷雾](./RimPoke/Textures/Things/Item/RimPoke/MaxRepel.png) | **黄金喷雾** | `PKC_MaxRepel` | 进化秘宝、携带物与化石 | 95 | — | 驱散弱小野生宝可梦的长效清香喷雾！激活后持续 12 小时令靠近己方营地的 Lv.25 以下野生宝可梦保持温顺远离（不驱赶霸主或已驯服目标）。 |
+| ![贝壳化石](./RimPoke/Textures/Things/Item/RimPoke/HelixFossil.png) | **贝壳化石** | `PKC_HelixFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【菊石兽】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![甲壳化石](./RimPoke/Textures/Things/Item/RimPoke/DomeFossil.png) | **甲壳化石** | `PKC_DomeFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【化石盔】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![秘密琥珀](./RimPoke/Textures/Things/Item/RimPoke/OldAmber.png) | **秘密琥珀** | `PKC_OldAmber` | 进化秘宝、携带物与化石 | 560 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【化石翼龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![根状化石](./RimPoke/Textures/Things/Item/RimPoke/RootFossil.png) | **根状化石** | `PKC_RootFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【触手百合】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![爪子化石](./RimPoke/Textures/Things/Item/RimPoke/ClawFossil.png) | **爪子化石** | `PKC_ClawFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【太古羽虫】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![头盖化石](./RimPoke/Textures/Things/Item/RimPoke/SkullFossil.png) | **头盖化石** | `PKC_SkullFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【头盖龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![盾甲化石](./RimPoke/Textures/Things/Item/RimPoke/ArmorFossil.png) | **盾甲化石** | `PKC_ArmorFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【盾甲龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![羽毛化石](./RimPoke/Textures/Things/Item/RimPoke/PlumeFossil.png) | **羽毛化石** | `PKC_PlumeFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【始祖小鸟】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![颚之化石](./RimPoke/Textures/Things/Item/RimPoke/JawFossil.png) | **颚之化石** | `PKC_JawFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【宝宝暴龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![鳍之化石](./RimPoke/Textures/Things/Item/RimPoke/SailFossil.png) | **鳍之化石** | `PKC_SailFossil` | 进化秘宝、携带物与化石 | 450 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【冰雪龙】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![伽勒尔复合化石](./RimPoke/Textures/Things/Item/RimPoke/GalarFossil.png) | **伽勒尔复合化石** | `PKC_GalarFossil` | 进化秘宝、携带物与化石 | 560 | — | 埋藏远古宝可梦遗传基因的珍稀化石！由殖民者开启复活序列即可将远古【雷鸟龙 / 雷鸟海兽 / 鳃鱼龙（随机）】重现于营地并直接加入队伍（若地图内建有回复机/工坊/电脑箱，出世即自带 Lv.15 与 3 项满分 31 个体值！）。可通过采矿、远征派遣或商队获得。 |
+| ![护具](./RimPoke/Textures/Things/Item/RimPoke/Protector.png) | **护具** | `PKC_Protector` | 进化秘宝、携带物与化石 | 280 | — | 坚硬无比的橙黑重装护甲！对钻角犀兽使用可进化为【超甲狂犀】。 |
+| ![电力增幅器](./RimPoke/Textures/Things/Item/RimPoke/Electirizer.png) | **电力增幅器** | `PKC_Electirizer` | 进化秘宝、携带物与化石 | 280 | — | 内部封存高能电容团的储能箱！对电击兽使用可进化为【电击魔兽】。 |
+| ![熔岩增幅器](./RimPoke/Textures/Things/Item/RimPoke/Magmarizer.png) | **熔岩增幅器** | `PKC_Magmarizer` | 进化秘宝、携带物与化石 | 280 | — | 封存地热岩浆的核心催化匣！对鸭嘴火兽使用可进化为【鸭嘴炎兽】。 |
+| ![灵界之布](./RimPoke/Textures/Things/Item/RimPoke/ReaperCloth.png) | **灵界之布** | `PKC_ReaperCloth` | 进化秘宝、携带物与化石 | 280 | — | 萦绕幽冥磷火的古老裹布！对彷徨夜灵使用可进化为【黑夜魔灵】。 |
+| ![锐利之爪](./RimPoke/Textures/Things/Item/RimPoke/RazorClaw.png) | **锐利之爪** | `PKC_RazorClaw` | 进化秘宝、携带物与化石 | 330 | — | 寒光凛冽的双用利爪！携带期间全招式暴击率额外 +12%；对狃拉使用也可触发进化为【玛狃拉】！ |
+| ![锐利之牙](./RimPoke/Textures/Things/Item/RimPoke/RazorFang.png) | **锐利之牙** | `PKC_RazorFang` | 进化秘宝、携带物与化石 | 330 | — | 锯齿般锐利的双用獠牙！携带期间攻击有 12% 概率使敌方畏缩硬直；对天蝎使用也可触发进化为【天蝎王】！ |
+| ![美丽鳞片](./RimPoke/Textures/Things/Item/RimPoke/PrismScale.png) | **美丽鳞片** | `PKC_PrismScale` | 进化秘宝、携带物与化石 | 280 | — | 折射虹彩的幻彩鱼鳞！对丑丑鱼使用即可令其绽放绝代风华进化为【美纳斯】！ |
+| ![甜甜苹果](./RimPoke/Textures/Things/Item/RimPoke/SweetApple.png) | **甜甜苹果** | `PKC_SweetApple` | 进化秘宝、携带物与化石 | 280 | — | 甜香四溢的红润果核！对啃果虫使用可进化为【丰蜜龙】。 |
+| ![酸酸苹果](./RimPoke/Textures/Things/Item/RimPoke/TartApple.png) | **酸酸苹果** | `PKC_TartApple` | 进化秘宝、携带物与化石 | 280 | — | 酸爽劲道的青翠脆果！对啃果虫使用可进化为【苹裹龙】。 |
+| ![蜜汁苹果](./RimPoke/Textures/Things/Item/RimPoke/SyrupyApple.png) | **蜜汁苹果** | `PKC_SyrupyApple` | 进化秘宝、携带物与化石 | 280 | — | 挂满金色琥珀糖浆的甜蜜奇果！可令啃果虫进化为【裹蜜虫】，或进一步催化裹蜜虫进化为【蜜集大蛇】。 |
+| ![庆祝之铠](./RimPoke/Textures/Things/Item/RimPoke/AuspiciousArmor.png) | **庆祝之铠** | `PKC_AuspiciousArmor` | 进化秘宝、携带物与化石 | 280 | — | 帕底亚古老的炽红荣耀铠甲！对炭小侍使用可进化为【红莲铠骑】。 |
+| ![咒术之铠](./RimPoke/Textures/Things/Item/RimPoke/MaliciousArmor.png) | **咒术之铠** | `PKC_MaliciousArmor` | 进化秘宝、携带物与化石 | 280 | — | 萦绕怨念紫焰的战魂铠甲！对炭小侍使用可进化为【苍炎刃鬼】。 |
+| ![黑奇石](./RimPoke/Textures/Things/Item/RimPoke/BlackAugurite.png) | **黑奇石** | `PKC_BlackAugurite` | 进化秘宝、携带物与化石 | 280 | — | 洗翠地区出土的玻璃光泽黑曜锐石！对飞天螳螂使用即可斩铁进化为【劈斧螳螂】。 |
+| ![泥炭块](./RimPoke/Textures/Things/Item/RimPoke/PeatBlock.png) | **泥炭块** | `PKC_PeatBlock` | 进化秘宝、携带物与化石 | 280 | — | 富含湿地矿质与月华灵韵的黑泥块！对圈圈熊使用即可唤醒洗翠血脉进化为【月月熊】。 |
+| ![宝可梦训练家鸭舌帽](./RimPoke/Textures/Things/Item/RimPoke/TrainerCap.png) | **宝可梦训练家鸭舌帽** | `PKC_TrainerCap` | 训练家装备与防护 | 185 | — | 经典的红白徽记训练家鸭舌帽！戴上后赋予殖民者专业训练家的气质，大幅提升动物驯服与训练成功率（+20%）、社交影响力（+12%），并在投掷任何精灵球时额外获得 ×1.15 捕获加成！ |
+| ![护林员探险风衣](./RimPoke/Textures/Things/Item/RimPoke/RangerCoat.png) | **护林员探险风衣** | `PKC_RangerCoat` | 训练家装备与防护 | 380 | — | 宝可梦联盟护林员制式外勤风衣！具备极佳的野外防寒隔热性能与基础防护力，并额外提供 +0.35 移动速度与 +18% 采矿发掘效率。 |
+| ![大木研究所白大褂](./RimPoke/Textures/Things/Item/RimPoke/ResearcherCoat.png) | **大木研究所白大褂** | `PKC_ResearcherCoat` | 训练家装备与防护 | 390 | — | 宝可梦研究所学者专属白色实验服！穿着后研究速度 +28%、药物合成速度 +25%；站在「古生物化石复活机」12 格内主持复原仪式时，更可将复原出的化石宝可梦升级为完美 5V 个体！ |
+| ![训练家共鸣腕环](./RimPoke/Textures/Things/Item/RimPoke/SynergyBracelet.png) | **训练家共鸣腕环** | `PKC_SynergyBracelet` | 训练家装备与防护 | 460 | — | 佩戴于腰带功能槽的特制波导共鸣手环！佩戴者周围 10 格内的所有己方宝可梦将源源不断获取主人的心意共振：全部招式伤害额外 +10%，且定期额外滋养亲密度！ |
+| ![远程精灵球发射器](./RimPoke/Textures/Things/Item/RimPoke/PokeBallLauncher.png) | **远程精灵球发射器** | `PKC_PokeBallLauncher` | 精灵球与捕获 | 520 | — | 佩戴于功能带槽的高压气动投球器！殖民者装备后界面立即解锁「远程发射精灵球（24格）」技能按钮，可在安全距离之外选择营地中的任意一种精灵球直接高速射向目标野生宝可梦完成收服（不占用主手武器槽）！ |
+| ![波导训练家指挥哨](./RimPoke/Textures/Things/Item/RimPoke/AuraCommandWhistle.png) | **波导训练家指挥哨** | `PKC_AuraCommandWhistle` | 训练家装备与防护 | 540 | — | 蕴含波导亲和音律的黄金战术指挥哨！穿戴在功能腰带槽上时可随时吹响：①「波导集结」瞬间令所有己方伙伴切换跟随并奔向身边护主；②「波导振奋」全图治愈所有己方宝可梦 25 点伤势并赋予特训激励（冷却 6h）！ |
+| ![帕底亚秘传·闪光三明治](./RimPoke/Textures/Things/Item/RimPoke/SandwichSparkling.png) | **帕底亚秘传·闪光三明治** | `PKC_Sandwich_Sparkling` | 树果与饮品美食 | 320 | 营养0.9 | 加入闪耀调料烤制的黄金三明治！食用后补满饱食并全图开启 12 小时【闪光遭遇力】：期间生成的所有野生宝可梦闪光率提升至 2.5 倍！ |
+| ![帕底亚风味·捕获三明治](./RimPoke/Textures/Things/Item/RimPoke/SandwichCatching.png) | **帕底亚风味·捕获三明治** | `PKC_Sandwich_Catching` | 树果与饮品美食 | 190 | 营养0.9 | 散发光洁果香的双层夹心三明治！食用后补满饱食并全图开启 12 小时【捕获力 Lv.3】：所有精灵球投掷捕获得率额外提升 ×1.35！ |
+| ![帕底亚高能·经验三明治](./RimPoke/Textures/Things/Item/RimPoke/SandwichExp.png) | **帕底亚高能·经验三明治** | `PKC_Sandwich_Exp` | 树果与饮品美食 | 185 | 营养0.9 | 融合吉利营养蛋与鲜甜牛奶的高能三明治！食用后补满饱食并全图开启 12 小时【经验力 Lv.3】：全队宝可梦战斗与劳作经验获取 ×1.50！ |
+| ![帕底亚探索·掉宝三明治](./RimPoke/Textures/Things/Item/RimPoke/SandwichItemDrop.png) | **帕底亚探索·掉宝三明治** | `PKC_Sandwich_ItemDrop` | 树果与饮品美食 | 195 | 营养0.9 | 风味醇厚的冒险野餐三明治！食用后补满饱食并全图开启 12 小时【掉宝力 Lv.3】：宝可梦采矿寻化石、牧场刨宝及捡拾触发概率大幅提升！ |
+| ![帕底亚诱香·遭遇三明治](./RimPoke/Textures/Things/Item/RimPoke/SandwichEncounter.png) | **帕底亚诱香·遭遇三明治** | `PKC_Sandwich_Encounter` | 树果与饮品美食 | 240 | 营养0.9 | 弥漫浓郁花果甜香的野餐大三明治！激活后立刻向四周散发诱人芳香，吸引 3~5 只原生野生宝可梦（附 15% 闪光几率）温和来到营地地图！ |
+| ![宝可梦柔丝](./RimPoke/Textures/Things/Item/RimPoke/PokemonSilk.png) | **宝可梦柔丝** | `PKC_PokemonSilk` | 进化秘宝、携带物与化石 | 12 | — | 虫系宝可梦日常吐丝分泌出的高韧性光泽银丝。质地轻盈且自带微弱元素隔绝特性，可用于营地工坊织造高性能丝绸防护风衣。 |
+| ![宝可梦丝绸防护大衣](./RimPoke/Textures/Things/Item/RimPoke/SilkTrainerCoat.png) | **宝可梦丝绸防护大衣** | `PKC_SilkTrainerCoat` | 训练家装备与防护 | 620 | — | 使用宝可梦柔丝与金丝精密织造的高级训练家外衣！兼顾卓越的冷暖隔热、毒素抗性与利器钝击减伤，并小幅提高移速与驯兽成功率。 |
+| ![树果活力饮](./RimPoke/Textures/Things/Item/RimPoke/BerryVitalityDrink.png) | **树果活力饮** | `PKC_BerryVitalityDrink` | 树果与饮品美食 | 110 | 营养0.35 | 由大奶罐鲜奶与新鲜树果酿制的无成瘾甘醇活力特饮！兼具优良贸易价值，饮用或激活后可恢复大量娱乐值、提振心情并小幅愈合轻伤。 |
+| ![抗毒血清素](./RimPoke/Textures/Things/Item/RimPoke/AntidoteSerum.png) | **抗毒血清素** | `PKC_AntidoteSerum` | 医疗培育与消耗品 | 85 | — | 毒系宝可梦与营地制药台协同提纯的非杀生特种生物抗毒血清。注射后可立刻清排体内毒性积累，并大幅加速瘟疫、疟疾与感染等疾病的免疫生成进度（+35%）！ |
+| ![安神花粉](./RimPoke/Textures/Things/Item/RimPoke/CalmingPollen.png) | **安神花粉** | `PKC_CalmingPollen` | 医疗培育与消耗品 | 65 | — | 草系与妖精系宝可梦采集调制的温柔芳疗香粉。使用后不仅能抚平殖民者的疲惫与焦躁，还能同时舒缓并治愈周围 6 格内所有宝可梦伙伴的轻度战斗劳损！ |
+| ![狩猎球](./RimPoke/Textures/Things/Item/RimPoke/SafariBall.png) | **狩猎球** | `PKC_SafariBall` | 精灵球与捕获 | 95 | 捕获×1.5 | 狩猎地带经典迷彩精灵球！在温带森林、草原与荒野生态中捕获野生宝可梦效率极佳（倍率 ×1.5）。 |
+| ![竞赛球](./RimPoke/Textures/Things/Item/RimPoke/SportBall.png) | **竞赛球** | `PKC_SportBall` | 精灵球与捕获 | 95 | 捕获×1.5 | 捕虫大赛纪念红白精灵球！对虫系与森林敏捷宝可梦捕获加成显著（倍率 ×1.5）。 |
+| ![诱饵球](./RimPoke/Textures/Things/Item/RimPoke/LureBall.png) | **诱饵球** | `PKC_LureBall` | 精灵球与捕获 | 105 | 捕获×1.8 | 专为水域垂钓与滨水捕猎设计的诱饵精灵球！对水系与钓竿引出的野生宝可梦捕获率极高（倍率 ×1.8）。 |
+| ![公园球](./RimPoke/Textures/Things/Item/RimPoke/ParkBall.png) | **公园球** | `PKC_ParkBall` | 精灵球与捕获 | 680 | 捕获×6(必中) | 伙伴公园专用黄金纪念球！拥有极高稳定度与必中捕获效能，适合珍稀伙伴保护收容。 |
+| ![珍贵球](./RimPoke/Textures/Things/Item/RimPoke/CherishBall.png) | **珍贵球** | `PKC_CherishBall` | 精灵球与捕获 | 420 | 捕获×2.2 | 通体绯红的典藏级珍贵球！收服的宝可梦拥有极佳初始信赖度（倍率 ×2.2）。 |
+| ![飞梭球](./RimPoke/Textures/Things/Item/RimPoke/FeatherBall.png) | **飞梭球** | `PKC_FeatherBall` | 精灵球与捕获 | 110 | 捕获×1.6 | 洗翠古法轻羽精灵球！适合在开阔地形高速投掷捕捉飞行系与轻盈目标（倍率 ×1.6）。 |
+| ![飞翼球](./RimPoke/Textures/Things/Item/RimPoke/WingBall.png) | **飞翼球** | `PKC_WingBall` | 精灵球与捕获 | 155 | 捕获×2 | 洗翠进阶飞翼精灵球！流线羽翼造型令远距离投掷捕获稳定性大幅提升（倍率 ×2.0）。 |
+| ![喷射球](./RimPoke/Textures/Things/Item/RimPoke/JetBall.png) | **喷射球** | `PKC_JetBall` | 精灵球与捕获 | 230 | 捕获×2.5 | 洗翠最高规格喷射精灵球！超高速笔直飞行，轻松收服高阶高速野生目标（倍率 ×2.5）。 |
+| ![巨重球](./RimPoke/Textures/Things/Item/RimPoke/GigatonBall.png) | **巨重球** | `PKC_GigatonBall` | 精灵球与捕获 | 230 | 捕获×2.6 | 洗翠沉重球终极上位！以精铁铸造，针对大型、重甲与霸主级野生宝可梦发挥压倒性捕获倍率（×2.6）。 |
+| ![起源球](./RimPoke/Textures/Things/Item/RimPoke/OriginBall.png) | **起源球** | `PKC_OriginBall` | 精灵球与捕获 | 1500 | 捕获×10(必中) | 镌刻洗翠神奥起源纹章的神圣精灵球！拥有 100% 必中捕获力量，连时空传说神兽亦可收入囊中。 |
+| ![奇异球](./RimPoke/Textures/Things/Item/RimPoke/StrangeBall.png) | **奇异球** | `PKC_StrangeBall` | 精灵球与捕获 | 180 | 捕获×2.1 | 跨越时空的翡翠奇异精灵球！面对图鉴尚未登录的罕见外来宝可梦时捕获效率显著提升（倍率 ×2.1）。 |
+| ![升级数据](./RimPoke/Textures/Things/Item/RimPoke/Upgrade.png) | **升级数据** | `PKC_Upgrade` | 进化秘宝、携带物与化石 | 240 | — | 西尔佛公司研发的透明数据盘！可催化多边兽进化为多边兽２型。 |
+| ![可疑补丁](./RimPoke/Textures/Things/Item/RimPoke/DubiousDisc.png) | **可疑补丁** | `PKC_DubiousDisc` | 进化秘宝、携带物与化石 | 280 | — | 内部充斥奇异加密代码的数据盘！可催化多边兽２型进化为多边兽Ｚ。 |
+| ![深海之牙](./RimPoke/Textures/Things/Item/RimPoke/DeepSeaTooth.png) | **深海之牙** | `PKC_DeepSeaTooth` | 进化秘宝、携带物与化石 | 260 | — | 闪烁寒光的深海利齿！可催化珍珠贝进化为猎斑鱼。 |
+| ![深海之鳞](./RimPoke/Textures/Things/Item/RimPoke/DeepSeaScale.png) | **深海之鳞** | `PKC_DeepSeaScale` | 进化秘宝、携带物与化石 | 260 | — | 流淌梦幻粉彩的深海柔鳞！可催化珍珠贝进化为樱花鱼。 |
+| ![龙之鳞片](./RimPoke/Textures/Things/Item/RimPoke/DragonScale.png) | **龙之鳞片** | `PKC_DragonScale` | 进化秘宝、携带物与化石 | 260 | — | 坚硬而闪耀湛蓝光泽的古龙鳞片！可催化海刺龙进化为刺龙王。 |
+| ![香袋](./RimPoke/Textures/Things/Item/RimPoke/Sachet.png) | **香袋** | `PKC_Sachet` | 进化秘宝、携带物与化石 | 240 | — | 装满馥郁花香的粉红锦囊！可催化粉香香进化为芳香精。 |
+| ![泡沫奶油](./RimPoke/Textures/Things/Item/RimPoke/WhippedDream.png) | **泡沫奶油** | `PKC_WhippedDream` | 进化秘宝、携带物与化石 | 240 | — | 蓬松香甜的梦幻奶油！可催化绵绵泡芙进化为胖甜妮。 |
+| ![草莓糖饰](./RimPoke/Textures/Things/Item/RimPoke/StrawberrySweet.png) | **草莓糖饰** | `PKC_StrawberrySweet` | 进化秘宝、携带物与化石 | 220 | — | 鲜红甘甜的草莓造型糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![爱心糖饰](./RimPoke/Textures/Things/Item/RimPoke/LoveSweet.png) | **爱心糖饰** | `PKC_LoveSweet` | 进化秘宝、携带物与化石 | 220 | — | 浪漫粉嫩的爱心糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![莓果糖饰](./RimPoke/Textures/Things/Item/RimPoke/BerrySweet.png) | **莓果糖饰** | `PKC_BerrySweet` | 树果与饮品美食 | 220 | — | 清新蓝莓造型糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![三叶草糖饰](./RimPoke/Textures/Things/Item/RimPoke/CloverSweet.png) | **三叶草糖饰** | `PKC_CloverSweet` | 进化秘宝、携带物与化石 | 220 | — | 象征幸运的三叶草糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![花朵糖饰](./RimPoke/Textures/Things/Item/RimPoke/FlowerSweet.png) | **花朵糖饰** | `PKC_FlowerSweet` | 进化秘宝、携带物与化石 | 220 | — | 明媚向阳的花朵糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![星星糖饰](./RimPoke/Textures/Things/Item/RimPoke/StarSweet.png) | **星星糖饰** | `PKC_StarSweet` | 进化秘宝、携带物与化石 | 220 | — | 璀璨耀眼的星形糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![蝴蝶结糖饰](./RimPoke/Textures/Things/Item/RimPoke/RibbonSweet.png) | **蝴蝶结糖饰** | `PKC_RibbonSweet` | 进化秘宝、携带物与化石 | 220 | — | 典雅精致的蝴蝶结糖饰！可催化小仙奶进化为霜奶仙。 |
+| ![伽勒尔豆蔻手环](./RimPoke/Textures/Things/Item/RimPoke/GalaricaCuff.png) | **伽勒尔豆蔻手环** | `PKC_GalaricaCuff` | 进化秘宝、携带物与化石 | 260 | — | 以伽勒尔豆蔻枝条编织的手环！可催化呆呆兽开启铠岛分支进化。 |
+| ![伽勒尔豆蔻花环](./RimPoke/Textures/Things/Item/RimPoke/GalaricaWreath.png) | **伽勒尔豆蔻花环** | `PKC_GalaricaWreath` | 进化秘宝、携带物与化石 | 260 | — | 以伽勒尔豆蔻编织的冠冕花环！可催化呆呆兽开启王冠雪原分支进化。 |
+| ![破裂的茶壶](./RimPoke/Textures/Things/Item/RimPoke/CrackedPot.png) | **破裂的茶壶** | `PKC_CrackedPot` | 进化秘宝、携带物与化石 | 240 | — | 带有古朴裂纹的陶制茶壶！可催化来悲茶进化为怖思壶。 |
+| ![缺损的茶壶](./RimPoke/Textures/Things/Item/RimPoke/ChippedPot.png) | **缺损的茶壶** | `PKC_ChippedPot` | 进化秘宝、携带物与化石 | 280 | — | 印有真品落款的古董茶壶！可催化来悲茶进化为真品怖思壶。 |
+| ![凡作茶碗](./RimPoke/Textures/Things/Item/RimPoke/UnremarkableTeacup.png) | **凡作茶碗** | `PKC_UnremarkableTeacup` | 进化秘宝、携带物与化石 | 240 | — | 温润素雅的抹茶茶碗！可催化斯魔茶进化为来悲粗茶。 |
+| ![杰作茶碗](./RimPoke/Textures/Things/Item/RimPoke/MasterpieceTeacup.png) | **杰作茶碗** | `PKC_MasterpieceTeacup` | 进化秘宝、携带物与化石 | 280 | — | 名匠手作的传世茶碗！可催化斯魔茶进化为杰作来悲粗茶。 |
+| ![复合金属](./RimPoke/Textures/Things/Item/RimPoke/MetalAlloy.png) | **复合金属** | `PKC_MetalAlloy` | 进化秘宝、携带物与化石 | 320 | — | 蓝莓学院精炼的高强度合金！可催化铝钢龙进化为铝钢桥龙。 |
+| ![碧草面具](./RimPoke/Textures/Things/Item/RimPoke/TealMask.png) | **碧草面具** | `PKC_TealMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的碧草面具！可单格携带，携带期间草属性招式威力额外 ×1.22 并呼应「面影辉映」。 |
+| ![水井面具](./RimPoke/Textures/Things/Item/RimPoke/WellspringMask.png) | **水井面具** | `PKC_WellspringMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的水井面具！可单格携带，携带期间水属性招式威力额外 ×1.22。 |
+| ![火灶面具](./RimPoke/Textures/Things/Item/RimPoke/HearthflameMask.png) | **火灶面具** | `PKC_HearthflameMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的火灶面具！可单格携带，携带期间火属性招式威力额外 ×1.22。 |
+| ![础石面具](./RimPoke/Textures/Things/Item/RimPoke/CornerstoneMask.png) | **础石面具** | `PKC_CornerstoneMask` | 进化秘宝、携带物与化石 | 420 | — | 厄诡椪的础石面具！可单格携带，携带期间岩石属性招式威力额外 ×1.22。 |
+| ![背盖化石](./RimPoke/Textures/Things/Item/RimPoke/CoverFossil.png) | **背盖化石** | `PKC_CoverFossil` | 进化秘宝、携带物与化石 | 450 | — | 合众地区远古海龟的完整甲壳化石！可在古生物化石复活机中唤醒【原盖海龟】！ |
+| ![驱劲能量](./RimPoke/Textures/Things/Item/RimPoke/BoosterEnergy.png) | **驱劲能量** | `PKC_BoosterEnergy` | 进化秘宝、携带物与化石 | 380 | — | 蕴含第零区奇异能量的晶体胶囊！携带后激发悖谬/潜能共鸣，所有攻击招式威力提升 ×1.25！ |
+| ![密探斗篷](./RimPoke/Textures/Things/Item/RimPoke/CovertCloak.png) | **密探斗篷** | `PKC_CovertCloak` | 进化秘宝、携带物与化石 | 340 | — | 隔绝异能波动的隐秘披风！携带期间免疫敌方招式附带的追加异常与削弱。 |
+| ![清净坠饰](./RimPoke/Textures/Things/Item/RimPoke/ClearAmulet.png) | **清净坠饰** | `PKC_ClearAmulet` | 进化秘宝、携带物与化石 | 350 | — | 晶莹剔透的净心护符！携带期间彻底防止自身能力被敌方威吓或减益招式降低。 |
+| ![逃脱按键](./RimPoke/Textures/Things/Item/RimPoke/EjectButton.png) | **逃脱按键** | `PKC_EjectButton` | 进化秘宝、携带物与化石 | 280 | — | 本土化紧急脱战按键！携带者受重击时触发应急防卫与加速脱离。 |
+| ![避难背包](./RimPoke/Textures/Things/Item/RimPoke/EjectPack.png) | **避难背包** | `PKC_EjectPack` | 进化秘宝、携带物与化石 | 290 | — | 本土化战术撤离背包！能力受压制时提供迅速机动力以重整阵型。 |
+| ![红牌](./RimPoke/Textures/Things/Item/RimPoke/RedCard.png) | **红牌** | `PKC_RedCard` | 进化秘宝、携带物与化石 | 280 | — | 警示红牌！受击时震慑并击退贴身攻击的敌方目标。 |
+| ![电气种子](./RimPoke/Textures/Things/Item/RimPoke/ElectricSeed.png) | **电气种子** | `PKC_ElectricSeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣电气场地的蓄电种子！在电气场地或雷暴中大幅强化防御护体。 |
+| ![青草种子](./RimPoke/Textures/Things/Item/RimPoke/GrassySeed.png) | **青草种子** | `PKC_GrassySeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣青草场地的生机种子！在青草场地或森林中强化物理防御。 |
+| ![薄雾种子](./RimPoke/Textures/Things/Item/RimPoke/MistySeed.png) | **薄雾种子** | `PKC_MistySeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣薄雾场地的柔雾种子！在薄雾场地中强化特殊防御。 |
+| ![精神种子](./RimPoke/Textures/Things/Item/RimPoke/PsychicSeed.png) | **精神种子** | `PKC_PsychicSeed` | 进化秘宝、携带物与化石 | 220 | — | 共鸣精神场地的念力种子！在精神场地中强化特殊防御。 |
+| ![喉咙喷雾](./RimPoke/Textures/Things/Item/RimPoke/ThroatSpray.png) | **喉咙喷雾** | `PKC_ThroatSpray` | 进化秘宝、携带物与化石 | 310 | — | 润喉扩音喷雾！携带期间大幅增幅特殊招式与声音招式威力 ×1.20。 |
+| ![机变骰子](./RimPoke/Textures/Things/Item/RimPoke/LoadedDice.png) | **机变骰子** | `PKC_LoadedDice` | 进化秘宝、携带物与化石 | 360 | — | 灌铅战术骰子！携带期间连续多段攻击稳定性飙升，招式综合威力提升 ×1.18！ |
+| ![拳击手套](./RimPoke/Textures/Things/Item/RimPoke/PunchingGlove.png) | **拳击手套** | `PKC_PunchingGlove` | 进化秘宝、携带物与化石 | 340 | — | 格斗冠军护拳手套！携带期间物理与拳类招式威力提升 ×1.18 且规避部分反伤。 |
+| ![力量香草](./RimPoke/Textures/Things/Item/RimPoke/PowerHerb.png) | **力量香草** | `PKC_PowerHerb` | 进化秘宝、携带物与化石 | 310 | — | 凝聚太阳灵气的力量香草！大幅缩短蓄力大招前摇并使攻击威力提升 ×1.16。 |
+| ![白色香草](./RimPoke/Textures/Things/Item/RimPoke/WhiteHerb.png) | **白色香草** | `PKC_WhiteHerb` | 进化秘宝、携带物与化石 | 260 | — | 纯白净化香草！携带期间自动中和并恢复被削弱的战斗能力。 |
+| ![心灵香草](./RimPoke/Textures/Things/Item/RimPoke/MentalHerb.png) | **心灵香草** | `PKC_MentalHerb` | 进化秘宝、携带物与化石 | 260 | — | 宁神静气的心灵香草！可解除挑衅、混乱与精神干扰异常。 |
+| ![大地膜](./RimPoke/Textures/Things/Item/RimPoke/TerrainExtender.png) | **大地膜** | `PKC_TerrainExtender` | 进化秘宝、携带物与化石 | 320 | — | 凝聚大地脉络的能量薄膜！延长己方展开的四大场地持续时间。 |
+| ![紧缠钩爪](./RimPoke/Textures/Things/Item/RimPoke/GripClaw.png) | **紧缠钩爪** | `PKC_GripClaw` | 进化秘宝、携带物与化石 | 290 | — | 带倒钩的束缚爪套！强化缠绕、漩涡、流沙等持续束缚招式的压制力。 |
+| ![束缚带](./RimPoke/Textures/Things/Item/RimPoke/BindingBand.png) | **束缚带** | `PKC_BindingBand` | 进化秘宝、携带物与化石 | 290 | — | 高弹力战术束缚带！显著强化持续束缚类技能的每跳侵蚀伤害。 |
+| ![铁球](./RimPoke/Textures/Things/Item/RimPoke/IronBall.png) | **铁球** | `PKC_IronBall` | 精灵球与捕获 | 240 | — | 沉重无比的精铁镇压球！降低移速但令携带者稳扎大地、增强重压抗性。 |
+| ![后攻之尾](./RimPoke/Textures/Things/Item/RimPoke/LaggingTail.png) | **后攻之尾** | `PKC_LaggingTail` | 进化秘宝、携带物与化石 | 220 | — | 沉甸甸的配重尾巴！适合后手反击战术与空间阵地队配置。 |
+| ![附着针](./RimPoke/Textures/Things/Item/RimPoke/StickyBarb.png) | **附着针** | `PKC_StickyBarb` | 进化秘宝、携带物与化石 | 260 | — | 带有粘性毒刺的荆棘针！遭遇近战接触时反刺敌方目标。 |
+| ![飞行宝石](./RimPoke/Textures/Things/Item/RimPoke/FlyingGem.png) | **飞行宝石** | `PKC_FlyingGem` | 进化秘宝、携带物与化石 | 320 | — | 蕴含澄澈疾风之力的结晶宝石！携带期间飞行属性招式威力大幅提升 ×1.35！ |
+| ![火焰卡带](./RimPoke/Textures/Things/Item/RimPoke/BurnDrive.png) | **火焰卡带** | `PKC_BurnDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用火焰卡带！携带期间火属性招式与科技光炮威力提升 ×1.25！ |
+| ![闪电卡带](./RimPoke/Textures/Things/Item/RimPoke/ShockDrive.png) | **闪电卡带** | `PKC_ShockDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用闪电卡带！携带期间电属性招式与科技光炮威力提升 ×1.25！ |
+| ![冰冻卡带](./RimPoke/Textures/Things/Item/RimPoke/ChillDrive.png) | **冰冻卡带** | `PKC_ChillDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用冰冻卡带！携带期间冰属性招式与科技光炮威力提升 ×1.25！ |
+| ![水流卡带](./RimPoke/Textures/Things/Item/RimPoke/DouseDrive.png) | **水流卡带** | `PKC_DouseDrive` | 进化秘宝、携带物与化石 | 380 | — | 盖诺赛克特专用水流卡带！携带期间水属性招式与科技光炮威力提升 ×1.25！ |
+| ![异奇果](./RimPoke/Textures/Things/Item/RimPoke/FigyBerry.png) | **异奇果** | `PKC_FigyBerry` | 树果与饮品美食 | 42 | 营养0.06 | 火辣半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![勿花果](./RimPoke/Textures/Things/Item/RimPoke/WikiBerry.png) | **勿花果** | `PKC_WikiBerry` | 树果与饮品美食 | 42 | 营养0.06 | 涩香半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![芒芒果](./RimPoke/Textures/Things/Item/RimPoke/MagoBerry.png) | **芒芒果** | `PKC_MagoBerry` | 树果与饮品美食 | 42 | 营养0.06 | 甜润半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![乐芭果](./RimPoke/Textures/Things/Item/RimPoke/AguavBerry.png) | **乐芭果** | `PKC_AguavBerry` | 树果与饮品美食 | 42 | 营养0.06 | 清苦半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![芭亚果](./RimPoke/Textures/Things/Item/RimPoke/IapapaBerry.png) | **芭亚果** | `PKC_IapapaBerry` | 树果与饮品美食 | 42 | 营养0.06 | 酸爽半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![巧可果](./RimPoke/Textures/Things/Item/RimPoke/OccaBerry.png) | **巧可果** | `PKC_OccaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 火系克星抗性果！携带时遭到效果绝佳的【火】属性命中，自动吞食令该击伤害减半！ |
+| ![千香果](./RimPoke/Textures/Things/Item/RimPoke/PasshoBerry.png) | **千香果** | `PKC_PasshoBerry` | 树果与饮品美食 | 45 | 营养0.06 | 水系克星抗性果！携带时遭到效果绝佳的【水】属性命中，自动吞食令该击伤害减半！ |
+| ![烛木果](./RimPoke/Textures/Things/Item/RimPoke/WacanBerry.png) | **烛木果** | `PKC_WacanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 电系克星抗性果！携带时遭到效果绝佳的【电】属性命中，自动吞食令该击伤害减半！ |
+| ![罗子果](./RimPoke/Textures/Things/Item/RimPoke/RindoBerry.png) | **罗子果** | `PKC_RindoBerry` | 树果与饮品美食 | 45 | 营养0.06 | 草系克星抗性果！携带时遭到效果绝佳的【草】属性命中，自动吞食令该击伤害减半！ |
+| ![通通果](./RimPoke/Textures/Things/Item/RimPoke/KebiaBerry.png) | **通通果** | `PKC_KebiaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 毒系克星抗性果（福禄/通通果）！携带时遭到效果绝佳的【毒】属性命中，自动吞食令伤害减半！ |
+| ![棱瓜果](./RimPoke/Textures/Things/Item/RimPoke/CobaBerry.png) | **棱瓜果** | `PKC_CobaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 飞行克星抗性果！携带时遭到效果绝佳的【飞行】属性命中，自动吞食令伤害减半！ |
+| ![福禄果](./RimPoke/Textures/Things/Item/RimPoke/PayapaBerry.png) | **福禄果** | `PKC_PayapaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 超能力克星抗性果！携带时遭到效果绝佳的【超能力】属性命中，自动吞食令伤害减半！ |
+| ![扁樱果](./RimPoke/Textures/Things/Item/RimPoke/TangaBerry.png) | **扁樱果** | `PKC_TangaBerry` | 树果与饮品美食 | 45 | 营养0.06 | 虫系克星抗性果！携带时遭到效果绝佳的【虫】属性命中，自动吞食令伤害减半！ |
+| ![草蚕果](./RimPoke/Textures/Things/Item/RimPoke/ChartiBerry.png) | **草蚕果** | `PKC_ChartiBerry` | 树果与饮品美食 | 45 | 营养0.06 | 岩石克星抗性果！携带时遭到效果绝佳的【岩石】属性命中，自动吞食令伤害减半！ |
+| ![佛手果](./RimPoke/Textures/Things/Item/RimPoke/KasibBerry.png) | **佛手果** | `PKC_KasibBerry` | 树果与饮品美食 | 45 | 营养0.06 | 幽灵克星抗性果！携带时遭到效果绝佳的【幽灵】属性命中，自动吞食令伤害减半！ |
+| ![莓榴果](./RimPoke/Textures/Things/Item/RimPoke/HabanBerry.png) | **莓榴果** | `PKC_HabanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 龙系克星抗性果！携带时遭到效果绝佳的【龙】属性命中，自动吞食令伤害减半！ |
+| ![刺耳果](./RimPoke/Textures/Things/Item/RimPoke/ColburBerry.png) | **刺耳果** | `PKC_ColburBerry` | 树果与饮品美食 | 45 | 营养0.06 | 恶系克星抗性果！携带时遭到效果绝佳的【恶】属性命中，自动吞食令伤害减半！ |
+| ![霹雳果](./RimPoke/Textures/Things/Item/RimPoke/BabiriBerry.png) | **霹雳果** | `PKC_BabiriBerry` | 树果与饮品美食 | 45 | 营养0.06 | 钢系克星抗性果！携带时遭到效果绝佳的【钢】属性命中，自动吞食令伤害减半！ |
+| ![灯浆果](./RimPoke/Textures/Things/Item/RimPoke/ChilanBerry.png) | **灯浆果** | `PKC_ChilanBerry` | 树果与饮品美食 | 45 | 营养0.06 | 一般属性抗性果！携带时遭到【一般】属性高威招式命中，自动吞食令伤害减半！ |
+| ![龙睛果](./RimPoke/Textures/Things/Item/RimPoke/GanlonBerry.png) | **龙睛果** | `PKC_GanlonBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机防御强化果！血量危急时自动吞食大幅提升物理防御。 |
+| ![沙鳞果](./RimPoke/Textures/Things/Item/RimPoke/SalacBerry.png) | **沙鳞果** | `PKC_SalacBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机加速果！血量危急时自动吞食大幅提升移动与出手速度。 |
+| ![龙火果](./RimPoke/Textures/Things/Item/RimPoke/PetayaBerry.png) | **龙火果** | `PKC_PetayaBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机特攻强化果！血量危急时自动吞食大幅提升特殊攻击。 |
+| ![杏仔果](./RimPoke/Textures/Things/Item/RimPoke/ApicotBerry.png) | **杏仔果** | `PKC_ApicotBerry` | 树果与饮品美食 | 65 | 营养0.06 | 危机特防强化果！血量危急时自动吞食大幅提升特殊防御。 |
+| ![兰萨果](./RimPoke/Textures/Things/Item/RimPoke/LansatBerry.png) | **兰萨果** | `PKC_LansatBerry` | 树果与饮品美食 | 78 | 营养0.06 | 传奇会心危机果！血量危急时大幅提升全招式要害暴击率。 |
+| ![星桃果](./RimPoke/Textures/Things/Item/RimPoke/StarfBerry.png) | **星桃果** | `PKC_StarfBerry` | 树果与饮品美食 | 85 | 营养0.06 | 星辰潜能果！血量危急时大幅激发随机核心能力暴涨。 |
+| ![释陀果](./RimPoke/Textures/Things/Item/RimPoke/CustapBerry.png) | **释陀果** | `PKC_CustapBerry` | 树果与饮品美食 | 72 | 营养0.06 | 先制反击果！血量危急时抢占先机迅速施放下一招。 |
+| ![嘉珍果](./RimPoke/Textures/Things/Item/RimPoke/JabocaBerry.png) | **嘉珍果** | `PKC_JabocaBerry` | 树果与饮品美食 | 68 | 营养0.06 | 物理反震果！承受物理攻击时对袭击者造成反震伤害。 |
+| ![雾莲果](./RimPoke/Textures/Things/Item/RimPoke/RowapBerry.png) | **雾莲果** | `PKC_RowapBerry` | 树果与饮品美食 | 68 | 营养0.06 | 特殊反震果！承受特殊攻击时对袭击者造成反震伤害。 |
+| ![亚开果](./RimPoke/Textures/Things/Item/RimPoke/KeeBerry.png) | **亚开果** | `PKC_KeeBerry` | 树果与饮品美食 | 64 | 营养0.06 | 受击固防果！承受物理攻击后立刻提升自身物理防御。 |
+| ![香罗果](./RimPoke/Textures/Things/Item/RimPoke/MarangaBerry.png) | **香罗果** | `PKC_MarangaBerry` | 树果与饮品美食 | 64 | 营养0.06 | 受击固抗果！承受特殊攻击后立刻提升自身特殊防御。 |
+| ![榴石果](./RimPoke/Textures/Things/Item/RimPoke/PomegBerry.png) | **榴石果** | `PKC_PomegBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【生命 HP】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![藻根果](./RimPoke/Textures/Things/Item/RimPoke/KelpsyBerry.png) | **藻根果** | `PKC_KelpsyBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【物攻 Atk】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![比巴果](./RimPoke/Textures/Things/Item/RimPoke/QualotBerry.png) | **比巴果** | `PKC_QualotBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【物防 Def】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![哈密果](./RimPoke/Textures/Things/Item/RimPoke/HondewBerry.png) | **哈密果** | `PKC_HondewBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【特攻 SpA】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![葡葡果](./RimPoke/Textures/Things/Item/RimPoke/GrepaBerry.png) | **葡葡果** | `PKC_GrepaBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【特防 SpD】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![茄番果](./RimPoke/Textures/Things/Item/RimPoke/TamatoBerry.png) | **茄番果** | `PKC_TamatoBerry` | 树果与饮品美食 | 32 | 营养0.06 | 清空【速度 Spe】努力值 -10 并大幅提升 +20 亲密度的经典培育树果！ |
+| ![愤怒馒头](./RimPoke/Textures/Things/Item/RimPoke/RageCandyBar.png) | **愤怒馒头** | `PKC_RageCandyBar` | 医疗培育与消耗品 | 36 | 营养0.55 | 城都卡吉镇名产点心！酥香可口，既能充饥提振心情，也能清除伙伴异常状态。 |
+| ![釜炎仙贝](./RimPoke/Textures/Things/Item/RimPoke/LavaCookie.png) | **釜炎仙贝** | `PKC_LavaCookie` | 进化秘宝、携带物与化石 | 38 | 营养0.55 | 丰缘釜炎镇温泉名点！温暖辛香，富含营养并舒缓身心异常。 |
+| ![森之羊羹](./RimPoke/Textures/Things/Item/RimPoke/OldGateau.png) | **森之羊羹** | `PKC_OldGateau` | 进化秘宝、携带物与化石 | 40 | 营养0.6 | 神奥百代森林秘传甜点！细腻绵密，能迅速安抚疲惫与负面状态。 |
+| ![飞云冰淇淋](./RimPoke/Textures/Things/Item/RimPoke/Casteliacone.png) | **飞云冰淇淋** | `PKC_Casteliacone` | 进化秘宝、携带物与化石 | 42 | 营养0.58 | 合众飞云市人气甜筒！炎夏食用清凉舒爽，瞬间驱散燥热与异常。 |
+| ![密阿雷格雷派饼](./RimPoke/Textures/Things/Item/RimPoke/LumioseGalette.png) | **密阿雷格雷派饼** | `PKC_LumioseGalette` | 进化秘宝、携带物与化石 | 44 | 营养0.68 | 卡洛斯密阿雷市法式薄饼！色泽金黄，高营养且极具仪式感。 |
+| ![大马拉萨达](./RimPoke/Textures/Things/Item/RimPoke/BigMalasada.png) | **大马拉萨达** | `PKC_BigMalasada` | 进化秘宝、携带物与化石 | 44 | 营养0.72 | 阿罗拉热卖油炸甜面包！外酥里嫩，深受殖民者与宝可梦伙伴喜爱。 |
+| ![伽勒尔豆蔻咖喱](./RimPoke/Textures/Things/Item/RimPoke/GalaricaCurry.png) | **伽勒尔豆蔻咖喱** | `PKC_GalaricaCurry` | 进化秘宝、携带物与化石 | 58 | 营养0.95 | 加入珍稀伽勒尔豆蔻慢炖的浓郁咖喱！极高营养与饱腹感，暖胃又提神。 |
+| ![红莲花蜜](./RimPoke/Textures/Things/Item/RimPoke/RedNectar.png) | **红莲花蜜** | `PKC_RedNectar` | 进化秘宝、携带物与化石 | 48 | 营养0.35 | 阿罗拉乌拉乌拉花园采集的鲜红花蜜！甘甜芬芳，既可疗愈伙伴，也可令己方「花舞鸟」切换为火/飞行系的【热辣热辣风格】。 |
+| ![甜甜蜜](./RimPoke/Textures/Things/Item/RimPoke/SweetHoney.png) | **甜甜蜜** | `PKC_SweetHoney` | 进化秘宝、携带物与化石 | 28 | 营养0.3 | 三蜜蜂酝酿的醇香甜甜蜜！极佳的烹饪调料与树果饮品增甜原料。 |
+| ![全满药](./RimPoke/Textures/Things/Item/RimPoke/MaxPotion.png) | **全满药** | `PKC_MaxPotion` | 医疗培育与消耗品 | 82 | — | 最高效的单体回复喷雾！瞬间将己方宝可梦或殖民者的非永久性外伤全部治愈至满血！ |
+| ![PP 单项回复剂](./RimPoke/Textures/Things/Item/RimPoke/Ether.png) | **PP 单项回复剂** | `PKC_Ether` | 进化秘宝、携带物与化石 | 55 | — | 蕴含灵力结晶的恢复饮剂！使用后立刻刷新宝可梦当前冷却中的主动招式。 |
+| ![PP 提升剂](./RimPoke/Textures/Things/Item/RimPoke/PPUp.png) | **PP 提升剂** | `PKC_PPUp` | 进化秘宝、携带物与化石 | 180 | — | 珍贵招式潜能强化剂！刷新冷却并使宝可梦招式威力淬炼 +1 阶，同时注入实战经验！ |
+| ![PP 极限提升剂](./RimPoke/Textures/Things/Item/RimPoke/PPMax.png) | **PP 极限提升剂** | `PKC_PPMax` | 进化秘宝、携带物与化石 | 460 | — | 顶级招式极限淬炼剂！刷新冷却并一口气提升宝可梦招式威力淬炼 +2 阶与海量经验！ |
+| ![复活草](./RimPoke/Textures/Things/Item/RimPoke/RevivalHerb.png) | **复活草** | `PKC_RevivalHerb` | 进化秘宝、携带物与化石 | 95 | — | 良药苦口的深山复活草！成本低廉却能令重伤倒地的伙伴完全复苏并净化异常（因极苦略降亲密）。 |
+| ![精力根](./RimPoke/Textures/Things/Item/RimPoke/EnergyRoot.png) | **精力根** | `PKC_EnergyRoot` | 进化秘宝、携带物与化石 | 34 | — | 高性价比苦味药根！可迅速修复大量外伤，适合早期医疗紧张的边缘营地（略降亲密）。 |
+| ![力量粉](./RimPoke/Textures/Things/Item/RimPoke/EnergyPowder.png) | **力量粉** | `PKC_EnergyPowder` | 进化秘宝、携带物与化石 | 18 | — | 廉价古法苦味草药粉！能快速止血疗伤，是伤药的实用平替（略降亲密）。 |
+| ![万能粉](./RimPoke/Textures/Things/Item/RimPoke/HealPowder.png) | **万能粉** | `PKC_HealPowder` | 进化秘宝、携带物与化石 | 28 | — | 古法清毒苦药粉！一次性清除麻痹、中毒、灼伤、睡眠与冰冻全部异常（略降亲密）。 |
+| ![体力之羽](./RimPoke/Textures/Things/Item/RimPoke/HealthFeather.png) | **体力之羽** | `PKC_HealthFeather` | 进化秘宝、携带物与化石 | 22 | — | 轻盈翠绿的培育羽毛！精准为宝可梦增加 +2【生命 HP】努力值，适合满努力值精细配点。 |
+| ![肌力之羽](./RimPoke/Textures/Things/Item/RimPoke/MuscleFeather.png) | **肌力之羽** | `PKC_MuscleFeather` | 进化秘宝、携带物与化石 | 22 | — | 火红轻盈的培育羽毛！精准为宝可梦增加 +2【物攻 Atk】努力值。 |
+| ![抵抗之羽](./RimPoke/Textures/Things/Item/RimPoke/ResistFeather.png) | **抵抗之羽** | `PKC_ResistFeather` | 进化秘宝、携带物与化石 | 22 | — | 琥珀轻盈的培育羽毛！精准为宝可梦增加 +2【物防 Def】努力值。 |
+| ![智力之羽](./RimPoke/Textures/Things/Item/RimPoke/GeniusFeather.png) | **智力之羽** | `PKC_GeniusFeather` | 进化秘宝、携带物与化石 | 22 | — | 蔚蓝轻盈的培育羽毛！精准为宝可梦增加 +2【特攻 SpA】努力值。 |
+| ![精神之羽](./RimPoke/Textures/Things/Item/RimPoke/CleverFeather.png) | **精神之羽** | `PKC_CleverFeather` | 进化秘宝、携带物与化石 | 22 | — | 紫晶轻盈的培育羽毛！精准为宝可梦增加 +2【特防 SpD】努力值。 |
+| ![瞬发之羽](./RimPoke/Textures/Things/Item/RimPoke/SwiftFeather.png) | **瞬发之羽** | `PKC_SwiftFeather` | 进化秘宝、携带物与化石 | 22 | — | 明黄轻盈的培育羽毛！精准为宝可梦增加 +2【速度 Spe】努力值。 |
+| ![除虫喷雾](./RimPoke/Textures/Things/Item/RimPoke/Repel.png) | **除虫喷雾** | `PKC_Repel` | 进化秘宝、携带物与化石 | 38 | — | 基础野外驱离喷雾！在营地周围形成温和气味屏障，驱离弱小野生宝可梦骚扰。 |
+| ![白银喷雾](./RimPoke/Textures/Things/Item/RimPoke/SuperRepel.png) | **白银喷雾** | `PKC_SuperRepel` | 进化秘宝、携带物与化石 | 65 | — | 进阶长效白银驱离喷雾！持续时间更久，守护农田与牧场免受野生骚扰。 |
+| ![离洞绳](./RimPoke/Textures/Things/Item/RimPoke/EscapeRope.png) | **离洞绳** | `PKC_EscapeRope` | 进化秘宝、携带物与化石 | 85 | — | RimWorld 本土化紧急脱困装置！遭遇围攻或外出遇险时使用，瞬间将使用者及周围己方宝可梦安全拉回基地集结点！ |
+| ![宝可梦玩偶](./RimPoke/Textures/Things/Item/RimPoke/PokeDoll.png) | **宝可梦玩偶** | `PKC_PokeDoll` | 进化秘宝、携带物与化石 | 72 | — | 可爱的皮皮造型安抚玩偶！对狂暴或敌对目标使用可温和转移其注意力并化解冲突。 |
+| ![椭圆护符](./RimPoke/Textures/Things/Item/RimPoke/OvalCharm.png) | **椭圆护符** | `PKC_OvalCharm` | 进化秘宝、携带物与化石 | 680 | — | 象征生命繁衍的椭圆护符！激活后令全营地宝可梦亲密度与繁育活力大幅提升！ |
+| ![捕捉护符](./RimPoke/Textures/Things/Item/RimPoke/CatchingCharm.png) | **捕捉护符** | `PKC_CatchingCharm` | 进化秘宝、携带物与化石 | 680 | — | 联盟颁发的捕手荣耀护符！激活后提振全营地伙伴协同默契与收服士气！ |
+| ![安抚之铃](./RimPoke/Textures/Things/Item/RimPoke/SootheBell.png) | **安抚之铃** | `PKC_SootheBell` | 进化秘宝、携带物与化石 | 260 | — | 音色柔和的银金小铃铛！可单格携带，让伙伴心情安宁、亲密度成长更加顺畅。 |
+| ![宝可梦笛](./RimPoke/Textures/Things/Item/RimPoke/PokeFlute.png) | **宝可梦笛** | `PKC_PokeFlute` | 进化秘宝、携带物与化石 | 360 | — | 吹奏悠扬旋律的古雅长笛！一键唤醒全地图所有陷入催眠/沉睡的己方宝可梦与殖民者！ |
+| ![探宝器](./RimPoke/Textures/Things/Item/RimPoke/DowsingMachine.png) | **探宝器** | `PKC_DowsingMachine` | 进化秘宝、携带物与化石 | 420 | — | RimWorld 本土化地下寻宝雷达！点击扫描即可在营地周边发掘隐藏的白银、进化石、金珠或古生物化石！ |
+| ![破旧钓竿](./RimPoke/Textures/Things/Item/RimPoke/OldRod.png) | **破旧钓竿** | `PKC_OldRod` | 进化秘宝、携带物与化石 | 95 | — | 入门级木柄钓竿！在营地垂钓可引来鲤鱼王、蚊香蝌蚪等常见水系野生宝可梦。 |
+| ![好钓竿](./RimPoke/Textures/Things/Item/RimPoke/GoodRod.png) | **好钓竿** | `PKC_GoodRod` | 进化秘宝、携带物与化石 | 220 | — | 精制碳纤维进阶钓竿！垂钓可引来海星星、大舌贝、墨海马、轻飘飘等中阶水系伙伴。 |
+| ![厉害钓竿](./RimPoke/Textures/Things/Item/RimPoke/SuperRod.png) | **厉害钓竿** | `PKC_SuperRod` | 进化秘宝、携带物与化石 | 440 | — | 大师级合金钓竿！垂钓有机会引来迷你龙、丑丑鱼、暴鲤龙、拉普拉斯、原盖海龟与鳃鱼海兽！ |
+| ![护林员捕捉器](./RimPoke/Textures/Things/Item/RimPoke/CaptureStyler.png) | **护林员捕捉器** | `PKC_CaptureStyler` | 训练家装备与防护 | 460 | 捕获×2.4 | 宝可梦护林员专用捕获陀螺仪！对野生宝可梦使用可建立温和共鸣并高倍率收服（倍率 ×2.4）！ |
+| ![徽章盒](./RimPoke/Textures/Things/Item/RimPoke/BadgeCase.png) | **徽章盒** | `PKC_BadgeCase` | 进化秘宝、携带物与化石 | 320 | — | 收藏历代道馆荣耀徽章的丝绒礼盒！展示复盘可鼓舞全营地伙伴获得经验与信赖。 |
+| ![对战记录仪](./RimPoke/Textures/Things/Item/RimPoke/VsRecorder.png) | **对战记录仪** | `PKC_VsRecorder` | 进化秘宝、携带物与化石 | 380 | — | 联盟战术对战复盘终端！激活后为全营地宝可梦复盘战例，集体注入 +260 实战经验！ |
+| ![基因之楔](./RimPoke/Textures/Things/Item/RimPoke/DNASplicers.png) | **基因之楔** | `PKC_DNASplicers` | 进化秘宝、携带物与化石 | 1800 | — | 蕴含合众双龙远古基因共鸣的神秘楔子。使用后可令地图中己方「酋雷姆」与「莱希拉姆」或「捷克罗姆」完成无损合体（变为焰白酋雷姆/暗黑酋雷姆），亦可随时解除合体并完好归还副体（可重复使用）。选中物品后可直接点击「基因之楔：合体 / 分离」按钮，或右键选择「基因之楔：打开合体 / 分离菜单」；无需小人寻路。 |
+| ![奈克洛合体器](./RimPoke/Textures/Things/Item/RimPoke/NecroFuser.png) | **奈克洛合体器** | `PKC_NecroFuser` | 进化秘宝、携带物与化石 | 1800 | — | 融合太阳与月亮光辉的阿罗拉究极棱镜装置（整合太阳合体器与月亮合体器）。使用后可令地图中己方「奈克洛兹玛」与「索尔迦雷欧」或「露奈雅拉」完成无损合体（变为黄昏之鬃/拂晓之翼），亦可随时解除合体（可重复使用）。选中物品后可直接点击「奈克洛合体器：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。 |
+| ![牵绊缰绳](./RimPoke/Textures/Things/Item/RimPoke/ReinsOfUnity.png) | **牵绊缰绳** | `PKC_ReinsOfUnity` | 进化秘宝、携带物与化石 | 1800 | — | 由丰饶之王与爱马共同编织的光辉缰绳。使用后可令地图中己方「蕾冠王」与「雪暴马」或「灵幽马」完成无损骑乘合体（变为骑白马/骑黑马的蕾冠王），亦可随时解除合体并完好归还爱马（可重复使用）。选中物品后可直接点击「牵绊缰绳：合体 / 分离」按钮，或右键选择对应菜单；无需小人寻路。 |
+| ![现形镜](./RimPoke/Textures/Things/Item/RimPoke/RevealGlass.png) | **现形镜** | `PKC_RevealGlass` | 进化秘宝、携带物与化石 | 950 | — | 映照出风雷大地与爱恋真容的远古神镜。使用后可令己方「龙卷云、雷电云、土地云、眷恋云」在化身形态与灵兽形态间自由切换，并同步变换专属特性与战力倾向（可重复使用）。 |
+| ![创世石板矩阵](./RimPoke/Textures/Things/Item/RimPoke/ArceusPlateMatrix.png) | **创世石板矩阵** | `PKC_ArceusPlateMatrix` | 进化秘宝、携带物与化石 | 2200 | — | 收录创世神全部 18 种属性石板波动的矩阵盘。使用后可为己方「阿尔宙斯」自由切换任意常驻属性形态，并同步改变招牌技【制裁光砾】的招式属性（可重复使用）。 |
+| ![记忆存储中枢](./RimPoke/Textures/Things/Item/RimPoke/SilvallyMemoryHub.png) | **记忆存储中枢** | `PKC_SilvallyMemoryHub` | 历代爆发与神兽秘宝 | 1100 | — | 以太基金会研制的 18 属性 AR 系统存储碟整合中枢。使用后可为己方「银伴战兽」自由切换任意常驻属性形态，并同步改变招牌技【多属性攻击】的招式属性（可重复使用）。 |
+| ![噼啪黄花蜜](./RimPoke/Textures/Things/Item/RimPoke/YellowNectar.png) | **噼啪黄花蜜** | `PKC_YellowNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉美乐美乐花园采集的明黄花蜜！可令己方「花舞鸟」切换为电/飞行系的【啪滋啪滋风格】，并使【觉醒之舞】同步变为电属性。 |
+| ![呼拉粉花蜜](./RimPoke/Textures/Things/Item/RimPoke/PinkNectar.png) | **呼拉粉花蜜** | `PKC_PinkNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉阿卡拉皇家大道花田采集的柔粉花蜜！可令己方「花舞鸟」切换为超能力/飞行系的【呼拉呼拉风格】，并使【觉醒之舞】同步变为超能力属性。 |
+| ![轻盈紫花蜜](./RimPoke/Textures/Things/Item/RimPoke/PurpleNectar.png) | **轻盈紫花蜜** | `PKC_PurpleNectar` | 进化秘宝、携带物与化石 | 48 | — | 阿罗拉波尼花园采集的幽紫花蜜！可令己方「花舞鸟」切换为幽灵/飞行系的【轻盈轻盈风格】，并使【觉醒之舞】同步变为幽灵属性。 |
+| ![密阿雷造型剪刀](./RimPoke/Textures/Things/Item/RimPoke/FurfrouShears.png) | **密阿雷造型剪刀** | `PKC_FurfrouShears` | 进化秘宝、携带物与化石 | 320 | — | 卡洛斯密阿雷市高档沙龙定制的宠物美容剪刀。可为己方「多丽米亚」修剪 9 种官方华丽造型（心形/星形/菱形/淑女/贵妇/绅士/女王/歌舞伎/国王），华丽造型能令周边殖民者心旷神怡（可重复使用）。 |
+| ![换装皮卡丘礼箱](./RimPoke/Textures/Things/Item/RimPoke/CosplayPikachuTrunk.png) | **换装皮卡丘礼箱** | `PKC_CosplayPikachuTrunk` | 进化秘宝、携带物与化石 | 480 | — | 丰缘华丽大赛专属服装礼箱！使用后可为己方「皮卡丘」换上摇滚/贵妇/偶像/博士/假面摔角手等 6 种换装形态，并立即领悟对应的招牌招式（彗星拳/冰柱坠击/吸取之吻/电气场地/飞身重压）（可重复使用）。 |
 
 ## 2.2 全部 48 座营地建筑完整总表
 
 | 图标 | 中文名 | DefName | 分类 | 尺寸 / HP | 建造成本 | 前置科技 | 功能与光效说明 |
 |---|---|---|---|---|---|---|---|
-| ![营地工坊](./PokemonColony/Textures/Things/Building/PokemonColony/PokeWorkbench_south.png) | **营地工坊** | `PKC_PokeWorkbench` | 工坊与生产 | (2,1) / 180HP | 原木×45、钢铁×35 | 开拓营地基础 | [四方向贴图 · 动态光效(workbench)] 仿照同人网页宝可梦经营游戏搭建的木制工坊工作台。可手工制作各类精灵球、神奇糖果及提炼火/水/雷进化石。 |
-| ![草药调剂台](./PokemonColony/Textures/Things/Building/PokemonColony/HerbalistBench_south.png) | **草药调剂台** | `PKC_HerbalistBench` | 工坊与生产 | (2,1) / 150HP | 原木×35、钢铁×25 | 生命感应与草药调剂 | [四方向贴图 · 动态光效(herbalist)] 整洁卫生的营地药房台面，可将树果、药草与中性胺调配为各档次的营地伤药与全复药。 |
-| ![树果榨汁机](./PokemonColony/Textures/Things/Building/PokemonColony/BerryPress_south.png) | **树果榨汁机** | `PKC_BerryPress` | 工坊与生产 | (1,1) / 120HP | 原木×35、钢铁×15 | 果树栽培与榨汁 | [四方向贴图 · 动态光效(berrypress)] 利用木质螺旋压榨机与滤网，将新鲜橙橙果或文柚果冷榨制成美味回血的树果汁。 |
-| ![晒果架](./PokemonColony/Textures/Things/Building/PokemonColony/DryingRack_south.png) | **晒果架** | `PKC_DryingRack` | 工坊与生产 | (1,1) / 100HP | 原木×30 | 开拓营地基础 | [四方向贴图] 完全无需柴火与电力，直接利用海风与日照将树果晾晒制成耐久耐储存的营地树果干粮。 |
-| ![伙伴训练场](./PokemonColony/Textures/Things/Building/PokemonColony/TrainingFacility_south.png) | **伙伴训练场** | `PKC_TrainingFacility` | 核心交互与道馆 | (1,1) / 200HP | 原木×50、布料×20 | 营地特训与进化学 | [四方向贴图 · 动态光效(training)] 木制沙袋靶桩训练场。选中后点击「开展营地特训」，可为周围 6.5 格内的所有己方宝可梦批量增加经验、+4 指定努力值，并附加「特训亢奋」战斗状态。 |
-| ![宝可梦吸引装置](./PokemonColony/Textures/Things/Building/PokemonColony/WildLure_south.png) | **宝可梦吸引装置** | `PKC_WildLure` | 核心交互与道馆 | (1,1) / 150HP | 原木×40、钢铁×35 | 进阶球具与吸引装置 | [四方向贴图 · 动态光效(lure)] 使用橙橙果或文柚果作为诱香燃料的营地设备。存有燃料时定期吸引野生宝可梦迁入领地，也可随时主动触发「散发树果诱香」召唤宝可梦。 |
-| ![孤岛道馆](./PokemonColony/Textures/Things/Building/PokemonColony/IslandGym_south.png) | **孤岛道馆** | `PKC_IslandGym` | 核心交互与道馆 | (3,3) / 850HP | 原木×120、钢铁×140、黄金×15 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(gym)] 开拓营地最高规格的标志性道馆殿堂。为周围 10 格己方成员赋予「孤岛道馆荣耀」鼓舞，且可主动开启初/中/高三阶道馆试炼挑战，击退来袭试炼战队即可空投赢取道馆徽章、神奇糖果、进化石与大师球！ |
-| ![生物电蓄能桩](./PokemonColony/Textures/Things/Building/PokemonColony/PokeGenerator_south.png) | **生物电蓄能桩** | `PKC_PokeGenerator` | 能源与休养病床 | (2,2) / 280HP | 钢铁×90、零部件×2 | 电流连结与长明照明 | [四方向贴图 · 动态光效(generator)] 极具《开拓营地》特色的生物发电设备。基础稳定发电 400 W；周围 6.5 格内每存在 1 只清醒的己方电系宝可梦（如皮卡丘、咩利羊、小磁怪等），发电量额外增加 +400 W，最高可达 1600 W！ |
-| ![营地蓄电池](./PokemonColony/Textures/Things/Building/PokemonColony/PokeBattery_south.png) | **营地蓄电池** | `PKC_PokeBattery` | 能源与休养病床 | (1,1) / 130HP | 钢铁×60、零部件×2 | 电流连结与长明照明 | [四方向贴图 · 动态光效(battery)] 高效率营地储能装置（最大容量 900 Wd，转换效率 65%），用于储存电系伙伴提供的多余电力。 |
-| ![营地火盆](./PokemonColony/Textures/Things/Building/PokemonColony/CampBrazier_south.png) | **营地火盆** | `PKC_CampBrazier` | 能源与休养病床 | (1,1) / 120HP | 原木×20、钢铁×15 | 开拓营地基础 | [四方向贴图] 温暖典雅的木石火盆，添加木材即可持续照亮室内并提供 25℃ 恒定采暖，护佑营地安渡寒冬风雪。 |
-| ![长明照明灯](./PokemonColony/Textures/Things/Building/PokemonColony/EverlightLamp_south.png) | **长明照明灯** | `PKC_EverlightLamp` | 能源与休养病床 | (1,1) / 100HP | 钢铁×25、零部件×1 | 电流连结与长明照明 | [四方向贴图] 融合电气晶体工艺的永久照明灯具，无需接电与加注燃料即可全天候散发柔和温暖的广域照明，同时美化营地。 |
-| ![伙伴休养病床](./PokemonColony/Textures/Things/Building/PokemonColony/CampMedBed_south.png) | **伙伴休养病床** | `PKC_CampMedBed` | 能源与休养病床 | (1,1) / 160HP | 钢铁×15 | 开拓营地基础 | [四方向贴图] 专门为受伤或疲惫的宝可梦伙伴准备的舒适病床，能显著加速伤势愈合与精力恢复。 |
-| ![营地高级床](./PokemonColony/Textures/Things/Building/PokemonColony/AdvancedBed_south.png) | **营地高级床** | `PKC_AdvancedBed` | 能源与休养病床 | (1,2) / 180HP | 布料×25 | 开拓营地基础 | [四方向贴图] 借鉴《开拓营地》手工木艺制成的精美单人床，让辛苦管理营地的殖民者获得更深度的舒适休养。 |
-| ![电磁麻痹桩](./PokemonColony/Textures/Things/Building/PokemonColony/ThunderPost_south.png) | **电磁麻痹桩** | `PKC_ThunderPost` | 守岛防御陷阱 | (1,1) / 75HP | 钢铁×35、零部件×1 | 电流连结与长明照明 | [四方向贴图 · 动态光效(thunderpost)] 守岛核心雷电防线！敌人触碰时会释放高压电击（造成 24 点电击伤害与短暂晕眩），并附加持续性的「电磁麻痹」大幅降低移速与战斗能力。 |
-| ![隐形岩阵](./PokemonColony/Textures/Things/Building/PokemonColony/StealthRocks_south.png) | **隐形岩阵** | `PKC_StealthRocks` | 守岛防御陷阱 | (1,1) / 100HP | — | 守岛阵地与警戒防线 | [四方向贴图 · 动态光效(stealthrocks)] 在营地要冲布下的锐利岩阵陷阱。敌人踏入后尖锐岩刺暴起（造成 42 点高穿甲切割伤害），重创来袭掠夺者与野生巨兽。 |
-| ![催眠孢子灯](./PokemonColony/Textures/Things/Building/PokemonColony/SporeLantern_south.png) | **催眠孢子灯** | `PKC_SporeLantern` | 守岛防御陷阱 | (1,1) / 70HP | 原木×25、钢铁×15、橙橙果×4 | 生命感应与草药调剂 | [四方向贴图 · 动态光效(sporelantern)] 草系防御灯塔。敌方接近触发后向周围 2.8 格喷洒浓密催眠孢子，直接使范围内的敌人倒地昏睡，配合己方收服或逐个击破。 |
-| ![灌溉水车](./PokemonColony/Textures/Things/Building/PokemonColony/IrrigationWheel_south.png) | **灌溉水车** | `PKC_IrrigationWheel` | 农牧冷链与防御 | (2,2) / 220HP | 原木×70、钢铁×35 | 引水灌溉农艺 | [四方向贴图 · 动态光效(waterwheel)] 缓缓旋转的岛屿木制水车，将清澈淡水播撒至周围 6.5 格范围，大幅加速附近耕地农作物与树果树的自然生长。 |
-| ![清泉引水桩](./PokemonColony/Textures/Things/Building/PokemonColony/WaterPost_south.png) | **清泉引水桩** | `PKC_WaterPost` | 农牧冷链与防御 | (1,1) / 140HP | 原木×20、钢铁×25 | 引水灌溉农艺 | [四方向贴图 · 动态光效(waterpost)] 占地小巧的田间自动灌溉泉眼桩，持续湿润周边 3.8 格土地并加快作物成长，也可装点果园庭院。 |
-| ![机动锯木台](./PokemonColony/Textures/Things/Building/PokemonColony/PoweredSawmill_south.png) | **机动锯木台** | `PKC_PoweredSawmill` | 农牧冷链与防御 | (2,1) / 210HP | 原木×45、钢铁×65、零部件×2 | 电力锯木与生态温室 | [四方向贴图 · 动态光效(sawmill)] 由电力驱动的高效营地木石加工台，可高速切割石块与成批加工精制木材、树果燃料块和精灵球外壳部件。 |
-| ![珍宝鉴定台](./PokemonColony/Textures/Things/Building/PokemonColony/AppraisalStand_south.png) | **珍宝鉴定台** | `PKC_AppraisalStand` | 农牧冷链与防御 | (2,1) / 170HP | 原木×50、钢铁×35、黄金×5 | 珍宝鉴定与商会兑换 | [四方向贴图 · 动态光效(appraisal)] 装备精密天平与放大镜组的联盟商会柜台，可将巨大金珠、星星碎片或道馆徽章鉴定折换为大量白银、心之鳞片或罕见大师球。 |
-| ![高级医疗恢复舱](./PokemonColony/Textures/Things/Building/PokemonColony/AdvancedMedBed_south.png) | **高级医疗恢复舱** | `PKC_AdvancedMedBed` | 农牧冷链与防御 | (1,2) / 220HP | 钢铁×75、零部件×4 | 生命恢复舱与强效复苏 | [四方向贴图 · 动态光效(medbed)] 借鉴宝可梦中心治疗仓原理打造的高端医疗病床！提供极高的手术成功率与护理质量加成，每日恢复伤势速度显著快于普通医疗床。 |
-| ![营地纪念挂饰](./PokemonColony/Textures/Things/Building/PokemonColony/WallHanging_south.png) | **营地纪念挂饰** | `PKC_WallHanging` | 农牧冷链与防御 | (1,1) / 75HP | 原木×15、布料×25 | 营地土木与建材 | [四方向贴图] 手工编织并缀有精灵球纹章的精致挂毯立饰，摆放在房间内可大幅提升营地美观度与心情体验。 |
-| ![生态温室穹顶](./PokemonColony/Textures/Things/Building/PokemonColony/Greenhouse_south.png) | **生态温室穹顶** | `PKC_Greenhouse` | 农牧冷链与防御 | (3,3) / 320HP | 钢铁×110、原木×50、零部件×3 | 电力锯木与生态温室 | [四方向贴图 · 动态光效(greenhouse)] 透明聚晶构成的现代化植物培育穹顶，接电运行后可持续提供 24℃ 温暖补光，并用微雾水肥催化周围 5.5 格全部树果与农作物快速生长。 |
-| ![树果保鲜货架](./PokemonColony/Textures/Things/Building/PokemonColony/FoodShelf_south.png) | **树果保鲜货架** | `PKC_FoodShelf` | 农牧冷链与防御 | (2,1) / 110HP | 原木×35 | 炉灶烹饪与仓储冷链 | [四方向贴图] 专为收纳橙橙果、文柚果、树果汁及各类营地餐食打造的多层木架（每格可叠放 3 组且防止室外老化）。 |
-| ![营地物资储物箱](./PokemonColony/Textures/Things/Building/PokemonColony/StorageCrate_south.png) | **营地物资储物箱** | `PKC_StorageCrate` | 农牧冷链与防御 | (1,1) / 130HP | 原木×25、钢铁×10 | 营地土木与建材 | [四方向贴图] 高密度加固的开拓营地储物木箱，单格至多可整洁码放 4 组物品，且彻底隔绝户外日晒雨淋损毁。 |
-| ![营地暖炉灶台](./PokemonColony/Textures/Things/Building/PokemonColony/CampHearth_south.png) | **营地暖炉灶台** | `PKC_CampHearth` | 农牧冷链与防御 | (2,1) / 220HP | 原木×35、钢铁×40 | 炉灶烹饪与仓储冷链 | [四方向贴图] 砖木垒砌的多功能温暖壁炉灶台。燃烧木材时兼顾室内采暖与照明，并能烹制热气腾腾的冠军联盟便当与日常简餐。 |
-| ![宝可梦对战桌游台](./PokemonColony/Textures/Things/Building/PokemonColony/CampRecreation_south.png) | **宝可梦对战桌游台** | `PKC_CampRecreation` | 农牧冷链与防御 | (1,1) / 110HP | 原木×45、钢铁×15 | 营地土木与建材 | [四方向贴图] 绘有属性克制棋盘与迷你精灵模型的营地娱乐方桌！殖民者闲暇时对弈研究战术，可大幅回复娱乐值并锻炼智识技能。 |
-| ![营地冰霜冷风柜](./PokemonColony/Textures/Things/Building/PokemonColony/CampCooler_south.png) | **营地冰霜冷风柜** | `PKC_CampCooler` | 农牧冷链与防御 | (1,1) / 140HP | 钢铁×55、零部件×2 | 炉灶烹饪与仓储冷链、Electricity | [四方向贴图 · 动态光效(cooler)] 无需凿开墙体即可直接安放在库房内部的冰系制冷机组，接电运行后稳定释放凛冽冷气，能轻松把冷藏室降温至零下以长期保鲜树果与食材。 |
-| ![岛屿警戒瞭望桩](./PokemonColony/Textures/Things/Building/PokemonColony/WatchPost_south.png) | **岛屿警戒瞭望桩** | `PKC_WatchPost` | 农牧冷链与防御 | (1,1) / 260HP | 原木×30、钢铁×25 | 守岛阵地与警戒防线 | [四方向贴图 · 动态光效(watchpost)] 兼具高可靠射击掩体（75% 掩护率）与夜视灯火照明的坚固守望哨塔！指派飞行、龙或超能力系宝可梦驻守时，还可按冷却凌空拦截敌方迫击炮弹，并提前发现预警敌方空投仓落点。 |
-| ![营地防卫木栅栏](./PokemonColony/Textures/Things/Building/PokemonColony/CampBarricade_south.png) | **营地防卫木栅栏** | `PKC_CampBarricade` | 农牧冷链与防御 | (1,1) / 190HP | 原木×15、钢铁×8 | 营地土木与建材 | [四方向贴图] 快速构筑的木石结合防卫矮墙路障，可作为标准掩体减免敌方远程火力，并延缓掠夺者突入防线。 |
-| ![宝可梦电脑箱](./PokemonColony/Textures/Things/Building/PokemonColony/PokemonPC_south.png) | **宝可梦电脑箱** | `PKC_PokemonPC` | 宝可梦中心与培育 | (1,1) / 200HP | 钢铁×75、零部件×4 | 电流连结与长明照明 | [四方向贴图 · 动态光效(pc)] 正辉开发的营地联网宝可梦寄存终端！最多可将 1200 只己方宝可梦安全传送存放在电脑盒子里（零粮食消耗、零地图性能占用），支持检索提取与全箱一键满血恢复。 |
-| ![宝可梦中心回复机](./PokemonColony/Textures/Things/Building/PokemonColony/HealingMachine_south.png) | **宝可梦中心回复机** | `PKC_HealingMachine` | 宝可梦中心与培育 | (2,1) / 240HP | 钢铁×90、黄金×6、零部件×4 | 生命恢复舱与强效复苏 | [四方向贴图 · 动态光效(healing)] 宝可梦中心标志性的六槽一键治愈机！通电点击按钮可瞬间治愈周围 9 格内的所有己方宝可梦（包括濒死倒地状态与精灵球内部的伙伴），并净化麻痹/睡眠/灼伤/冰冻/剧毒/挑衅/灭亡诅咒/濒死/威吓/中毒/失血等异常与刷新招式冷却！ |
-| ![宝可梦培育屋](./PokemonColony/Textures/Things/Building/PokemonColony/PokemonDayCare_south.png) | **宝可梦培育屋** | `PKC_PokemonDayCare` | 宝可梦中心与培育 | (2,2) / 260HP | 原木×95、钢铁×35、布料×25 | 果树栽培与榨汁 | [四方向贴图 · 动态光效(daycare)] 温馨舒适的宝可梦繁育基地！可放入 2 只同物种、同属性蛋群或含「百变怪」在内的己方常规宝可梦定期产下宝可梦蛋，传承双亲高潜力值（IV）与更高闪光诞生率！ |
-| ![宝可梦远征派遣所](./PokemonColony/Textures/Things/Building/PokemonColony/ExpeditionBoard_south.png) | **宝可梦远征派遣所** | `PKC_ExpeditionBoard` | 宝可梦中心与培育 | (2,1) / 220HP | 原木×80、钢铁×45、零部件×2 | 营地特训与进化学 | [四方向贴图 · 动态光效(expedition)] 深度联动 1200 格电脑箱的战术远征公告板！可直接从电脑箱或地图调派 1~6 只闲置宝可梦组成探索队，前往矿脉废墟、古代遗迹、树果秘境等五大远征区带回海量矿石、强化道具、进化石、薄荷与王冠！ |
-| ![战场阵地陷阱](./PokemonColony/Textures/Things/Building/PokemonColony/FieldHazard_south.png) | **战场阵地陷阱** | `PKC_FieldHazard` | 宝可梦中心与培育 | (1,1) / 0HP | — | 初始解锁 | [四方向贴图] 宝可梦对战招式（隐形岩、撒菱、毒菱、黏黏网）在战场铺设的战术陷阱，敌人靠近踩踏时触发伤害、剧毒或显著减速效果。 |
-| ![精灵球流水线台](./PokemonColony/Textures/Things/Building/PokemonColony/BallAssemblyBench_south.png) | **精灵球流水线台** | `PKC_BallAssemblyBench` | 宝可梦中心与培育 | (2,1) / 220HP | 钢铁×75、零部件×3 | 进阶球具与吸引装置 | [四方向贴图 · 动态光效(ballbench)] 专为高速量产捕捉道具打造的精密流水线工作台（制作速度 125%）！全面接管 18 种进阶与特色精灵球及黄金喷雾制作，彻底为「营地工坊」工单栏减负。 |
-| ![古生物化石复活机](./PokemonColony/Textures/Things/Building/PokemonColony/FossilReviver_south.png) | **古生物化石复活机** | `PKC_FossilReviver` | 宝可梦中心与培育 | (2,2) / 280HP | 钢铁×85、玻璃钢×20、零部件×4、翡翠×10 | 营地特训与进化学 | [四方向贴图 · 动态光效(fossil)] 得文制造风格的基因重塑分析舱！可直接读取并复原全地图任意【古生物化石】，稳定唤醒 Lv.18、自带随机 4 项完美 31 个体值且闪光几率翻倍的远古精锐宝可梦（附近 12 格内有穿着「大木研究所白大褂」的学者时更额外晋升至 5V）！ |
-| ![太晶极巨能量巢穴](./PokemonColony/Textures/Things/Building/PokemonColony/RaidDen_south.png) | **太晶极巨能量巢穴** | `PKC_RaidDen` | 团战荣誉与特殊装置 | (2,2) / 600HP | — | 初始解锁 | [四方向贴图 · 动态光效(raidden)] 散发着奇异粉紫光的地下结晶巢穴！选中后可主动「发起太晶/极巨团战」，击败或收服守护其中的霸主 Boss 后即可收获太晶碎块宝玉、大量经验糖果 L/XL 与珍宝赏金（3 天内未挑战将自然消散）。 |
-| ![联盟徽章展示柜](./PokemonColony/Textures/Things/Building/PokemonColony/BadgeCabinet_south.png) | **联盟徽章展示柜** | `PKC_BadgeCabinet` | 团战荣誉与特殊装置 | (1,1) / 140HP | 原木×35、钢铁×15、黄金×3 | 营地土木与建材 | [四方向贴图 · 动态光效(badgecabinet)] 典雅华贵的胡桃木金边徽章陈列柜！记录殖民地已收集的全国图鉴数与联盟征战进度，路过的殖民者驻足观赏时会获得正向心情，周围伙伴亦倍感温馨。 |
-| ![皮卡丘黄金雕像](./PokemonColony/Textures/Things/Building/PokemonColony/PikachuStatue_south.png) | **皮卡丘黄金雕像** | `PKC_PikachuStatue` | 团战荣誉与特殊装置 | (1,1) / 220HP | 钢铁×25、黄金×8 | 营地土木与建材 | [四方向贴图 · 动态光效(pikastatue)] 由精钢与纯金铸造、底座打磨考究的经典皮卡丘纪念雕像，不仅拥有极高的房间美观度，更为营地带来亲切活力与电系同伴亲和感。 |
-| ![创世神兽纪念碑](./PokemonColony/Textures/Things/Building/PokemonColony/LegendaryMonument_south.png) | **创世神兽纪念碑** | `PKC_LegendaryMonument` | 团战荣誉与特殊装置 | (2,2) / 420HP | 钢铁×60、翡翠×25、黄金×12 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(monument)] 以碧玉石柱和千宙黄金光轮构筑的宏伟神兽纪念方尖碑！象征人类与传说宝可梦之间的无上羁绊，可大幅美化大厅并鼓舞路过的每位殖民者与超能力/龙系宝可梦。 |
-| ![宝可梦乐园秋千架](./PokemonColony/Textures/Things/Building/PokemonColony/PokemonPlayground_south.png) | **宝可梦乐园秋千架** | `PKC_PokemonPlayground` | 团战荣誉与特殊装置 | (2,1) / 160HP | 原木×45、钢铁×20、布料×15 | 营地土木与建材 | [四方向贴图 · 动态光效(playground)] 涂有精灵球主题彩绘的双人快乐秋千架！既可供殖民者日常娱乐消遣，也能定期发起「伴侣嬉戏时光」同步提升周边宝可梦亲密度与训练家心情。 |
-| ![洛托姆家电转换柜](./PokemonColony/Textures/Things/Building/PokemonColony/RotomApplianceRack_south.png) | **洛托姆家电转换柜** | `PKC_RotomApplianceRack` | 团战荣誉与特殊装置 | (2,1) / 220HP | 钢铁×55、零部件×3 | 电流连结与长明照明 | [四方向贴图 · 动态光效(rotomrack)] 专供【洛托姆】附身切换的秘密家电展示架（内嵌微波炉、洗衣机、冰箱、电风扇与割草机模块）！可令己方洛托姆自由切换 6 种属性与战力形态，并立即领悟过热/水炮/暴风雪/空气之刃/飞叶风暴！ |
-| ![幻兽陨石形态祭坛](./PokemonColony/Textures/Things/Building/PokemonColony/MythicFormAltar_south.png) | **幻兽陨石形态祭坛** | `PKC_MythicFormAltar` | 团战荣誉与特殊装置 | (2,2) / 320HP | 钢铁×65、玻璃钢×20、翡翠×20、零部件×2 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(altar)] 融合宇宙陨石星晶、葛拉西蒂亚花环、白金宝玉与惩戒之壶能量的神秘祭坛！选中即可为己方的【代欧奇希斯】【谢米】【骑拉帝纳】【胡帕】【美洛耶塔】自由调谐官方专属形态与招牌大招！ |
-| ![元素结晶掩体](./PokemonColony/Textures/Things/Building/PokemonColony/TempBarrier_south.png) | **元素结晶掩体** | `PKC_TempBarrier` | 团战荣誉与特殊装置 | (1,1) / 220HP | — | 初始解锁 | [四方向贴图 · 动态光效(tempbarrier)] 由光墙、反射壁、极光幕或岩石封锁凝聚而成的临时战术结晶掩体，可短暂阻挡敌方子弹与炮火（约 25 秒后自然消散）。 |
-| ![基地气象调谐台](./PokemonColony/Textures/Things/Building/PokemonColony/WeatherConsole_south.png) | **基地气象调谐台** | `PKC_WeatherConsole` | 团战荣誉与特殊装置 | (2,1) / 180HP | 钢铁×75、零部件×3、黄金×6 | 开拓营地基础 | [四方向贴图 · 动态光效(weather)] 与掌握「求雨、大晴天、暴风雪、沙暴」或对应属性力量（水/火/冰/岩地）的营地伙伴协同共鸣的基地气象装置！通电后可按冷却主动扭转天气并强行驱散致命热浪、极寒潮或浓雾阴霾。 |
-| ![宝可梦生态堆肥池](./PokemonColony/Textures/Things/Building/PokemonColony/CompostBin_south.png) | **宝可梦生态堆肥池** | `PKC_CompostBin` | 团战荣誉与特殊装置 | (2,1) / 140HP | 原木×55、钢铁×20 | 开拓营地基础 | [四方向贴图 · 动态光效(compost)] 收集树果果渣与落叶的营地有机肥料槽！只要有己方草系或虫系宝可梦在 10 格内照料，便会持续加速周边农作物成长，并逐步将附近普通泥土/砂砾滋养改良为高产沃土。 |
-| ![宝可梦孵蛋器](./PokemonColony/Textures/Things/Building/PokeWorld/PWS_Incubator_south.png) | **宝可梦孵蛋器** | `PKC_PokemonIncubator` | 宝可梦中心与培育 | (2,2) / 220HP | 钢铁×80、零部件×3 | 初始解锁 | [四方向贴图 · 动态光效(incubator)] 通电后为周围 8 格内的宝可梦蛋持续保温，每 250 tick 额外推进孵化进度。适合与培育屋配合使用。 |
+| ![营地工坊](./RimPoke/Textures/Things/Building/RimPoke/PokeWorkbench_south.png) | **营地工坊** | `PKC_PokeWorkbench` | 工坊与生产 | (2,1) / 180HP | 原木×45、钢铁×35 | 边缘营地基础 | [四方向贴图 · 动态光效(workbench)] 仿照同人网页宝可梦经营游戏搭建的木制工坊工作台。可手工制作各类精灵球、神奇糖果及提炼火/水/雷进化石。 |
+| ![草药调剂台](./RimPoke/Textures/Things/Building/RimPoke/HerbalistBench_south.png) | **草药调剂台** | `PKC_HerbalistBench` | 工坊与生产 | (2,1) / 150HP | 原木×35、钢铁×25 | 生命感应与草药调剂 | [四方向贴图 · 动态光效(herbalist)] 整洁卫生的营地药房台面，可将树果、药草与中性胺调配为各档次的营地伤药与全复药。 |
+| ![树果榨汁机](./RimPoke/Textures/Things/Building/RimPoke/BerryPress_south.png) | **树果榨汁机** | `PKC_BerryPress` | 工坊与生产 | (1,1) / 120HP | 原木×35、钢铁×15 | 果树栽培与榨汁 | [四方向贴图 · 动态光效(berrypress)] 利用木质螺旋压榨机与滤网，将新鲜橙橙果或文柚果冷榨制成美味回血的树果汁。 |
+| ![晒果架](./RimPoke/Textures/Things/Building/RimPoke/DryingRack_south.png) | **晒果架** | `PKC_DryingRack` | 工坊与生产 | (1,1) / 100HP | 原木×30 | 边缘营地基础 | [四方向贴图] 完全无需柴火与电力，直接利用海风与日照将树果晾晒制成耐久耐储存的营地树果干粮。 |
+| ![伙伴训练场](./RimPoke/Textures/Things/Building/RimPoke/TrainingFacility_south.png) | **伙伴训练场** | `PKC_TrainingFacility` | 核心交互与道馆 | (1,1) / 200HP | 原木×50、布料×20 | 营地特训与进化学 | [四方向贴图 · 动态光效(training)] 木制沙袋靶桩训练场。选中后点击「开展营地特训」，可为周围 6.5 格内的所有己方宝可梦批量增加经验、+4 指定努力值，并附加「特训亢奋」战斗状态。 |
+| ![宝可梦吸引装置](./RimPoke/Textures/Things/Building/RimPoke/WildLure_south.png) | **宝可梦吸引装置** | `PKC_WildLure` | 核心交互与道馆 | (1,1) / 150HP | 原木×40、钢铁×35 | 进阶球具与吸引装置 | [四方向贴图 · 动态光效(lure)] 使用橙橙果或文柚果作为诱香燃料的营地设备。存有燃料时定期吸引野生宝可梦迁入领地，也可随时主动触发「散发树果诱香」召唤宝可梦。 |
+| ![孤岛道馆](./RimPoke/Textures/Things/Building/RimPoke/IslandGym_south.png) | **孤岛道馆** | `PKC_IslandGym` | 核心交互与道馆 | (3,3) / 850HP | 原木×120、钢铁×140、黄金×15 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(gym)] 边缘营地最高规格的标志性道馆殿堂。为周围 10 格己方成员赋予「孤岛道馆荣耀」鼓舞，且可主动开启初/中/高三阶道馆试炼挑战，击退来袭试炼战队即可空投赢取道馆徽章、神奇糖果、进化石与大师球！ |
+| ![生物电蓄能桩](./RimPoke/Textures/Things/Building/RimPoke/PokeGenerator_south.png) | **生物电蓄能桩** | `PKC_PokeGenerator` | 能源与休养病床 | (2,2) / 280HP | 钢铁×90、零部件×2 | 电流连结与长明照明 | [四方向贴图 · 动态光效(generator)] 极具《边缘营地》特色的生物发电设备。基础稳定发电 400 W；周围 6.5 格内每存在 1 只清醒的己方电系宝可梦（如皮卡丘、咩利羊、小磁怪等），发电量额外增加 +400 W，最高可达 1600 W！ |
+| ![营地蓄电池](./RimPoke/Textures/Things/Building/RimPoke/PokeBattery_south.png) | **营地蓄电池** | `PKC_PokeBattery` | 能源与休养病床 | (1,1) / 130HP | 钢铁×60、零部件×2 | 电流连结与长明照明 | [四方向贴图 · 动态光效(battery)] 高效率营地储能装置（最大容量 900 Wd，转换效率 65%），用于储存电系伙伴提供的多余电力。 |
+| ![营地火盆](./RimPoke/Textures/Things/Building/RimPoke/CampBrazier_south.png) | **营地火盆** | `PKC_CampBrazier` | 能源与休养病床 | (1,1) / 120HP | 原木×20、钢铁×15 | 边缘营地基础 | [四方向贴图] 温暖典雅的木石火盆，添加木材即可持续照亮室内并提供 25℃ 恒定采暖，护佑营地安渡寒冬风雪。 |
+| ![长明照明灯](./RimPoke/Textures/Things/Building/RimPoke/EverlightLamp_south.png) | **长明照明灯** | `PKC_EverlightLamp` | 能源与休养病床 | (1,1) / 100HP | 钢铁×25、零部件×1 | 电流连结与长明照明 | [四方向贴图] 融合电气晶体工艺的永久照明灯具，无需接电与加注燃料即可全天候散发柔和温暖的广域照明，同时美化营地。 |
+| ![伙伴休养病床](./RimPoke/Textures/Things/Building/RimPoke/CampMedBed_south.png) | **伙伴休养病床** | `PKC_CampMedBed` | 能源与休养病床 | (1,1) / 160HP | 钢铁×15 | 边缘营地基础 | [四方向贴图] 专门为受伤或疲惫的宝可梦伙伴准备的舒适病床，能显著加速伤势愈合与精力恢复。 |
+| ![营地高级床](./RimPoke/Textures/Things/Building/RimPoke/AdvancedBed_south.png) | **营地高级床** | `PKC_AdvancedBed` | 能源与休养病床 | (1,2) / 180HP | 布料×25 | 边缘营地基础 | [四方向贴图] 借鉴《边缘营地》手工木艺制成的精美单人床，让辛苦管理营地的殖民者获得更深度的舒适休养。 |
+| ![电磁麻痹桩](./RimPoke/Textures/Things/Building/RimPoke/ThunderPost_south.png) | **电磁麻痹桩** | `PKC_ThunderPost` | 守岛防御陷阱 | (1,1) / 75HP | 钢铁×35、零部件×1 | 电流连结与长明照明 | [四方向贴图 · 动态光效(thunderpost)] 守岛核心雷电防线！敌人触碰时会释放高压电击（造成 24 点电击伤害与短暂晕眩），并附加持续性的「电磁麻痹」大幅降低移速与战斗能力。 |
+| ![隐形岩阵](./RimPoke/Textures/Things/Building/RimPoke/StealthRocks_south.png) | **隐形岩阵** | `PKC_StealthRocks` | 守岛防御陷阱 | (1,1) / 100HP | — | 守岛阵地与警戒防线 | [四方向贴图 · 动态光效(stealthrocks)] 在营地要冲布下的锐利岩阵陷阱。敌人踏入后尖锐岩刺暴起（造成 42 点高穿甲切割伤害），重创来袭掠夺者与野生巨兽。 |
+| ![催眠孢子灯](./RimPoke/Textures/Things/Building/RimPoke/SporeLantern_south.png) | **催眠孢子灯** | `PKC_SporeLantern` | 守岛防御陷阱 | (1,1) / 70HP | 原木×25、钢铁×15、橙橙果×4 | 生命感应与草药调剂 | [四方向贴图 · 动态光效(sporelantern)] 草系防御灯塔。敌方接近触发后向周围 2.8 格喷洒浓密催眠孢子，直接使范围内的敌人倒地昏睡，配合己方收服或逐个击破。 |
+| ![灌溉水车](./RimPoke/Textures/Things/Building/RimPoke/IrrigationWheel_south.png) | **灌溉水车** | `PKC_IrrigationWheel` | 农牧冷链与防御 | (2,2) / 220HP | 原木×70、钢铁×35 | 引水灌溉农艺 | [四方向贴图 · 动态光效(waterwheel)] 缓缓旋转的岛屿木制水车，将清澈淡水播撒至周围 6.5 格范围，大幅加速附近耕地农作物与树果树的自然生长。 |
+| ![清泉引水桩](./RimPoke/Textures/Things/Building/RimPoke/WaterPost_south.png) | **清泉引水桩** | `PKC_WaterPost` | 农牧冷链与防御 | (1,1) / 140HP | 原木×20、钢铁×25 | 引水灌溉农艺 | [四方向贴图 · 动态光效(waterpost)] 占地小巧的田间自动灌溉泉眼桩，持续湿润周边 3.8 格土地并加快作物成长，也可装点果园庭院。 |
+| ![机动锯木台](./RimPoke/Textures/Things/Building/RimPoke/PoweredSawmill_south.png) | **机动锯木台** | `PKC_PoweredSawmill` | 农牧冷链与防御 | (2,1) / 210HP | 原木×45、钢铁×65、零部件×2 | 电力锯木与生态温室 | [四方向贴图 · 动态光效(sawmill)] 由电力驱动的高效营地木石加工台，可高速切割石块与成批加工精制木材、树果燃料块和精灵球外壳部件。 |
+| ![珍宝鉴定台](./RimPoke/Textures/Things/Building/RimPoke/AppraisalStand_south.png) | **珍宝鉴定台** | `PKC_AppraisalStand` | 农牧冷链与防御 | (2,1) / 170HP | 原木×50、钢铁×35、黄金×5 | 珍宝鉴定与商会兑换 | [四方向贴图 · 动态光效(appraisal)] 装备精密天平与放大镜组的联盟商会柜台，可将巨大金珠、星星碎片或道馆徽章鉴定折换为大量白银、心之鳞片或罕见大师球。 |
+| ![高级医疗恢复舱](./RimPoke/Textures/Things/Building/RimPoke/AdvancedMedBed_south.png) | **高级医疗恢复舱** | `PKC_AdvancedMedBed` | 农牧冷链与防御 | (1,2) / 220HP | 钢铁×75、零部件×4 | 生命恢复舱与强效复苏 | [四方向贴图 · 动态光效(medbed)] 借鉴宝可梦中心治疗仓原理打造的高端医疗病床！提供极高的手术成功率与护理质量加成，每日恢复伤势速度显著快于普通医疗床。 |
+| ![营地纪念挂饰](./RimPoke/Textures/Things/Building/RimPoke/WallHanging_south.png) | **营地纪念挂饰** | `PKC_WallHanging` | 农牧冷链与防御 | (1,1) / 75HP | 原木×15、布料×25 | 营地土木与建材 | [四方向贴图] 手工编织并缀有精灵球纹章的精致挂毯立饰，摆放在房间内可大幅提升营地美观度与心情体验。 |
+| ![生态温室穹顶](./RimPoke/Textures/Things/Building/RimPoke/Greenhouse_south.png) | **生态温室穹顶** | `PKC_Greenhouse` | 农牧冷链与防御 | (3,3) / 320HP | 钢铁×110、原木×50、零部件×3 | 电力锯木与生态温室 | [四方向贴图 · 动态光效(greenhouse)] 透明聚晶构成的现代化植物培育穹顶，接电运行后可持续提供 24℃ 温暖补光，并用微雾水肥催化周围 5.5 格全部树果与农作物快速生长。 |
+| ![树果保鲜货架](./RimPoke/Textures/Things/Building/RimPoke/FoodShelf_south.png) | **树果保鲜货架** | `PKC_FoodShelf` | 农牧冷链与防御 | (2,1) / 110HP | 原木×35 | 炉灶烹饪与仓储冷链 | [四方向贴图] 专为收纳橙橙果、文柚果、树果汁及各类营地餐食打造的多层木架（每格可叠放 3 组且防止室外老化）。 |
+| ![营地物资储物箱](./RimPoke/Textures/Things/Building/RimPoke/StorageCrate_south.png) | **营地物资储物箱** | `PKC_StorageCrate` | 农牧冷链与防御 | (1,1) / 130HP | 原木×25、钢铁×10 | 营地土木与建材 | [四方向贴图] 高密度加固的边缘营地储物木箱，单格至多可整洁码放 4 组物品，且彻底隔绝户外日晒雨淋损毁。 |
+| ![营地暖炉灶台](./RimPoke/Textures/Things/Building/RimPoke/CampHearth_south.png) | **营地暖炉灶台** | `PKC_CampHearth` | 农牧冷链与防御 | (2,1) / 220HP | 原木×35、钢铁×40 | 炉灶烹饪与仓储冷链 | [四方向贴图] 砖木垒砌的多功能温暖壁炉灶台。燃烧木材时兼顾室内采暖与照明，并能烹制热气腾腾的冠军联盟便当与日常简餐。 |
+| ![宝可梦对战桌游台](./RimPoke/Textures/Things/Building/RimPoke/CampRecreation_south.png) | **宝可梦对战桌游台** | `PKC_CampRecreation` | 农牧冷链与防御 | (1,1) / 110HP | 原木×45、钢铁×15 | 营地土木与建材 | [四方向贴图] 绘有属性克制棋盘与迷你精灵模型的营地娱乐方桌！殖民者闲暇时对弈研究战术，可大幅回复娱乐值并锻炼智识技能。 |
+| ![营地冰霜冷风柜](./RimPoke/Textures/Things/Building/RimPoke/CampCooler_south.png) | **营地冰霜冷风柜** | `PKC_CampCooler` | 农牧冷链与防御 | (1,1) / 140HP | 钢铁×55、零部件×2 | 炉灶烹饪与仓储冷链、Electricity | [四方向贴图 · 动态光效(cooler)] 无需凿开墙体即可直接安放在库房内部的冰系制冷机组，接电运行后稳定释放凛冽冷气，能轻松把冷藏室降温至零下以长期保鲜树果与食材。 |
+| ![岛屿警戒瞭望桩](./RimPoke/Textures/Things/Building/RimPoke/WatchPost_south.png) | **岛屿警戒瞭望桩** | `PKC_WatchPost` | 农牧冷链与防御 | (1,1) / 260HP | 原木×30、钢铁×25 | 守岛阵地与警戒防线 | [四方向贴图 · 动态光效(watchpost)] 兼具高可靠射击掩体（75% 掩护率）与夜视灯火照明的坚固守望哨塔！指派飞行、龙或超能力系宝可梦驻守时，还可按冷却凌空拦截敌方迫击炮弹，并提前发现预警敌方空投仓落点。 |
+| ![营地防卫木栅栏](./RimPoke/Textures/Things/Building/RimPoke/CampBarricade_south.png) | **营地防卫木栅栏** | `PKC_CampBarricade` | 农牧冷链与防御 | (1,1) / 190HP | 原木×15、钢铁×8 | 营地土木与建材 | [四方向贴图] 快速构筑的木石结合防卫矮墙路障，可作为标准掩体减免敌方远程火力，并延缓掠夺者突入防线。 |
+| ![宝可梦电脑箱](./RimPoke/Textures/Things/Building/RimPoke/PokemonPC_south.png) | **宝可梦电脑箱** | `PKC_PokemonPC` | 宝可梦中心与培育 | (1,1) / 200HP | 钢铁×75、零部件×4 | 电流连结与长明照明 | [四方向贴图 · 动态光效(pc)] 正辉开发的营地联网宝可梦寄存终端！最多可将 1200 只己方宝可梦安全传送存放在电脑盒子里（零粮食消耗、零地图性能占用），支持检索提取与全箱一键满血恢复。 |
+| ![宝可梦中心回复机](./RimPoke/Textures/Things/Building/RimPoke/HealingMachine_south.png) | **宝可梦中心回复机** | `PKC_HealingMachine` | 宝可梦中心与培育 | (2,1) / 240HP | 钢铁×90、黄金×6、零部件×4 | 生命恢复舱与强效复苏 | [四方向贴图 · 动态光效(healing)] 宝可梦中心标志性的六槽一键治愈机！通电点击按钮可瞬间治愈周围 9 格内的所有己方宝可梦（包括濒死倒地状态与精灵球内部的伙伴），并净化麻痹/睡眠/灼伤/冰冻/剧毒/挑衅/灭亡诅咒/濒死/威吓/中毒/失血等异常与刷新招式冷却！ |
+| ![宝可梦培育屋](./RimPoke/Textures/Things/Building/RimPoke/PokemonDayCare_south.png) | **宝可梦培育屋** | `PKC_PokemonDayCare` | 宝可梦中心与培育 | (2,2) / 260HP | 原木×95、钢铁×35、布料×25 | 果树栽培与榨汁 | [四方向贴图 · 动态光效(daycare)] 温馨舒适的宝可梦繁育基地！可放入 2 只同物种、同属性蛋群或含「百变怪」在内的己方常规宝可梦定期产下宝可梦蛋，传承双亲高潜力值（IV）与更高闪光诞生率！ |
+| ![宝可梦远征派遣所](./RimPoke/Textures/Things/Building/RimPoke/ExpeditionBoard_south.png) | **宝可梦远征派遣所** | `PKC_ExpeditionBoard` | 宝可梦中心与培育 | (2,1) / 220HP | 原木×80、钢铁×45、零部件×2 | 营地特训与进化学 | [四方向贴图 · 动态光效(expedition)] 深度联动 1200 格电脑箱的战术远征公告板！可直接从电脑箱或地图调派 1~6 只闲置宝可梦组成探索队，前往矿脉废墟、古代遗迹、树果秘境等五大远征区带回海量矿石、强化道具、进化石、薄荷与王冠！ |
+| ![战场阵地陷阱](./RimPoke/Textures/Things/Building/RimPoke/FieldHazard_south.png) | **战场阵地陷阱** | `PKC_FieldHazard` | 宝可梦中心与培育 | (1,1) / 0HP | — | 初始解锁 | [四方向贴图] 宝可梦对战招式（隐形岩、撒菱、毒菱、黏黏网）在战场铺设的战术陷阱，敌人靠近踩踏时触发伤害、剧毒或显著减速效果。 |
+| ![精灵球流水线台](./RimPoke/Textures/Things/Building/RimPoke/BallAssemblyBench_south.png) | **精灵球流水线台** | `PKC_BallAssemblyBench` | 宝可梦中心与培育 | (2,1) / 220HP | 钢铁×75、零部件×3 | 进阶球具与吸引装置 | [四方向贴图 · 动态光效(ballbench)] 专为高速量产捕捉道具打造的精密流水线工作台（制作速度 125%）！全面接管 18 种进阶与特色精灵球及黄金喷雾制作，彻底为「营地工坊」工单栏减负。 |
+| ![古生物化石复活机](./RimPoke/Textures/Things/Building/RimPoke/FossilReviver_south.png) | **古生物化石复活机** | `PKC_FossilReviver` | 宝可梦中心与培育 | (2,2) / 280HP | 钢铁×85、玻璃钢×20、零部件×4、翡翠×10 | 营地特训与进化学 | [四方向贴图 · 动态光效(fossil)] 得文制造风格的基因重塑分析舱！可直接读取并复原全地图任意【古生物化石】，稳定唤醒 Lv.18、自带随机 4 项完美 31 个体值且闪光几率翻倍的远古精锐宝可梦（附近 12 格内有穿着「大木研究所白大褂」的学者时更额外晋升至 5V）！ |
+| ![太晶极巨能量巢穴](./RimPoke/Textures/Things/Building/RimPoke/RaidDen_south.png) | **太晶极巨能量巢穴** | `PKC_RaidDen` | 团战荣誉与特殊装置 | (2,2) / 600HP | — | 初始解锁 | [四方向贴图 · 动态光效(raidden)] 散发着奇异粉紫光的地下结晶巢穴！选中后可主动「发起太晶/极巨团战」，击败或收服守护其中的霸主 Boss 后即可收获太晶碎块宝玉、大量经验糖果 L/XL 与珍宝赏金（3 天内未挑战将自然消散）。 |
+| ![联盟徽章展示柜](./RimPoke/Textures/Things/Building/RimPoke/BadgeCabinet_south.png) | **联盟徽章展示柜** | `PKC_BadgeCabinet` | 团战荣誉与特殊装置 | (1,1) / 140HP | 原木×35、钢铁×15、黄金×3 | 营地土木与建材 | [四方向贴图 · 动态光效(badgecabinet)] 典雅华贵的胡桃木金边徽章陈列柜！记录殖民地已收集的全国图鉴数与联盟征战进度，路过的殖民者驻足观赏时会获得正向心情，周围伙伴亦倍感温馨。 |
+| ![皮卡丘黄金雕像](./RimPoke/Textures/Things/Building/RimPoke/PikachuStatue_south.png) | **皮卡丘黄金雕像** | `PKC_PikachuStatue` | 团战荣誉与特殊装置 | (1,1) / 220HP | 钢铁×25、黄金×8 | 营地土木与建材 | [四方向贴图 · 动态光效(pikastatue)] 由精钢与纯金铸造、底座打磨考究的经典皮卡丘纪念雕像，不仅拥有极高的房间美观度，更为营地带来亲切活力与电系同伴亲和感。 |
+| ![创世神兽纪念碑](./RimPoke/Textures/Things/Building/RimPoke/LegendaryMonument_south.png) | **创世神兽纪念碑** | `PKC_LegendaryMonument` | 团战荣誉与特殊装置 | (2,2) / 420HP | 钢铁×60、翡翠×25、黄金×12 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(monument)] 以碧玉石柱和千宙黄金光轮构筑的宏伟神兽纪念方尖碑！象征人类与传说宝可梦之间的无上羁绊，可大幅美化大厅并鼓舞路过的每位殖民者与超能力/龙系宝可梦。 |
+| ![宝可梦乐园秋千架](./RimPoke/Textures/Things/Building/RimPoke/PokemonPlayground_south.png) | **宝可梦乐园秋千架** | `PKC_PokemonPlayground` | 团战荣誉与特殊装置 | (2,1) / 160HP | 原木×45、钢铁×20、布料×15 | 营地土木与建材 | [四方向贴图 · 动态光效(playground)] 涂有精灵球主题彩绘的双人快乐秋千架！既可供殖民者日常娱乐消遣，也能定期发起「伴侣嬉戏时光」同步提升周边宝可梦亲密度与训练家心情。 |
+| ![洛托姆家电转换柜](./RimPoke/Textures/Things/Building/RimPoke/RotomApplianceRack_south.png) | **洛托姆家电转换柜** | `PKC_RotomApplianceRack` | 团战荣誉与特殊装置 | (2,1) / 220HP | 钢铁×55、零部件×3 | 电流连结与长明照明 | [四方向贴图 · 动态光效(rotomrack)] 专供【洛托姆】附身切换的秘密家电展示架（内嵌微波炉、洗衣机、冰箱、电风扇与割草机模块）！可令己方洛托姆自由切换 6 种属性与战力形态，并立即领悟过热/水炮/暴风雪/空气之刃/飞叶风暴！ |
+| ![幻兽陨石形态祭坛](./RimPoke/Textures/Things/Building/RimPoke/MythicFormAltar_south.png) | **幻兽陨石形态祭坛** | `PKC_MythicFormAltar` | 团战荣誉与特殊装置 | (2,2) / 320HP | 钢铁×65、玻璃钢×20、翡翠×20、零部件×2 | 孤岛道馆与九大联盟 | [四方向贴图 · 动态光效(altar)] 融合宇宙陨石星晶、葛拉西蒂亚花环、白金宝玉与惩戒之壶能量的神秘祭坛！选中即可为己方的【代欧奇希斯】【谢米】【骑拉帝纳】【胡帕】【美洛耶塔】自由调谐官方专属形态与招牌大招！ |
+| ![元素结晶掩体](./RimPoke/Textures/Things/Building/RimPoke/TempBarrier_south.png) | **元素结晶掩体** | `PKC_TempBarrier` | 团战荣誉与特殊装置 | (1,1) / 220HP | — | 初始解锁 | [四方向贴图 · 动态光效(tempbarrier)] 由光墙、反射壁、极光幕或岩石封锁凝聚而成的临时战术结晶掩体，可短暂阻挡敌方子弹与炮火（约 25 秒后自然消散）。 |
+| ![基地气象调谐台](./RimPoke/Textures/Things/Building/RimPoke/WeatherConsole_south.png) | **基地气象调谐台** | `PKC_WeatherConsole` | 团战荣誉与特殊装置 | (2,1) / 180HP | 钢铁×75、零部件×3、黄金×6 | 边缘营地基础 | [四方向贴图 · 动态光效(weather)] 与掌握「求雨、大晴天、暴风雪、沙暴」或对应属性力量（水/火/冰/岩地）的营地伙伴协同共鸣的基地气象装置！通电后可按冷却主动扭转天气并强行驱散致命热浪、极寒潮或浓雾阴霾。 |
+| ![宝可梦生态堆肥池](./RimPoke/Textures/Things/Building/RimPoke/CompostBin_south.png) | **宝可梦生态堆肥池** | `PKC_CompostBin` | 团战荣誉与特殊装置 | (2,1) / 140HP | 原木×55、钢铁×20 | 边缘营地基础 | [四方向贴图 · 动态光效(compost)] 收集树果果渣与落叶的营地有机肥料槽！只要有己方草系或虫系宝可梦在 10 格内照料，便会持续加速周边农作物成长，并逐步将附近普通泥土/砂砾滋养改良为高产沃土。 |
+| ![宝可梦孵蛋器](./RimPoke/Textures/Things/Building/PokeWorld/PWS_Incubator_south.png) | **宝可梦孵蛋器** | `PKC_PokemonIncubator` | 宝可梦中心与培育 | (2,2) / 220HP | 钢铁×80、零部件×3 | 初始解锁 | [四方向贴图 · 动态光效(incubator)] 通电后为周围 8 格内的宝可梦蛋持续保温，每 250 tick 额外推进孵化进度。适合与培育屋配合使用。 |
 
 ## 2.3 全部 15 种树果植物与 8 种地面铺砖完整表
 
@@ -3145,10 +3145,10 @@
 
 | 中文名 | DefName | 美观度 / 洁净度 | 铺设消耗 | 前置研究 | 说明 |
 |---|---|---|---|---|---|
-| **开拓青石板砖** | `PKC_FloorSlate` | 2 / 0.2 | 钢铁×2 | 营地土木与建材 | 铺设在宝可梦开拓营地街区的厚实青石板方砖，清洁度良好且经久耐用，行走其上轻快稳健。 |
+| **开拓青石板砖** | `PKC_FloorSlate` | 2 / 0.2 | 钢铁×2 | 营地土木与建材 | 铺设在RimPoke 边缘营地街区的厚实青石板方砖，清洁度良好且经久耐用，行走其上轻快稳健。 |
 | **营地赤陶地砖** | `PKC_FloorTerracotta` | 3 / 0.3 | 钢铁×1、原木×2 | 营地土木与建材 | 仿照宝可梦中心与道馆门前广场烧制的暖色调陶土地砖，温馨典雅，大幅提升营地美观度。 |
 | **森林青苔石砖** | `PKC_FloorSage` | 3 / 0.1 | 原木×2、钢铁×1 | 营地土木与建材 | 点缀着细密苔藓的岛屿庭院石砖，与温室及树果果园浑然一体，令伙伴倍感舒心。 |
-| **营地砂砾小径** | `PKC_FloorCampRoad` | 1 / 0 | 原木×2 | 开拓营地基础 | 夯实的港口碎石砂砾步道，造价极其低廉，能加快殖民者与宝可梦往返营地的通行效率。 |
+| **营地砂砾小径** | `PKC_FloorCampRoad` | 1 / 0 | 原木×2 | 边缘营地基础 | 夯实的港口碎石砂砾步道，造价极其低廉，能加快殖民者与宝可梦往返营地的通行效率。 |
 | **精灵中心无菌瓷砖** | `PKC_FloorPokeCenterTile` | 3 / 0.6 | 钢铁×3 | 生命恢复舱与强效复苏 | 宝可梦中心标志性的亮白浅蓝边洁净地砖，拥有出色的清洁度加成与高颜值，最适合铺设于医疗室、回复舱与研究室。 |
 | **精灵球红绒地毯** | `PKC_FloorPokeCarpetRed` | 4 / 0.1 | 布料×6 | 营地土木与建材 | 织有金色镶边与精灵球暗纹的高级红绒地毯，踩感松软温暖，铺设在卧室、会客厅与纪念展馆能显著提升房间豪华度。 |
 | **道馆对战场细沙地** | `PKC_FloorArenaSand` | 2 / 0 | 原木×2、钢铁×1 | 营地特训与进化学 | 绘有正规精灵对战场白线标记的压实金色沙砾赛场铺面，耐磨抗击打，非常适合布置于训练场、孤岛道馆及户外擂台。 |
@@ -3158,7 +3158,7 @@
 
 | 配方名 | DefName | 消耗原料 | 产出物品 | 工作量 | 工作台 | 前置研究 |
 |---|---|---|---|---:|---|---|
-| **制作精灵球 ×2** | `PKC_Craft_PokeBall` | 钢铁×15 + 橙橙果×4 | 精灵球×2 | 650 | 营地工坊 / 精灵球流水线台 | 开拓营地基础 |
+| **制作精灵球 ×2** | `PKC_Craft_PokeBall` | 钢铁×15 + 橙橙果×4 | 精灵球×2 | 650 | 营地工坊 / 精灵球流水线台 | 边缘营地基础 |
 | **制作超级球 ×2** | `PKC_Craft_GreatBall` | 钢铁×25 + 零部件×1 + 橙橙果×6 | 超级球×2 | 950 | 营地工坊 / 精灵球流水线台 | 进阶球具与吸引装置 |
 | **制作高级球 ×2** | `PKC_Craft_UltraBall` | 钢铁×30 + 黄金×4 + 零部件×2 | 高级球×2 | 1350 | 营地工坊 / 精灵球流水线台 | 进阶球具与吸引装置 |
 | **合成神奇糖果** | `PKC_Craft_RareCandy` | 文柚果×10 + 中性胺×2 | 神奇糖果×1 | 1400 | 营地工坊 | 营地特训与进化学 |
@@ -3178,7 +3178,7 @@
 | **调配厉害伤药** | `PKC_Mix_HyperPotion` | 好伤药×1 + 文柚果×4 + 中性胺×2 | 厉害伤药×1 | 850 | 草药调剂台 | 生命感应与草药调剂 |
 | **调配全复药** | `PKC_Mix_FullRestore` | 厉害伤药×1 + 文柚果×6 + 草药×3 | 全复药×1 | 1200 | 草药调剂台 | 营地特训与进化学 |
 | **榨取树果汁 ×2** | `PKC_Press_BerryJuice` | 橙橙果×10 | 树果汁×2 | 450 | 树果榨汁机 | 果树栽培与榨汁 |
-| **晾晒树果干粮 ×4** | `PKC_Dry_BerryRation` | 橙橙果/文柚果/浆果×16 | 营地树果干粮×4 | 500 | 晒果架 | 开拓营地基础 |
+| **晾晒树果干粮 ×4** | `PKC_Dry_BerryRation` | 橙橙果/文柚果/浆果×16 | 营地树果干粮×4 | 500 | 晒果架 | 边缘营地基础 |
 | **制作纪念球 ×2** | `PKC_Craft_PremierBall` | 钢铁×16 + 白银×15 + 橙橙果×4 | 纪念球×2 | 750 | 精灵球流水线台 | 特色精灵球工程 |
 | **制作巢穴球 ×2** | `PKC_Craft_NestBall` | 钢铁×18 + 零部件×1 + 橙橙果×4 | 巢穴球×2 | 850 | 精灵球流水线台 | 特色精灵球工程 |
 | **制作捕网球 ×2** | `PKC_Craft_NetBall` | 钢铁×18 + 布料×15 + 零部件×1 | 捕网球×2 | 900 | 精灵球流水线台 | 特色精灵球工程 |
@@ -3312,7 +3312,7 @@
 | **制作「咒术之铠」** | `PKC_Craft_MaliciousArmor` | 钢铁×30 + 翡翠×8 + 暗之石×1 | 咒术之铠×1 | 950 | 营地工坊 | 营地特训与进化学 |
 | **制作「黑奇石」** | `PKC_Craft_BlackAugurite` | 钢铁×28 + 玻璃钢×8 | 黑奇石×1 | 950 | 营地工坊 | 营地特训与进化学 |
 | **制作「泥炭块」** | `PKC_Craft_PeatBlock` | 原木×25 + 月之石×1 | 泥炭块×1 | 950 | 营地工坊 | 营地特训与进化学 |
-| **缝制「宝可梦训练家鸭舌帽」** | `PKC_Craft_TrainerCap` | 布料×30 + 橙橙果×4 | 宝可梦训练家鸭舌帽×1 | 900 | 营地工坊 | 开拓营地基础 |
+| **缝制「宝可梦训练家鸭舌帽」** | `PKC_Craft_TrainerCap` | 布料×30 + 橙橙果×4 | 宝可梦训练家鸭舌帽×1 | 900 | 营地工坊 | 边缘营地基础 |
 | **缝制「护林员探险风衣」** | `PKC_Craft_RangerCoat` | 魔菇布×45 + 布料×35 + 钢铁×20 | 护林员探险风衣×1 | 1800 | 营地工坊 | 营地特训与进化学 |
 | **缝制「大木研究所白大褂」** | `PKC_Craft_ResearcherCoat` | 布料×65 + 白银×40 + 零部件×1 | 大木研究所白大褂×1 | 1700 | 营地工坊 | 营地特训与进化学 |
 | **打造「训练家共鸣腕环」** | `PKC_Craft_SynergyBracelet` | 玻璃钢×12 + 翡翠×10 + 黄金×6 + 零部件×2 | 训练家共鸣腕环×1 | 1400 | 营地工坊 | 携带秘宝与招式秘传 |
@@ -3324,8 +3324,8 @@
 | **制作「帕底亚探索·掉宝三明治」** | `PKC_Cook_SandwichItemDrop` | 橙橙果×6 + 心之鳞片×1 + 牛奶×4 + 土豆×6 | 帕底亚探索·掉宝三明治×1 | 950 | 营地暖炉灶台 | 炉灶烹饪与仓储冷链 |
 | **制作「帕底亚诱香·遭遇三明治」** | `PKC_Cook_SandwichEncounter` | 营地树果咖喱×1 + 木子果×2 + 橙橙果×6 | 帕底亚诱香·遭遇三明治×1 | 950 | 营地暖炉灶台 | 炉灶烹饪与仓储冷链 |
 | **酿造「树果活力饮」** | `PKC_Craft_BerryVitalityDrink` | 哞哞鲜奶×2 + 橙橙果×3 + 文柚果×1 | 树果活力饮×2 | 650 | 营地暖炉灶台 | 炉灶烹饪与仓储冷链 |
-| **提纯「抗毒血清素」** | `PKC_Craft_AntidoteSerum` | 草药×2 + 橙橙果×2 | 抗毒血清素×1 | 750 | 营地工坊 | 开拓营地基础 |
-| **调配「安神花粉」** | `PKC_Craft_CalmingPollen` | 草药×1 + 橙橙果×3 | 安神花粉×2 | 550 | 营地工坊 | 开拓营地基础 |
+| **提纯「抗毒血清素」** | `PKC_Craft_AntidoteSerum` | 草药×2 + 橙橙果×2 | 抗毒血清素×1 | 750 | 营地工坊 | 边缘营地基础 |
+| **调配「安神花粉」** | `PKC_Craft_CalmingPollen` | 草药×1 + 橙橙果×3 | 安神花粉×2 | 550 | 营地工坊 | 边缘营地基础 |
 | **织造「宝可梦丝绸防护大衣」** | `PKC_Craft_SilkTrainerCoat` | 宝可梦柔丝×40 + 布料×30 + 黄金×4 | 宝可梦丝绸防护大衣×1 | 1950 | 营地工坊 | 营地特训与进化学 |
 | **制作「狩猎球」** | `PKC_Craft_SafariBall` | 钢铁×14 + 橙橙果×3 + 零部件×1 | 狩猎球×1 | 750 | 营地工坊 | 特色精灵球工程 |
 | **制作「竞赛球」** | `PKC_Craft_SportBall` | 钢铁×14 + 橙橙果×3 + 零部件×1 | 竞赛球×1 | 750 | 营地工坊 | 特色精灵球工程 |
@@ -3480,15 +3480,15 @@
 
 | 研究名称 | DefName | 时代 / 点数 | 前置研究 | 解锁建筑、植物、地形与配方 | 说明 |
 |---|---|---|---|---|---|
-| **开拓营地基础** | `PKC_CampFoundations` | Neolithic / 300 | 无（起点） | [建]营地工坊 · [建]晒果架 · [建]营地火盆 · [建]伙伴休养病床 · [建]营地高级床 · [建]基地气象调谐台 · [建]宝可梦生态堆肥池 · [砖]营地砂砾小径 · [方]制作精灵球 ×2 · [方]晾晒树果干粮 ×4 · [方]缝制「宝可梦训练家鸭舌帽」 · [方]提纯「抗毒血清素」 · [方]调配「安神花粉」 | 解锁营地工坊、基础精灵球、晒果架、营地火盆、防卫砂砾小径与伙伴休养病床，开启在异星岛屿与宝可梦共存的第一步。 |
-| **营地土木与建材** | `PKC_WoodworkBuilding` | Neolithic / 400 | 开拓营地基础 | [建]营地纪念挂饰 · [建]营地物资储物箱 · [建]宝可梦对战桌游台 · [建]营地防卫木栅栏 · [建]联盟徽章展示柜 · [建]皮卡丘黄金雕像 · [建]宝可梦乐园秋千架 · [砖]开拓青石板砖 · [砖]营地赤陶地砖 · [砖]森林青苔石砖 · [砖]精灵球红绒地毯 | 掌握石板铺砖、赤陶地砖、森林青苔砖的铺砌技艺，解锁防卫木栅栏、物资储物箱、对战桌游台与纪念挂饰。 |
-| **果树栽培与榨汁** | `PKC_OrchardCultivation` | Neolithic / 450 | 开拓营地基础 | [建]树果榨汁机 · [建]宝可梦培育屋 · [植]文柚果丛 · [植]清点秘果丛 · [植]枝荔果丛 · [方]榨取树果汁 ×2 · [方]制作「异奇果」 · [方]制作「勿花果」 · [方]制作「芒芒果」 · [方]制作「乐芭果」 · [方]制作「芭亚果」 · [方]制作「巧可果」 · [方]制作「千香果」 · [方]制作「烛木果」 · [方]制作「罗子果」 · [方]制作「通通果」 · [方]制作「棱瓜果」 · [方]制作「福禄果」 · [方]制作「扁樱果」 · [方]制作「草蚕果」 · [方]制作「佛手果」 · [方]制作「莓榴果」 · [方]制作「刺耳果」 · [方]制作「霹雳果」 · [方]制作「灯浆果」 · [方]制作「龙睛果」 · [方]制作「沙鳞果」 · [方]制作「龙火果」 · [方]制作「杏仔果」 · [方]制作「兰萨果」 · [方]制作「星桃果」 · [方]制作「释陀果」 · [方]制作「嘉珍果」 · [方]制作「雾莲果」 · [方]制作「亚开果」 · [方]制作「香罗果」 · [方]制作「榴石果」 · [方]制作「藻根果」 · [方]制作「比巴果」 · [方]制作「哈密果」 · [方]制作「葡葡果」 · [方]制作「茄番果」 | 掌握文柚果树的栽培方法，并可建造树果榨汁机，将橙橙果与文柚果榨制成高效回血与舒缓心情的树果汁。 |
-| **生命感应与草药调剂** | `PKC_LifeSensing` | Medieval / 600 | 开拓营地基础 | [建]草药调剂台 · [建]催眠孢子灯 · [方]调配伤药 ×2 · [方]调配好伤药 ×2 · [方]调配厉害伤药 | 解锁草药调剂台与催眠孢子灯，能够批量配制伤药、好伤药与全复药，并使用催眠孢子守卫营地。 |
-| **进阶球具与吸引装置** | `PKC_BallCrafting` | Industrial / 700 | 开拓营地基础 | [建]宝可梦吸引装置 · [建]精灵球流水线台 · [方]制作超级球 ×2 · [方]制作高级球 ×2 | 掌握超级球、高级球与宝可梦吸引装置的制作工艺，提升野外高阶宝可梦的捕获率与吸引效率。 |
-| **引水灌溉农艺** | `PKC_IrrigationCraft` | Medieval / 500 | 开拓营地基础 | [建]灌溉水车 · [建]清泉引水桩 | 建造灌溉水车与清泉引水桩，利用持续水流滋润周边大片耕地，加快全营地农作物与树果的成熟速度。 |
+| **边缘营地基础** | `PKC_CampFoundations` | Neolithic / 300 | 无（起点） | [建]营地工坊 · [建]晒果架 · [建]营地火盆 · [建]伙伴休养病床 · [建]营地高级床 · [建]基地气象调谐台 · [建]宝可梦生态堆肥池 · [砖]营地砂砾小径 · [方]制作精灵球 ×2 · [方]晾晒树果干粮 ×4 · [方]缝制「宝可梦训练家鸭舌帽」 · [方]提纯「抗毒血清素」 · [方]调配「安神花粉」 | 解锁营地工坊、基础精灵球、晒果架、营地火盆、防卫砂砾小径与伙伴休养病床，开启在异星岛屿与宝可梦共存的第一步。 |
+| **营地土木与建材** | `PKC_WoodworkBuilding` | Neolithic / 400 | 边缘营地基础 | [建]营地纪念挂饰 · [建]营地物资储物箱 · [建]宝可梦对战桌游台 · [建]营地防卫木栅栏 · [建]联盟徽章展示柜 · [建]皮卡丘黄金雕像 · [建]宝可梦乐园秋千架 · [砖]开拓青石板砖 · [砖]营地赤陶地砖 · [砖]森林青苔石砖 · [砖]精灵球红绒地毯 | 掌握石板铺砖、赤陶地砖、森林青苔砖的铺砌技艺，解锁防卫木栅栏、物资储物箱、对战桌游台与纪念挂饰。 |
+| **果树栽培与榨汁** | `PKC_OrchardCultivation` | Neolithic / 450 | 边缘营地基础 | [建]树果榨汁机 · [建]宝可梦培育屋 · [植]文柚果丛 · [植]清点秘果丛 · [植]枝荔果丛 · [方]榨取树果汁 ×2 · [方]制作「异奇果」 · [方]制作「勿花果」 · [方]制作「芒芒果」 · [方]制作「乐芭果」 · [方]制作「芭亚果」 · [方]制作「巧可果」 · [方]制作「千香果」 · [方]制作「烛木果」 · [方]制作「罗子果」 · [方]制作「通通果」 · [方]制作「棱瓜果」 · [方]制作「福禄果」 · [方]制作「扁樱果」 · [方]制作「草蚕果」 · [方]制作「佛手果」 · [方]制作「莓榴果」 · [方]制作「刺耳果」 · [方]制作「霹雳果」 · [方]制作「灯浆果」 · [方]制作「龙睛果」 · [方]制作「沙鳞果」 · [方]制作「龙火果」 · [方]制作「杏仔果」 · [方]制作「兰萨果」 · [方]制作「星桃果」 · [方]制作「释陀果」 · [方]制作「嘉珍果」 · [方]制作「雾莲果」 · [方]制作「亚开果」 · [方]制作「香罗果」 · [方]制作「榴石果」 · [方]制作「藻根果」 · [方]制作「比巴果」 · [方]制作「哈密果」 · [方]制作「葡葡果」 · [方]制作「茄番果」 | 掌握文柚果树的栽培方法，并可建造树果榨汁机，将橙橙果与文柚果榨制成高效回血与舒缓心情的树果汁。 |
+| **生命感应与草药调剂** | `PKC_LifeSensing` | Medieval / 600 | 边缘营地基础 | [建]草药调剂台 · [建]催眠孢子灯 · [方]调配伤药 ×2 · [方]调配好伤药 ×2 · [方]调配厉害伤药 | 解锁草药调剂台与催眠孢子灯，能够批量配制伤药、好伤药与全复药，并使用催眠孢子守卫营地。 |
+| **进阶球具与吸引装置** | `PKC_BallCrafting` | Industrial / 700 | 边缘营地基础 | [建]宝可梦吸引装置 · [建]精灵球流水线台 · [方]制作超级球 ×2 · [方]制作高级球 ×2 | 掌握超级球、高级球与宝可梦吸引装置的制作工艺，提升野外高阶宝可梦的捕获率与吸引效率。 |
+| **引水灌溉农艺** | `PKC_IrrigationCraft` | Medieval / 500 | 边缘营地基础 | [建]灌溉水车 · [建]清泉引水桩 | 建造灌溉水车与清泉引水桩，利用持续水流滋润周边大片耕地，加快全营地农作物与树果的成熟速度。 |
 | **炉灶烹饪与仓储冷链** | `PKC_CulinaryHearth` | Medieval / 650 | 果树栽培与榨汁、营地土木与建材 | [建]树果保鲜货架 · [建]营地暖炉灶台 · [建]营地冰霜冷风柜 · [方]过滤美味水 ×4 · [方]调配劲爽汽水 ×3 · [方]特调果汁牛奶 ×2 · [方]烹制冠军联盟便当 ×2 · [方]熬煮营地树果咖喱 ×2 · [方]调和高能能量方块 ×4 · [方]制作「帕底亚秘传·闪光三明治」 · [方]制作「帕底亚风味·捕获三明治」 · [方]制作「帕底亚高能·经验三明治」 · [方]制作「帕底亚探索·掉宝三明治」 · [方]制作「帕底亚诱香·遭遇三明治」 · [方]酿造「树果活力饮」 · [方]制作「愤怒馒头」 · [方]制作「釜炎仙贝」 · [方]制作「森之羊羹」 · [方]制作「飞云冰淇淋」 · [方]制作「密阿雷格雷派饼」 · [方]制作「大马拉萨达」 · [方]制作「伽勒尔豆蔻咖喱」 · [方]制作「红莲花蜜」 · [方]制作「甜甜蜜」 | 解锁营地暖炉灶台、冰霜冷风柜与树果保鲜货架，能够制备美味水、劲爽汽水、果汁牛奶与丰盛的联盟便当。 |
 | **异常树果与苏醒药理** | `PKC_StatusRemedies` | Medieval / 700 | 生命感应与草药调剂 | [植]木子果丛 · [植]苹野果丛 · [植]樱子果丛 · [植]零余果丛 · [植]桃桃果丛 · [植]莓莓果丛 · [植]利木果丛 · [植]雅驼果丛 · [植]腰木果丛 · [植]洛玫果丛 · [植]莲蒲果丛 · [方]精制樱子果 ×3 · [方]精制零余果 ×3 · [方]精制桃桃果 ×3 · [方]提炼木子果 ×2 · [方]调配苹野果 ×2 · [方]合成活力碎片 ×2 · [方]调配「PP 全补剂」×2 · [方]调配「解毒药」×2 · [方]调配「解麻药」×2 · [方]调配「灼伤药」×2 · [方]调配「万灵药」×2 · [方]制作「全满药」 · [方]制作「PP 单项回复剂」 · [方]制作「PP 提升剂」 · [方]制作「复活草」 · [方]制作「精力根」 · [方]制作「力量粉」 · [方]制作「万能粉」 · [方]制作「体力之羽」 · [方]制作「肌力之羽」 · [方]制作「抵抗之羽」 · [方]制作「智力之羽」 · [方]制作「精神之羽」 · [方]制作「瞬发之羽」 · [方]制作「除虫喷雾」 · [方]制作「白银喷雾」 · [方]制作「离洞绳」 · [方]制作「宝可梦玩偶」 · [方]制作「安抚之铃」 | 提取并精制樱子果、零余果、桃桃果、木子果与苹野果，搭配调剂活力碎片快速救治麻痹、昏睡、中毒与濒死伙伴。 |
-| **电流连结与长明照明** | `PKC_PowerLinking` | Industrial / 800 | 开拓营地基础、Electricity | [建]生物电蓄能桩 · [建]营地蓄电池 · [建]长明照明灯 · [建]电磁麻痹桩 · [建]宝可梦电脑箱 · [建]洛托姆家电转换柜 | 解锁生物电蓄能桩、营地蓄电池、长明照明灯与电磁麻痹桩，电系宝可梦靠近蓄能桩可大幅提升电力输出。 |
+| **电流连结与长明照明** | `PKC_PowerLinking` | Industrial / 800 | 边缘营地基础、Electricity | [建]生物电蓄能桩 · [建]营地蓄电池 · [建]长明照明灯 · [建]电磁麻痹桩 · [建]宝可梦电脑箱 · [建]洛托姆家电转换柜 | 解锁生物电蓄能桩、营地蓄电池、长明照明灯与电磁麻痹桩，电系宝可梦靠近蓄能桩可大幅提升电力输出。 |
 | **特色精灵球工程** | `PKC_SpecialtyBalls` | Industrial / 850 | 进阶球具与吸引装置 | [方]制作纪念球 ×2 · [方]制作巢穴球 ×2 · [方]制作捕网球 ×2 · [方]制作黑暗球 ×2 · [方]制作先机球 ×2 · [方]制作治愈球 ×2 · [方]制作重复球 ×2 · [方]制作计时球 ×2 · [方]制作等级球 ×2 · [方]制作友友球 ×2 · [方]制作豪华球 ×2 · [方]制作沉重球 ×2 · [方]制作潜水球 ×2 · [方]制作速度球 ×2 · [方]制作月亮球 ×2 · [方]制作甜蜜球 ×2 · [方]制作梦境球 ×2 · [方]制作究极球 ×2 · [方]制造「黄金喷雾」×2 · [方]装配「远程精灵球发射器」 · [方]制作「狩猎球」 · [方]制作「竞赛球」 · [方]制作「诱饵球」 · [方]制作「珍贵球」 · [方]制作「飞梭球」 · [方]制作「飞翼球」 · [方]制作「喷射球」 · [方]制作「巨重球」 · [方]制作「奇异球」 | 攻克复杂捕获算法，批量打造纪念球、巢穴球、捕网球、黑暗球、先机球与治愈球，应对各种野外遭遇场景。 |
 | **营地特训与进化学** | `PKC_PartnerTraining` | Industrial / 900 | 生命感应与草药调剂、进阶球具与吸引装置 | [建]伙伴训练场 · [建]宝可梦远征派遣所 · [建]古生物化石复活机 · [砖]道馆对战场细沙地 · [方]合成神奇糖果 · [方]提炼火之石 · [方]提炼水之石 · [方]提炼雷之石 · [方]提炼叶之石 · [方]提炼月之石 · [方]提炼日之石 · [方]提炼冰之石 · [方]提炼光之石 · [方]提炼暗之石 · [方]提炼觉醒之石 · [方]制作连接绳 · [方]调配全复药 · [方]打磨不变之石 · [方]编结「红线」 · [方]制作「力量锻炼器」 · [方]提炼「性格薄荷」 · [方]精工合成太晶调和珠 · [方]精工锻造 Z 强力手环 · [方]制作「王者之证」 · [方]制作「金属膜」 · [方]调配「HP 增强剂」×2 · [方]调配「攻击增强剂」×2 · [方]调配「防御增强剂」×2 · [方]调配「特攻增强剂」×2 · [方]调配「特防增强剂」×2 · [方]调配「速度增强剂」×2 · [方]精制「特性胶囊」 · [方]调配「经验糖果 S」×2 · [方]调配「经验糖果 M」×2 · [方]调配「经验糖果 L」×2 · [方]调配「经验糖果 XL」×2 · [方]制作「护具」 · [方]制作「电力增幅器」 · [方]制作「熔岩增幅器」 · [方]制作「灵界之布」 · [方]制作「锐利之爪」 · [方]制作「锐利之牙」 · [方]制作「美丽鳞片」 · [方]制作「甜甜苹果」 · [方]制作「酸酸苹果」 · [方]制作「蜜汁苹果」 · [方]制作「庆祝之铠」 · [方]制作「咒术之铠」 · [方]制作「黑奇石」 · [方]制作「泥炭块」 · [方]缝制「护林员探险风衣」 · [方]缝制「大木研究所白大褂」 · [方]织造「宝可梦丝绸防护大衣」 · [方]制作「升级数据」 · [方]制作「可疑补丁」 · [方]制作「深海之牙」 · [方]制作「深海之鳞」 · [方]制作「龙之鳞片」 · [方]制作「香袋」 · [方]制作「泡沫奶油」 · [方]制作「草莓糖饰」 · [方]制作「爱心糖饰」 · [方]制作「莓果糖饰」 · [方]制作「三叶草糖饰」 · [方]制作「花朵糖饰」 · [方]制作「星星糖饰」 · [方]制作「蝴蝶结糖饰」 · [方]制作「伽勒尔豆蔻手环」 · [方]制作「伽勒尔豆蔻花环」 · [方]制作「破裂的茶壶」 · [方]制作「缺损的茶壶」 · [方]制作「凡作茶碗」 · [方]制作「杰作茶碗」 · [方]制作「复合金属」 · [方]制作「探宝器」 · [方]制作「破旧钓竿」 · [方]制作「好钓竿」 · [方]制作「厉害钓竿」 · [方]制作「护林员捕捉器」 · [方]制作「徽章盒」 · [方]制作「对战记录仪」 | 解锁伙伴训练场、神奇糖果合成与 10 种属性进化石及连接绳制造技术，助力营地伙伴突破界限进化。 |
 | **守岛阵地与警戒防线** | `PKC_IslandDefense` | Industrial / 800 | 电流连结与长明照明 | [建]隐形岩阵 · [建]岛屿警戒瞭望桩 | 解锁隐形岩阵与岛屿警戒瞭望桩，结合电磁麻痹桩与催眠孢子灯构建坚固的立体防线抵御邪恶组织突袭。 |
@@ -3613,7 +3613,7 @@
 
 | 剧本名称 | DefName | 殖民者数 | 初始宝可梦 | 核心起始物资与说明 |
 |---|---|---:|---|---|
-| **雾海孤岛：宝可梦开拓营地** | `PKC_Scenario_PokemonColony` | 3 | 皮卡丘×1、妙蛙种子×1、小火龙×1、杰尼龟×1 | 3名训练家 + 4只初始伙伴（皮卡丘/御三家）+ 精灵球与营地补给开局。；物资：精灵球×12、超级球×4、伤药×10、神奇糖果×2、橙橙果×35、营地树果干粮×30、白银×600、草药×15、零部件×25、左轮手枪×1、小刀×1 |
+| **雾海孤岛：RimPoke 边缘营地** | `PKC_Scenario_RimPoke` | 3 | 皮卡丘×1、妙蛙种子×1、小火龙×1、杰尼龟×1 | 3名训练家 + 4只初始伙伴（皮卡丘/御三家）+ 精灵球与营地补给开局。；物资：精灵球×12、超级球×4、伤药×10、神奇糖果×2、橙橙果×35、营地树果干粮×30、白银×600、草药×15、零部件×25、左轮手枪×1、小刀×1 |
 | **大木生态科考队（科研探索）** | `PKC_Scenario_ProfessorExpedition` | 3 | 妙蛙种子×1、小火龙×1、杰尼龟×1 | 3名训练家 + 御三家（妙蛙种子/小火龙/杰尼龟）+ 研究所白大褂与生态医药补给。；物资：大木研究所白大褂×1、宝可梦训练家鸭舌帽×2、精灵球×16、超级球×4、抗毒血清素×4、安神花粉×4、橙橙果×40、营地树果干粮×30、白银×500、草药×15、零部件×30、左轮手枪×1 |
 | **孤岛王牌训练家（单人硬核）** | `PKC_Scenario_SoloAceTrainer` | 1 | 伊布×1、利欧路×1 | 1名王牌训练家 + 伊布/利欧路 + 护林员风衣与远程精灵球发射器。；物资：护林员探险风衣×1、远程精灵球发射器×1、高级球×6、超级球×8、神奇糖果×5、文柚果×12、伤药×12、营地树果干粮×25、白银×400、草药×10、零部件×25 |
 | **牧场与树果庄园（农牧养老）** | `PKC_Scenario_BerryRancher` | 2 | 大奶罐×1、咩利羊×1、吉利蛋×1、妙蛙种子×1 | 2名农牧训练家 + 大奶罐/咩利羊/吉利蛋/妙蛙种子 + 树果特饮与牧场补给。；物资：树果活力饮×6、哞哞鲜奶×12、橙橙果×50、文柚果×20、精灵球×10、伤药×8、白银×750、草药×18、零部件×20 |
@@ -3628,7 +3628,7 @@
 | **水舰队** | `PKC_Faction_Aqua` | 永久敌对反派 | 梦想扩张海洋版图的极端海盗组织，驱使水与恶系宝可梦沿海岸线登陆掠夺。 |
 | **银河队** | `PKC_Faction_Galactic` | 永久敌对反派 | 拥有冷酷科研企图的未来派反派组织，擅长操控时空秘宝与恶/毒/超能/钢系精锐战团。 |
 | 商队：**矿石商人·青砾** | `PKC_Caravan_Qingli` | 盟友交易商队 | 共包含 65 项独立商品货架规则 |
-| 商队：**开拓营地宝可梦商队** | `PKC_Caravan_PokemonColony` | 盟友交易商队 | 共包含 149 项独立商品货架规则 |
+| 商队：**边缘营地宝可梦商队** | `PKC_Caravan_RimPoke` | 盟友交易商队 | 共包含 149 项独立商品货架规则 |
 | 商队：**宝可梦培育家商团** | `PKC_Caravan_Breeder` | 盟友交易商队 | 共包含 36 项独立商品货架规则 |
 | 商队：**秘传美食与树果行商** | `PKC_Caravan_Gourmet` | 盟友交易商队 | 共包含 29 项独立商品货架规则 |
 
@@ -3652,12 +3652,12 @@
 
 | 音轨说明 | DefName | 资源路径 | 场景氛围 | 时段限制 |
 |---|---|---|---|---|
-| **白昼城镇日常曲** | `PKC_Song_TownDay` | `Songs/PokemonColony/town_day` | 城镇/日常 | Day |
-| **静谧夜晚城镇曲** | `PKC_Song_TownNight` | `Songs/PokemonColony/town_night` | 城镇/日常 | Night |
-| **森林与树果公园曲** | `PKC_Song_TownPark` | `Songs/PokemonColony/town_park` | 城镇/日常 | 全时段 |
-| **孤岛道馆激战曲** | `PKC_Song_GymBattle` | `Songs/PokemonColony/gym_battle` | 战斗/紧张 | 全时段 |
-| **邪恶组织与强敌遭遇曲** | `PKC_Song_RaidBattle` | `Songs/PokemonColony/raid_battle` | 战斗/紧张 | 全时段 |
-| **地区冠军与霸主决战曲** | `PKC_Song_ChampionBattle` | `Songs/PokemonColony/champion_battle` | 战斗/紧张 | 全时段 |
+| **白昼城镇日常曲** | `PKC_Song_TownDay` | `Songs/RimPoke/town_day` | 城镇/日常 | Day |
+| **静谧夜晚城镇曲** | `PKC_Song_TownNight` | `Songs/RimPoke/town_night` | 城镇/日常 | Night |
+| **森林与树果公园曲** | `PKC_Song_TownPark` | `Songs/RimPoke/town_park` | 城镇/日常 | 全时段 |
+| **孤岛道馆激战曲** | `PKC_Song_GymBattle` | `Songs/RimPoke/gym_battle` | 战斗/紧张 | 全时段 |
+| **邪恶组织与强敌遭遇曲** | `PKC_Song_RaidBattle` | `Songs/RimPoke/raid_battle` | 战斗/紧张 | 全时段 |
+| **地区冠军与霸主决战曲** | `PKC_Song_ChampionBattle` | `Songs/RimPoke/champion_battle` | 战斗/紧张 | 全时段 |
 
 ## 2.8 环世界核心本土化机制全集
 
@@ -3746,7 +3746,7 @@
 
 ### 4. 四季迁徙、温和采集、野生护幼与秘传外交互动
 
-- **四季生态迁徙**：随春夏秋冬轮转由 `GameComponent_PokemonColony` 周期吸引应季野生宝可梦登岛。
+- **四季生态迁徙**：随春夏秋冬轮转由 `GameComponent_RimPoke` 周期吸引应季野生宝可梦登岛。
 - **不杀生温和采集**：绵羊剪毛、大奶罐挤奶、毒蔷薇采花粉、吉利蛋拾蛋、三蜜蜂采蜜与虫系产柔丝，全员无伤无敌意。
 - **野生族群护幼自卫**：袭击野生一阶幼体会就近唤醒 2 只高阶同系伙伴护幼接敌（仅针对非 `Pawn` 攻击安全过滤）。
 - **秘传技【飞空术】与【瞬间移动】**：Lv.30+ 飞行/龙系从基地库存向大地图商队空投粮药与精灵球；Lv.30+ 超能系一键将大地图商队连人带物安全撤回主基地。
@@ -4263,137 +4263,137 @@
 
 | 图标 | 携带物 | DefName | 分类 | 效果 |
 |---|---|---|---|---|
-| ![生命宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/LifeOrb.png) | **生命宝珠** | `PKC_LifeOrb` | 攻击/伤害 | 全攻击招式最终伤害 ×1.30，每次主动施招轻微自损少量生命（受濒死保护）。 |
-| ![讲究头带](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceBand.png) | **讲究头带** | `PKC_ChoiceBand` | 攻击/伤害 | 物理攻击战力提升 ×1.35，强化物攻流招式与近战输出。 |
-| ![讲究眼镜](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceSpecs.png) | **讲究眼镜** | `PKC_ChoiceSpecs` | 攻击/伤害 | 特殊攻击战力提升 ×1.35，大幅强化元素特殊技伤害。 |
-| ![讲究围巾](./PokemonColony/Textures/Things/Item/PokemonColony/ChoiceScarf.png) | **讲究围巾** | `PKC_ChoiceScarf` | 速度/冷却 | 移动速度 +0.95、闪避 +10%，且全部主动招式冷却缩减 28%！ |
-| ![气势披带](./PokemonColony/Textures/Things/Item/PokemonColony/FocusSash.png) | **气势披带** | `PKC_FocusSash` | 防御/生存 | 接近满血（≥85%）承受重击（≥14伤）时免疫该次致命伤害并自动消耗碎裂。 |
-| ![突击背心](./PokemonColony/Textures/Things/Item/PokemonColony/AssaultVest.png) | **突击背心** | `PKC_AssaultVest` | 防御/生存 | 特殊防御战力提升 ×1.40，但携带期间无法使用变化类招式。 |
-| ![红线](./PokemonColony/Textures/Things/Item/PokemonColony/DestinyKnot.png) | **红线** | `PKC_DestinyKnot` | 培育/进化 | 培育屋配对时任一亲本携带，子代蛋必定精准遗传 5 项亲本高个体值（IV）！ |
-| ![力量锻炼器](./PokemonColony/Textures/Things/Item/PokemonColony/PowerTrainingBand.png) | **力量锻炼器** | `PKC_PowerTrainingBand` | 培育/进化 | 击败敌对目标时获取的全部 6 项努力值（EV）产出直接提升 ×3！ |
-| ![吃剩的东西](./PokemonColony/Textures/Things/Item/PokemonColony/Leftovers.png) | **吃剩的东西** | `PKC_Leftovers` | 防御/生存 | 战斗与日常中每隔片刻自动温和治愈 5 点伤势。 |
-| ![幸运蛋](./PokemonColony/Textures/Things/Item/PokemonColony/LuckyEggCharm.png) | **幸运蛋** | `PKC_LuckyEggCharm` | 培育/进化 | 自然成长与特训经验大幅加速。 |
-| ![不变之石](./PokemonColony/Textures/Things/Item/PokemonColony/Everstone.png) | **不变之石** | `PKC_Everstone` | 培育/进化 | 抑制等级进化，且在培育屋中 100% 将自身性格遗传给后代！ |
-| ![极品木炭](./PokemonColony/Textures/Things/Item/PokemonColony/Charcoal.png) | **极品木炭** | `PKC_Charcoal` | 攻击/伤害 | 所有火属性招式威力额外 ×1.25（其他属性仍享少许共振）。 |
-| ![神秘水滴](./PokemonColony/Textures/Things/Item/PokemonColony/MysticWater.png) | **神秘水滴** | `PKC_MysticWater` | 攻击/伤害 | 所有水属性招式威力额外 ×1.25。 |
-| ![强力磁铁](./PokemonColony/Textures/Things/Item/PokemonColony/Magnet.png) | **强力磁铁** | `PKC_Magnet` | 攻击/伤害 | 所有电属性招式威力额外 ×1.25。 |
-| ![奇迹种子](./PokemonColony/Textures/Things/Item/PokemonColony/MiracleSeed.png) | **奇迹种子** | `PKC_MiracleSeed` | 攻击/伤害 | 所有草属性招式威力额外 ×1.25。 |
-| ![护符金币](./PokemonColony/Textures/Things/Item/PokemonColony/AmuletCoin.png) | **护符金币** | `PKC_AmuletCoin` | 其他 | 施展「聚宝功」时掉落白银数量翻倍！ |
-| ![文柚果](./PokemonColony/Textures/Things/Item/PokemonColony/SitrusBerry.png) | **文柚果** | `PKC_SitrusBerry` | 树果 | 战局中生命值降至 50% 以下时自动瞬间吃掉并回复 38 点伤势（一次性）。 |
-| ![木子果](./PokemonColony/Textures/Things/Item/PokemonColony/LumBerry.png) | **木子果** | `PKC_LumBerry` | 树果 | 中麻痹/睡眠/灼伤/冰冻/中毒瞬间自动吃掉并立即解除全部异常（一次性）。 |
-| ![苹野果](./PokemonColony/Textures/Things/Item/PokemonColony/LeppaBerry.png) | **苹野果** | `PKC_LeppaBerry` | 树果 | 施展高冷却招式后自动吃掉并刷新全部技能冷却（一次性）。 |
-| ![超级进化钥石](./PokemonColony/Textures/Things/Item/PokemonColony/MegaStone.png) | **超级进化钥石** | `PKC_MegaStone` | 爆发/特殊 | 蕴含超进化共鸣力的神秘进化石（开启硬核道具限制后为发动 Mega 进化必备凭证）。 |
-| ![Z 强力手环](./PokemonColony/Textures/Things/Item/PokemonColony/ZRing.png) | **Z 强力手环** | `PKC_ZRing` | 爆发/特殊 | 阿罗拉纯晶共鸣手环：携带时 Z 招式威力额外 +18% 且冷却 -25%（开启硬核限制后必备）。 |
-| ![厚底靴](./PokemonColony/Textures/Things/Item/PokemonColony/HeavyDutyBoots.png) | **厚底靴** | `PKC_HeavyDutyBoots` | 防御/生存 | 免疫「隐形岩」「撒菱」「毒菱」「黏黏网」全部战场阵地陷阱伤害与负面效果。 |
-| ![凸凸头盔](./PokemonColony/Textures/Things/Item/PokemonColony/RockyHelmet.png) | **凸凸头盔** | `PKC_RockyHelmet` | 防御/生存 | 承受敌方近战贴身攻击时，自动反弹 11 点反震钝击伤害。 |
-| ![进化奇石](./PokemonColony/Textures/Things/Item/PokemonColony/Eviolite.png) | **进化奇石** | `PKC_Eviolite` | 防御/生存 | 未到达最终进化阶段的宝可梦携带时，物防与特防双双提升 ×1.45。 |
-| ![气球](./PokemonColony/Textures/Things/Item/PokemonColony/AirBalloon.png) | **气球** | `PKC_AirBalloon` | 防御/生存 | 未破裂时完全免疫地面属性招式与地表阵地陷阱；受击破裂后短暂充气冷却恢复。 |
-| ![防尘护目镜](./PokemonColony/Textures/Things/Item/PokemonColony/SafetyGoggles.png) | **防尘护目镜** | `PKC_SafetyGoggles` | 树果 | 全封闭护目镜：免疫毒尘暴侵蚀与催眠粉/孢子等粉尘异常效果。 |
-| ![弱点保险](./PokemonColony/Textures/Things/Item/PokemonColony/WeaknessPolicy.png) | **弱点保险** | `PKC_WeaknessPolicy` | 树果 | 遭到「效果绝佳（克制）」命中后立刻爆发剑舞物攻与特攻双重强化（冷却 2 小时）。 |
-| ![达人带](./PokemonColony/Textures/Things/Item/PokemonColony/ExpertBelt.png) | **达人带** | `PKC_ExpertBelt` | 树果 | 施展「效果绝佳（克制）」的属性招式时，最终伤害额外 ×1.25。 |
-| ![贝壳之铃](./PokemonColony/Textures/Things/Item/PokemonColony/ShellBell.png) | **贝壳之铃** | `PKC_ShellBell` | 防御/生存 | 每次攻击命中造成伤害后，抽取伤害 22%（2~18 点）立即为自己治疗伤势。 |
-| ![黑色污泥](./PokemonColony/Textures/Things/Item/PokemonColony/BlackSludge.png) | **黑色污泥** | `PKC_BlackSludge` | 防御/生存 | 毒属性宝可梦携带时每 250 ticks 自愈 7 点伤势（非毒系携带则会缓慢蚀血）。 |
-| ![广角镜](./PokemonColony/Textures/Things/Item/PokemonColony/WideLens.png) | **广角镜** | `PKC_WideLens` | 攻击/伤害 | 全部主动招式命中率 ×1.15 且最终稳定性与威力 ×1.10。 |
-| ![焦点镜](./PokemonColony/Textures/Things/Item/PokemonColony/ScopeLens.png) | **焦点镜** | `PKC_ScopeLens` | 攻击/伤害 | 全部主动攻击招式的要害暴击率直接 +18%。 |
-| ![王者之证](./PokemonColony/Textures/Things/Item/PokemonColony/KingsRock.png) | **王者之证** | `PKC_KingsRock` | 培育/进化 | 攻击命中时有 15% 概率造成目标畏缩硬直；也是呆呆兽/蚊香君的双用进化秘宝。 |
-| ![火焰宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/FlameOrb.png) | **火焰宝珠** | `PKC_FlameOrb` | 其他 | 接敌或征召时自动点燃可控灼伤，用于爆发「毅力」等特性潜能（每击 1.40×）。 |
-| ![剧毒宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/ToxicOrb.png) | **剧毒宝珠** | `PKC_ToxicOrb` | 其他 | 接敌或征召时自动附加可控轻度毒素，配合「毒疗」特性高速自愈并防恶化。 |
-| ![节拍器](./PokemonColony/Textures/Things/Item/PokemonColony/MetronomeItem.png) | **节拍器** | `PKC_MetronomeItem` | 攻击/伤害 | 连续重复施放同一个主动招式时，每次威力叠增 +12%（上限 +60%）。 |
-| ![光之黏土](./PokemonColony/Textures/Things/Item/PokemonColony/LightClay.png) | **光之黏土** | `PKC_LightClay` | 防御/生存 | 佩戴期间，自身激活的「反射壁」「光墙」「极光幕」减伤防护额外再强化 10%。 |
-| ![炽热岩石](./PokemonColony/Textures/Things/Item/PokemonColony/HeatRock.png) | **炽热岩石** | `PKC_HeatRock` | 攻击/伤害 | 晴朗白昼下施展火属性招式时威力额外增强 ×1.15。 |
-| ![潮湿岩石](./PokemonColony/Textures/Things/Item/PokemonColony/DampRock.png) | **潮湿岩石** | `PKC_DampRock` | 攻击/伤害 | 雨雪潮湿天气下施展水属性招式时威力额外增强 ×1.15。 |
-| ![冰冷岩石](./PokemonColony/Textures/Things/Item/PokemonColony/IcyRock.png) | **冰冷岩石** | `PKC_IcyRock` | 攻击/伤害 | 降雪与严寒气候下施展冰属性招式时威力额外增强 ×1.15。 |
-| ![沙沙岩石](./PokemonColony/Textures/Things/Item/PokemonColony/SmoothRock.png) | **沙沙岩石** | `PKC_SmoothRock` | 攻击/伤害 | 大风沙尘气候下施展岩石/地面/钢属性招式时威力额外增强 ×1.15。 |
-| ![电气球](./PokemonColony/Textures/Things/Item/PokemonColony/LightBall.png) | **电气球** | `PKC_LightBall` | 攻击/伤害 | 【皮卡丘】专属神器：携带期间双攻战力暴涨至 ×1.85！ |
-| ![心之水滴](./PokemonColony/Textures/Things/Item/PokemonColony/SoulDew.png) | **心之水滴** | `PKC_SoulDew` | 攻击/伤害 | 【拉帝亚斯 / 拉帝欧斯】专属晶泪：超能力/龙系招式伤害 ×1.35 且特防 ×1.25！ |
-| ![粗骨头](./PokemonColony/Textures/Things/Item/PokemonColony/ThickClub.png) | **粗骨头** | `PKC_ThickClub` | 攻击/伤害 | 【卡拉卡拉 / 嘎啦嘎啦】专属骨棒：物理攻击战力暴涨至 ×1.80！ |
-| ![腐朽剑盾圣器](./PokemonColony/Textures/Things/Item/PokemonColony/RustedRelic.png) | **腐朽剑盾圣器** | `PKC_RustedRelic` | 其他 | 【苍响 / 藏玛然特】专属圣器：苍响物攻 ×1.45、藏玛然特双防 ×1.45 且钢系招式 ×1.25！ |
-| ![时空反转宝珠](./PokemonColony/Textures/Things/Item/PokemonColony/OriginOrb.png) | **时空反转宝珠** | `PKC_OriginOrb` | 其他 | 【帝牙卢卡 / 帕路奇亚 / 骑拉帝纳】专属宝珠：双防 ×1.15 且龙/钢/水/幽灵招式 ×1.35！ |
-| ![丝绸围巾](./PokemonColony/Textures/Things/Item/PokemonColony/SilkScarf.png) | **丝绸围巾** | `PKC_SilkScarf` | 攻击/伤害 | 所有一般属性招式威力额外 ×1.25。 |
-| ![不融冰](./PokemonColony/Textures/Things/Item/PokemonColony/NeverMeltIce.png) | **不融冰** | `PKC_NeverMeltIce` | 攻击/伤害 | 所有冰属性招式威力额外 ×1.25。 |
-| ![黑带](./PokemonColony/Textures/Things/Item/PokemonColony/BlackBelt.png) | **黑带** | `PKC_BlackBelt` | 攻击/伤害 | 所有格斗属性招式威力额外 ×1.25。 |
-| ![毒针](./PokemonColony/Textures/Things/Item/PokemonColony/PoisonBarb.png) | **毒针** | `PKC_PoisonBarb` | 攻击/伤害 | 所有毒属性招式威力额外 ×1.25。 |
-| ![柔软沙子](./PokemonColony/Textures/Things/Item/PokemonColony/SoftSand.png) | **柔软沙子** | `PKC_SoftSand` | 攻击/伤害 | 所有地面属性招式威力额外 ×1.25。 |
-| ![锐利鸟嘴](./PokemonColony/Textures/Things/Item/PokemonColony/SharpBeak.png) | **锐利鸟嘴** | `PKC_SharpBeak` | 攻击/伤害 | 所有飞行属性招式威力额外 ×1.25。 |
-| ![弯曲的汤匙](./PokemonColony/Textures/Things/Item/PokemonColony/TwistedSpoon.png) | **弯曲的汤匙** | `PKC_TwistedSpoon` | 攻击/伤害 | 所有超能力属性招式威力额外 ×1.25。 |
-| ![银粉](./PokemonColony/Textures/Things/Item/PokemonColony/SilverPowder.png) | **银粉** | `PKC_SilverPowder` | 攻击/伤害 | 所有虫属性招式威力额外 ×1.25。 |
-| ![硬石头](./PokemonColony/Textures/Things/Item/PokemonColony/HardStone.png) | **硬石头** | `PKC_HardStone` | 攻击/伤害 | 所有岩石属性招式威力额外 ×1.25。 |
-| ![咒术之符](./PokemonColony/Textures/Things/Item/PokemonColony/SpellTag.png) | **咒术之符** | `PKC_SpellTag` | 攻击/伤害 | 所有幽灵属性招式威力额外 ×1.25。 |
-| ![龙之牙](./PokemonColony/Textures/Things/Item/PokemonColony/DragonFang.png) | **龙之牙** | `PKC_DragonFang` | 攻击/伤害 | 所有龙属性招式威力额外 ×1.25。 |
-| ![黑色眼镜](./PokemonColony/Textures/Things/Item/PokemonColony/BlackGlasses.png) | **黑色眼镜** | `PKC_BlackGlasses` | 攻击/伤害 | 所有恶属性招式威力额外 ×1.25。 |
-| ![金属膜](./PokemonColony/Textures/Things/Item/PokemonColony/MetalCoat.png) | **金属膜** | `PKC_MetalCoat` | 培育/进化 | 所有钢属性招式威力额外 ×1.25；也是飞天螳螂与大岩蛇的双用进化秘宝。 |
-| ![妖精之羽](./PokemonColony/Textures/Things/Item/PokemonColony/FairyFeather.png) | **妖精之羽** | `PKC_FairyFeather` | 攻击/伤害 | 所有妖精属性招式威力额外 ×1.25。 |
-| ![莓莓果](./PokemonColony/Textures/Things/Item/PokemonColony/RawstBerry.png) | **莓莓果** | `PKC_RawstBerry` | 树果 | 中灼伤状态瞬间自动吞食并立即解除灼伤（一次性）。 |
-| ![利木果](./PokemonColony/Textures/Things/Item/PokemonColony/AspearBerry.png) | **利木果** | `PKC_AspearBerry` | 树果 | 陷入冰冻寒霜瞬间自动吞食并立即融冰解冻（一次性）。 |
-| ![雅驼果](./PokemonColony/Textures/Things/Item/PokemonColony/YacheBerry.png) | **雅驼果** | `PKC_YacheBerry` | 树果 | 遭到「效果绝佳的冰系」招式命中时自动吞食并将伤害减半（一次性）。 |
-| ![腰木果](./PokemonColony/Textures/Things/Item/PokemonColony/ShucaBerry.png) | **腰木果** | `PKC_ShucaBerry` | 树果 | 遭到「效果绝佳的地面系」招式命中时自动吞食并将伤害减半（一次性）。 |
-| ![洛玫果](./PokemonColony/Textures/Things/Item/PokemonColony/RoseliBerry.png) | **洛玫果** | `PKC_RoseliBerry` | 树果 | 遭到「效果绝佳的妖精系」招式命中时自动吞食并将伤害减半（一次性）。 |
-| ![莲蒲果](./PokemonColony/Textures/Things/Item/PokemonColony/ChopleBerry.png) | **莲蒲果** | `PKC_ChopleBerry` | 树果 | 遭到「效果绝佳的格斗系」招式命中时自动吞食并将伤害减半（一次性）。 |
-| ![枝荔果](./PokemonColony/Textures/Things/Item/PokemonColony/LiechiBerry.png) | **枝荔果** | `PKC_LiechiBerry` | 树果 | 血量降至 35% 以下时自动吞食，瞬间全面激发物攻、特攻与速度三重强化（一次性）。 |
-| ![锐利之爪](./PokemonColony/Textures/Things/Item/PokemonColony/RazorClaw.png) | **锐利之爪** | `PKC_RazorClaw` | 培育/进化 | 双用进化秘宝：携带期间全部招式暴击率 +12%；对狃拉使用也可进化为玛狃拉。 |
-| ![锐利之牙](./PokemonColony/Textures/Things/Item/PokemonColony/RazorFang.png) | **锐利之牙** | `PKC_RazorFang` | 培育/进化 | 双用进化秘宝：携带期间攻击有 12% 概率使敌方畏缩硬直；对天蝎使用也可进化为天蝎王。 |
-| ![驱劲能量](./PokemonColony/Textures/Things/Item/PokemonColony/BoosterEnergy.png) | **驱劲能量** | `PKC_BoosterEnergy` | 爆发/特殊 | 蕴含第零区奇异能量的晶体胶囊！携带后激发悖谬/潜能共鸣，所有攻击招式威力提升 ×1.25！ |
-| ![密探斗篷](./PokemonColony/Textures/Things/Item/PokemonColony/CovertCloak.png) | **密探斗篷** | `PKC_CovertCloak` | 防御/生存 | 隔绝异能波动的隐秘披风！携带期间免疫敌方招式附带的追加异常与削弱。 |
-| ![清净坠饰](./PokemonColony/Textures/Things/Item/PokemonColony/ClearAmulet.png) | **清净坠饰** | `PKC_ClearAmulet` | 防御/生存 | 晶莹剔透的净心护符！携带期间彻底防止自身能力被敌方威吓或减益招式降低。 |
-| ![逃脱按键](./PokemonColony/Textures/Things/Item/PokemonColony/EjectButton.png) | **逃脱按键** | `PKC_EjectButton` | 防御/生存 | 本土化紧急脱战按键！携带者受重击时触发应急防卫与加速脱离。 |
-| ![避难背包](./PokemonColony/Textures/Things/Item/PokemonColony/EjectPack.png) | **避难背包** | `PKC_EjectPack` | 防御/生存 | 本土化战术撤离背包！能力受压制时提供迅速机动力以重整阵型。 |
-| ![红牌](./PokemonColony/Textures/Things/Item/PokemonColony/RedCard.png) | **红牌** | `PKC_RedCard` | 防御/生存 | 警示红牌！受击时震慑并击退贴身攻击的敌方目标。 |
-| ![电气种子](./PokemonColony/Textures/Things/Item/PokemonColony/ElectricSeed.png) | **电气种子** | `PKC_ElectricSeed` | 爆发/特殊 | 共鸣电气场地的蓄电种子！在电气场地或雷暴中大幅强化防御护体。 |
-| ![青草种子](./PokemonColony/Textures/Things/Item/PokemonColony/GrassySeed.png) | **青草种子** | `PKC_GrassySeed` | 爆发/特殊 | 共鸣青草场地的生机种子！在青草场地或森林中强化物理防御。 |
-| ![薄雾种子](./PokemonColony/Textures/Things/Item/PokemonColony/MistySeed.png) | **薄雾种子** | `PKC_MistySeed` | 爆发/特殊 | 共鸣薄雾场地的柔雾种子！在薄雾场地中强化特殊防御。 |
-| ![精神种子](./PokemonColony/Textures/Things/Item/PokemonColony/PsychicSeed.png) | **精神种子** | `PKC_PsychicSeed` | 爆发/特殊 | 共鸣精神场地的念力种子！在精神场地中强化特殊防御。 |
-| ![喉咙喷雾](./PokemonColony/Textures/Things/Item/PokemonColony/ThroatSpray.png) | **喉咙喷雾** | `PKC_ThroatSpray` | 爆发/特殊 | 润喉扩音喷雾！携带期间大幅增幅特殊招式与声音招式威力 ×1.20。 |
-| ![机变骰子](./PokemonColony/Textures/Things/Item/PokemonColony/LoadedDice.png) | **机变骰子** | `PKC_LoadedDice` | 爆发/特殊 | 灌铅战术骰子！携带期间连续多段攻击稳定性飙升，招式综合威力提升 ×1.18！ |
-| ![拳击手套](./PokemonColony/Textures/Things/Item/PokemonColony/PunchingGlove.png) | **拳击手套** | `PKC_PunchingGlove` | 爆发/特殊 | 格斗冠军护拳手套！携带期间物理与拳类招式威力提升 ×1.18 且规避部分反伤。 |
-| ![力量香草](./PokemonColony/Textures/Things/Item/PokemonColony/PowerHerb.png) | **力量香草** | `PKC_PowerHerb` | 爆发/特殊 | 凝聚太阳灵气的力量香草！大幅缩短蓄力大招前摇并使攻击威力提升 ×1.16。 |
-| ![白色香草](./PokemonColony/Textures/Things/Item/PokemonColony/WhiteHerb.png) | **白色香草** | `PKC_WhiteHerb` | 防御/生存 | 纯白净化香草！携带期间自动中和并恢复被削弱的战斗能力。 |
-| ![心灵香草](./PokemonColony/Textures/Things/Item/PokemonColony/MentalHerb.png) | **心灵香草** | `PKC_MentalHerb` | 防御/生存 | 宁神静气的心灵香草！可解除挑衅、混乱与精神干扰异常。 |
-| ![大地膜](./PokemonColony/Textures/Things/Item/PokemonColony/TerrainExtender.png) | **大地膜** | `PKC_TerrainExtender` | 爆发/特殊 | 凝聚大地脉络的能量薄膜！延长己方展开的四大场地持续时间。 |
-| ![紧缠钩爪](./PokemonColony/Textures/Things/Item/PokemonColony/GripClaw.png) | **紧缠钩爪** | `PKC_GripClaw` | 爆发/特殊 | 带倒钩的束缚爪套！强化缠绕、漩涡、流沙等持续束缚招式的压制力。 |
-| ![束缚带](./PokemonColony/Textures/Things/Item/PokemonColony/BindingBand.png) | **束缚带** | `PKC_BindingBand` | 爆发/特殊 | 高弹力战术束缚带！显著强化持续束缚类技能的每跳侵蚀伤害。 |
-| ![铁球](./PokemonColony/Textures/Things/Item/PokemonColony/IronBall.png) | **铁球** | `PKC_IronBall` | 速度/冷却 | 沉重无比的精铁镇压球！降低移速但令携带者稳扎大地、增强重压抗性。 |
-| ![后攻之尾](./PokemonColony/Textures/Things/Item/PokemonColony/LaggingTail.png) | **后攻之尾** | `PKC_LaggingTail` | 速度/冷却 | 沉甸甸的配重尾巴！适合后手反击战术与空间阵地队配置。 |
-| ![附着针](./PokemonColony/Textures/Things/Item/PokemonColony/StickyBarb.png) | **附着针** | `PKC_StickyBarb` | 爆发/特殊 | 带有粘性毒刺的荆棘针！遭遇近战接触时反刺敌方目标。 |
-| ![飞行宝石](./PokemonColony/Textures/Things/Item/PokemonColony/FlyingGem.png) | **飞行宝石** | `PKC_FlyingGem` | 爆发/特殊 | 蕴含澄澈疾风之力的结晶宝石！携带期间飞行属性招式威力大幅提升 ×1.35！ |
-| ![火焰卡带](./PokemonColony/Textures/Things/Item/PokemonColony/BurnDrive.png) | **火焰卡带** | `PKC_BurnDrive` | 爆发/特殊 | 盖诺赛克特专用火焰卡带！携带期间火属性招式与科技光炮威力提升 ×1.25！ |
-| ![闪电卡带](./PokemonColony/Textures/Things/Item/PokemonColony/ShockDrive.png) | **闪电卡带** | `PKC_ShockDrive` | 爆发/特殊 | 盖诺赛克特专用闪电卡带！携带期间电属性招式与科技光炮威力提升 ×1.25！ |
-| ![冰冻卡带](./PokemonColony/Textures/Things/Item/PokemonColony/ChillDrive.png) | **冰冻卡带** | `PKC_ChillDrive` | 爆发/特殊 | 盖诺赛克特专用冰冻卡带！携带期间冰属性招式与科技光炮威力提升 ×1.25！ |
-| ![水流卡带](./PokemonColony/Textures/Things/Item/PokemonColony/DouseDrive.png) | **水流卡带** | `PKC_DouseDrive` | 爆发/特殊 | 盖诺赛克特专用水流卡带！携带期间水属性招式与科技光炮威力提升 ×1.25！ |
-| ![碧草面具](./PokemonColony/Textures/Things/Item/PokemonColony/TealMask.png) | **碧草面具** | `PKC_TealMask` | 爆发/特殊 | 厄诡椪的碧草面具！可单格携带，携带期间草属性招式威力额外 ×1.22 并呼应「面影辉映」。 |
-| ![水井面具](./PokemonColony/Textures/Things/Item/PokemonColony/WellspringMask.png) | **水井面具** | `PKC_WellspringMask` | 爆发/特殊 | 厄诡椪的水井面具！可单格携带，携带期间水属性招式威力额外 ×1.22。 |
-| ![火灶面具](./PokemonColony/Textures/Things/Item/PokemonColony/HearthflameMask.png) | **火灶面具** | `PKC_HearthflameMask` | 爆发/特殊 | 厄诡椪的火灶面具！可单格携带，携带期间火属性招式威力额外 ×1.22。 |
-| ![础石面具](./PokemonColony/Textures/Things/Item/PokemonColony/CornerstoneMask.png) | **础石面具** | `PKC_CornerstoneMask` | 爆发/特殊 | 厄诡椪的础石面具！可单格携带，携带期间岩石属性招式威力额外 ×1.22。 |
-| ![安抚之铃](./PokemonColony/Textures/Things/Item/PokemonColony/SootheBell.png) | **安抚之铃** | `PKC_SootheBell` | 防御/生存 | 音色柔和的银金小铃铛！可单格携带，让伙伴心情安宁、亲密度成长更加顺畅。 |
-| ![异奇果](./PokemonColony/Textures/Things/Item/PokemonColony/FigyBerry.png) | **异奇果** | `PKC_FigyBerry` | 树果 | 火辣半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![勿花果](./PokemonColony/Textures/Things/Item/PokemonColony/WikiBerry.png) | **勿花果** | `PKC_WikiBerry` | 树果 | 涩香半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![芒芒果](./PokemonColony/Textures/Things/Item/PokemonColony/MagoBerry.png) | **芒芒果** | `PKC_MagoBerry` | 树果 | 甜润半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![乐芭果](./PokemonColony/Textures/Things/Item/PokemonColony/AguavBerry.png) | **乐芭果** | `PKC_AguavBerry` | 树果 | 清苦半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![芭亚果](./PokemonColony/Textures/Things/Item/PokemonColony/IapapaBerry.png) | **芭亚果** | `PKC_IapapaBerry` | 树果 | 酸爽半血大回复果！生命危机时自动吞食回复大量伤势。 |
-| ![巧可果](./PokemonColony/Textures/Things/Item/PokemonColony/OccaBerry.png) | **巧可果** | `PKC_OccaBerry` | 树果 | 火 |
-| ![千香果](./PokemonColony/Textures/Things/Item/PokemonColony/PasshoBerry.png) | **千香果** | `PKC_PasshoBerry` | 树果 | 水 |
-| ![烛木果](./PokemonColony/Textures/Things/Item/PokemonColony/WacanBerry.png) | **烛木果** | `PKC_WacanBerry` | 树果 | 电 |
-| ![罗子果](./PokemonColony/Textures/Things/Item/PokemonColony/RindoBerry.png) | **罗子果** | `PKC_RindoBerry` | 树果 | 草 |
-| ![通通果](./PokemonColony/Textures/Things/Item/PokemonColony/KebiaBerry.png) | **通通果** | `PKC_KebiaBerry` | 树果 | 毒 |
-| ![棱瓜果](./PokemonColony/Textures/Things/Item/PokemonColony/CobaBerry.png) | **棱瓜果** | `PKC_CobaBerry` | 树果 | 飞行 |
-| ![福禄果](./PokemonColony/Textures/Things/Item/PokemonColony/PayapaBerry.png) | **福禄果** | `PKC_PayapaBerry` | 树果 | 超能力 |
-| ![扁樱果](./PokemonColony/Textures/Things/Item/PokemonColony/TangaBerry.png) | **扁樱果** | `PKC_TangaBerry` | 树果 | 虫 |
-| ![草蚕果](./PokemonColony/Textures/Things/Item/PokemonColony/ChartiBerry.png) | **草蚕果** | `PKC_ChartiBerry` | 树果 | 岩石 |
-| ![佛手果](./PokemonColony/Textures/Things/Item/PokemonColony/KasibBerry.png) | **佛手果** | `PKC_KasibBerry` | 树果 | 幽灵 |
-| ![莓榴果](./PokemonColony/Textures/Things/Item/PokemonColony/HabanBerry.png) | **莓榴果** | `PKC_HabanBerry` | 树果 | 龙 |
-| ![刺耳果](./PokemonColony/Textures/Things/Item/PokemonColony/ColburBerry.png) | **刺耳果** | `PKC_ColburBerry` | 树果 | 恶 |
-| ![霹雳果](./PokemonColony/Textures/Things/Item/PokemonColony/BabiriBerry.png) | **霹雳果** | `PKC_BabiriBerry` | 树果 | 钢 |
-| ![灯浆果](./PokemonColony/Textures/Things/Item/PokemonColony/ChilanBerry.png) | **灯浆果** | `PKC_ChilanBerry` | 树果 | 一般 |
-| ![龙睛果](./PokemonColony/Textures/Things/Item/PokemonColony/GanlonBerry.png) | **龙睛果** | `PKC_GanlonBerry` | 树果 | 危机防御强化果！血量危急时自动吞食大幅提升物理防御。 |
-| ![沙鳞果](./PokemonColony/Textures/Things/Item/PokemonColony/SalacBerry.png) | **沙鳞果** | `PKC_SalacBerry` | 树果 | 危机加速果！血量危急时自动吞食大幅提升移动与出手速度。 |
-| ![龙火果](./PokemonColony/Textures/Things/Item/PokemonColony/PetayaBerry.png) | **龙火果** | `PKC_PetayaBerry` | 树果 | 危机特攻强化果！血量危急时自动吞食大幅提升特殊攻击。 |
-| ![杏仔果](./PokemonColony/Textures/Things/Item/PokemonColony/ApicotBerry.png) | **杏仔果** | `PKC_ApicotBerry` | 树果 | 危机特防强化果！血量危急时自动吞食大幅提升特殊防御。 |
-| ![兰萨果](./PokemonColony/Textures/Things/Item/PokemonColony/LansatBerry.png) | **兰萨果** | `PKC_LansatBerry` | 树果 | 传奇会心危机果！血量危急时大幅提升全招式要害暴击率。 |
-| ![星桃果](./PokemonColony/Textures/Things/Item/PokemonColony/StarfBerry.png) | **星桃果** | `PKC_StarfBerry` | 树果 | 星辰潜能果！血量危急时大幅激发随机核心能力暴涨。 |
-| ![释陀果](./PokemonColony/Textures/Things/Item/PokemonColony/CustapBerry.png) | **释陀果** | `PKC_CustapBerry` | 树果 | 先制反击果！血量危急时抢占先机迅速施放下一招。 |
-| ![嘉珍果](./PokemonColony/Textures/Things/Item/PokemonColony/JabocaBerry.png) | **嘉珍果** | `PKC_JabocaBerry` | 树果 | 物理反震果！承受物理攻击时对袭击者造成反震伤害。 |
-| ![雾莲果](./PokemonColony/Textures/Things/Item/PokemonColony/RowapBerry.png) | **雾莲果** | `PKC_RowapBerry` | 树果 | 特殊反震果！承受特殊攻击时对袭击者造成反震伤害。 |
-| ![亚开果](./PokemonColony/Textures/Things/Item/PokemonColony/KeeBerry.png) | **亚开果** | `PKC_KeeBerry` | 树果 | 受击固防果！承受物理攻击后立刻提升自身物理防御。 |
-| ![香罗果](./PokemonColony/Textures/Things/Item/PokemonColony/MarangaBerry.png) | **香罗果** | `PKC_MarangaBerry` | 树果 | 受击固抗果！承受特殊攻击后立刻提升自身特殊防御。 |
+| ![生命宝珠](./RimPoke/Textures/Things/Item/RimPoke/LifeOrb.png) | **生命宝珠** | `PKC_LifeOrb` | 攻击/伤害 | 全攻击招式最终伤害 ×1.30，每次主动施招轻微自损少量生命（受濒死保护）。 |
+| ![讲究头带](./RimPoke/Textures/Things/Item/RimPoke/ChoiceBand.png) | **讲究头带** | `PKC_ChoiceBand` | 攻击/伤害 | 物理攻击战力提升 ×1.35，强化物攻流招式与近战输出。 |
+| ![讲究眼镜](./RimPoke/Textures/Things/Item/RimPoke/ChoiceSpecs.png) | **讲究眼镜** | `PKC_ChoiceSpecs` | 攻击/伤害 | 特殊攻击战力提升 ×1.35，大幅强化元素特殊技伤害。 |
+| ![讲究围巾](./RimPoke/Textures/Things/Item/RimPoke/ChoiceScarf.png) | **讲究围巾** | `PKC_ChoiceScarf` | 速度/冷却 | 移动速度 +0.95、闪避 +10%，且全部主动招式冷却缩减 28%！ |
+| ![气势披带](./RimPoke/Textures/Things/Item/RimPoke/FocusSash.png) | **气势披带** | `PKC_FocusSash` | 防御/生存 | 接近满血（≥85%）承受重击（≥14伤）时免疫该次致命伤害并自动消耗碎裂。 |
+| ![突击背心](./RimPoke/Textures/Things/Item/RimPoke/AssaultVest.png) | **突击背心** | `PKC_AssaultVest` | 防御/生存 | 特殊防御战力提升 ×1.40，但携带期间无法使用变化类招式。 |
+| ![红线](./RimPoke/Textures/Things/Item/RimPoke/DestinyKnot.png) | **红线** | `PKC_DestinyKnot` | 培育/进化 | 培育屋配对时任一亲本携带，子代蛋必定精准遗传 5 项亲本高个体值（IV）！ |
+| ![力量锻炼器](./RimPoke/Textures/Things/Item/RimPoke/PowerTrainingBand.png) | **力量锻炼器** | `PKC_PowerTrainingBand` | 培育/进化 | 击败敌对目标时获取的全部 6 项努力值（EV）产出直接提升 ×3！ |
+| ![吃剩的东西](./RimPoke/Textures/Things/Item/RimPoke/Leftovers.png) | **吃剩的东西** | `PKC_Leftovers` | 防御/生存 | 战斗与日常中每隔片刻自动温和治愈 5 点伤势。 |
+| ![幸运蛋](./RimPoke/Textures/Things/Item/RimPoke/LuckyEggCharm.png) | **幸运蛋** | `PKC_LuckyEggCharm` | 培育/进化 | 自然成长与特训经验大幅加速。 |
+| ![不变之石](./RimPoke/Textures/Things/Item/RimPoke/Everstone.png) | **不变之石** | `PKC_Everstone` | 培育/进化 | 抑制等级进化，且在培育屋中 100% 将自身性格遗传给后代！ |
+| ![极品木炭](./RimPoke/Textures/Things/Item/RimPoke/Charcoal.png) | **极品木炭** | `PKC_Charcoal` | 攻击/伤害 | 所有火属性招式威力额外 ×1.25（其他属性仍享少许共振）。 |
+| ![神秘水滴](./RimPoke/Textures/Things/Item/RimPoke/MysticWater.png) | **神秘水滴** | `PKC_MysticWater` | 攻击/伤害 | 所有水属性招式威力额外 ×1.25。 |
+| ![强力磁铁](./RimPoke/Textures/Things/Item/RimPoke/Magnet.png) | **强力磁铁** | `PKC_Magnet` | 攻击/伤害 | 所有电属性招式威力额外 ×1.25。 |
+| ![奇迹种子](./RimPoke/Textures/Things/Item/RimPoke/MiracleSeed.png) | **奇迹种子** | `PKC_MiracleSeed` | 攻击/伤害 | 所有草属性招式威力额外 ×1.25。 |
+| ![护符金币](./RimPoke/Textures/Things/Item/RimPoke/AmuletCoin.png) | **护符金币** | `PKC_AmuletCoin` | 其他 | 施展「聚宝功」时掉落白银数量翻倍！ |
+| ![文柚果](./RimPoke/Textures/Things/Item/RimPoke/SitrusBerry.png) | **文柚果** | `PKC_SitrusBerry` | 树果 | 战局中生命值降至 50% 以下时自动瞬间吃掉并回复 38 点伤势（一次性）。 |
+| ![木子果](./RimPoke/Textures/Things/Item/RimPoke/LumBerry.png) | **木子果** | `PKC_LumBerry` | 树果 | 中麻痹/睡眠/灼伤/冰冻/中毒瞬间自动吃掉并立即解除全部异常（一次性）。 |
+| ![苹野果](./RimPoke/Textures/Things/Item/RimPoke/LeppaBerry.png) | **苹野果** | `PKC_LeppaBerry` | 树果 | 施展高冷却招式后自动吃掉并刷新全部技能冷却（一次性）。 |
+| ![超级进化钥石](./RimPoke/Textures/Things/Item/RimPoke/MegaStone.png) | **超级进化钥石** | `PKC_MegaStone` | 爆发/特殊 | 蕴含超进化共鸣力的神秘进化石（开启硬核道具限制后为发动 Mega 进化必备凭证）。 |
+| ![Z 强力手环](./RimPoke/Textures/Things/Item/RimPoke/ZRing.png) | **Z 强力手环** | `PKC_ZRing` | 爆发/特殊 | 阿罗拉纯晶共鸣手环：携带时 Z 招式威力额外 +18% 且冷却 -25%（开启硬核限制后必备）。 |
+| ![厚底靴](./RimPoke/Textures/Things/Item/RimPoke/HeavyDutyBoots.png) | **厚底靴** | `PKC_HeavyDutyBoots` | 防御/生存 | 免疫「隐形岩」「撒菱」「毒菱」「黏黏网」全部战场阵地陷阱伤害与负面效果。 |
+| ![凸凸头盔](./RimPoke/Textures/Things/Item/RimPoke/RockyHelmet.png) | **凸凸头盔** | `PKC_RockyHelmet` | 防御/生存 | 承受敌方近战贴身攻击时，自动反弹 11 点反震钝击伤害。 |
+| ![进化奇石](./RimPoke/Textures/Things/Item/RimPoke/Eviolite.png) | **进化奇石** | `PKC_Eviolite` | 防御/生存 | 未到达最终进化阶段的宝可梦携带时，物防与特防双双提升 ×1.45。 |
+| ![气球](./RimPoke/Textures/Things/Item/RimPoke/AirBalloon.png) | **气球** | `PKC_AirBalloon` | 防御/生存 | 未破裂时完全免疫地面属性招式与地表阵地陷阱；受击破裂后短暂充气冷却恢复。 |
+| ![防尘护目镜](./RimPoke/Textures/Things/Item/RimPoke/SafetyGoggles.png) | **防尘护目镜** | `PKC_SafetyGoggles` | 树果 | 全封闭护目镜：免疫毒尘暴侵蚀与催眠粉/孢子等粉尘异常效果。 |
+| ![弱点保险](./RimPoke/Textures/Things/Item/RimPoke/WeaknessPolicy.png) | **弱点保险** | `PKC_WeaknessPolicy` | 树果 | 遭到「效果绝佳（克制）」命中后立刻爆发剑舞物攻与特攻双重强化（冷却 2 小时）。 |
+| ![达人带](./RimPoke/Textures/Things/Item/RimPoke/ExpertBelt.png) | **达人带** | `PKC_ExpertBelt` | 树果 | 施展「效果绝佳（克制）」的属性招式时，最终伤害额外 ×1.25。 |
+| ![贝壳之铃](./RimPoke/Textures/Things/Item/RimPoke/ShellBell.png) | **贝壳之铃** | `PKC_ShellBell` | 防御/生存 | 每次攻击命中造成伤害后，抽取伤害 22%（2~18 点）立即为自己治疗伤势。 |
+| ![黑色污泥](./RimPoke/Textures/Things/Item/RimPoke/BlackSludge.png) | **黑色污泥** | `PKC_BlackSludge` | 防御/生存 | 毒属性宝可梦携带时每 250 ticks 自愈 7 点伤势（非毒系携带则会缓慢蚀血）。 |
+| ![广角镜](./RimPoke/Textures/Things/Item/RimPoke/WideLens.png) | **广角镜** | `PKC_WideLens` | 攻击/伤害 | 全部主动招式命中率 ×1.15 且最终稳定性与威力 ×1.10。 |
+| ![焦点镜](./RimPoke/Textures/Things/Item/RimPoke/ScopeLens.png) | **焦点镜** | `PKC_ScopeLens` | 攻击/伤害 | 全部主动攻击招式的要害暴击率直接 +18%。 |
+| ![王者之证](./RimPoke/Textures/Things/Item/RimPoke/KingsRock.png) | **王者之证** | `PKC_KingsRock` | 培育/进化 | 攻击命中时有 15% 概率造成目标畏缩硬直；也是呆呆兽/蚊香君的双用进化秘宝。 |
+| ![火焰宝珠](./RimPoke/Textures/Things/Item/RimPoke/FlameOrb.png) | **火焰宝珠** | `PKC_FlameOrb` | 其他 | 接敌或征召时自动点燃可控灼伤，用于爆发「毅力」等特性潜能（每击 1.40×）。 |
+| ![剧毒宝珠](./RimPoke/Textures/Things/Item/RimPoke/ToxicOrb.png) | **剧毒宝珠** | `PKC_ToxicOrb` | 其他 | 接敌或征召时自动附加可控轻度毒素，配合「毒疗」特性高速自愈并防恶化。 |
+| ![节拍器](./RimPoke/Textures/Things/Item/RimPoke/MetronomeItem.png) | **节拍器** | `PKC_MetronomeItem` | 攻击/伤害 | 连续重复施放同一个主动招式时，每次威力叠增 +12%（上限 +60%）。 |
+| ![光之黏土](./RimPoke/Textures/Things/Item/RimPoke/LightClay.png) | **光之黏土** | `PKC_LightClay` | 防御/生存 | 佩戴期间，自身激活的「反射壁」「光墙」「极光幕」减伤防护额外再强化 10%。 |
+| ![炽热岩石](./RimPoke/Textures/Things/Item/RimPoke/HeatRock.png) | **炽热岩石** | `PKC_HeatRock` | 攻击/伤害 | 晴朗白昼下施展火属性招式时威力额外增强 ×1.15。 |
+| ![潮湿岩石](./RimPoke/Textures/Things/Item/RimPoke/DampRock.png) | **潮湿岩石** | `PKC_DampRock` | 攻击/伤害 | 雨雪潮湿天气下施展水属性招式时威力额外增强 ×1.15。 |
+| ![冰冷岩石](./RimPoke/Textures/Things/Item/RimPoke/IcyRock.png) | **冰冷岩石** | `PKC_IcyRock` | 攻击/伤害 | 降雪与严寒气候下施展冰属性招式时威力额外增强 ×1.15。 |
+| ![沙沙岩石](./RimPoke/Textures/Things/Item/RimPoke/SmoothRock.png) | **沙沙岩石** | `PKC_SmoothRock` | 攻击/伤害 | 大风沙尘气候下施展岩石/地面/钢属性招式时威力额外增强 ×1.15。 |
+| ![电气球](./RimPoke/Textures/Things/Item/RimPoke/LightBall.png) | **电气球** | `PKC_LightBall` | 攻击/伤害 | 【皮卡丘】专属神器：携带期间双攻战力暴涨至 ×1.85！ |
+| ![心之水滴](./RimPoke/Textures/Things/Item/RimPoke/SoulDew.png) | **心之水滴** | `PKC_SoulDew` | 攻击/伤害 | 【拉帝亚斯 / 拉帝欧斯】专属晶泪：超能力/龙系招式伤害 ×1.35 且特防 ×1.25！ |
+| ![粗骨头](./RimPoke/Textures/Things/Item/RimPoke/ThickClub.png) | **粗骨头** | `PKC_ThickClub` | 攻击/伤害 | 【卡拉卡拉 / 嘎啦嘎啦】专属骨棒：物理攻击战力暴涨至 ×1.80！ |
+| ![腐朽剑盾圣器](./RimPoke/Textures/Things/Item/RimPoke/RustedRelic.png) | **腐朽剑盾圣器** | `PKC_RustedRelic` | 其他 | 【苍响 / 藏玛然特】专属圣器：苍响物攻 ×1.45、藏玛然特双防 ×1.45 且钢系招式 ×1.25！ |
+| ![时空反转宝珠](./RimPoke/Textures/Things/Item/RimPoke/OriginOrb.png) | **时空反转宝珠** | `PKC_OriginOrb` | 其他 | 【帝牙卢卡 / 帕路奇亚 / 骑拉帝纳】专属宝珠：双防 ×1.15 且龙/钢/水/幽灵招式 ×1.35！ |
+| ![丝绸围巾](./RimPoke/Textures/Things/Item/RimPoke/SilkScarf.png) | **丝绸围巾** | `PKC_SilkScarf` | 攻击/伤害 | 所有一般属性招式威力额外 ×1.25。 |
+| ![不融冰](./RimPoke/Textures/Things/Item/RimPoke/NeverMeltIce.png) | **不融冰** | `PKC_NeverMeltIce` | 攻击/伤害 | 所有冰属性招式威力额外 ×1.25。 |
+| ![黑带](./RimPoke/Textures/Things/Item/RimPoke/BlackBelt.png) | **黑带** | `PKC_BlackBelt` | 攻击/伤害 | 所有格斗属性招式威力额外 ×1.25。 |
+| ![毒针](./RimPoke/Textures/Things/Item/RimPoke/PoisonBarb.png) | **毒针** | `PKC_PoisonBarb` | 攻击/伤害 | 所有毒属性招式威力额外 ×1.25。 |
+| ![柔软沙子](./RimPoke/Textures/Things/Item/RimPoke/SoftSand.png) | **柔软沙子** | `PKC_SoftSand` | 攻击/伤害 | 所有地面属性招式威力额外 ×1.25。 |
+| ![锐利鸟嘴](./RimPoke/Textures/Things/Item/RimPoke/SharpBeak.png) | **锐利鸟嘴** | `PKC_SharpBeak` | 攻击/伤害 | 所有飞行属性招式威力额外 ×1.25。 |
+| ![弯曲的汤匙](./RimPoke/Textures/Things/Item/RimPoke/TwistedSpoon.png) | **弯曲的汤匙** | `PKC_TwistedSpoon` | 攻击/伤害 | 所有超能力属性招式威力额外 ×1.25。 |
+| ![银粉](./RimPoke/Textures/Things/Item/RimPoke/SilverPowder.png) | **银粉** | `PKC_SilverPowder` | 攻击/伤害 | 所有虫属性招式威力额外 ×1.25。 |
+| ![硬石头](./RimPoke/Textures/Things/Item/RimPoke/HardStone.png) | **硬石头** | `PKC_HardStone` | 攻击/伤害 | 所有岩石属性招式威力额外 ×1.25。 |
+| ![咒术之符](./RimPoke/Textures/Things/Item/RimPoke/SpellTag.png) | **咒术之符** | `PKC_SpellTag` | 攻击/伤害 | 所有幽灵属性招式威力额外 ×1.25。 |
+| ![龙之牙](./RimPoke/Textures/Things/Item/RimPoke/DragonFang.png) | **龙之牙** | `PKC_DragonFang` | 攻击/伤害 | 所有龙属性招式威力额外 ×1.25。 |
+| ![黑色眼镜](./RimPoke/Textures/Things/Item/RimPoke/BlackGlasses.png) | **黑色眼镜** | `PKC_BlackGlasses` | 攻击/伤害 | 所有恶属性招式威力额外 ×1.25。 |
+| ![金属膜](./RimPoke/Textures/Things/Item/RimPoke/MetalCoat.png) | **金属膜** | `PKC_MetalCoat` | 培育/进化 | 所有钢属性招式威力额外 ×1.25；也是飞天螳螂与大岩蛇的双用进化秘宝。 |
+| ![妖精之羽](./RimPoke/Textures/Things/Item/RimPoke/FairyFeather.png) | **妖精之羽** | `PKC_FairyFeather` | 攻击/伤害 | 所有妖精属性招式威力额外 ×1.25。 |
+| ![莓莓果](./RimPoke/Textures/Things/Item/RimPoke/RawstBerry.png) | **莓莓果** | `PKC_RawstBerry` | 树果 | 中灼伤状态瞬间自动吞食并立即解除灼伤（一次性）。 |
+| ![利木果](./RimPoke/Textures/Things/Item/RimPoke/AspearBerry.png) | **利木果** | `PKC_AspearBerry` | 树果 | 陷入冰冻寒霜瞬间自动吞食并立即融冰解冻（一次性）。 |
+| ![雅驼果](./RimPoke/Textures/Things/Item/RimPoke/YacheBerry.png) | **雅驼果** | `PKC_YacheBerry` | 树果 | 遭到「效果绝佳的冰系」招式命中时自动吞食并将伤害减半（一次性）。 |
+| ![腰木果](./RimPoke/Textures/Things/Item/RimPoke/ShucaBerry.png) | **腰木果** | `PKC_ShucaBerry` | 树果 | 遭到「效果绝佳的地面系」招式命中时自动吞食并将伤害减半（一次性）。 |
+| ![洛玫果](./RimPoke/Textures/Things/Item/RimPoke/RoseliBerry.png) | **洛玫果** | `PKC_RoseliBerry` | 树果 | 遭到「效果绝佳的妖精系」招式命中时自动吞食并将伤害减半（一次性）。 |
+| ![莲蒲果](./RimPoke/Textures/Things/Item/RimPoke/ChopleBerry.png) | **莲蒲果** | `PKC_ChopleBerry` | 树果 | 遭到「效果绝佳的格斗系」招式命中时自动吞食并将伤害减半（一次性）。 |
+| ![枝荔果](./RimPoke/Textures/Things/Item/RimPoke/LiechiBerry.png) | **枝荔果** | `PKC_LiechiBerry` | 树果 | 血量降至 35% 以下时自动吞食，瞬间全面激发物攻、特攻与速度三重强化（一次性）。 |
+| ![锐利之爪](./RimPoke/Textures/Things/Item/RimPoke/RazorClaw.png) | **锐利之爪** | `PKC_RazorClaw` | 培育/进化 | 双用进化秘宝：携带期间全部招式暴击率 +12%；对狃拉使用也可进化为玛狃拉。 |
+| ![锐利之牙](./RimPoke/Textures/Things/Item/RimPoke/RazorFang.png) | **锐利之牙** | `PKC_RazorFang` | 培育/进化 | 双用进化秘宝：携带期间攻击有 12% 概率使敌方畏缩硬直；对天蝎使用也可进化为天蝎王。 |
+| ![驱劲能量](./RimPoke/Textures/Things/Item/RimPoke/BoosterEnergy.png) | **驱劲能量** | `PKC_BoosterEnergy` | 爆发/特殊 | 蕴含第零区奇异能量的晶体胶囊！携带后激发悖谬/潜能共鸣，所有攻击招式威力提升 ×1.25！ |
+| ![密探斗篷](./RimPoke/Textures/Things/Item/RimPoke/CovertCloak.png) | **密探斗篷** | `PKC_CovertCloak` | 防御/生存 | 隔绝异能波动的隐秘披风！携带期间免疫敌方招式附带的追加异常与削弱。 |
+| ![清净坠饰](./RimPoke/Textures/Things/Item/RimPoke/ClearAmulet.png) | **清净坠饰** | `PKC_ClearAmulet` | 防御/生存 | 晶莹剔透的净心护符！携带期间彻底防止自身能力被敌方威吓或减益招式降低。 |
+| ![逃脱按键](./RimPoke/Textures/Things/Item/RimPoke/EjectButton.png) | **逃脱按键** | `PKC_EjectButton` | 防御/生存 | 本土化紧急脱战按键！携带者受重击时触发应急防卫与加速脱离。 |
+| ![避难背包](./RimPoke/Textures/Things/Item/RimPoke/EjectPack.png) | **避难背包** | `PKC_EjectPack` | 防御/生存 | 本土化战术撤离背包！能力受压制时提供迅速机动力以重整阵型。 |
+| ![红牌](./RimPoke/Textures/Things/Item/RimPoke/RedCard.png) | **红牌** | `PKC_RedCard` | 防御/生存 | 警示红牌！受击时震慑并击退贴身攻击的敌方目标。 |
+| ![电气种子](./RimPoke/Textures/Things/Item/RimPoke/ElectricSeed.png) | **电气种子** | `PKC_ElectricSeed` | 爆发/特殊 | 共鸣电气场地的蓄电种子！在电气场地或雷暴中大幅强化防御护体。 |
+| ![青草种子](./RimPoke/Textures/Things/Item/RimPoke/GrassySeed.png) | **青草种子** | `PKC_GrassySeed` | 爆发/特殊 | 共鸣青草场地的生机种子！在青草场地或森林中强化物理防御。 |
+| ![薄雾种子](./RimPoke/Textures/Things/Item/RimPoke/MistySeed.png) | **薄雾种子** | `PKC_MistySeed` | 爆发/特殊 | 共鸣薄雾场地的柔雾种子！在薄雾场地中强化特殊防御。 |
+| ![精神种子](./RimPoke/Textures/Things/Item/RimPoke/PsychicSeed.png) | **精神种子** | `PKC_PsychicSeed` | 爆发/特殊 | 共鸣精神场地的念力种子！在精神场地中强化特殊防御。 |
+| ![喉咙喷雾](./RimPoke/Textures/Things/Item/RimPoke/ThroatSpray.png) | **喉咙喷雾** | `PKC_ThroatSpray` | 爆发/特殊 | 润喉扩音喷雾！携带期间大幅增幅特殊招式与声音招式威力 ×1.20。 |
+| ![机变骰子](./RimPoke/Textures/Things/Item/RimPoke/LoadedDice.png) | **机变骰子** | `PKC_LoadedDice` | 爆发/特殊 | 灌铅战术骰子！携带期间连续多段攻击稳定性飙升，招式综合威力提升 ×1.18！ |
+| ![拳击手套](./RimPoke/Textures/Things/Item/RimPoke/PunchingGlove.png) | **拳击手套** | `PKC_PunchingGlove` | 爆发/特殊 | 格斗冠军护拳手套！携带期间物理与拳类招式威力提升 ×1.18 且规避部分反伤。 |
+| ![力量香草](./RimPoke/Textures/Things/Item/RimPoke/PowerHerb.png) | **力量香草** | `PKC_PowerHerb` | 爆发/特殊 | 凝聚太阳灵气的力量香草！大幅缩短蓄力大招前摇并使攻击威力提升 ×1.16。 |
+| ![白色香草](./RimPoke/Textures/Things/Item/RimPoke/WhiteHerb.png) | **白色香草** | `PKC_WhiteHerb` | 防御/生存 | 纯白净化香草！携带期间自动中和并恢复被削弱的战斗能力。 |
+| ![心灵香草](./RimPoke/Textures/Things/Item/RimPoke/MentalHerb.png) | **心灵香草** | `PKC_MentalHerb` | 防御/生存 | 宁神静气的心灵香草！可解除挑衅、混乱与精神干扰异常。 |
+| ![大地膜](./RimPoke/Textures/Things/Item/RimPoke/TerrainExtender.png) | **大地膜** | `PKC_TerrainExtender` | 爆发/特殊 | 凝聚大地脉络的能量薄膜！延长己方展开的四大场地持续时间。 |
+| ![紧缠钩爪](./RimPoke/Textures/Things/Item/RimPoke/GripClaw.png) | **紧缠钩爪** | `PKC_GripClaw` | 爆发/特殊 | 带倒钩的束缚爪套！强化缠绕、漩涡、流沙等持续束缚招式的压制力。 |
+| ![束缚带](./RimPoke/Textures/Things/Item/RimPoke/BindingBand.png) | **束缚带** | `PKC_BindingBand` | 爆发/特殊 | 高弹力战术束缚带！显著强化持续束缚类技能的每跳侵蚀伤害。 |
+| ![铁球](./RimPoke/Textures/Things/Item/RimPoke/IronBall.png) | **铁球** | `PKC_IronBall` | 速度/冷却 | 沉重无比的精铁镇压球！降低移速但令携带者稳扎大地、增强重压抗性。 |
+| ![后攻之尾](./RimPoke/Textures/Things/Item/RimPoke/LaggingTail.png) | **后攻之尾** | `PKC_LaggingTail` | 速度/冷却 | 沉甸甸的配重尾巴！适合后手反击战术与空间阵地队配置。 |
+| ![附着针](./RimPoke/Textures/Things/Item/RimPoke/StickyBarb.png) | **附着针** | `PKC_StickyBarb` | 爆发/特殊 | 带有粘性毒刺的荆棘针！遭遇近战接触时反刺敌方目标。 |
+| ![飞行宝石](./RimPoke/Textures/Things/Item/RimPoke/FlyingGem.png) | **飞行宝石** | `PKC_FlyingGem` | 爆发/特殊 | 蕴含澄澈疾风之力的结晶宝石！携带期间飞行属性招式威力大幅提升 ×1.35！ |
+| ![火焰卡带](./RimPoke/Textures/Things/Item/RimPoke/BurnDrive.png) | **火焰卡带** | `PKC_BurnDrive` | 爆发/特殊 | 盖诺赛克特专用火焰卡带！携带期间火属性招式与科技光炮威力提升 ×1.25！ |
+| ![闪电卡带](./RimPoke/Textures/Things/Item/RimPoke/ShockDrive.png) | **闪电卡带** | `PKC_ShockDrive` | 爆发/特殊 | 盖诺赛克特专用闪电卡带！携带期间电属性招式与科技光炮威力提升 ×1.25！ |
+| ![冰冻卡带](./RimPoke/Textures/Things/Item/RimPoke/ChillDrive.png) | **冰冻卡带** | `PKC_ChillDrive` | 爆发/特殊 | 盖诺赛克特专用冰冻卡带！携带期间冰属性招式与科技光炮威力提升 ×1.25！ |
+| ![水流卡带](./RimPoke/Textures/Things/Item/RimPoke/DouseDrive.png) | **水流卡带** | `PKC_DouseDrive` | 爆发/特殊 | 盖诺赛克特专用水流卡带！携带期间水属性招式与科技光炮威力提升 ×1.25！ |
+| ![碧草面具](./RimPoke/Textures/Things/Item/RimPoke/TealMask.png) | **碧草面具** | `PKC_TealMask` | 爆发/特殊 | 厄诡椪的碧草面具！可单格携带，携带期间草属性招式威力额外 ×1.22 并呼应「面影辉映」。 |
+| ![水井面具](./RimPoke/Textures/Things/Item/RimPoke/WellspringMask.png) | **水井面具** | `PKC_WellspringMask` | 爆发/特殊 | 厄诡椪的水井面具！可单格携带，携带期间水属性招式威力额外 ×1.22。 |
+| ![火灶面具](./RimPoke/Textures/Things/Item/RimPoke/HearthflameMask.png) | **火灶面具** | `PKC_HearthflameMask` | 爆发/特殊 | 厄诡椪的火灶面具！可单格携带，携带期间火属性招式威力额外 ×1.22。 |
+| ![础石面具](./RimPoke/Textures/Things/Item/RimPoke/CornerstoneMask.png) | **础石面具** | `PKC_CornerstoneMask` | 爆发/特殊 | 厄诡椪的础石面具！可单格携带，携带期间岩石属性招式威力额外 ×1.22。 |
+| ![安抚之铃](./RimPoke/Textures/Things/Item/RimPoke/SootheBell.png) | **安抚之铃** | `PKC_SootheBell` | 防御/生存 | 音色柔和的银金小铃铛！可单格携带，让伙伴心情安宁、亲密度成长更加顺畅。 |
+| ![异奇果](./RimPoke/Textures/Things/Item/RimPoke/FigyBerry.png) | **异奇果** | `PKC_FigyBerry` | 树果 | 火辣半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![勿花果](./RimPoke/Textures/Things/Item/RimPoke/WikiBerry.png) | **勿花果** | `PKC_WikiBerry` | 树果 | 涩香半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![芒芒果](./RimPoke/Textures/Things/Item/RimPoke/MagoBerry.png) | **芒芒果** | `PKC_MagoBerry` | 树果 | 甜润半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![乐芭果](./RimPoke/Textures/Things/Item/RimPoke/AguavBerry.png) | **乐芭果** | `PKC_AguavBerry` | 树果 | 清苦半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![芭亚果](./RimPoke/Textures/Things/Item/RimPoke/IapapaBerry.png) | **芭亚果** | `PKC_IapapaBerry` | 树果 | 酸爽半血大回复果！生命危机时自动吞食回复大量伤势。 |
+| ![巧可果](./RimPoke/Textures/Things/Item/RimPoke/OccaBerry.png) | **巧可果** | `PKC_OccaBerry` | 树果 | 火 |
+| ![千香果](./RimPoke/Textures/Things/Item/RimPoke/PasshoBerry.png) | **千香果** | `PKC_PasshoBerry` | 树果 | 水 |
+| ![烛木果](./RimPoke/Textures/Things/Item/RimPoke/WacanBerry.png) | **烛木果** | `PKC_WacanBerry` | 树果 | 电 |
+| ![罗子果](./RimPoke/Textures/Things/Item/RimPoke/RindoBerry.png) | **罗子果** | `PKC_RindoBerry` | 树果 | 草 |
+| ![通通果](./RimPoke/Textures/Things/Item/RimPoke/KebiaBerry.png) | **通通果** | `PKC_KebiaBerry` | 树果 | 毒 |
+| ![棱瓜果](./RimPoke/Textures/Things/Item/RimPoke/CobaBerry.png) | **棱瓜果** | `PKC_CobaBerry` | 树果 | 飞行 |
+| ![福禄果](./RimPoke/Textures/Things/Item/RimPoke/PayapaBerry.png) | **福禄果** | `PKC_PayapaBerry` | 树果 | 超能力 |
+| ![扁樱果](./RimPoke/Textures/Things/Item/RimPoke/TangaBerry.png) | **扁樱果** | `PKC_TangaBerry` | 树果 | 虫 |
+| ![草蚕果](./RimPoke/Textures/Things/Item/RimPoke/ChartiBerry.png) | **草蚕果** | `PKC_ChartiBerry` | 树果 | 岩石 |
+| ![佛手果](./RimPoke/Textures/Things/Item/RimPoke/KasibBerry.png) | **佛手果** | `PKC_KasibBerry` | 树果 | 幽灵 |
+| ![莓榴果](./RimPoke/Textures/Things/Item/RimPoke/HabanBerry.png) | **莓榴果** | `PKC_HabanBerry` | 树果 | 龙 |
+| ![刺耳果](./RimPoke/Textures/Things/Item/RimPoke/ColburBerry.png) | **刺耳果** | `PKC_ColburBerry` | 树果 | 恶 |
+| ![霹雳果](./RimPoke/Textures/Things/Item/RimPoke/BabiriBerry.png) | **霹雳果** | `PKC_BabiriBerry` | 树果 | 钢 |
+| ![灯浆果](./RimPoke/Textures/Things/Item/RimPoke/ChilanBerry.png) | **灯浆果** | `PKC_ChilanBerry` | 树果 | 一般 |
+| ![龙睛果](./RimPoke/Textures/Things/Item/RimPoke/GanlonBerry.png) | **龙睛果** | `PKC_GanlonBerry` | 树果 | 危机防御强化果！血量危急时自动吞食大幅提升物理防御。 |
+| ![沙鳞果](./RimPoke/Textures/Things/Item/RimPoke/SalacBerry.png) | **沙鳞果** | `PKC_SalacBerry` | 树果 | 危机加速果！血量危急时自动吞食大幅提升移动与出手速度。 |
+| ![龙火果](./RimPoke/Textures/Things/Item/RimPoke/PetayaBerry.png) | **龙火果** | `PKC_PetayaBerry` | 树果 | 危机特攻强化果！血量危急时自动吞食大幅提升特殊攻击。 |
+| ![杏仔果](./RimPoke/Textures/Things/Item/RimPoke/ApicotBerry.png) | **杏仔果** | `PKC_ApicotBerry` | 树果 | 危机特防强化果！血量危急时自动吞食大幅提升特殊防御。 |
+| ![兰萨果](./RimPoke/Textures/Things/Item/RimPoke/LansatBerry.png) | **兰萨果** | `PKC_LansatBerry` | 树果 | 传奇会心危机果！血量危急时大幅提升全招式要害暴击率。 |
+| ![星桃果](./RimPoke/Textures/Things/Item/RimPoke/StarfBerry.png) | **星桃果** | `PKC_StarfBerry` | 树果 | 星辰潜能果！血量危急时大幅激发随机核心能力暴涨。 |
+| ![释陀果](./RimPoke/Textures/Things/Item/RimPoke/CustapBerry.png) | **释陀果** | `PKC_CustapBerry` | 树果 | 先制反击果！血量危急时抢占先机迅速施放下一招。 |
+| ![嘉珍果](./RimPoke/Textures/Things/Item/RimPoke/JabocaBerry.png) | **嘉珍果** | `PKC_JabocaBerry` | 树果 | 物理反震果！承受物理攻击时对袭击者造成反震伤害。 |
+| ![雾莲果](./RimPoke/Textures/Things/Item/RimPoke/RowapBerry.png) | **雾莲果** | `PKC_RowapBerry` | 树果 | 特殊反震果！承受特殊攻击时对袭击者造成反震伤害。 |
+| ![亚开果](./RimPoke/Textures/Things/Item/RimPoke/KeeBerry.png) | **亚开果** | `PKC_KeeBerry` | 树果 | 受击固防果！承受物理攻击后立刻提升自身物理防御。 |
+| ![香罗果](./RimPoke/Textures/Things/Item/RimPoke/MarangaBerry.png) | **香罗果** | `PKC_MarangaBerry` | 树果 | 受击固抗果！承受特殊攻击后立刻提升自身特殊防御。 |
 
 ### 4.5.2 基地设施与独特建筑
 

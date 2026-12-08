@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorSlate</defName>
+    <label>开拓青石板砖</label>
+    <description>铺设在RimPoke 边缘营地街区的厚实青石板方砖，清洁度良好且经久耐用，行走其上轻快稳健。</description>
+    <texturePath>Terrain/RimPoke/FloorSlate</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>251</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>300</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <WorkToBuild>220</WorkToBuild>
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorTerracotta</defName>
+    <label>营地赤陶地砖</label>
+    <description>仿照宝可梦中心与道馆门前广场烧制的暖色调陶土地砖，温馨典雅，大幅提升营地美观度。</description>
+    <texturePath>Terrain/RimPoke/FloorTerracotta</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>252</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>310</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0.3</Cleanliness>
+      <WorkToBuild>240</WorkToBuild>
+      <CleaningTimeFactor>0.75</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>1</Steel>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorSage</defName>
+    <label>森林青苔石砖</label>
+    <description>点缀着细密苔藓的岛屿庭院石砖，与温室及树果果园浑然一体，令伙伴倍感舒心。</description>
+    <texturePath>Terrain/RimPoke/FloorSage</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>253</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>320</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0.1</Cleanliness>
+      <WorkToBuild>220</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>2</WoodLog>
+      <Steel>1</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorCampRoad</defName>
+    <label>营地砂砾小径</label>
+    <description>夯实的港口碎石砂砾步道，造价极其低廉，能加快殖民者与宝可梦往返营地的通行效率。</description>
+    <texturePath>Terrain/RimPoke/FloorCampRoad</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>254</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>330</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0</Cleanliness>
+      <WorkToBuild>120</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_CampFoundations</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorPokeCenterTile</defName>
+    <label>精灵中心无菌瓷砖</label>
+    <description>宝可梦中心标志性的亮白浅蓝边洁净地砖，拥有出色的清洁度加成与高颜值，最适合铺设于医疗室、回复舱与研究室。</description>
+    <texturePath>Terrain/RimPoke/FloorPokeCenterTile</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>255</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>340</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0.6</Cleanliness>
+      <WorkToBuild>320</WorkToBuild>
+      <CleaningTimeFactor>0.7</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>3</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_MedicalCapsuleTech</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorPokeCarpetRed</defName>
+    <label>精灵球红绒地毯</label>
+    <description>织有金色镶边与精灵球暗纹的高级红绒地毯，踩感松软温暖，铺设在卧室、会客厅与纪念展馆能显著提升房间豪华度。</description>
+    <texturePath>Terrain/RimPoke/FloorPokeCarpetRed</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>256</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>350</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>4</Beauty>
+      <Cleanliness>0.1</Cleanliness>
+      <WorkToBuild>260</WorkToBuild>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>6</Cloth>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_WoodworkBuilding</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorArenaSand</defName>
+    <label>道馆对战场细沙地</label>
+    <description>绘有正规精灵对战场白线标记的压实金色沙砾赛场铺面，耐磨抗击打，非常适合布置于训练场、孤岛道馆及户外擂台。</description>
+    <texturePath>Terrain/RimPoke/FloorArenaSand</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>257</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>360</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0</Cleanliness>
+      <WorkToBuild>180</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>2</WoodLog>
+      <Steel>1</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_PartnerTraining</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>PKC_FloorGalarStone</defName>
+    <label>伽勒尔雕花古石砖</label>
+    <description>灵感源自伽勒尔拳关市与宫门竞技场的深炭色青铜镶纹石砖，庄重典雅且绝对防火，令整个殿堂尽显冠军风范。</description>
+    <texturePath>Terrain/RimPoke/FloorGalarStone</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>258</renderPrecedence>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>370</uiOrder>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <pathCost>0</pathCost>
+    <statBases>
+      <Beauty>4</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <WorkToBuild>340</WorkToBuild>
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>3</Steel>
+      <Jade>1</Jade>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_IslandGymTech</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+</Defs>

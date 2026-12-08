@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <MainButtonDef>
+    <defName>PKC_PokedexTab</defName>
+    <label>宝可梦图鉴</label>
+    <description>打开全国 1025 种宝可梦图鉴，浏览已遭遇、已收服、闪光个体、进化条件并领取图鉴收集里程碑空投大奖！</description>
+    <tabWindowClass>RimPoke.MainTabWindow_Pokedex</tabWindowClass>
+    <order>55</order>
+    <iconPath>UI/RimPoke/PokedexIcon</iconPath>
+    <closesWorldView>true</closesWorldView>
+  </MainButtonDef>
+
+</Defs>

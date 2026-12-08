@@ -1,0 +1,1748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <HediffDef>
+    <defName>PKC_Paralysis</defName>
+    <label>电磁麻痹</label>
+    <description>受到强烈电流冲击，全身肌肉痉挛，移动速度与操作能力显著下降。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>12000~18000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.45</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.35</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SporeSleep</defName>
+    <label>催眠孢子</label>
+    <description>吸入了浓郁的草系催眠孢子，意识迅速沉入梦乡。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>7500~12500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_HerbRecovery</defName>
+    <label>药草外敷调理</label>
+    <description>涂抹或服用了营地伤药与树果精华，自然愈合与免疫恢复大幅加快。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000~45000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <naturalHealingFactor>1.55</naturalHealingFactor>
+        <statOffsets>
+          <ImmunityGainSpeed>0.25</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TrainedBoost</defName>
+    <label>特训亢奋</label>
+    <description>刚刚完成了营地实战特训，动作更加敏捷、攻势愈发凌厉。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>25000~35000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.45</MoveSpeed>
+          <MeleeDodgeChance>0.12</MeleeDodgeChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_GymGlory</defName>
+    <label>孤岛道馆荣耀</label>
+    <description>身处孤岛道馆的荣光笼罩下，营地成员工作更专注、心志更坚定。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000~20000</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <WorkSpeedGlobal>0.12</WorkSpeedGlobal>
+          <MentalBreakThreshold>-0.08</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_ElementBurn</defName>
+    <label>元素灼伤</label>
+    <description>遭到强力火属性招式轰击引发的持续灼痛，痛感上升且近战输出受挫。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>8000~12000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.16</painOffset>
+        <statOffsets>
+          <MeleeHitChance>-0.18</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_FrostChill</defName>
+    <label>极寒冻伤</label>
+    <description>冰属性寒气侵入躯体，关节僵冷且耐寒能力下降。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>8000~12000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.30</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_ShinyAura</defName>
+    <label>★ 闪光灵气</label>
+    <description>万里挑一的异色稀有体质！闪光灵气让该宝可梦体格更强健、移动敏捷且攻击更具威慑。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.40</MoveSpeed>
+          <MeleeDodgeChance>0.10</MeleeDodgeChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_BondBlessing</defName>
+    <label>挚友羁绊祝福</label>
+    <description>亲密度突破 180 后觉醒的纯粹羁绊！伙伴在战斗中更勇猛顽强，恢复能力显著增强。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <naturalHealingFactor>1.25</naturalHealingFactor>
+        <statOffsets>
+          <MoveSpeed>0.25</MoveSpeed>
+          <MeleeHitChance>0.12</MeleeHitChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.08</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_LeftoversBuff</defName>
+    <label>携带·吃剩的东西</label>
+    <description>持续散发营养恢复微光，每过片刻都会温和愈合轻度皮肉外伤。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <naturalHealingFactor>1.40</naturalHealingFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_LuckyEggBuff</defName>
+    <label>携带·幸运蛋</label>
+    <description>充满幸福能量的蛋型护符效果！大幅提高每日自然修炼获取的经验值。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <WorkSpeedGlobal>0.10</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TypeBoost</defName>
+    <label>属性共鸣强化</label>
+    <description>吸收了木炭、神秘水滴、磁铁或奇迹种子等秘宝能量，所有远程元素招式最终威力提高 20%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeHitChance>0.08</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Fainted</defName>
+    <label>失去战斗能力（濒死保护）</label>
+    <description>宝可梦在致命危机中自动进入了濒死昏迷保护状态，可免疫后续误伤，使用宝可梦中心回复机或活力碎片/活力块可立即唤醒！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>18000~26000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.05</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_LevelGrowth</defName>
+    <label>等级综合战力成长</label>
+    <description>宝可梦等级提升带来的实战体魄沉淀：等级越高（最高 Lv.100），移动速度、近战命中与闪避、护甲防御及营地效率持续提升！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.05</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>初出茅庐</label>
+        <statOffsets><MoveSpeed>0.05</MoveSpeed></statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.15</minSeverity>
+        <label>崭露头角 (Lv.15+)</label>
+        <statOffsets><MoveSpeed>0.15</MoveSpeed><MeleeHitChance>0.03</MeleeHitChance><ArmorRating_Sharp>0.04</ArmorRating_Sharp><ArmorRating_Blunt>0.04</ArmorRating_Blunt></statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.30</minSeverity>
+        <label>精锐伙伴 (Lv.30+)</label>
+        <statOffsets><MoveSpeed>0.30</MoveSpeed><MeleeHitChance>0.06</MeleeHitChance><MeleeDodgeChance>0.04</MeleeDodgeChance><ArmorRating_Sharp>0.08</ArmorRating_Sharp><ArmorRating_Blunt>0.08</ArmorRating_Blunt><WorkSpeedGlobal>0.06</WorkSpeedGlobal></statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.50</minSeverity>
+        <label>道馆主力 (Lv.50+)</label>
+        <statOffsets><MoveSpeed>0.55</MoveSpeed><MeleeHitChance>0.10</MeleeHitChance><MeleeDodgeChance>0.08</MeleeDodgeChance><ArmorRating_Sharp>0.14</ArmorRating_Sharp><ArmorRating_Blunt>0.14</ArmorRating_Blunt><WorkSpeedGlobal>0.12</WorkSpeedGlobal></statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>天王殿堂 (Lv.75+)</label>
+        <statOffsets><MoveSpeed>0.85</MoveSpeed><MeleeHitChance>0.15</MeleeHitChance><MeleeDodgeChance>0.12</MeleeDodgeChance><ArmorRating_Sharp>0.20</ArmorRating_Sharp><ArmorRating_Blunt>0.20</ArmorRating_Blunt><WorkSpeedGlobal>0.18</WorkSpeedGlobal></statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.95</minSeverity>
+        <label>百级巅峰 (Lv.95+)</label>
+        <statOffsets><MoveSpeed>1.20</MoveSpeed><MeleeHitChance>0.22</MeleeHitChance><MeleeDodgeChance>0.18</MeleeDodgeChance><ArmorRating_Sharp>0.28</ArmorRating_Sharp><ArmorRating_Blunt>0.28</ArmorRating_Blunt><WorkSpeedGlobal>0.25</WorkSpeedGlobal></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Intimidated</defName>
+    <label>特性·威吓震慑</label>
+    <description>遭到具备「威吓」特性宝可梦的气势震慑，命中精度与行动速度暂时下降。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>5000~8000</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.40</MoveSpeed>
+          <MeleeHitChance>-0.16</MeleeHitChance>
+          <ShootingAccuracyPawn>-0.18</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_FlashFireBoost</defName>
+    <label>特性·引火炽燃</label>
+    <description>成功吸收火焰伤害后激活的「引火」状态，所有火系元素招式最终威力提高 30%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>8000~12000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.35</MoveSpeed>
+          <MeleeHitChance>0.10</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_MegaAwakening</defName>
+    <label>★ Mega 超级进化</label>
+    <description>羁绊共鸣突破极限觉醒的超级进化形态！浑身沐浴七彩辉光，战斗各项机能与元素招式伤害暴涨！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000~18000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>1.10</MoveSpeed>
+          <MeleeHitChance>0.18</MeleeHitChance>
+          <MeleeDodgeChance>0.22</MeleeDodgeChance>
+          <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.32</ArmorRating_Blunt>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.18</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SwordsDanceBuff</defName>
+    <label>战舞·物攻激昂</label>
+    <description>剑舞等物攻强化大幅提升了物理攻击力（物理招式威力显著提高 +35%，并提升近战命中率）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3500~4500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeHitChance>0.16</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_DragonDanceBuff</defName>
+    <label>战舞·龙之舞</label>
+    <description>唤醒体内古老龙脉共鸣，物理招式攻击力显著提高 +30%，移动与闪避大幅提速。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3500~4500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.85</MoveSpeed>
+          <MeleeDodgeChance>0.14</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_IronDefenseBuff</defName>
+    <label>强化·物防壁垒</label>
+    <description>躯干表面凝结出坚硬如铁的防御壁垒，物理受击减伤与护甲大幅增强。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>4000~5000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_CalmMindBuff</defName>
+    <label>专注·冥想念波</label>
+    <description>心若止水聚焦念力，特殊招式威力与特防双双提升（+30% 特殊爆发），同时提高意识专注度。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3500~4500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.15</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_ProtectShield</defName>
+    <label>守住·绝对防护</label>
+    <description>撑起高密度能量防护壁，在极短时间内完全抵挡来自敌人的一切直接攻击伤害！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>160~180</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpAtkUp</defName>
+    <label>强化·特攻觉醒</label>
+    <description>特殊能量急剧攀升（诡计/萤火等效果），所有特殊招式最终伤害大幅提高 +35%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpDefUp</defName>
+    <label>强化·特防屏障</label>
+    <description>构筑无形抗魔精神屏障，承受敌方特殊属性招式时伤害显著减少！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.35</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpeedUp</defName>
+    <label>强化·神速敏捷</label>
+    <description>爆发惊人爆发速度，在地图中移动敏捷度与近战闪避率明显提升。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.85</MoveSpeed>
+          <MeleeDodgeChance>0.10</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_DefDown</defName>
+    <label>削弱·防御降低</label>
+    <description>防备破绽大开，承受物理招式与近战武器击打时受到额外伤害。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2800</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>-0.15</ArmorRating_Sharp>
+          <ArmorRating_Blunt>-0.15</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpAtkDown</defName>
+    <label>削弱·特攻衰退</label>
+    <description>精神集中度受到干扰，释放特殊属性招式时威力显著下滑。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2800</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.08</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpDefDown</defName>
+    <label>削弱·特防瓦解</label>
+    <description>元素抗性大幅动摇，面对特殊属性招式打击时更容易遭受重创。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2800</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>-0.15</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SubstituteDecoy</defName>
+    <label>战术·替身人偶</label>
+    <description>以体力幻化出的替身人偶守护在身边，可替本体完全承受下一次敌人攻击后消散！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800~2200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Taunted</defName>
+    <label>干扰·挑衅封锁</label>
+    <description>陷入挑衅或心智封锁状态，无法冷静释放任何强化、治疗或异常类变化招式！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900~1100</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_LeechSeeded</defName>
+    <label>寄生·吸取种子</label>
+    <description>体表被种下寄生藤蔓，每隔片刻被吸取生命力并反哺治疗附近的己方宝可梦！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_ReflectWall</defName>
+    <label>阵壁·物理反射壁</label>
+    <description>受反射壁防护光幕庇佑，所有物理招式与近战锐钝伤害大幅减免！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2600~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_LightScreenWall</defName>
+    <label>阵壁·光墙屏障</label>
+    <description>受神秘光墙庇佑，所受敌方特殊招式与炽热元素伤害大幅降低！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2600~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.24</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_AuroraVeilWall</defName>
+    <label>阵壁·极光幕防护</label>
+    <description>冰雪极光凝聚成完美全向光幕，同时减免敌方物理与特殊双线伤害！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.18</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TailwindAura</defName>
+    <label>顺风·全队疾驰</label>
+    <description>乘上猛烈顺风气流，团队移动速度与近战闪避能力暴增！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200~2600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>1.10</MoveSpeed>
+          <MeleeDodgeChance>0.12</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_EntryHazardDebuff</defName>
+    <label>场地·钉网压制</label>
+    <description>踩中敌方撒布的隐形岩、撒菱或黏黏网，行动步履维艰且闪避困难！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2000~2500</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.75</MoveSpeed>
+          <MeleeDodgeChance>-0.10</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_PerishCurse</defName>
+    <label>终焉·诅咒侵蚀</label>
+    <description>遭到灵界诅咒或灭亡之歌缠绕，生机随时间流逝且意识持续衰退！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800~2200</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_SpikyGuard</defName>
+    <label>防护·尖刺反制</label>
+    <description>展开自带反伤与震慑效果的高级防壁，免疫伤害并惩罚近战袭扰者！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>160~180</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Terrain_Electric</defName>
+    <label>场地·电气场地</label>
+    <description>置身于充满高压静电磁场的电气场地，完全免疫催眠睡眠且电系招式威力提升 30%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~2800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Terrain_Grassy</defName>
+    <label>场地·青草场地</label>
+    <description>置身于芳草萋萋的青草场地，每隔片刻持续治愈轻微外伤且草系招式威力提升 30%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~2800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Terrain_Misty</defName>
+    <label>场地·薄雾场地</label>
+    <description>受到神秘粉雾结界保护，免疫麻痹、睡眠、灼伤、冰冻与中毒状态，且承受龙系伤害大幅降低 40%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~2800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Terrain_Psychic</defName>
+    <label>场地·精神场地</label>
+    <description>被浓郁超能力念波覆盖，闪避能力大幅提高且超能力系招式威力提升 30%！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~2800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>0.10</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TransformedForm</defName>
+    <label>拟态·变身同步</label>
+    <description>通过变身招式精确扫描并复制了对手的攻防战力与主属性！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400~3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.55</MoveSpeed>
+          <MeleeDodgeChance>0.08</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_ChoiceScarfSpeed</defName>
+    <label>携带·讲究围巾</label>
+    <description>随身佩戴讲究围巾，移动速度、近战闪避以及招式出手回转效率大幅提升！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.95</MoveSpeed>
+          <MeleeDodgeChance>0.10</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_AlphaDominance</defName>
+    <label>◆霸主威压</label>
+    <description>体型庞大、天赋超绝的野外霸主宝可梦专属威压气场，显著提升移动速度与全向防御减伤！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.45</MoveSpeed>
+          <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.18</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Trait_Jogger</defName>
+    <label>词条·健步如飞</label>
+    <description>天生身轻如燕，跑动搬运与支援战场格外迅捷（移动速度 +0.75）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.75</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Trait_Slowpoke</defName>
+    <label>词条·行动迟缓</label>
+    <description>天生慢半拍、动作悠闲（移动速度 -0.45）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.45</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Trait_Nimble</defName>
+    <label>词条·敏捷</label>
+    <description>反应身法极度灵巧，擅长在乱战中避开近战攻击（近战闪避 +15%）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>0.15</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Terastallized</defName>
+    <label>◆太晶爆发共鸣</label>
+    <description>太晶宝石在头顶闪耀！全本属性转化为太晶属性，同时对应太晶属性招式得到威力跃升（约半天持续）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.30</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_RestSleep</defName>
+    <label>深度安眠（睡觉）</label>
+    <description>释放「睡觉」瞬间恢复体力与全异常后的沉睡修养期，苏醒前暂时无法行动。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>720</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.10</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_BadlyPoisoned</defName>
+    <label>剧毒侵蚀</label>
+    <description>遭受递进式剧毒侵害，毒素烈度随时间不断叠加升高，导致虚弱疼痛与持续生命流逝。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>0.15</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.12</painOffset>
+        <statOffsets>
+          <MoveSpeed>-0.35</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_DestinyBond</defName>
+    <label>◆同命羁绊</label>
+    <description>与附近敌人缔结死斗灵契：若自己在持续期间被击倒或击败，攻击者也将遭受惨烈反噬！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_CaravanTailwind</defName>
+    <label>商队顺风护航</label>
+    <description>高速或飞行坐骑宝可梦在大地图远行期间带起稳定顺风气流，让行军步履如飞。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.65</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_CaravanComfort</defName>
+    <label>属性远行庇护</label>
+    <description>火系或冰系宝可梦在商队旅途中持续调节体温环境，大幅增强队伍的抗寒耐热极限。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ComfyTemperatureMin>-25</ComfyTemperatureMin>
+          <ComfyTemperatureMax>25</ComfyTemperatureMax>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_WatchPostBuff</defName>
+    <label>哨位警戒增幅</label>
+    <description>在岛屿警戒瞭望桩稳固驻防并居高临下警戒敌袭（远程命中、闪避与索敌距离显著提高）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>0.08</MeleeDodgeChance>
+          <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_HabitatComfort</defName>
+    <label>生态栖息愉悦</label>
+    <description>身处整洁美观或建有属性共鸣设施的舒适室内栖息地，心情安逸且干活积极（工作效率 +20%，移动速度 +0.25）。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.25</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Dynamaxed</defName>
+    <label>◆极巨化 / 超极巨化</label>
+    <description>吸收迦勒尔极巨能量使身体庞大巨化！全身护甲与生命防护护盾大幅提高，所有攻击招式威力激增且自动附带极巨场域或超极巨专属特效！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.25</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_PrimalAwakening</defName>
+    <label>Ω 原始回归</label>
+    <description>古代自然能量完全苏醒的原始回归形态！改变世界天气（终结之地 / 始源之海）并大幅提升移速、防御与战斗威力！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>18000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.60</MoveSpeed>
+          <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.35</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_UltraBurst</defName>
+    <label>✦ 究极爆发（光辉大神）</label>
+    <description>究极奈克洛兹玛释放全部光之能量觉醒的光辉大神形态！获得超能力/龙属性「脑核之力」，移动、闪避与效果绝佳威力飙升！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>18000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.90</MoveSpeed>
+          <MeleeDodgeChance>0.18</MeleeDodgeChance>
+          <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_BattleBond</defName>
+    <label>★ 牵绊变身（小智版）</label>
+    <description>训练家与甲贺忍蛙心灵彻底同步触发的牵绊变身形态！移速、近战命中闪避、双攻与水系飞水手里剑爆发力全面暴涨！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>16000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-2.23</MoveSpeed>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.21</offset>
+          </li>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>0.21</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.63</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Pokerus</defName>
+    <label>★ 宝可梦病毒（Pokérus）</label>
+    <description>极为珍稀的良性微生共生体！不仅没有任何负面作用，还能使战斗胜利获取的努力值（EV）直接翻倍，并在营地内近距离传染给其他宝可梦伙伴！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.15</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ==================== v5.1.0 元素印记、护主与肉盾援护状态 ==================== -->
+
+  <HediffDef>
+    <defName>PKC_Mark_Wet</defName>
+    <label>潮湿印记</label>
+    <description>身躯已被水系浪潮淋湿导电，此时再遭电系或冰系袭击将触发【高压感电】或【深度冻结】元素物理连携！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Mark_Chilled</defName>
+    <label>霜寒印记</label>
+    <description>体表凝结着冰系寒霜，移动受阻，若立刻遭受火系高温轰击将瞬间引爆【融冰爆汽】穿甲爆裂！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.25</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Mark_Shattered</defName>
+    <label>震荡破甲印记</label>
+    <description>护甲与体表结构被岩石或地面震波冲击出裂痕，再遭钢系或格斗系打击将触发高倍率【碎甲重击】！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>-0.18</ArmorRating_Sharp>
+          <ArmorRating_Blunt>-0.18</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_GuardianSurge</defName>
+    <label>★ 护主爆发</label>
+    <description>目睹主人身陷重伤险境，这只宝可梦迸发守护羁绊潜能！移动速度、近战精准与招式爆发全面暴涨！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.65</MoveSpeed>
+          <MeleeHitChance>0.18</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TankCoverAura</defName>
+    <label>铁壁援护姿态</label>
+    <description>主动立于队友与训练家身前吸收 6 格内敌方火力并分担 35% 来袭伤害，自身双防护甲大幅提升！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ==================== v5.2.0 轻度战斗劳损、双人共鸣与狱警威慑 ==================== -->
+
+  <HediffDef>
+    <defName>PKC_Strain_Wing</defName>
+    <label>轻度劳损·羽翼拉伤</label>
+    <description>高强度连战留下的轻度筋骨拉伤。带入「恢复机」或喂食树果/安神花粉治愈后，可额外大幅提升与主人的亲密度及训练家医疗经验。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.25</MoveSpeed>
+          <MeleeDodgeChance>-0.05</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Strain_Overload</defName>
+    <label>轻度劳损·元素过载</label>
+    <description>频繁催动高威属性力量引发的轻度体能透支。经「恢复机」、医疗护理或安神花粉照料康复后，将加深训练家与伙伴的羁绊。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.06</painOffset>
+        <statOffsets>
+          <MoveSpeed>-0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_Strain_Shell</defName>
+    <label>轻度劳损·外壳微裂</label>
+    <description>激烈交锋后留下的体表外壳细微裂痕。带往「恢复机」或治疗愈合后，将显著深化驯兽亲密度并磨炼医疗技巧。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>-0.08</ArmorRating_Sharp>
+          <ArmorRating_Blunt>-0.08</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_WorkshopSynergyBuff</defName>
+    <label>◆营地双人共鸣</label>
+    <description>与同室或近邻的互补属性伙伴默契协作，全队分工效率、行动力与专业能力显著跃升！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.25</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_PrisonDeterrence</defName>
+    <label>狱警威慑</label>
+    <description>被幽灵或恶系宝可梦巡逻释放的暗夜压迫气场震慑心神，移动意愿受挫，极难生出越狱歹念。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.04</painOffset>
+        <statOffsets>
+          <MoveSpeed>-0.25</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_TatsugiriCommand</defName>
+    <label>★发号施令·龙威共鸣</label>
+    <description>米立龙进入吃吼霸口中协同指挥作战！吃吼霸的全属性与护甲大幅暴涨，战力直逼巨兽霸主。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.45</MoveSpeed>
+          <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_RideMode</defName>
+    <label>疾驰骑乘形态</label>
+    <description>故勒顿/密勒顿切换至高速疾驰骑乘形态！营地内移动速度大幅提升，随商队出行时全队共享顺风疾行与舒适加持。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>1.65</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PKC_FlowerGiftBuff</defName>
+    <label>花之礼·晴天绽放</label>
+    <description>晴天形态樱花儿盛放洒下的暖阳花香，令周边己方伙伴攻击与防御精神振奋！</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.18</MoveSpeed>
+          <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>
+
+
+
+
+
