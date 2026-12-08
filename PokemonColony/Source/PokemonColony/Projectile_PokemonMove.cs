@@ -28,6 +28,145 @@ namespace PokemonColony
         public string overrideAbilityDefName = "";
         private int trailTickCounter = 0;
 
+        private static readonly Dictionary<string, Material> ShapeMats =
+            new Dictionary<string, Material>(StringComparer.Ordinal);
+
+        private static Material GetShapeMaterial(string shapeKey)
+        {
+            if (string.IsNullOrEmpty(shapeKey)) return null;
+            Material cached;
+            if (ShapeMats.TryGetValue(shapeKey, out cached)) return cached;
+            string texPath = "Things/Projectile/PokemonColony/Proj_" + shapeKey;
+            Material mat = null;
+            if (ContentFinder<Texture2D>.Get(texPath, false) != null)
+            {
+                mat = MaterialPool.MatFrom(texPath, ShaderDatabase.Transparent, Color.white);
+            }
+            ShapeMats[shapeKey] = mat;
+            return mat;
+        }
+
+        private string ResolveProjectileShapeKey()
+        {
+            string ab = this.overrideAbilityDefName ?? "";
+            string mn = this.overrideMoveName ?? "";
+            string mt = this.overrideMoveType ?? "";
+
+            if (ab.IndexOf("Slash", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Blade", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("RazorWind", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("AirCutter", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("空气斩") || mn.Contains("风刃") || mn.Contains("居合") || mn.Contains("利刃") || mn.Contains("飞叶快刀"))
+            {
+                return "CrescentBlade";
+            }
+            if (ab.IndexOf("Icicle", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("IceShard", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("FreezeDry", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("冰锥") || mn.Contains("冰柱") || mn.Contains("冰砾") || mn.Contains("冰冻干燥") || mn.Contains("暴风雪"))
+            {
+                return "IcicleSpear";
+            }
+            if (ab.IndexOf("Stone", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Rock", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("PowerGem", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("HeadSmash", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("尖石") || mn.Contains("岩崩") || mn.Contains("落石") || mn.Contains("宝石") || mn.Contains("岩石"))
+            {
+                return "RockShard";
+            }
+            if (ab.IndexOf("Leaf", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Seed", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Petal", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("飞叶") || mn.Contains("种子") || mn.Contains("花瓣") || mn.Contains("魔法叶"))
+            {
+                return "LeafDart";
+            }
+            if (ab.IndexOf("Thunder", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Bolt", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Volt", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Discharge", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("伏特") || mn.Contains("雷") || mn.Contains("电击") || mn.Contains("电磁") || mn.Contains("放电"))
+            {
+                return "LightningBolt";
+            }
+            if (ab.IndexOf("Water", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Hydro", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Shuriken", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Scald", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("水炮") || mn.Contains("水枪") || mn.Contains("手里剑") || mn.Contains("水流") || mn.Contains("浊流"))
+            {
+                return "WaterJet";
+            }
+            if (ab.IndexOf("Shadow", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Wisp", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Hex", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Poltergeist", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("暗影") || mn.Contains("鬼火") || mn.Contains("怨念") || mn.Contains("灵骚") || mn.Contains("黑夜魔影"))
+            {
+                return "ShadowWisp";
+            }
+            if (ab.IndexOf("Sound", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Voice", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Buzz", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Boomburst", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Snarl", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("声波") || mn.Contains("虫鸣") || mn.Contains("巨声") || mn.Contains("爆音波") || mn.Contains("大喊") || mn.Contains("回声"))
+            {
+                return "SoundWave";
+            }
+            if (ab.IndexOf("Bone", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Boomerang", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Gear", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("骨") || mn.Contains("回力") || mn.Contains("齿轮") || mn.Contains("飞盘"))
+            {
+                return "BoneClub";
+            }
+            if (ab.IndexOf("Draco", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("Meteor", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("DragonPulse", StringComparison.OrdinalIgnoreCase) >= 0
+                || ab.IndexOf("SacredFire", StringComparison.OrdinalIgnoreCase) >= 0
+                || mn.Contains("流星") || mn.Contains("龙星") || mn.Contains("龙之波动") || mn.Contains("圣火"))
+            {
+                return "DragonComet";
+            }
+
+            if (mt == "虫" && ab.IndexOf("Bug", StringComparison.OrdinalIgnoreCase) >= 0) return "SoundWave";
+            return null;
+        }
+
+        protected override void DrawAt(Vector3 drawLoc, bool flip = false)
+        {
+            string shapeKey = ResolveProjectileShapeKey();
+            Material mat = GetShapeMaterial(shapeKey);
+            if (mat == null)
+            {
+                base.DrawAt(drawLoc, flip);
+                return;
+            }
+            float drawSz = (this.def != null && this.def.graphicData != null) ? this.def.graphicData.drawSize.x * 1.18f : 0.92f;
+            float spin = (shapeKey == "BoneClub" || shapeKey == "LeafDart") ? ((Time.realtimeSinceStartup * 720f) % 360f) : 0f;
+            TypeMoveInfo ti = PokemonTypeChart.GetTypeMoveInfo(string.IsNullOrEmpty(this.overrideMoveType) ? "一般" : this.overrideMoveType);
+            Color tc = ti != null ? Color.Lerp(Color.white, ti.textColor, 0.25f) : Color.white;
+            MaterialPropertyBlock mpb = new MaterialPropertyBlock();
+            mpb.SetColor(ShaderPropertyIDs.Color, tc);
+            Quaternion rot = this.ExactRotation * Quaternion.AngleAxis(spin, Vector3.up);
+            Matrix4x4 trs = Matrix4x4.TRS(drawLoc, rot, new Vector3(drawSz, 1f, drawSz));
+            Graphics.DrawMesh(MeshPool.plane10, trs, mat, 0, null, 0, mpb);
+        }
+
+        private static void ThrowTrailFleck(FleckDef fdef, Vector3 dp, Map map, Color col, float scale, float speed, float rotRate)
+        {
+            if (fdef == null || map == null || map.flecks == null) return;
+            FleckCreationData data = FleckMaker.GetDataStatic(dp, map, fdef, scale);
+            data.rotation = Rand.Range(0f, 360f);
+            data.rotationRate = rotRate;
+            data.velocityAngle = Rand.Range(0f, 360f);
+            data.velocitySpeed = speed;
+            data.instanceColor = col;
+            map.flecks.CreateFleck(data);
+        }
+
         protected override void Tick()
         {
             base.Tick();
@@ -41,10 +180,18 @@ namespace PokemonColony
                     string mt = string.IsNullOrEmpty(this.overrideMoveType) ? "一般" : this.overrideMoveType;
                     TypeMoveInfo ti = PokemonTypeChart.GetTypeMoveInfo(mt);
                     Color tc = ti != null ? ti.textColor : Color.white;
-                    if (mt == "火" || mt == "龙")
+                    if (mt == "火")
                     {
                         FleckMaker.ThrowFireGlow(dp, this.Map, 0.68f);
                         FleckMaker.ThrowMicroSparks(dp, this.Map);
+                    }
+                    else if (mt == "龙")
+                    {
+                        FleckMaker.ThrowFireGlow(dp, this.Map, 0.60f);
+                        if (PokemonDefOf.PKC_Fleck_TrailFairy != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailFairy, dp, this.Map, new Color(0.65f, 0.45f, 1.0f), 0.58f, 0.45f, 120f);
+                        }
                     }
                     else if (mt == "电")
                     {
@@ -53,53 +200,165 @@ namespace PokemonColony
                     }
                     else if (mt == "水")
                     {
-                        FleckMaker.WaterSplash(dp, this.Map, 0.65f, 0.9f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.55f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailWater != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailWater, dp, this.Map, new Color(0.75f, 0.94f, 1.0f), 0.55f, 0.42f, 45f);
+                        }
+                        else
+                        {
+                            FleckMaker.WaterSplash(dp, this.Map, 0.65f, 0.9f);
+                        }
                     }
                     else if (mt == "冰")
                     {
-                        FleckMaker.ThrowAirPuffUp(dp, this.Map);
-                        FleckMaker.ThrowLightningGlow(dp, this.Map, 0.55f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.50f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailIce != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailIce, dp, this.Map, new Color(0.85f, 0.97f, 1.0f), 0.54f, 0.35f, 95f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowAirPuffUp(dp, this.Map);
+                        }
                     }
-                    else if (mt == "草" || mt == "虫")
+                    else if (mt == "草")
                     {
+                        if (PokemonDefOf.PKC_Fleck_TrailLeaf != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailLeaf, dp, this.Map, Color.white, 0.56f, 0.52f, 140f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.58f, tc);
+                        }
+                    }
+                    else if (mt == "虫")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailBug != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailBug, dp, this.Map, new Color(0.82f, 1.0f, 0.45f), 0.54f, 0.48f, 70f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowMicroSparks(dp, this.Map);
+                        }
+                    }
+                    else if (mt == "毒")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailPoison != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailPoison, dp, this.Map, Color.white, 0.54f, 0.36f, 25f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowSmoke(dp, this.Map, 0.62f);
+                        }
+                    }
+                    else if (mt == "恶")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailDark != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailDark, dp, this.Map, new Color(0.82f, 0.42f, 0.95f), 0.62f, 0.38f, 110f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowSmoke(dp, this.Map, 0.65f);
+                        }
+                    }
+                    else if (mt == "岩石")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailRock != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailRock, dp, this.Map, Color.white, 0.52f, 0.55f, 160f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowDustPuff(dp, this.Map, 0.85f);
+                        }
+                    }
+                    else if (mt == "地面")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailRock != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailRock, dp, this.Map, new Color(0.95f, 0.84f, 0.64f), 0.50f, 0.45f, 120f);
+                        }
                         FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.58f, tc);
-                        FleckMaker.ThrowMicroSparks(dp, this.Map);
-                    }
-                    else if (mt == "毒" || mt == "恶")
-                    {
-                        FleckMaker.ThrowSmoke(dp, this.Map, 0.65f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.62f, tc);
-                    }
-                    else if (mt == "岩石" || mt == "地面")
-                    {
-                        FleckMaker.ThrowDustPuff(dp, this.Map, 0.85f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.68f, tc);
                     }
                     else if (mt == "飞行")
                     {
-                        FleckMaker.ThrowAirPuffUp(dp, this.Map);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.45f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailWind != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailWind, dp, this.Map, new Color(0.84f, 0.96f, 1.0f), 0.58f, 0.55f, 90f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowAirPuffUp(dp, this.Map);
+                        }
                     }
                     else if (mt == "钢")
                     {
-                        FleckMaker.ThrowMicroSparks(dp, this.Map);
-                        FleckMaker.ThrowLightningGlow(dp, this.Map, 0.50f);
+                        if (PokemonDefOf.PKC_Fleck_TrailSteel != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailSteel, dp, this.Map, new Color(0.90f, 0.94f, 1.0f), 0.55f, 0.50f, 140f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowMicroSparks(dp, this.Map);
+                        }
                     }
                     else if (mt == "格斗")
                     {
-                        FleckMaker.ThrowFireGlow(dp, this.Map, 0.42f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.62f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailFighting != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailFighting, dp, this.Map, new Color(1.0f, 0.62f, 0.28f), 0.60f, 0.52f, 80f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowFireGlow(dp, this.Map, 0.42f);
+                        }
                     }
-                    else if (mt == "妖精" || mt == "超能力" || mt == "幽灵")
+                    else if (mt == "妖精")
                     {
-                        FleckMaker.ThrowLightningGlow(dp, this.Map, 0.72f);
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.60f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailFairy != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailFairy, dp, this.Map, new Color(1.0f, 0.72f, 0.92f), 0.58f, 0.44f, 110f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowLightningGlow(dp, this.Map, 0.65f);
+                        }
+                    }
+                    else if (mt == "超能力")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailFairy != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailFairy, dp, this.Map, new Color(0.98f, 0.42f, 0.85f), 0.60f, 0.40f, 95f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowLightningGlow(dp, this.Map, 0.70f);
+                        }
+                    }
+                    else if (mt == "幽灵")
+                    {
+                        if (PokemonDefOf.PKC_Fleck_TrailDark != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailDark, dp, this.Map, new Color(0.72f, 0.48f, 1.0f), 0.60f, 0.35f, 85f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowLightningGlow(dp, this.Map, 0.65f);
+                        }
                     }
                     else
                     {
-                        FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.65f, tc);
+                        if (PokemonDefOf.PKC_Fleck_TrailWind != null)
+                        {
+                            ThrowTrailFleck(PokemonDefOf.PKC_Fleck_TrailWind, dp, this.Map, new Color(1.0f, 1.0f, 1.0f, 0.65f), 0.48f, 0.35f, 60f);
+                        }
+                        else
+                        {
+                            FleckMaker.ThrowDustPuffThick(dp, this.Map, 0.65f, tc);
+                        }
                     }
                 }
             }

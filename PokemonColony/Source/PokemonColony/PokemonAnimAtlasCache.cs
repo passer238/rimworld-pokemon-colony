@@ -19,18 +19,19 @@ namespace PokemonColony
         Hop = 7
     }
 
-    // 运行时按需懒加载 512x1024 POT 动作图集（主图集 4 态 + 扩展图集 Shoot/Charge/Hurt/Hop），内置 LRU 上限防止显存溢出。
+    // 运行时按需懒加载 POT 动作图集（512x1024 = 128px 帧，1024x2048 = 256px 高清帧），
+    // 主图集 4 态 + 扩展图集 Shoot/Charge/Hurt/Hop，内置 LRU 上限防止显存溢出。
     public static class PokemonAnimAtlasCache
     {
-        private const int SheetWidth = 512;
-        private const int SheetHeight = 1024;
-        private const int CellSize = 128;
+        private const int DefaultCellSize = 128;
         private const int MaxCachedSheets = 64;
         private const int MaxCachedExtSheets = 48;
+        private const long PixelBudgetPerSheetClass = 64L * 32 * 128 * 128; // 64 张 128px 图集的像素预算
 
         private abstract class AtlasEntryBase
         {
             public string Key;
+            public int Cell = DefaultCellSize;
             public readonly List<Texture2D> AllTextures = new List<Texture2D>();
             public readonly List<Material> AllMaterials = new List<Material>();
         }
@@ -425,9 +426,11 @@ namespace PokemonColony
             string folderName,
             string relPath,
             HashSet<string> missingSet,
-            out Color32[] pixels)
+            out Color32[] pixels,
+            out int cellSize)
         {
             pixels = null;
+            cellSize = 0;
             if (missingSet.Contains(relPath) || string.IsNullOrEmpty(PokemonColonyMod.ModRootDir))
             {
                 return false;
@@ -444,13 +447,16 @@ namespace PokemonColony
                 byte[] bytes = File.ReadAllBytes(fullPath);
                 atlas = new Texture2D(2, 2, TextureFormat.RGBA32, false);
                 if (!UnityEngine.ImageConversion.LoadImage(atlas, bytes)
-                    || atlas.width != SheetWidth
-                    || atlas.height != SheetHeight)
+                    || atlas.width % 4 != 0
+                    || atlas.height != atlas.width * 2
+                    || atlas.width < 256
+                    || atlas.width > 2048)
                 {
                     UnityEngine.Object.Destroy(atlas);
                     missingSet.Add(relPath);
                     return false;
                 }
+                cellSize = atlas.width / 4;
                 pixels = atlas.GetPixels32();
                 UnityEngine.Object.Destroy(atlas);
                 return true;
@@ -472,12 +478,13 @@ namespace PokemonColony
                 return cached;
             }
             Color32[] pixels;
-            if (!TryLoadAtlasPixels("AnimSheets", relPath, MissingSheets, out pixels))
+            int cellSize;
+            if (!TryLoadAtlasPixels("AnimSheets", relPath, MissingSheets, out pixels, out cellSize))
             {
                 return null;
             }
-            SheetEntry entry = BuildEntryFromPixels(relPath, pixels);
-            EvictIfNeeded(Cache, LruOrder, MaxCachedSheets);
+            SheetEntry entry = BuildEntryFromPixels(relPath, pixels, cellSize);
+            EvictIfNeeded(Cache, LruOrder, LruLimitForCell(cellSize, MaxCachedSheets));
             Cache[relPath] = entry;
             LruOrder.Insert(0, relPath);
             return entry;
@@ -492,27 +499,41 @@ namespace PokemonColony
                 return cached;
             }
             Color32[] pixels;
-            if (!TryLoadAtlasPixels("AnimSheetsExt", relPath, ExtMissingSheets, out pixels))
+            int cellSize;
+            if (!TryLoadAtlasPixels("AnimSheetsExt", relPath, ExtMissingSheets, out pixels, out cellSize))
             {
                 return null;
             }
-            ExtSheetEntry entry = BuildExtEntryFromPixels(relPath, pixels);
-            EvictIfNeeded(ExtCache, ExtLruOrder, MaxCachedExtSheets);
+            ExtSheetEntry entry = BuildExtEntryFromPixels(relPath, pixels, cellSize);
+            EvictIfNeeded(ExtCache, ExtLruOrder, LruLimitForCell(cellSize, MaxCachedExtSheets));
             ExtCache[relPath] = entry;
             ExtLruOrder.Insert(0, relPath);
             return entry;
         }
 
-        private static SheetEntry BuildEntryFromPixels(string relPath, Color32[] atlasPixels)
+        // 高清 256px 帧占用的显存是 128px 帧的 4 倍，按像素预算折算缓存条数，避免 1024x2048 图集把显存打爆。
+        private static int LruLimitForCell(int cellSize, int maxCount)
+        {
+            if (cellSize <= DefaultCellSize)
+            {
+                return maxCount;
+            }
+            long perSheet = 32L * cellSize * cellSize;
+            int byBudget = (int)(PixelBudgetPerSheetClass / perSheet);
+            return Math.Max(8, Math.Min(maxCount, byBudget));
+        }
+
+        private static SheetEntry BuildEntryFromPixels(string relPath, Color32[] atlasPixels, int cellSize)
         {
             SheetEntry entry = new SheetEntry();
             entry.Key = relPath;
+            entry.Cell = cellSize;
 
             bool usePoint = PokemonColonyMod.Settings.usePixelPointFilter;
             FilterMode filterMode = usePoint ? FilterMode.Point : FilterMode.Bilinear;
             int aniso = usePoint ? 0 : 2;
             Shader shader = ShaderDatabase.Cutout;
-            Color32[] scratch = new Color32[CellSize * CellSize];
+            Color32[] scratch = new Color32[cellSize * cellSize];
 
             // Row 0: Walk South (4), Row 1: Walk North (4), Row 2: Walk East (4)
             for (int c = 0; c < 4; c++)
@@ -546,16 +567,17 @@ namespace PokemonColony
             return entry;
         }
 
-        private static ExtSheetEntry BuildExtEntryFromPixels(string relPath, Color32[] atlasPixels)
+        private static ExtSheetEntry BuildExtEntryFromPixels(string relPath, Color32[] atlasPixels, int cellSize)
         {
             ExtSheetEntry entry = new ExtSheetEntry();
             entry.Key = relPath;
+            entry.Cell = cellSize;
 
             bool usePoint = PokemonColonyMod.Settings.usePixelPointFilter;
             FilterMode filterMode = usePoint ? FilterMode.Point : FilterMode.Bilinear;
             int aniso = usePoint ? 0 : 2;
             Shader shader = ShaderDatabase.Cutout;
-            Color32[] scratch = new Color32[CellSize * CellSize];
+            Color32[] scratch = new Color32[cellSize * cellSize];
 
             // Row 0: Shoot South (4), Row 1: Shoot North (4), Row 2: Shoot East (4)
             for (int c = 0; c < 4; c++)
@@ -602,31 +624,33 @@ namespace PokemonColony
             out Texture2D tex,
             out Material mat)
         {
-            int srcStartX = col * CellSize;
-            // Unity GetPixels32 原点在左下角，而 PNG 顶部第 0 行位于 Unity 最高 Y 块 (7 - row) * 128
-            int srcStartY = (7 - pngRowFromTop) * CellSize;
+            int cell = entry.Cell;
+            int sheetWidth = cell * 4;
+            int srcStartX = col * cell;
+            // Unity GetPixels32 原点在左下角，而 PNG 顶部第 0 行位于 Unity 最高 Y 块 (7 - row) * cell
+            int srcStartY = (7 - pngRowFromTop) * cell;
 
-            for (int y = 0; y < CellSize; y++)
+            for (int y = 0; y < cell; y++)
             {
-                int srcRowBase = (srcStartY + y) * SheetWidth + srcStartX;
-                int dstRowBase = y * CellSize;
+                int srcRowBase = (srcStartY + y) * sheetWidth + srcStartX;
+                int dstRowBase = y * cell;
                 if (flipHorizontal)
                 {
-                    for (int x = 0; x < CellSize; x++)
+                    for (int x = 0; x < cell; x++)
                     {
-                        dstBuf[dstRowBase + (CellSize - 1 - x)] = atlasPixels[srcRowBase + x];
+                        dstBuf[dstRowBase + (cell - 1 - x)] = atlasPixels[srcRowBase + x];
                     }
                 }
                 else
                 {
-                    for (int x = 0; x < CellSize; x++)
+                    for (int x = 0; x < cell; x++)
                     {
                         dstBuf[dstRowBase + x] = atlasPixels[srcRowBase + x];
                     }
                 }
             }
 
-            tex = new Texture2D(CellSize, CellSize, TextureFormat.RGBA32, false);
+            tex = new Texture2D(cell, cell, TextureFormat.RGBA32, false);
             tex.filterMode = filterMode;
             tex.anisoLevel = aniso;
             tex.wrapMode = TextureWrapMode.Clamp;

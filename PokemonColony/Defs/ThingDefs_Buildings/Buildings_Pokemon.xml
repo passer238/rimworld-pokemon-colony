@@ -39,6 +39,11 @@
     <placeWorkers>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>workbench</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_CampFoundations</li>
     </researchPrerequisites>
@@ -81,6 +86,11 @@
     <placeWorkers>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>herbalist</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_LifeSensing</li>
     </researchPrerequisites>
@@ -121,6 +131,11 @@
     <placeWorkers>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>berrypress</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_OrchardCultivation</li>
     </researchPrerequisites>
@@ -201,6 +216,9 @@
         <cooldownTicks>12000</cooldownTicks>
         <xpReward>45</xpReward>
       </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>training</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_PartnerTraining</li>
@@ -253,6 +271,9 @@
         <autoSpawnIntervalTicks>30000</autoSpawnIntervalTicks>
         <manualCooldownTicks>15000</manualCooldownTicks>
       </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>lure</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_BallCrafting</li>
@@ -291,6 +312,9 @@
     </costList>
     <comps>
       <li Class="PokemonColony.CompProperties_IslandGym" />
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>gym</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_IslandGymTech</li>
@@ -626,6 +650,11 @@
       <Steel>35</Steel>
       <ComponentIndustrial>1</ComponentIndustrial>
     </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>thunderpost</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_PowerLinking</li>
     </researchPrerequisites>
@@ -654,6 +683,11 @@
       <li>Stony</li>
     </stuffCategories>
     <costStuffCount>35</costStuffCount>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>stealthrocks</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_IslandDefense</li>
     </researchPrerequisites>
@@ -684,6 +718,11 @@
       <Steel>15</Steel>
       <PKC_OranBerry>4</PKC_OranBerry>
     </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>sporelantern</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_LifeSensing</li>
     </researchPrerequisites>
@@ -727,6 +766,9 @@
         <growthBoost>0.032</growthBoost>
         <maxPlantsPerPulse>6</maxPlantsPerPulse>
       </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>waterwheel</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_IrrigationCraft</li>
@@ -768,6 +810,9 @@
         <radius>3.8</radius>
         <growthBoost>0.022</growthBoost>
         <maxPlantsPerPulse>3</maxPlantsPerPulse>
+      </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>waterpost</visualKind>
       </li>
     </comps>
     <researchPrerequisites>
@@ -868,6 +913,11 @@
     <placeWorkers>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>appraisal</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_AppraisalTradeTech</li>
     </researchPrerequisites>
@@ -1374,6 +1424,9 @@
         <glowColor>(255,220,165,0)</glowColor>
       </li>
       <li Class="PokemonColony.CompProperties_WatchPostGuard" />
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>watchpost</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_IslandDefense</li>
@@ -1590,6 +1643,11 @@
       <Steel>45</Steel>
       <ComponentIndustrial>2</ComponentIndustrial>
     </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>expedition</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_PartnerTraining</li>
     </researchPrerequisites>
@@ -1610,7 +1668,7 @@
     <altitudeLayer>FloorEmplacement</altitudeLayer>
     <passability>Standable</passability>
     <selectable>true</selectable>
-    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawerType>RealtimeOnly</drawerType>
     <useHitPoints>false</useHitPoints>
     <destroyable>true</destroyable>
     <comps>
@@ -1656,6 +1714,11 @@
     <placeWorkers>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>ballbench</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_BallCrafting</li>
     </researchPrerequisites>
@@ -1775,6 +1838,9 @@
       <li Class="PokemonColony.CompProperties_MuseumDecor">
         <decorKind>cabinet</decorKind>
       </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>badgecabinet</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_WoodworkBuilding</li>
@@ -1813,6 +1879,11 @@
       <Steel>25</Steel>
       <Gold>8</Gold>
     </costList>
+    <comps>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>pikastatue</visualKind>
+      </li>
+    </comps>
     <researchPrerequisites>
       <li>PKC_WoodworkBuilding</li>
     </researchPrerequisites>
@@ -1850,6 +1921,9 @@
     <comps>
       <li Class="PokemonColony.CompProperties_MuseumDecor">
         <decorKind>monument</decorKind>
+      </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>monument</visualKind>
       </li>
     </comps>
     <researchPrerequisites>
@@ -1899,6 +1973,9 @@
     </costList>
     <comps>
       <li Class="PokemonColony.CompProperties_PokemonPlayground" />
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>playground</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_WoodworkBuilding</li>
@@ -1936,6 +2013,9 @@
     <comps>
       <li Class="PokemonColony.CompProperties_FormChanger">
         <changerKind>rotom</changerKind>
+      </li>
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>rotomrack</visualKind>
       </li>
     </comps>
     <researchPrerequisites>
@@ -2011,6 +2091,9 @@
     </statBases>
     <comps>
       <li Class="PokemonColony.CompProperties_TempBarrier" />
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>tempbarrier</visualKind>
+      </li>
     </comps>
   </ThingDef>
 
@@ -2106,6 +2189,9 @@
     </costList>
     <comps>
       <li Class="PokemonColony.CompProperties_CompostBin" />
+      <li Class="PokemonColony.CompProperties_PokemonBuildingVisual">
+        <visualKind>compost</visualKind>
+      </li>
     </comps>
     <researchPrerequisites>
       <li>PKC_CampFoundations</li>

@@ -236,7 +236,15 @@ namespace PokemonColony
             }
             else if (!sleeping)
             {
-                if (IsFloatingSpecies(cp))
+                bool levitateBuff = PokemonDefOf.PKC_LevitateBuff != null
+                    && pawn.health != null
+                    && pawn.health.hediffSet != null
+                    && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_LevitateBuff) != null;
+                if (levitateBuff)
+                {
+                    off.z += 0.14f + 0.045f * Mathf.Sin(now * 5.0f + phase);
+                }
+                else if (IsFloatingSpecies(cp))
                 {
                     float amp = hasAnim ? 0.042f : 0.055f;
                     float hover = (hasAnim ? 0.06f : 0.08f) + amp * Mathf.Sin(now * 4.2f + phase);

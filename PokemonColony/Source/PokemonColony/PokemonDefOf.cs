@@ -238,6 +238,18 @@ namespace PokemonColony
         public static HediffDef PKC_SafeguardAura;
         public static HediffDef PKC_SlowStart;
 
+        public static FleckDef PKC_Fleck_TrailWater;
+        public static FleckDef PKC_Fleck_TrailIce;
+        public static FleckDef PKC_Fleck_TrailLeaf;
+        public static FleckDef PKC_Fleck_TrailBug;
+        public static FleckDef PKC_Fleck_TrailPoison;
+        public static FleckDef PKC_Fleck_TrailDark;
+        public static FleckDef PKC_Fleck_TrailRock;
+        public static FleckDef PKC_Fleck_TrailWind;
+        public static FleckDef PKC_Fleck_TrailSteel;
+        public static FleckDef PKC_Fleck_TrailFighting;
+        public static FleckDef PKC_Fleck_TrailFairy;
+
         static PokemonDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(PokemonDefOf));

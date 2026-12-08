@@ -23,6 +23,9 @@ namespace PokemonColony
         private static Material matScreenGlow;
         private static Material matHealOrb;
         private static Material matEnergyCoil;
+        private static Material matWaterWheel;
+        private static Material matRadarWave;
+        private static Material matSparkArc;
         private static bool matsLoaded = false;
 
         public CompProperties_PokemonBuildingVisual Props
@@ -42,6 +45,12 @@ namespace PokemonColony
                 matHealOrb = MaterialPool.MatFrom("Things/Mote/PokemonColony/Vfx_BuildingHealOrb", ShaderDatabase.MoteGlow, Color.white);
             if (ContentFinder<Texture2D>.Get("Things/Mote/PokemonColony/Vfx_BuildingEnergyCoil", false) != null)
                 matEnergyCoil = MaterialPool.MatFrom("Things/Mote/PokemonColony/Vfx_BuildingEnergyCoil", ShaderDatabase.MoteGlow, Color.white);
+            if (ContentFinder<Texture2D>.Get("Things/Mote/PokemonColony/Vfx_BuildingWaterWheel", false) != null)
+                matWaterWheel = MaterialPool.MatFrom("Things/Mote/PokemonColony/Vfx_BuildingWaterWheel", ShaderDatabase.Transparent, Color.white);
+            if (ContentFinder<Texture2D>.Get("Things/Mote/PokemonColony/Vfx_BuildingRadarWave", false) != null)
+                matRadarWave = MaterialPool.MatFrom("Things/Mote/PokemonColony/Vfx_BuildingRadarWave", ShaderDatabase.MoteGlow, Color.white);
+            if (ContentFinder<Texture2D>.Get("Things/Mote/PokemonColony/Vfx_BuildingSparkArc", false) != null)
+                matSparkArc = MaterialPool.MatFrom("Things/Mote/PokemonColony/Vfx_BuildingSparkArc", ShaderDatabase.MoteGlow, Color.white);
         }
 
         private static void DrawOverlay(Vector3 basePos, Rot4 rot, float localX, float localZ, float scaleX, float scaleZ, Material mat, Color color, float rotDeg)
@@ -65,6 +74,11 @@ namespace PokemonColony
 
             CompPowerTrader power = this.parent.TryGetComp<CompPowerTrader>();
             if (power != null && !power.PowerOn)
+            {
+                return;
+            }
+            CompRefuelable refuel = this.parent.TryGetComp<CompRefuelable>();
+            if (refuel != null && !refuel.HasFuel)
             {
                 return;
             }
@@ -206,6 +220,170 @@ namespace PokemonColony
                 else
                 {
                     DrawOverlay(pos, rot, 0f, 0.25f, 0.22f, 0.22f, matLed, new Color(1.0f, 0.85f, 0.45f, 0.45f + 0.28f * pulse), 0f);
+                }
+                return;
+            }
+
+            float slowPulse = 0.5f + 0.5f * Mathf.Sin(now * 2.2f + phase);
+            float fastPulse = 0.5f + 0.5f * Mathf.Sin(now * 5.8f + phase);
+
+            if (kind == "gym")
+            {
+                DrawOverlay(pos, rot, 0f, 0.15f, 1.55f + 0.15f * slowPulse, 1.55f + 0.15f * slowPulse, matEnergyCoil, new Color(1.00f, 0.84f, 0.36f, 0.24f + 0.24f * slowPulse), now * 18f);
+                DrawOverlay(pos, rot, -1.02f, -0.92f, 0.24f, 0.24f, matLed, new Color(1.00f, 0.88f, 0.35f, 0.65f + 0.30f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 1.02f, -0.92f, 0.24f, 0.24f, matLed, new Color(1.00f, 0.88f, 0.35f, 0.65f + 0.30f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "lure")
+            {
+                float waveT = (now * 0.7f + phase) % 1.0f;
+                float waveS = 0.45f + waveT * 0.95f;
+                float waveA = (1.0f - waveT) * 0.68f;
+                DrawOverlay(pos, rot, 0f, 0.18f, waveS, waveS, matRadarWave, new Color(0.55f, 0.95f, 0.65f, waveA), now * 35f);
+                DrawOverlay(pos, rot, 0f, 0.36f, 0.20f, 0.20f, matLed, new Color(0.45f, 1.00f, 0.58f, 0.72f + 0.25f * fastPulse), 0f);
+                return;
+            }
+            if (kind == "training")
+            {
+                DrawOverlay(pos, rot, 0f, 0.05f, 0.78f + 0.08f * fastPulse, 0.78f + 0.08f * fastPulse, matEnergyCoil, new Color(1.00f, 0.58f, 0.28f, 0.26f + 0.24f * fastPulse), now * 45f);
+                if (fastPulse > 0.72f)
+                {
+                    DrawOverlay(pos, rot, 0.12f, 0.18f, 0.46f, 0.46f, matSparkArc, new Color(1.00f, 0.88f, 0.48f, (fastPulse - 0.72f) * 3.0f), now * 90f);
+                }
+                return;
+            }
+            if (kind == "ballbench")
+            {
+                DrawOverlay(pos, rot, 0f, 0.05f, 0.72f, 0.42f, matScreenGlow, new Color(0.95f, 0.38f, 0.38f, 0.22f + 0.18f * slowPulse), 0f);
+                float ledA = 0.45f + 0.50f * Mathf.Abs(Mathf.Sin(now * 4.5f + phase));
+                float ledB = 0.45f + 0.50f * Mathf.Abs(Mathf.Cos(now * 4.5f + phase));
+                DrawOverlay(pos, rot, -0.58f, -0.32f, 0.16f, 0.16f, matLed, new Color(1.00f, 0.40f, 0.36f, ledA), 0f);
+                DrawOverlay(pos, rot, 0.58f, -0.32f, 0.16f, 0.16f, matLed, new Color(0.42f, 0.96f, 0.56f, ledB), 0f);
+                return;
+            }
+            if (kind == "rotomrack")
+            {
+                DrawOverlay(pos, rot, -0.36f, 0.08f, 0.55f, 0.42f, matScreenGlow, new Color(0.45f, 0.90f, 1.00f, 0.24f + 0.18f * fastPulse), 0f);
+                if (fastPulse > 0.45f)
+                {
+                    DrawOverlay(pos, rot, 0.26f, 0.15f, 0.65f, 0.65f, matSparkArc, new Color(1.00f, 0.62f, 0.28f, (fastPulse - 0.45f) * 1.6f), Mathf.Sin(now * 17f) * 40f);
+                }
+                DrawOverlay(pos, rot, 0.56f, -0.34f, 0.16f, 0.16f, matLed, new Color(1.00f, 0.72f, 0.28f, 0.85f), 0f);
+                return;
+            }
+            if (kind == "expedition")
+            {
+                DrawOverlay(pos, rot, -0.22f, 0.12f, 0.95f, 0.60f, matScreenGlow, new Color(0.42f, 0.88f, 1.00f, 0.20f + 0.16f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 0.52f, 0.16f, 0.46f, 0.46f, matRadarWave, new Color(0.48f, 0.94f, 1.00f, 0.35f + 0.25f * slowPulse), -now * 28f);
+                DrawOverlay(pos, rot, -0.68f, -0.34f, 0.16f, 0.16f, matLed, new Color(0.35f, 1.00f, 0.58f, 0.82f), 0f);
+                return;
+            }
+            if (kind == "waterwheel")
+            {
+                DrawOverlay(pos, rot, 0f, 0.02f, 1.48f, 1.48f, matWaterWheel, new Color(1.0f, 1.0f, 1.0f, 0.88f), -now * 52f);
+                DrawOverlay(pos, rot, 0f, 0.02f, 1.78f + 0.08f * slowPulse, 1.78f + 0.08f * slowPulse, matRadarWave, new Color(0.45f, 0.88f, 1.00f, 0.22f + 0.14f * slowPulse), now * 16f);
+                return;
+            }
+            if (kind == "waterpost")
+            {
+                DrawOverlay(pos, rot, 0f, 0.04f, 0.82f, 0.82f, matWaterWheel, new Color(0.88f, 0.98f, 1.0f, 0.78f), now * 42f);
+                DrawOverlay(pos, rot, 0f, 0.04f, 1.08f + 0.10f * slowPulse, 1.08f + 0.10f * slowPulse, matRadarWave, new Color(0.42f, 0.90f, 1.00f, 0.26f + 0.16f * slowPulse), -now * 20f);
+                return;
+            }
+            if (kind == "workbench")
+            {
+                DrawOverlay(pos, rot, -0.45f, 0.18f, 0.62f, 0.52f, matScreenGlow, new Color(1.00f, 0.82f, 0.45f, 0.20f + 0.12f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 0.58f, -0.28f, 0.16f, 0.16f, matLed, new Color(0.42f, 0.96f, 0.55f, 0.75f), 0f);
+                return;
+            }
+            if (kind == "herbalist")
+            {
+                DrawOverlay(pos, rot, 0.36f, 0.10f, 0.52f + 0.08f * slowPulse, 0.52f + 0.08f * slowPulse, matHealOrb, new Color(0.45f, 0.96f, 0.58f, 0.30f + 0.24f * slowPulse), 0f);
+                DrawOverlay(pos, rot, -0.45f, 0.08f, 0.56f, 0.42f, matScreenGlow, new Color(0.72f, 1.00f, 0.55f, 0.18f + 0.12f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "berrypress")
+            {
+                DrawOverlay(pos, rot, 0f, 0.06f, 0.65f, 0.65f, matEnergyCoil, new Color(1.00f, 0.68f, 0.38f, 0.24f + 0.20f * fastPulse), now * 38f);
+                DrawOverlay(pos, rot, 0f, -0.10f, 0.34f, 0.34f, matHealOrb, new Color(1.00f, 0.52f, 0.68f, 0.38f + 0.28f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "thunderpost")
+            {
+                if (fastPulse > 0.28f)
+                {
+                    DrawOverlay(pos, rot, 0f, 0.26f, 0.72f, 0.72f, matSparkArc, new Color(1.00f, 0.92f, 0.35f, (fastPulse - 0.28f) * 1.25f), now * 110f);
+                }
+                DrawOverlay(pos, rot, 0f, 0.32f, 0.22f, 0.22f, matLed, new Color(1.00f, 0.92f, 0.32f, 0.75f + 0.25f * fastPulse), 0f);
+                return;
+            }
+            if (kind == "stealthrocks")
+            {
+                DrawOverlay(pos, rot, 0f, 0.02f, 0.85f + 0.08f * slowPulse, 0.85f + 0.08f * slowPulse, matEnergyCoil, new Color(0.92f, 0.66f, 0.35f, 0.22f + 0.20f * slowPulse), -now * 15f);
+                DrawOverlay(pos, rot, 0f, 0.12f, 0.28f, 0.28f, matHealOrb, new Color(1.00f, 0.72f, 0.36f, 0.35f + 0.25f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "sporelantern")
+            {
+                DrawOverlay(pos, rot, 0f, 0.18f, 0.52f + 0.10f * slowPulse, 0.52f + 0.10f * slowPulse, matHealOrb, new Color(0.84f, 0.52f, 1.00f, 0.42f + 0.32f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 0f, 0.12f, 0.88f, 0.88f, matScreenGlow, new Color(0.78f, 0.48f, 0.98f, 0.18f + 0.14f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "tempbarrier")
+            {
+                DrawOverlay(pos, rot, 0f, 0.06f, 0.72f, 0.72f, matScreenGlow, new Color(0.55f, 0.90f, 1.00f, 0.20f + 0.16f * slowPulse), 0f);
+                if (slowPulse > 0.55f)
+                {
+                    DrawOverlay(pos, rot, 0f, 0.10f, 0.55f, 0.55f, matSparkArc, new Color(0.75f, 0.96f, 1.00f, (slowPulse - 0.55f) * 1.8f), 32f);
+                }
+                return;
+            }
+            if (kind == "watchpost")
+            {
+                DrawOverlay(pos, rot, 0f, 0.24f, 1.05f, 1.05f, matRadarWave, new Color(1.00f, 0.86f, 0.45f, 0.32f + 0.22f * slowPulse), now * 65f);
+                DrawOverlay(pos, rot, 0f, 0.38f, 0.18f, 0.18f, matLed, new Color(1.00f, 0.82f, 0.35f, 0.85f), 0f);
+                return;
+            }
+            if (kind == "compost")
+            {
+                DrawOverlay(pos, rot, 0f, 0.06f, 1.15f, 0.65f, matScreenGlow, new Color(0.52f, 0.92f, 0.45f, 0.18f + 0.14f * slowPulse), 0f);
+                DrawOverlay(pos, rot, -0.25f, 0.10f, 0.24f, 0.24f, matHealOrb, new Color(0.65f, 1.00f, 0.52f, 0.35f + 0.30f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "playground")
+            {
+                DrawOverlay(pos, rot, -0.35f, 0.16f, 0.32f, 0.32f, matHealOrb, new Color(1.00f, 0.86f, 0.52f, 0.25f + 0.22f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 0.35f, 0.16f, 0.32f, 0.32f, matHealOrb, new Color(1.00f, 0.72f, 0.82f, 0.25f + 0.22f * (1f - slowPulse)), 0f);
+                return;
+            }
+            if (kind == "monument")
+            {
+                DrawOverlay(pos, rot, 0f, 0.12f, 1.55f + 0.10f * slowPulse, 1.55f + 0.10f * slowPulse, matEnergyCoil, new Color(1.00f, 0.92f, 0.58f, 0.26f + 0.24f * slowPulse), now * 16f);
+                DrawOverlay(pos, rot, 0f, 0.25f, 1.10f, 1.10f, matScreenGlow, new Color(1.00f, 0.95f, 0.72f, 0.18f + 0.15f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "badgecabinet")
+            {
+                float glint = Mathf.Pow(Mathf.Max(0f, Mathf.Sin(now * 2.8f + phase)), 4f);
+                if (glint > 0.12f)
+                {
+                    DrawOverlay(pos, rot, (Mathf.Sin(now * 0.9f) > 0f ? 0.18f : -0.18f), 0.16f, 0.42f, 0.42f, matSparkArc, new Color(1.00f, 0.94f, 0.62f, glint * 0.75f), now * 45f);
+                }
+                return;
+            }
+            if (kind == "pikastatue")
+            {
+                DrawOverlay(pos, rot, 0f, 0.08f, 0.95f, 0.95f, matEnergyCoil, new Color(1.00f, 0.88f, 0.30f, 0.20f + 0.20f * slowPulse), now * 22f);
+                DrawOverlay(pos, rot, -0.16f, 0.22f, 0.16f, 0.16f, matLed, new Color(1.00f, 0.35f, 0.28f, 0.45f + 0.35f * slowPulse), 0f);
+                DrawOverlay(pos, rot, 0.16f, 0.22f, 0.16f, 0.16f, matLed, new Color(1.00f, 0.35f, 0.28f, 0.45f + 0.35f * slowPulse), 0f);
+                return;
+            }
+            if (kind == "appraisal")
+            {
+                DrawOverlay(pos, rot, 0f, 0.10f, 0.68f, 0.45f, matScreenGlow, new Color(0.85f, 0.94f, 1.00f, 0.22f + 0.18f * slowPulse), 0f);
+                if (slowPulse > 0.45f)
+                {
+                    DrawOverlay(pos, rot, 0.22f, 0.14f, 0.46f, 0.46f, matSparkArc, new Color(0.68f, 0.92f, 1.00f, (slowPulse - 0.45f) * 1.4f), -35f);
                 }
             }
         }

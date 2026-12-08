@@ -91,6 +91,27 @@ namespace PokemonColony
             RegisterExtraMat("StatusIce", "Vfx_StatusIce", ShaderDatabase.MoteGlow);
             RegisterExtraMat("StatusBolt", "Vfx_StatusBolt", ShaderDatabase.MoteGlow);
             RegisterExtraMat("StatusFlame", "Vfx_StatusFlame", ShaderDatabase.MoteGlow);
+
+            // v6.7 核心战斗状态、场地与印记叠加材质
+            RegisterExtraMat("SubstituteDoll", "Vfx_SubstituteDoll", ShaderDatabase.Transparent);
+            RegisterExtraMat("TeraCrown", "Vfx_TeraCrown", ShaderDatabase.Transparent);
+            RegisterExtraMat("DynamaxCloud", "Vfx_DynamaxCloud", ShaderDatabase.Transparent);
+            RegisterExtraMat("TerrainElectric", "Vfx_TerrainElectric", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("TerrainGrassy", "Vfx_TerrainGrassy", ShaderDatabase.Transparent);
+            RegisterExtraMat("TerrainMisty", "Vfx_TerrainMisty", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("TerrainPsychic", "Vfx_TerrainPsychic", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("StatUp", "Vfx_StatUp", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatDown", "Vfx_StatDown", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatusLeechSeed", "Vfx_StatusLeechSeed", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatusSnare", "Vfx_StatusSnare", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatusDaze", "Vfx_StatusDaze", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatusLevitate", "Vfx_StatusLevitate", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("StatusSafeguard", "Vfx_StatusSafeguard", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("StatusTailwind", "Vfx_StatusTailwind", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("StatusDestinyBond", "Vfx_StatusDestinyBond", ShaderDatabase.MoteGlow);
+            RegisterExtraMat("MarkWet", "Vfx_MarkWet", ShaderDatabase.Transparent);
+            RegisterExtraMat("MarkShattered", "Vfx_MarkShattered", ShaderDatabase.Transparent);
+            RegisterExtraMat("StatusCritFocus", "Vfx_StatusCritFocus", ShaderDatabase.MoteGlow);
         }
 
         public static Material GetShieldMaterial()
@@ -1039,7 +1060,45 @@ namespace PokemonColony
             float yBase = drawPos.y - 0.04f;
             float yOver = AltitudeLayer.MoteOverhead.AltitudeFor();
 
-            // 1. 守住 / 尖刺防守 / 替身 / 反射壁·光墙·极光幕：半透明实景护盾球罩
+            // 0. 4 大战斗场地脚底地面光效（电气 / 青草 / 薄雾 / 精神）
+            if (PokemonDefOf.PKC_Terrain_Electric != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Electric) != null)
+            {
+                Material tm = Thing_PokemonVfx.GetExtraMaterial("TerrainElectric");
+                if (tm != null)
+                {
+                    float ts = 1.78f + 0.08f * Mathf.Sin(time * 6.0f);
+                    DrawStatusIconMesh(tm, new Vector3(drawPos.x, yBase - 0.01f, drawPos.z - 0.08f), ts, (time * 24f) % 360f, new Color(1.0f, 0.94f, 0.45f, 0.72f));
+                }
+            }
+            else if (PokemonDefOf.PKC_Terrain_Grassy != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Grassy) != null)
+            {
+                Material tm = Thing_PokemonVfx.GetExtraMaterial("TerrainGrassy");
+                if (tm != null)
+                {
+                    float ts = 1.75f + 0.06f * Mathf.Sin(time * 2.6f);
+                    DrawStatusIconMesh(tm, new Vector3(drawPos.x, yBase - 0.01f, drawPos.z - 0.08f), ts, (time * 10f) % 360f, new Color(1.0f, 1.0f, 1.0f, 0.85f));
+                }
+            }
+            else if (PokemonDefOf.PKC_Terrain_Misty != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Misty) != null)
+            {
+                Material tm = Thing_PokemonVfx.GetExtraMaterial("TerrainMisty");
+                if (tm != null)
+                {
+                    float ts = 1.82f + 0.08f * Mathf.Sin(time * 2.2f);
+                    DrawStatusIconMesh(tm, new Vector3(drawPos.x, yBase - 0.01f, drawPos.z - 0.08f), ts, (-time * 14f) % 360f, new Color(1.0f, 0.76f, 0.95f, 0.76f));
+                }
+            }
+            else if (PokemonDefOf.PKC_Terrain_Psychic != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Psychic) != null)
+            {
+                Material tm = Thing_PokemonVfx.GetExtraMaterial("TerrainPsychic");
+                if (tm != null)
+                {
+                    float ts = 1.78f + 0.07f * Mathf.Sin(time * 3.6f);
+                    DrawStatusIconMesh(tm, new Vector3(drawPos.x, yBase - 0.01f, drawPos.z - 0.08f), ts, (time * 20f) % 360f, new Color(0.95f, 0.45f, 0.92f, 0.74f));
+                }
+            }
+
+            // 1. 守住 / 尖刺防守 / 替身 / 反射壁·光墙·极光幕 / 神秘守护：护盾与替身玩偶
             bool hasProtect = (PokemonDefOf.PKC_ProtectShield != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_ProtectShield) != null)
                 || (PokemonDefOf.PKC_SpikyGuard != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpikyGuard) != null);
             bool hasSub = PokemonDefOf.PKC_SubstituteDecoy != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SubstituteDecoy) != null;
@@ -1053,7 +1112,7 @@ namespace PokemonColony
                 {
                     Color sc;
                     if (hasProtect) sc = new Color(0.55f, 0.94f, 1.00f, 0.68f);
-                    else if (hasSub) sc = new Color(0.98f, 0.90f, 0.45f, 0.58f);
+                    else if (hasSub) sc = new Color(0.75f, 1.00f, 0.68f, 0.30f);
                     else if (hasAurora) sc = new Color(0.68f, 1.00f, 0.92f, 0.44f);
                     else if (hasReflect) sc = new Color(1.00f, 0.72f, 0.38f, 0.42f);
                     else sc = new Color(0.88f, 0.65f, 1.00f, 0.42f);
@@ -1064,11 +1123,32 @@ namespace PokemonColony
                     Graphics.DrawMesh(MeshPool.plane10, trs, sm, 0, null, 0, mpb);
                 }
             }
+            if (hasSub)
+            {
+                Material dollMat = Thing_PokemonVfx.GetExtraMaterial("SubstituteDoll");
+                if (dollMat != null)
+                {
+                    float hop = Mathf.Abs(Mathf.Sin(time * 3.6f)) * 0.06f;
+                    float ds = 0.60f + 0.03f * Mathf.Sin(time * 4.8f);
+                    Vector3 dp = new Vector3(drawPos.x + 0.28f, yOver + 0.04f, drawPos.z - 0.14f + hop);
+                    DrawStatusIconMesh(dollMat, dp, ds, Mathf.Sin(time * 3.6f) * 6f, Color.white);
+                }
+            }
+            if (PokemonDefOf.PKC_SafeguardAura != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SafeguardAura) != null)
+            {
+                Material sgMat = Thing_PokemonVfx.GetExtraMaterial("StatusSafeguard");
+                if (sgMat != null)
+                {
+                    float sgs = 1.48f + 0.06f * Mathf.Sin(time * 3.4f);
+                    DrawStatusIconMesh(sgMat, new Vector3(drawPos.x, yOver + 0.01f, drawPos.z), sgs, (-time * 28f) % 360f, new Color(0.95f, 1.0f, 0.88f, 0.72f));
+                }
+            }
 
-            // 2. 爆发 / 传说合体 / 发号施令 / 霸主头目：脚下旋转脉动法阵光环
+            // 2. 爆发 / 传说合体 / 发号施令 / 霸主头目 / 束缚 / 电磁浮游：脚下旋转脉动法阵光环
             Color auraCol = Color.clear;
             float auraScale = 1.35f;
-            if (PokemonDefOf.PKC_Dynamaxed != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Dynamaxed) != null)
+            bool isDynamaxed = PokemonDefOf.PKC_Dynamaxed != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Dynamaxed) != null;
+            if (isDynamaxed)
             {
                 auraCol = new Color(1.00f, 0.28f, 0.56f, 0.72f);
                 auraScale = 2.35f;
@@ -1118,19 +1198,53 @@ namespace PokemonColony
                     Graphics.DrawMesh(MeshPool.plane10, trs, am, 0, null, 0, mpb);
                 }
             }
+            if (isDynamaxed)
+            {
+                Material dCloud = Thing_PokemonVfx.GetExtraMaterial("DynamaxCloud");
+                if (dCloud != null)
+                {
+                    float dcs = 1.42f + 0.06f * Mathf.Sin(time * 3.0f);
+                    DrawStatusIconMesh(dCloud, new Vector3(drawPos.x, yOver + 0.06f, drawPos.z + 0.76f), dcs, (time * 32f) % 360f, new Color(1.0f, 1.0f, 1.0f, 0.94f));
+                }
+            }
+            if (PokemonDefOf.PKC_RootSnare != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_RootSnare) != null)
+            {
+                Material snMat = Thing_PokemonVfx.GetExtraMaterial("StatusSnare");
+                if (snMat != null)
+                {
+                    float sns = 1.18f + 0.05f * Mathf.Sin(time * 4.2f);
+                    DrawStatusIconMesh(snMat, new Vector3(drawPos.x, yBase + 0.01f, drawPos.z - 0.06f), sns, 0f, Color.white);
+                }
+            }
+            if (PokemonDefOf.PKC_LevitateBuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_LevitateBuff) != null)
+            {
+                Material lvMat = Thing_PokemonVfx.GetExtraMaterial("StatusLevitate");
+                if (lvMat != null)
+                {
+                    float lvs = 1.24f + 0.06f * Mathf.Sin(time * 5.2f);
+                    DrawStatusIconMesh(lvMat, new Vector3(drawPos.x, yBase + 0.01f, drawPos.z - 0.12f), lvs, (time * 42f) % 360f, new Color(0.55f, 0.94f, 1.0f, 0.85f));
+                }
+            }
 
-            // 3. 太晶化：头顶旋转太晶星芒晶冠
+            // 3. 太晶化：头顶多面太晶皇冠 + 晶辉底芒
             if (comp.IsTerastallized(pawn))
             {
+                TypeMoveInfo ti = PokemonTypeChart.GetTypeMoveInfo(comp.GetTeraType());
+                Color baseTc = ti != null ? ti.textColor : new Color(0.85f, 0.95f, 1.0f);
+                float bob = 0.58f + 0.045f * Mathf.Sin(time * 4.2f);
                 Material stm = Thing_PokemonVfx.GetStarburstMaterial();
                 if (stm != null)
                 {
-                    TypeMoveInfo ti = PokemonTypeChart.GetTypeMoveInfo(comp.GetTeraType());
-                    Color tc = ti != null ? ti.textColor : new Color(0.85f, 0.95f, 1.0f);
-                    tc.a = 0.82f;
-                    float bob = 0.56f + 0.05f * Mathf.Sin(time * 4.5f);
-                    float rot = (time * 55f) % 360f;
-                    DrawStatusIconMesh(stm, new Vector3(drawPos.x, yOver + 0.02f, drawPos.z + bob), 0.68f, rot, tc);
+                    Color gleam = baseTc;
+                    gleam.a = 0.58f;
+                    DrawStatusIconMesh(stm, new Vector3(drawPos.x, yOver + 0.02f, drawPos.z + bob), 0.72f, (time * 55f) % 360f, gleam);
+                }
+                Material tcMat = Thing_PokemonVfx.GetExtraMaterial("TeraCrown");
+                if (tcMat != null)
+                {
+                    Color tint = Color.Lerp(Color.white, baseTc, 0.42f);
+                    tint.a = 0.98f;
+                    DrawStatusIconMesh(tcMat, new Vector3(drawPos.x, yOver + 0.04f, drawPos.z + bob), 0.64f, Mathf.Sin(time * 2.5f) * 5f, tint);
                 }
             }
 
@@ -1250,6 +1364,114 @@ namespace PokemonColony
                         Vector3 cp = new Vector3(drawPos.x + Mathf.Cos(ang) * 0.32f, yOver + 0.07f, drawPos.z + 0.56f + Mathf.Sin(ang) * 0.12f);
                         DrawStatusIconMesh(cm, cp, 0.22f, time * 90f, Color.white);
                     }
+                }
+            }
+
+            // 11. 目眩 / 失准：头顶旋转黑紫漩涡
+            if (PokemonDefOf.PKC_BlindDaze != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_BlindDaze) != null)
+            {
+                Material dzMat = Thing_PokemonVfx.GetExtraMaterial("StatusDaze");
+                if (dzMat != null)
+                {
+                    DrawStatusIconMesh(dzMat, new Vector3(drawPos.x, yOver + 0.07f, drawPos.z + 0.54f), 0.44f, (-time * 135f) % 360f, new Color(1.0f, 1.0f, 1.0f, 0.92f));
+                }
+            }
+
+            // 12. 能力上升 / 下降动态箭头（互不重叠）
+            bool hasStatUp = (PokemonDefOf.PKC_SwordsDanceBuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SwordsDanceBuff) != null)
+                || (PokemonDefOf.PKC_DragonDanceBuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_DragonDanceBuff) != null)
+                || (PokemonDefOf.PKC_IronDefenseBuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_IronDefenseBuff) != null)
+                || (PokemonDefOf.PKC_CalmMindBuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_CalmMindBuff) != null)
+                || (PokemonDefOf.PKC_SpAtkUp != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkUp) != null)
+                || (PokemonDefOf.PKC_SpDefUp != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpDefUp) != null)
+                || (PokemonDefOf.PKC_SpeedUp != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) != null)
+                || (PokemonDefOf.PKC_EvasionUp != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_EvasionUp) != null);
+            if (hasStatUp)
+            {
+                Material suMat = Thing_PokemonVfx.GetExtraMaterial("StatUp");
+                if (suMat != null)
+                {
+                    float u = (time * 0.90f) % 1.0f;
+                    float a = u < 0.2f ? (u / 0.2f) : (1.0f - (u - 0.2f) / 0.8f);
+                    DrawStatusIconMesh(suMat, new Vector3(drawPos.x + 0.42f, yOver + 0.06f, drawPos.z + 0.04f + u * 0.40f), 0.34f, 0f, new Color(1f, 1f, 1f, Mathf.Clamp01(a) * 0.92f));
+                }
+            }
+            bool hasStatDown = (PokemonDefOf.PKC_DefDown != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_DefDown) != null)
+                || (PokemonDefOf.PKC_SpAtkDown != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkDown) != null)
+                || (PokemonDefOf.PKC_SpDefDown != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_SpDefDown) != null)
+                || (PokemonDefOf.PKC_Intimidated != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Intimidated) != null)
+                || (PokemonDefOf.PKC_EntryHazardDebuff != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_EntryHazardDebuff) != null);
+            if (hasStatDown)
+            {
+                Material sdMat = Thing_PokemonVfx.GetExtraMaterial("StatDown");
+                if (sdMat != null)
+                {
+                    float u = (time * 0.90f) % 1.0f;
+                    float a = u < 0.2f ? (u / 0.2f) : (1.0f - (u - 0.2f) / 0.8f);
+                    DrawStatusIconMesh(sdMat, new Vector3(drawPos.x - 0.42f, yOver + 0.06f, drawPos.z + 0.44f - u * 0.40f), 0.34f, 0f, new Color(1f, 1f, 1f, Mathf.Clamp01(a) * 0.92f));
+                }
+            }
+
+            // 13. 寄生种子：交替漂升藤芽种子
+            if (PokemonDefOf.PKC_LeechSeeded != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_LeechSeeded) != null)
+            {
+                Material lsMat = Thing_PokemonVfx.GetExtraMaterial("StatusLeechSeed");
+                if (lsMat != null)
+                {
+                    for (int li = 0; li < 2; li++)
+                    {
+                        float u = (time * 0.72f + li * 0.5f) % 1.0f;
+                        float a = u < 0.2f ? (u / 0.2f) : (1.0f - (u - 0.2f) / 0.8f);
+                        float xOff = li == 0 ? -0.28f : 0.28f;
+                        DrawStatusIconMesh(lsMat, new Vector3(drawPos.x + xOff, yOver + 0.05f, drawPos.z - 0.04f + u * 0.34f), 0.28f, Mathf.Sin(time * 4f + li) * 8f, new Color(1f, 1f, 1f, Mathf.Clamp01(a) * 0.94f));
+                    }
+                }
+            }
+
+            // 14. 其余高频战术状态（顺风 / 同命 / 潮湿 / 破甲 / 聚气挺住）
+            if (PokemonDefOf.PKC_TailwindAura != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_TailwindAura) != null)
+            {
+                Material twMat = Thing_PokemonVfx.GetExtraMaterial("StatusTailwind");
+                if (twMat != null)
+                {
+                    float u = (time * 1.15f) % 1.0f;
+                    float a = u < 0.2f ? (u / 0.2f) : (1.0f - (u - 0.2f) / 0.8f);
+                    DrawStatusIconMesh(twMat, new Vector3(drawPos.x - 0.22f + u * 0.44f, yOver + 0.04f, drawPos.z + 0.24f), 0.34f, 0f, new Color(0.65f, 1.0f, 0.92f, Mathf.Clamp01(a) * 0.82f));
+                }
+            }
+            if (PokemonDefOf.PKC_DestinyBond != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_DestinyBond) != null)
+            {
+                Material dbMat = Thing_PokemonVfx.GetExtraMaterial("StatusDestinyBond");
+                if (dbMat != null)
+                {
+                    float p = 0.55f + 0.35f * Mathf.Sin(time * 3.8f);
+                    DrawStatusIconMesh(dbMat, new Vector3(drawPos.x, yOver + 0.05f, drawPos.z + 0.38f), 0.38f, Mathf.Sin(time * 2.5f) * 12f, new Color(0.92f, 0.48f, 1.0f, p));
+                }
+            }
+            if (PokemonDefOf.PKC_Mark_Wet != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Mark_Wet) != null)
+            {
+                Material mwMat = Thing_PokemonVfx.GetExtraMaterial("MarkWet");
+                if (mwMat != null)
+                {
+                    DrawStatusIconMesh(mwMat, new Vector3(drawPos.x + 0.30f, yOver + 0.05f, drawPos.z + 0.30f), 0.24f, 0f, new Color(1f, 1f, 1f, 0.88f));
+                }
+            }
+            if (PokemonDefOf.PKC_Mark_Shattered != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_Mark_Shattered) != null)
+            {
+                Material msMat = Thing_PokemonVfx.GetExtraMaterial("MarkShattered");
+                if (msMat != null)
+                {
+                    DrawStatusIconMesh(msMat, new Vector3(drawPos.x - 0.30f, yOver + 0.05f, drawPos.z + 0.30f), 0.26f, 0f, new Color(1f, 1f, 1f, 0.90f));
+                }
+            }
+            if ((PokemonDefOf.PKC_CritFocus != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_CritFocus) != null)
+                || (PokemonDefOf.PKC_EndureStance != null && hs.GetFirstHediffOfDef(PokemonDefOf.PKC_EndureStance) != null))
+            {
+                Material cfMat = Thing_PokemonVfx.GetExtraMaterial("StatusCritFocus");
+                if (cfMat != null)
+                {
+                    float p = 0.65f + 0.30f * Mathf.Sin(time * 6.0f);
+                    DrawStatusIconMesh(cfMat, new Vector3(drawPos.x, yOver + 0.06f, drawPos.z + 0.26f), 0.38f, (time * 48f) % 360f, new Color(1.0f, 0.72f, 0.35f, p));
                 }
             }
         }

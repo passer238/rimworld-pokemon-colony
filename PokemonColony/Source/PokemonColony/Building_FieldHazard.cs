@@ -13,6 +13,65 @@ namespace PokemonColony
         public bool friendlyToPlayer = true;
         private int nextTriggerTick = 0;
 
+        private static readonly Dictionary<string, Material> HazardMats =
+            new Dictionary<string, Material>(StringComparer.Ordinal);
+
+        private static Material GetHazardMaterial(string kind)
+        {
+            string key = string.IsNullOrEmpty(kind) ? "stealthrock" : kind;
+            Material cached;
+            if (HazardMats.TryGetValue(key, out cached))
+            {
+                return cached;
+            }
+            string texName = "FieldHazard_StealthRock";
+            if (key == "spikes") texName = "FieldHazard_Spikes";
+            else if (key == "toxicspikes") texName = "FieldHazard_ToxicSpikes";
+            else if (key == "stickyweb") texName = "FieldHazard_StickyWeb";
+
+            string fullPath = "Things/Building/PokemonColony/" + texName;
+            Material mat = null;
+            if (ContentFinder<Texture2D>.Get(fullPath, false) != null)
+            {
+                mat = MaterialPool.MatFrom(fullPath, ShaderDatabase.Transparent, Color.white);
+            }
+            HazardMats[key] = mat;
+            return mat;
+        }
+
+        protected override void DrawAt(Vector3 drawLoc, bool flip = false)
+        {
+            Material mat = GetHazardMaterial(this.hazardKind);
+            if (mat == null)
+            {
+                base.DrawAt(drawLoc, flip);
+                return;
+            }
+            float now = Time.realtimeSinceStartup + (this.thingIDNumber % 23) * 0.29f;
+            float y = AltitudeLayer.FloorEmplacement.AltitudeFor() + 0.02f;
+            Vector3 pos = new Vector3(drawLoc.x, y, drawLoc.z);
+            float scale = 0.94f;
+            Color col = Color.white;
+            if (this.hazardKind == "stealthrock")
+            {
+                pos.z += 0.03f * Mathf.Sin(now * 3.2f);
+                scale = 0.96f;
+            }
+            else if (this.hazardKind == "toxicspikes")
+            {
+                float p = 0.5f + 0.5f * Mathf.Sin(now * 3.8f);
+                col = new Color(1.0f, 0.90f + 0.10f * p, 1.0f, 0.92f + 0.08f * p);
+            }
+            else if (this.hazardKind == "stickyweb")
+            {
+                scale = 0.98f + 0.025f * Mathf.Sin(now * 2.1f);
+            }
+            MaterialPropertyBlock mpb = new MaterialPropertyBlock();
+            mpb.SetColor(ShaderPropertyIDs.Color, col);
+            Matrix4x4 trs = Matrix4x4.TRS(pos, Quaternion.identity, new Vector3(scale, 1f, scale));
+            Graphics.DrawMesh(MeshPool.plane10, trs, mat, 0, null, 0, mpb);
+        }
+
         public override void ExposeData()
         {
             base.ExposeData();
