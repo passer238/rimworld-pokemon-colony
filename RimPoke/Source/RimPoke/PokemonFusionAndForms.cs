@@ -548,12 +548,12 @@ namespace RimPoke
                 Vector3 vp = pos.ToVector3Shifted();
                 hostComp.TriggerChargeAnim(0.60f);
                 PokemonVfxHelper.SpawnAwakeningBurst(map, vp, new Color(0.75f, 0.95f, 1.0f), 1.65f);
-                PokemonPwVfx.SpawnAwakeningFrameVfx(map, vp, new Color(0.75f, 0.95f, 1.0f), "mega");
+                PokemonVfxFrames.SpawnAwakeningFrameVfx(map, vp, new Color(0.75f, 0.95f, 1.0f), "mega");
                 FleckMaker.ThrowLightningGlow(vp, map, 3.2f);
                 FleckMaker.ThrowMetaPuff(vp, map);
                 MoteMaker.ThrowText(vp, map, "★合体完成·" + PokemonSpecialFormHelper.GetFormLabel(fusionFormId) + "!", new Color(0.75f, 0.95f, 1.0f), 3.0f);
-                PokemonPwAudio.PlaySfx("MegaAwaken", map, pos);
-                PokemonPwAudio.PlayCry(host);
+                PokemonAudio.PlaySfx("MegaAwaken", map, pos);
+                PokemonAudio.PlayCry(host);
             }
             Messages.Message(
                 string.Format("基因共鸣爆发！{0} 与 {1} 成功无损合体为【{2}】{3}！（副体已完好收纳，随时可一键分离）",
@@ -734,7 +734,7 @@ namespace RimPoke
             {
                 cp.TriggerChargeAnim(0.45f);
                 PokemonVfxHelper.SpawnShockwaveRing(pawn.Map, pawn.DrawPos, color, 1.4f, 22);
-                PokemonPwAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
+                PokemonAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
                 MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, toast, color, 2.2f);
             }
         }

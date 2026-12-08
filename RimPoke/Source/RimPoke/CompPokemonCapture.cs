@@ -450,7 +450,7 @@ namespace RimPoke
 
                 PokemonVfxHelper.SpawnCaptureSequence(map, throwFrom, vpos, true, ballDefName);
                 comp.TriggerJoyAnim(0.65f);
-                PokemonPwAudio.PlayCry(targetPawn);
+                PokemonAudio.PlayCry(targetPawn);
                 if (comp.isShiny)
                 {
                     PokemonVfxHelper.SpawnShinySparkleBurst(map, vpos);

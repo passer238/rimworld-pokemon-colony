@@ -133,7 +133,7 @@ namespace RimPoke
             {
                 if (this.Map != null)
                 {
-                    PokemonPwAudio.PlaySfx("PcInteract", this.Map, this.Position);
+                    PokemonAudio.PlaySfx("PcInteract", this.Map, this.Position);
                 }
                 Find.WindowStack.Add(new Dialog_PokemonPC(this));
             };
@@ -152,7 +152,7 @@ namespace RimPoke
                 int n = this.HealAllStored();
                 if (this.Map != null)
                 {
-                    PokemonPwAudio.PlaySfx("HealJingle", this.Map, this.Position);
+                    PokemonAudio.PlaySfx("HealJingle", this.Map, this.Position);
                     PokemonVfxHelper.SpawnShockwaveRing(this.Map, this.Position.ToVector3Shifted(), new Color(0.55f, 0.92f, 1.0f), 1.6f, 22);
                 }
                 Messages.Message(string.Format("电脑箱休养完成：共治愈 {0} 只寄存宝可梦！", n), this, MessageTypeDefOf.PositiveEvent, false);

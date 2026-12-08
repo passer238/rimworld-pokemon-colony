@@ -75,7 +75,7 @@ namespace RimPoke
 
         public static void DrawTypeIcon(Rect rect, string type)
         {
-            Texture2D tex = ContentFinder<Texture2D>.Get("UI/PokeWorld/Gizmos/Types/" + TypeIconName(type) + "_icon", false);
+            Texture2D tex = ContentFinder<Texture2D>.Get("UI/Gizmos/Types/" + TypeIconName(type) + "_icon", false);
             if (tex != null)
             {
                 Widgets.DrawTextureFitted(rect, tex, 1f);

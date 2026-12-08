@@ -247,7 +247,7 @@ namespace RimPoke
             this.activeRouteIndex = -1;
             this.fromPcFlags.Clear();
 
-            PokemonPwAudio.PlaySfx("CaptureSuccess", map, this.Position);
+            PokemonAudio.PlaySfx("CaptureSuccess", map, this.Position);
             PokemonVfxHelper.SpawnShinySparkleBurst(map, this.Position.ToVector3Shifted());
 
             Find.LetterStack.ReceiveLetter(

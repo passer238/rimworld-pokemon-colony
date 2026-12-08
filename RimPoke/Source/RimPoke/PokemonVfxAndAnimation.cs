@@ -209,27 +209,27 @@ namespace RimPoke
 
                 if (this.ageTicks == 1)
                 {
-                    PokemonPwAudio.PlaySfx("BallThrow", this.Map, startCell);
+                    PokemonAudio.PlaySfx("BallThrow", this.Map, startCell);
                 }
                 else if (this.ageTicks == 15)
                 {
-                    PokemonPwAudio.PlaySfx("BallAbsorb", this.Map, endCell);
+                    PokemonAudio.PlaySfx("BallAbsorb", this.Map, endCell);
                 }
                 else if ((this.ageTicks == 26 && this.captureShakeCount >= 1)
                     || (this.ageTicks == 38 && this.captureShakeCount >= 2)
                     || (this.ageTicks == 50 && this.captureShakeCount >= 3))
                 {
-                    PokemonPwAudio.PlaySfx("BallShake", this.Map, endCell);
+                    PokemonAudio.PlaySfx("BallShake", this.Map, endCell);
                 }
                 else if (this.ageTicks == 61)
                 {
                     if (this.captureSuccess)
                     {
-                        PokemonPwAudio.PlaySfx("CaptureSuccess", this.Map, endCell);
+                        PokemonAudio.PlaySfx("CaptureSuccess", this.Map, endCell);
                     }
                     else
                     {
-                        PokemonPwAudio.PlaySfx("CaptureBreak", this.Map, endCell);
+                        PokemonAudio.PlaySfx("CaptureBreak", this.Map, endCell);
                     }
                 }
             }
@@ -240,22 +240,22 @@ namespace RimPoke
                 if (!ec.InBounds(this.Map)) ec = this.Position;
                 if (this.ageTicks == 1)
                 {
-                    PokemonPwAudio.PlaySfx("EvolveStart", this.Map, ec);
-                    PokemonPwVfx.SpawnEvolutionStageFx(this.Map, this.endPos, this.tintColor, this.endScale, false);
+                    PokemonAudio.PlaySfx("EvolveStart", this.Map, ec);
+                    PokemonVfxFrames.SpawnEvolutionStageFx(this.Map, this.endPos, this.tintColor, this.endScale, false);
                 }
                 else if (this.ageTicks == 48)
                 {
                     PokemonVfxHelper.SpawnShockwaveRing(this.Map, this.endPos, new Color(0.75f, 0.92f, 1.0f), this.endScale * 1.45f, 28);
-                    PokemonPwVfx.Spawn(this.Map, ec, "Evolution175/EvoElements", 0, this.endPos, this.endPos, Color.white, Math.Max(1.2f, this.endScale), 36, false, "", 0f);
+                    PokemonVfxFrames.Spawn(this.Map, ec, "Evolution175/EvoElements", 0, this.endPos, this.endPos, Color.white, Math.Max(1.2f, this.endScale), 36, false, "", 0f);
                 }
                 else if (this.ageTicks == 105)
                 {
-                    PokemonPwVfx.SpawnEvolutionStageFx(this.Map, this.endPos, this.tintColor, this.endScale, true);
+                    PokemonVfxFrames.SpawnEvolutionStageFx(this.Map, this.endPos, this.tintColor, this.endScale, true);
                     PokemonVfxHelper.SpawnShockwaveRing(this.Map, this.endPos, Color.white, this.endScale * 2.35f, 26);
-                    PokemonPwAudio.PlaySfx("EvolveFinish", this.Map, ec);
+                    PokemonAudio.PlaySfx("EvolveFinish", this.Map, ec);
                     if (this.evoTargetPawn != null && !this.evoTargetPawn.Destroyed)
                     {
-                        PokemonPwAudio.PlayCry(this.evoTargetPawn);
+                        PokemonAudio.PlayCry(this.evoTargetPawn);
                         CompPokemon cpTarget = this.evoTargetPawn.TryGetComp<CompPokemon>();
                         if (cpTarget != null)
                         {
@@ -704,7 +704,7 @@ namespace RimPoke
             Vector3 top = new Vector3(pos.x, pos.y, pos.z + 1.25f);
             SpawnVfx(map, cell, PokemonVfxStyle.CaptureBeam, top, pos, accent, 0.85f, 0.25f, 22, 0.6f, 0f, 0f);
             SpawnShockwaveRing(map, pos, accent, 0.9f, 18);
-            PokemonPwAudio.PlaySfx("BallAbsorb", map, cell);
+            PokemonAudio.PlaySfx("BallAbsorb", map, cell);
         }
 
         public static void SpawnBallReleaseVisual(Map map, Vector3 pos, bool isShiny)
@@ -722,7 +722,7 @@ namespace RimPoke
             Vector3 top = new Vector3(pos.x, pos.y, pos.z + 1.35f);
             SpawnVfx(map, cell, PokemonVfxStyle.CaptureBeam, pos, top, beamCol, 0.35f, 0.95f, 22, 0.7f, 0f, 0f);
             SpawnVfx(map, cell, PokemonVfxStyle.Starburst, pos, pos, beamCol, 0.4f, 1.55f, 18, 0.5f, 0f, 120f);
-            PokemonPwAudio.PlaySfx("BallRelease", map, cell);
+            PokemonAudio.PlaySfx("BallRelease", map, cell);
             if (isShiny)
             {
                 SpawnShinySparkleBurst(map, pos);
@@ -737,7 +737,7 @@ namespace RimPoke
             Thing_PokemonVfx halo = SpawnVfx(map, cell, PokemonVfxStyle.RisingIcon, pos, pos, new Color(1.0f, 0.92f, 0.42f), 0.95f, 1.55f, 34, 0.85f, 0f, 95f);
             if (halo != null) halo.iconKey = "LevelUpHalo";
             SpawnVfx(map, cell, PokemonVfxStyle.Starburst, pos, pos, new Color(1.0f, 0.95f, 0.58f), 0.45f, 1.65f, 22, 0.5f, 0f, 130f);
-            PokemonPwAudio.PlaySfx("LevelUp", map, cell);
+            PokemonAudio.PlaySfx("LevelUp", map, cell);
         }
 
         public static void SpawnHealHeartVisual(Map map, Vector3 pos)
@@ -761,7 +761,7 @@ namespace RimPoke
                 Thing_PokemonVfx star = SpawnVfx(map, cell, PokemonVfxStyle.RisingIcon, pos, pos + offset, new Color(1.0f, 0.94f, 0.52f), 0.45f, 0.72f, 32, 0.52f, ang, 140f);
                 if (star != null) star.iconKey = "ShinyStar";
             }
-            PokemonPwAudio.PlaySfx("ShinySparkle", map, cell);
+            PokemonAudio.PlaySfx("ShinySparkle", map, cell);
         }
 
         public static void SpawnEggHatchVisual(Map map, Vector3 pos, bool isShiny)
@@ -772,7 +772,7 @@ namespace RimPoke
             SpawnVfx(map, cell, PokemonVfxStyle.EggCrackBurst, pos, pos, new Color(1.0f, 0.96f, 0.78f), 0.45f, 1.85f, 28, 0.5f, 0f, 55f);
             SpawnVfx(map, cell, PokemonVfxStyle.Starburst, pos, pos, new Color(1.0f, 0.90f, 0.48f), 0.40f, 1.95f, 26, 0.5f, 0f, 140f);
             SpawnShockwaveRing(map, pos, new Color(1.0f, 0.92f, 0.62f), 1.35f, 24);
-            PokemonPwAudio.PlaySfx("EggHatch", map, cell);
+            PokemonAudio.PlaySfx("EggHatch", map, cell);
             if (isShiny)
             {
                 SpawnShinySparkleBurst(map, pos);
@@ -843,7 +843,7 @@ namespace RimPoke
                 0.40f, scale * 3.0f, 40, 0.5f, 0f, 180f);
             SpawnShockwaveRing(map, center, color, scale * 2.15f, 30);
             SpawnShockwaveRing(map, center, white, scale * 2.75f, 44);
-            PokemonPwVfx.SpawnEvolutionBurst(map, center, color, scale);
+            PokemonVfxFrames.SpawnEvolutionBurst(map, center, color, scale);
         }
 
         public static void SpawnShieldFlash(Map map, Vector3 center, Color color, float scale)
@@ -933,8 +933,8 @@ namespace RimPoke
                 ? (target.Thing != null ? target.Thing.DrawPos : target.Cell.ToVector3Shifted())
                 : from + caster.Rotation.FacingCell.ToVector3();
 
-            PokemonPwAudio.PlayMoveSound(caster, abilityDefName, moveType, moveCategory, moveKind, moveLabel);
-            PokemonPwVfx.SpawnCast(caster, target, abilityDefName, moveLabel, moveCategory, moveKind, moveType, info, aoeRadius);
+            PokemonAudio.PlayMoveSound(caster, abilityDefName, moveType, moveCategory, moveKind, moveLabel);
+            PokemonVfxFrames.SpawnCast(caster, target, abilityDefName, moveLabel, moveCategory, moveKind, moveType, info, aoeRadius);
 
             // 驱动宝可梦动作动画（强化/治疗/天气蓄力播 Charge，近距离物理斩击播 Attack + 前冲，远程/光束/AOE 播 Shoot）
             if (comp != null)
@@ -1016,7 +1016,7 @@ namespace RimPoke
             Color col = info.textColor;
             float boost = effectiveness >= 1.9f ? 1.35f : 1.0f;
 
-            PokemonPwVfx.SpawnImpact(map, attackerPos, hitPos, abilityDefName, moveLabel, moveCategory, moveType, info);
+            PokemonVfxFrames.SpawnImpact(map, attackerPos, hitPos, abilityDefName, moveLabel, moveCategory, moveType, info);
 
             if (IsSlashOrMeleeMove(abilityDefName, moveLabel, moveCategory))
             {

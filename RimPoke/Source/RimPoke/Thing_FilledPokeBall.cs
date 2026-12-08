@@ -99,7 +99,7 @@ namespace RimPoke
             {
                 relComp.TriggerJoyAnim(0.60f);
             }
-            PokemonPwAudio.PlayCry(pawn);
+            PokemonAudio.PlayCry(pawn);
             if (!this.Destroyed)
             {
                 this.Destroy(DestroyMode.Vanish);

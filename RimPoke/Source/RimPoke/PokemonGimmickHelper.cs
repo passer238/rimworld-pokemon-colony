@@ -492,10 +492,10 @@ namespace RimPoke
             comp.TriggerShootAnim(cVec - caster.DrawPos, 0.55f);
             PokemonVfxHelper.SpawnBeam(map, caster.DrawPos, cVec, spec.color, 0.95f, 26);
             PokemonVfxHelper.SpawnAwakeningBurst(map, cVec, spec.color, Mathf.Clamp(spec.radius * 0.42f, 1.35f, 2.3f));
-            PokemonPwVfx.SpawnAwakeningFrameVfx(map, cVec, spec.color, "zmove");
+            PokemonVfxFrames.SpawnAwakeningFrameVfx(map, cVec, spec.color, "zmove");
             MoteMaker.ThrowText(cVec, map, string.Format("Z必杀·{0}!", spec.moveName), spec.color, 3.0f);
-            PokemonPwAudio.PlaySfx("ZMove", map, center);
-            PokemonPwAudio.PlayCry(caster);
+            PokemonAudio.PlaySfx("ZMove", map, center);
+            PokemonAudio.PlayCry(caster);
 
             if (spec.specialTag == "extreme_evoboost")
             {

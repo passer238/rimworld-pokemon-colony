@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace RimPoke
 {
-    // 从 PokeWorld RideSpecies093.xml 生成的骑乘/飞行物种表。
+    // 从 RideSpecies093.xml 生成的骑乘/飞行物种表。
     public static class PokemonRideCatalog
     {
         private static readonly HashSet<string> GroundRide = new HashSet<string>(StringComparer.Ordinal)

@@ -7,7 +7,7 @@
     <thingClass>Building</thingClass>
     <tickerType>Normal</tickerType>
     <graphicData>
-      <texPath>Things/Building/PokeWorld/PWS_Incubator</texPath>
+      <texPath>Things/Building/RimPoke/Incubator</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2.0,2.0)</drawSize>
     </graphicData>

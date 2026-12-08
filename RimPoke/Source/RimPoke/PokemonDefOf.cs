@@ -109,7 +109,7 @@ namespace RimPoke
 
         public static ThingDef PKC_ElementalMoveProjectile;
         public static ThingDef PKC_MoveVfxEffect;
-        public static ThingDef PKC_PokeWorldVfx;
+        public static ThingDef PKC_VfxFrames;
         public static HediffDef PKC_RidingMount;
         public static HediffDef PKC_Airborne;
         public static ThingDef PKC_Proj_Normal;

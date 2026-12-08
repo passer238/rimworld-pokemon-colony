@@ -147,7 +147,7 @@ namespace RimPoke
 
             FleckMaker.ThrowLightningGlow(pos.ToVector3Shifted(), map, 2.2f);
             PokemonVfxHelper.SpawnShockwaveRing(map, pos.ToVector3Shifted(), new Color(1.0f, 0.78f, 0.88f), 2.4f, 24);
-            PokemonPwAudio.PlaySfx("HealJingle", map, pos);
+            PokemonAudio.PlaySfx("HealJingle", map, pos);
             Messages.Message(
                 string.Format("欢乐嬉戏时光！附近 {0} 只宝可梦伙伴亲密度提升、{1} 名殖民者心旷神怡。", pokeCount, humanCount),
                 new TargetInfo(pos, map, false), MessageTypeDefOf.PositiveEvent, false

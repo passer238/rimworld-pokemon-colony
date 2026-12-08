@@ -422,7 +422,7 @@ namespace RimPoke
                 PokemonVfxHelper.SpawnShieldFlash(map, vp, new Color(0.55f, 0.94f, 1.00f), 1.4f);
                 MoteMaker.ThrowText(vp, map, this.parent.def.label + "!", new Color(0.60f, 0.95f, 1.0f), 2.3f);
                 ApplyStatusByDefName(caster, spec == "spiky_protect" ? "PKC_SpikyGuard" : "PKC_ProtectShield");
-                PokemonPwAudio.PlaySfx("StatUp", map, caster.Position);
+                PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
 
@@ -655,7 +655,7 @@ namespace RimPoke
                     FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
                     MoteMaker.ThrowText(vp, map, "祈祷赐福·生机萦绕!", new Color(1.0f, 0.92f, 0.55f), 2.3f);
                 }
-                PokemonPwAudio.PlaySfx("Heal", map, caster.Position);
+                PokemonAudio.PlaySfx("Heal", map, caster.Position);
                 return;
             }
 
@@ -703,7 +703,7 @@ namespace RimPoke
                 Vector3 tp = boostTarget.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(tp, map, 1.8f);
                 MoteMaker.ThrowText(tp, map, string.Format("{0}·支援鼓舞!", this.parent.def.label), new Color(0.75f, 0.95f, 0.65f), 2.3f);
-                PokemonPwAudio.PlaySfx("StatUp", map, boostTarget.Position);
+                PokemonAudio.PlaySfx("StatUp", map, boostTarget.Position);
                 return;
             }
 
@@ -731,7 +731,7 @@ namespace RimPoke
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
                 MoteMaker.ThrowText(vp, map, string.Format("{0}·全队齐心({1})!", this.parent.def.label, cheeredCount), new Color(1.0f, 0.85f, 0.55f), 2.4f);
-                PokemonPwAudio.PlaySfx("StatUp", map, caster.Position);
+                PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
 
@@ -956,7 +956,7 @@ namespace RimPoke
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
                 MoteMaker.ThrowText(vp, map, string.Format("{0}·多重增幅!", this.parent.def.label), info.textColor, 2.4f);
-                PokemonPwAudio.PlaySfx("StatUp", map, caster.Position);
+                PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
 
@@ -1073,7 +1073,7 @@ namespace RimPoke
                             hz.hazardKind = hKind;
                             hz.friendlyToPlayer = (caster.Faction == Faction.OfPlayer);
                             hz.remainingTriggers = 3;
-                            PokemonPwVfx.SpawnHazardTriggerVfx(map, hc.ToVector3Shifted(), hKind);
+                            PokemonVfxFrames.SpawnHazardTriggerVfx(map, hc.ToVector3Shifted(), hKind);
                             placedHazards++;
                             if (placedHazards >= 2) break;
                         }
@@ -1243,8 +1243,8 @@ namespace RimPoke
                 {
                     Vector3 blastPos = center.ToVector3Shifted();
                     PokemonVfxHelper.SpawnShockwaveRing(map, blastPos, info.textColor, 4.2f, 26);
-                    PokemonPwVfx.Spawn(map, center, "Hybrid150/Burst", 0, blastPos, blastPos, info.textColor, 2.4f, 24, false, "", 0f);
-                    PokemonPwVfx.Spawn(map, center, "PixelFx133/Smoke", 0, blastPos, blastPos, new Color(0.95f, 0.90f, 0.85f, 0.85f), 2.2f, 28, false, "", 0f);
+                    PokemonVfxFrames.Spawn(map, center, "Hybrid150/Burst", 0, blastPos, blastPos, info.textColor, 2.4f, 24, false, "", 0f);
+                    PokemonVfxFrames.Spawn(map, center, "PixelFx133/Smoke", 0, blastPos, blastPos, new Color(0.95f, 0.90f, 0.85f, 0.85f), 2.2f, 28, false, "", 0f);
                     ApplyStatusByDefName(caster, PokemonDefOf.PKC_Fainted.defName);
                     Messages.Message(string.Format("{0} 施展【{1}】引爆全场并进入濒死保护状态！", caster.LabelShortCap, this.parent.def.label),
                         caster, MessageTypeDefOf.NeutralEvent, false);
@@ -1365,7 +1365,7 @@ namespace RimPoke
                         caster.health.AddHediff(HediffMaker.MakeHediff(hd, caster, null), null, null, null);
                     }
                 }
-                PokemonPwAudio.PlaySfx("StatUp", map, caster.Position);
+                PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
 
@@ -1415,7 +1415,7 @@ namespace RimPoke
                         HealPawnWounds(caster, amount);
                     }
                 }
-                PokemonPwAudio.PlaySfx("HealJingle", map, caster.Position);
+                PokemonAudio.PlaySfx("HealJingle", map, caster.Position);
                 return;
             }
 

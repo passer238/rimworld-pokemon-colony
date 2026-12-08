@@ -1466,7 +1466,7 @@ namespace RimPoke
                     info,
                     effectiveness
                 );
-                PokemonPwAudio.PlayEffectivenessHit(map, pos, effectiveness);
+                PokemonAudio.PlayEffectivenessHit(map, pos, effectiveness);
                 string tag = shownMoveName;
                 if (hitCount > 1) tag += string.Format("×{0}连击", hitCount);
                 if (this.overrideIsOhko && totalDealt > 0f) tag += "[一击必杀!]";

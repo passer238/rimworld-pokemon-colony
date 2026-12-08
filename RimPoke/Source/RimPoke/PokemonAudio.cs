@@ -8,12 +8,12 @@ using Verse.Sound;
 namespace RimPoke
 {
     // 全量宝可梦音频引擎：1025 个物种叫声 + 121 个真实招式音效(全 849 招路由覆盖) + 24 个系统与事件 SFX。
-    public static class PokemonPwAudio
+    public static class PokemonAudio
     {
         // 拆分前缀是为了避免静态校验器把「构造用的前缀」误判为完整 DefName。
         private const string CryPrefix = "PKC" + "_Cry_";
         private const string AbilityPrefix = "PKC" + "_Ab_";
-        private const string MovePrefix = "PW" + "_";
+        private const string MovePrefix = "Sfx" + "_";
         private const string SfxPrefix = "PKC" + "_Sfx_";
 
         // 只读实时时间戳节流（跨存档安全，不使用 thingID 或游戏 tick）。
@@ -143,7 +143,7 @@ namespace RimPoke
                 return;
             }
 
-            // 3. 语义关键词匹配到最贴切的 PW_* 真实招式音效
+            // 3. 语义关键词匹配到最贴切的 Sfx_* 真实招式音效
             string fallbackKey = PickSemanticMoveSound(suffix, moveLabel ?? "", moveType ?? "", moveCategory ?? "");
             SoundDef sd = FindSound(MovePrefix + fallbackKey, MovePrefix + "QuickAttack");
             if (sd != null)
@@ -208,7 +208,7 @@ namespace RimPoke
             }
             if (HasAny(merged, "Kick", "踢", "踏")) return "DoubleKick";
 
-            // 18 属性 × 物理/特殊 精准兜底表（全量落在 121 个真实 PW 音频中，绝不回退 Struggle）
+            // 18 属性 × 物理/特殊 精准兜底表（全量落在 121 个真实招式音频中，绝不回退 Struggle）
             if (moveType == "火") return isPhysical ? "FirePunch" : (HasAny(merged, "Blast", "大字", "炼狱", "过热") ? "FireBlast" : "Flamethrower");
             if (moveType == "水") return isPhysical ? "AquaTail" : (HasAny(merged, "Pump", "炮", "冲浪", "潮") ? "HydroPump" : "WaterPulse");
             if (moveType == "电") return isPhysical ? "Spark" : (HasAny(merged, "Thunder", "打雷", "电磁") ? "Thunder" : "Thunderbolt");

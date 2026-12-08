@@ -184,7 +184,7 @@ namespace RimPoke
                 }
                 MoteMaker.ThrowText(vpos, map, "踩中·毒菱剧毒!", new Color(0.80f, 0.45f, 0.95f), 2.1f);
                 FleckMaker.ThrowDustPuff(p.Position, map, 1.3f);
-                PokemonPwVfx.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
+                PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
             }
 
@@ -196,7 +196,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(p, PokemonDefOf.PKC_EntryHazardDebuff.defName);
                 }
                 MoteMaker.ThrowText(vpos, map, "踩中·黏黏网减速!", new Color(0.82f, 0.95f, 0.55f), 2.1f);
-                PokemonPwVfx.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
+                PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
             }
 
@@ -207,7 +207,7 @@ namespace RimPoke
                 p.TakeDamage(dinfo);
                 MoteMaker.ThrowText(vpos, map, "踩中·尖刺撒菱!", new Color(0.88f, 0.78f, 0.58f), 2.0f);
                 FleckMaker.ThrowDustPuff(p.Position, map, 1.2f);
-                PokemonPwVfx.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
+                PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
             }
 
@@ -224,7 +224,7 @@ namespace RimPoke
             p.TakeDamage(rinfo);
             MoteMaker.ThrowText(vpos, map, eff >= 1.9f ? "隐形岩·重创效果绝佳!" : "踩中·隐形尖岩!", new Color(0.86f, 0.72f, 0.50f), 2.1f);
             FleckMaker.ThrowDustPuff(p.Position, map, 1.4f);
-            PokemonPwVfx.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
+            PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
             return true;
         }
     }

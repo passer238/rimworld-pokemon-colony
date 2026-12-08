@@ -421,40 +421,40 @@ namespace RimPoke
         public static TypeMoveInfo GetTypeMoveInfo(string typeZh)
         {
             if (typeZh == "火")
-                return new TypeMoveInfo("喷射火焰", 16f, new Color(1.0f, 0.45f, 0.20f), DamageDefOf.Flame, PokemonDefOf.PKC_ElementBurn, 0.25f, "PKC_Proj_Fire", "PW_Ember", "fire");
+                return new TypeMoveInfo("喷射火焰", 16f, new Color(1.0f, 0.45f, 0.20f), DamageDefOf.Flame, PokemonDefOf.PKC_ElementBurn, 0.25f, "PKC_Proj_Fire", "Sfx_Ember", "fire");
             if (typeZh == "水")
-                return new TypeMoveInfo("水炮", 16f, new Color(0.30f, 0.72f, 1.0f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Water", "PW_WaterPulse", "water");
+                return new TypeMoveInfo("水炮", 16f, new Color(0.30f, 0.72f, 1.0f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Water", "Sfx_WaterPulse", "water");
             if (typeZh == "电")
-                return new TypeMoveInfo("十万伏特", 15f, new Color(1.0f, 0.88f, 0.25f), DamageDefOf.ElectricalBurn, PokemonDefOf.PKC_Paralysis, 0.22f, "PKC_Proj_Electric", "PW_ThunderShock", "electric");
+                return new TypeMoveInfo("十万伏特", 15f, new Color(1.0f, 0.88f, 0.25f), DamageDefOf.ElectricalBurn, PokemonDefOf.PKC_Paralysis, 0.22f, "PKC_Proj_Electric", "Sfx_ThunderShock", "electric");
             if (typeZh == "草")
-                return new TypeMoveInfo("飞叶风暴", 15f, new Color(0.45f, 0.88f, 0.35f), DamageDefOf.Cut, PokemonDefOf.PKC_SporeSleep, 0.14f, "PKC_Proj_Grass", "PW_RazorLeaf", "grass");
+                return new TypeMoveInfo("飞叶风暴", 15f, new Color(0.45f, 0.88f, 0.35f), DamageDefOf.Cut, PokemonDefOf.PKC_SporeSleep, 0.14f, "PKC_Proj_Grass", "Sfx_RazorLeaf", "grass");
             if (typeZh == "冰")
-                return new TypeMoveInfo("冰冻光束", 15f, new Color(0.55f, 0.92f, 1.0f), DamageDefOf.Frostbite, PokemonDefOf.PKC_FrostChill, 0.22f, "PKC_Proj_Ice", "PW_IceShard", "ice");
+                return new TypeMoveInfo("冰冻光束", 15f, new Color(0.55f, 0.92f, 1.0f), DamageDefOf.Frostbite, PokemonDefOf.PKC_FrostChill, 0.22f, "PKC_Proj_Ice", "Sfx_IceShard", "ice");
             if (typeZh == "格斗")
-                return new TypeMoveInfo("波导弹", 17f, new Color(0.92f, 0.45f, 0.30f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Fighting", "PW_CloseCombat", "impact");
+                return new TypeMoveInfo("波导弹", 17f, new Color(0.92f, 0.45f, 0.30f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Fighting", "Sfx_CloseCombat", "impact");
             if (typeZh == "毒")
-                return new TypeMoveInfo("污泥炸弹", 14f, new Color(0.75f, 0.40f, 0.88f), DamageDefOf.Burn, HediffDefOf.ToxicBuildup, 0.30f, "PKC_Proj_Poison", "PW_Acid", "poison");
+                return new TypeMoveInfo("污泥炸弹", 14f, new Color(0.75f, 0.40f, 0.88f), DamageDefOf.Burn, HediffDefOf.ToxicBuildup, 0.30f, "PKC_Proj_Poison", "Sfx_Acid", "poison");
             if (typeZh == "地面")
-                return new TypeMoveInfo("大地之力", 16f, new Color(0.84f, 0.65f, 0.36f), DamageDefOf.Crush, null, 0f, "PKC_Proj_Ground", "PW_EarthPower", "earth");
+                return new TypeMoveInfo("大地之力", 16f, new Color(0.84f, 0.65f, 0.36f), DamageDefOf.Crush, null, 0f, "PKC_Proj_Ground", "Sfx_EarthPower", "earth");
             if (typeZh == "飞行")
-                return new TypeMoveInfo("空气斩", 15f, new Color(0.70f, 0.85f, 1.0f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Flying", "PW_AirSlash", "wind");
+                return new TypeMoveInfo("空气斩", 15f, new Color(0.70f, 0.85f, 1.0f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Flying", "Sfx_AirSlash", "wind");
             if (typeZh == "超能力")
-                return new TypeMoveInfo("精神强念", 16f, new Color(0.98f, 0.45f, 0.78f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Psychic", "PW_Psybeam", "psychic");
+                return new TypeMoveInfo("精神强念", 16f, new Color(0.98f, 0.45f, 0.78f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Psychic", "Sfx_Psybeam", "psychic");
             if (typeZh == "虫")
-                return new TypeMoveInfo("虫鸣", 14f, new Color(0.66f, 0.82f, 0.24f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Bug", "PW_BugBuzz", "grass");
+                return new TypeMoveInfo("虫鸣", 14f, new Color(0.66f, 0.82f, 0.24f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Bug", "Sfx_BugBuzz", "grass");
             if (typeZh == "岩石")
-                return new TypeMoveInfo("尖石攻击", 17f, new Color(0.78f, 0.70f, 0.50f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Rock", "PW_RockSlide", "earth");
+                return new TypeMoveInfo("尖石攻击", 17f, new Color(0.78f, 0.70f, 0.50f), DamageDefOf.Cut, null, 0f, "PKC_Proj_Rock", "Sfx_RockSlide", "earth");
             if (typeZh == "幽灵")
-                return new TypeMoveInfo("暗影球", 16f, new Color(0.56f, 0.44f, 0.82f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Ghost", "PW_ShadowBall", "ghost");
+                return new TypeMoveInfo("暗影球", 16f, new Color(0.56f, 0.44f, 0.82f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Ghost", "Sfx_ShadowBall", "ghost");
             if (typeZh == "龙")
-                return new TypeMoveInfo("龙之波动", 18f, new Color(0.45f, 0.55f, 1.0f), DamageDefOf.Burn, null, 0f, "PKC_Proj_Dragon", "PW_DragonPulse", "dragon");
+                return new TypeMoveInfo("龙之波动", 18f, new Color(0.45f, 0.55f, 1.0f), DamageDefOf.Burn, null, 0f, "PKC_Proj_Dragon", "Sfx_DragonPulse", "dragon");
             if (typeZh == "恶")
-                return new TypeMoveInfo("恶之波动", 16f, new Color(0.55f, 0.48f, 0.55f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Dark", "PW_DarkPulse", "ghost");
+                return new TypeMoveInfo("恶之波动", 16f, new Color(0.55f, 0.48f, 0.55f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Dark", "Sfx_DarkPulse", "ghost");
             if (typeZh == "钢")
-                return new TypeMoveInfo("加农光炮", 16f, new Color(0.78f, 0.82f, 0.88f), DamageDefOf.Bullet, null, 0f, "PKC_Proj_Steel", "PW_FlashCannon", "electric");
+                return new TypeMoveInfo("加农光炮", 16f, new Color(0.78f, 0.82f, 0.88f), DamageDefOf.Bullet, null, 0f, "PKC_Proj_Steel", "Sfx_FlashCannon", "electric");
             if (typeZh == "妖精")
-                return new TypeMoveInfo("月亮之力", 16f, new Color(1.0f, 0.65f, 0.86f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Fairy", "PW_Moonblast", "fairy");
-            return new TypeMoveInfo("破坏光线", 15f, new Color(0.95f, 0.92f, 0.80f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Normal", "PW_Tackle", "impact");
+                return new TypeMoveInfo("月亮之力", 16f, new Color(1.0f, 0.65f, 0.86f), DamageDefOf.Psychic, null, 0f, "PKC_Proj_Fairy", "Sfx_Moonblast", "fairy");
+            return new TypeMoveInfo("破坏光线", 15f, new Color(0.95f, 0.92f, 0.80f), DamageDefOf.Blunt, null, 0f, "PKC_Proj_Normal", "Sfx_Tackle", "impact");
         }
 
         public static void SpawnElementalImpactEffects(Map map, IntVec3 pos, TypeMoveInfo info)

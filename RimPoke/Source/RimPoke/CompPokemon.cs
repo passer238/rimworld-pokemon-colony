@@ -483,12 +483,12 @@ namespace RimPoke
                 Vector3 vp = pawn.Position.ToVector3Shifted();
                 this.TriggerChargeAnim(0.60f);
                 PokemonVfxHelper.SpawnAwakeningBurst(pawn.Map, vp, new Color(1.0f, 0.30f, 0.58f), 1.65f);
-                PokemonPwVfx.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(1.0f, 0.30f, 0.58f), "dynamax");
+                PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(1.0f, 0.30f, 0.58f), "dynamax");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.2f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.5f, new Color(0.95f, 0.25f, 0.55f));
                 MoteMaker.ThrowText(vp, pawn.Map, isGMax ? "超极巨化觉醒!" : "极巨化觉醒!", new Color(1.0f, 0.45f, 0.72f), 3.0f);
-                PokemonPwAudio.PlaySfx("Dynamax", pawn.Map, pawn.Position);
-                PokemonPwAudio.PlayCry(pawn);
+                PokemonAudio.PlaySfx("Dynamax", pawn.Map, pawn.Position);
+                PokemonAudio.PlayCry(pawn);
                 Messages.Message(string.Format("暗红漩涡冲天而起！{0} 展开了【{1}】（极巨护盾 {2:F0}）！",
                     pawn.LabelShortCap, isGMax ? "超极巨化" : "极巨化", this.dynamaxShieldHp),
                     pawn, MessageTypeDefOf.PositiveEvent, false);
@@ -567,12 +567,12 @@ namespace RimPoke
                 Vector3 vp = pawn.Position.ToVector3Shifted();
                 this.TriggerChargeAnim(0.55f);
                 PokemonVfxHelper.SpawnAwakeningBurst(pawn.Map, vp, col, 1.45f);
-                PokemonPwVfx.SpawnAwakeningFrameVfx(pawn.Map, vp, col, "mega");
+                PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, col, "mega");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.0f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.2f, col);
                 MoteMaker.ThrowText(vp, pawn.Map, toast, col, 3.0f);
-                PokemonPwAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
-                PokemonPwAudio.PlayCry(pawn);
+                PokemonAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
+                PokemonAudio.PlayCry(pawn);
                 if (!silentAuto)
                 {
                     Messages.Message(string.Format("{0} 释放了传说共鸣：【{1}】！", pawn.LabelShortCap, toast),
@@ -631,12 +631,12 @@ namespace RimPoke
                 Vector3 vp = pawn.Position.ToVector3Shifted();
                 this.TriggerChargeAnim(0.50f);
                 PokemonVfxHelper.SpawnAwakeningBurst(pawn.Map, vp, new Color(0.65f, 0.92f, 1.0f), 1.35f);
-                PokemonPwVfx.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(0.65f, 0.92f, 1.0f), "tera");
+                PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(0.65f, 0.92f, 1.0f), "tera");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 2.8f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.0f, new Color(0.65f, 0.92f, 1.0f));
                 MoteMaker.ThrowText(vp, pawn.Map, string.Format("太晶化·【{0}】!", this.GetTeraType()), new Color(0.68f, 0.94f, 1.0f), 2.8f);
-                PokemonPwAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
-                PokemonPwAudio.PlayCry(pawn);
+                PokemonAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
+                PokemonAudio.PlayCry(pawn);
                 Messages.Message(string.Format("太晶能量共鸣！{0} 完成了【太晶化（{1}系）】！", pawn.LabelShortCap, this.GetTeraType()),
                     pawn, MessageTypeDefOf.PositiveEvent, false);
             }
@@ -1713,7 +1713,7 @@ namespace RimPoke
                 if (pawn.Map != null)
                 {
                     FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), pawn.Map, 1.5f);
-                    PokemonPwAudio.PlaySfx("MoveLearned", pawn.Map, pawn.Position);
+                    PokemonAudio.PlaySfx("MoveLearned", pawn.Map, pawn.Position);
                 }
                 Messages.Message(
                     string.Format("升级领悟！{0}（Lv.{1}）学会了新招式【{2}】！",
@@ -1918,7 +1918,7 @@ namespace RimPoke
                 PokemonRimTraitHelper.SyncTraitHediffs(selfPawn, this);
                 if (!respawningAfterLoad && selfPawn.Spawned && selfPawn.Map != null)
                 {
-                    PokemonPwAudio.PlayCry(selfPawn);
+                    PokemonAudio.PlayCry(selfPawn);
                     if (this.isShiny)
                     {
                         PokemonVfxHelper.SpawnShinySparkleBurst(selfPawn.Map, selfPawn.DrawPos);
@@ -4066,7 +4066,7 @@ namespace RimPoke
                     Command_Toggle rideCmd = new Command_Toggle();
                     rideCmd.defaultLabel = PokemonRideHelper.HasRiding(pawn) ? "取消骑乘姿态" : "骑乘姿态";
                     rideCmd.defaultDesc = "切换可骑乘姿态：移动速度 +1.20，近战闪避 +10%。";
-                    rideCmd.icon = ContentFinder<Texture2D>.Get("UI/PokeWorld/Gizmos/Types/Ground_icon", false);
+                    rideCmd.icon = ContentFinder<Texture2D>.Get("UI/Gizmos/Types/Ground_icon", false);
                     rideCmd.isActive = delegate { return PokemonRideHelper.HasRiding(pawn); };
                     rideCmd.toggleAction = delegate { PokemonRideHelper.ToggleRiding(pawn); };
                     yield return rideCmd;
@@ -4076,7 +4076,7 @@ namespace RimPoke
                     Command_Toggle flyCmd = new Command_Toggle();
                     flyCmd.defaultLabel = PokemonRideHelper.HasFlying(pawn) ? "取消飞行姿态" : "飞行姿态";
                     flyCmd.defaultDesc = "切换飞行/空战姿态：移动速度 +1.80，近战闪避 +15%。";
-                    flyCmd.icon = ContentFinder<Texture2D>.Get("UI/PokeWorld/Gizmos/Types/Flying_icon", false);
+                    flyCmd.icon = ContentFinder<Texture2D>.Get("UI/Gizmos/Types/Flying_icon", false);
                     flyCmd.isActive = delegate { return PokemonRideHelper.HasFlying(pawn); };
                     flyCmd.toggleAction = delegate { PokemonRideHelper.ToggleFlying(pawn); };
                     yield return flyCmd;
@@ -4185,12 +4185,12 @@ namespace RimPoke
                 string formLabel = (mf != null && !string.IsNullOrEmpty(mf.label)) ? mf.label : "Mega 超级进化";
                 this.TriggerChargeAnim(0.55f);
                 PokemonVfxHelper.SpawnAwakeningBurst(pawn.Map, vp, tint, 1.45f);
-                PokemonPwVfx.SpawnAwakeningFrameVfx(pawn.Map, vp, tint, "mega");
+                PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, tint, "mega");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.0f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.2f, tint);
                 MoteMaker.ThrowText(vp, pawn.Map, formLabel + "!", tint, 3.0f);
-                PokemonPwAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
-                PokemonPwAudio.PlayCry(pawn);
+                PokemonAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
+                PokemonAudio.PlayCry(pawn);
                 Messages.Message(string.Format("进化之辉闪耀！{0} 爆发了【{1}】！", pawn.LabelShortCap, formLabel), pawn, MessageTypeDefOf.PositiveEvent, false);
             }
         }

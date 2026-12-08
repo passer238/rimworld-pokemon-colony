@@ -254,7 +254,7 @@ namespace RimPoke
                 {
                     cp.TriggerJoyAnim(0.75f);
                 }
-                PokemonPwAudio.PlayCry(child);
+                PokemonAudio.PlayCry(child);
                 FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
                 string eggMoveText = "";
                 if (this.inheritedEggMoves != null && this.inheritedEggMoves.Count > 0)

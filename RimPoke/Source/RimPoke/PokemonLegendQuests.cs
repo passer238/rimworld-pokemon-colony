@@ -6,7 +6,7 @@ using Verse;
 
 namespace RimPoke
 {
-    // PokeWorld 8 条传说远征的轻量适配：在本地图边缘召唤对应传说宝可梦。
+    // 8 条传说远征的轻量适配：在本地图边缘召唤对应传说宝可梦。
     public static class PokemonLegendQuestHelper
     {
         public class LegendaryRoute

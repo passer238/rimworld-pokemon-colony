@@ -6,7 +6,7 @@ using Verse;
 
 namespace RimPoke
 {
-    // PokeWorld 精灵变体：闪光与性别贴图（高清 256/512 贴图已直接合并至主目录）。
+    // 精灵变体：闪光与性别贴图（高清 256/512 贴图已直接合并至主目录）。
     // 贴图目录：Textures/Things/Pawn/Pokemon|PokemonShiny|PokemonGender/<Species>/。
     public static class PokemonSpriteVariants
     {

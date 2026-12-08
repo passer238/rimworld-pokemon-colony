@@ -452,7 +452,7 @@ const SECTION_LINKS = {
     if (!t) return "";
     const iconName = TYPE_ICON_NAMES[t];
     const iconHtml = iconName
-      ? `<img class="type-icon" src="../Textures/UI/PokeWorld/Gizmos/Types/${iconName}_icon.png" alt="${esc(t)}" loading="lazy" />`
+      ? `<img class="type-icon" src="../Textures/UI/Gizmos/Types/${iconName}_icon.png" alt="${esc(t)}" loading="lazy" />`
       : "";
     return `<span class="type-badge" style="background:${typeColor(t)}">${iconHtml}${esc(t)}</span>`;
   }
@@ -802,7 +802,7 @@ const SECTION_LINKS = {
           </div>
           <div class="feature-card">
             <h4>🎵 全量 1,025 叫声、24 专属 SFX 与 96 组 POT 特效</h4>
-            <p>实装全部 ${D.species.length} 物种独立叫声、24 种系统事件音效与 849 招式全音效路由；支持<strong>按实际投出精灵球种显示捕捉动画与收放球配色</strong>、2.25 秒多阶段纯白剪影脉冲进化，全部 1,149 张 PWCE 特效帧均对齐 2 的幂次实现 1.7 零警告加载。</p>
+            <p>实装全部 ${D.species.length} 物种独立叫声、24 种系统事件音效与 849 招式全音效路由；支持<strong>按实际投出精灵球种显示捕捉动画与收放球配色</strong>、2.25 秒多阶段纯白剪影脉冲进化，全部 1,149 张 VfxFrames 特效帧均对齐 2 的幂次实现 1.7 零警告加载。</p>
           </div>
           <div class="feature-card">
             <h4>🖼️ 全闪光 / 形态头像 / 四方向建筑与服饰穿戴</h4>
@@ -2151,7 +2151,7 @@ const SECTION_LINKS = {
             </div>
             <div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
               <span class="muted" style="font-size:12px;">属性小图标：</span>
-              ${D.mechanics.types.map((t) => `<span class="pill pill-neutral" style="font-size:11px;"><img class="type-small-icon" src="../Textures/UI/PokeWorld/Types/${TYPE_ICON_NAMES[t]}.png" alt="${esc(t)}" loading="lazy" />${esc(t)}</span>`).join("")}
+              ${D.mechanics.types.map((t) => `<span class="pill pill-neutral" style="font-size:11px;"><img class="type-small-icon" src="../Textures/UI/Types/${TYPE_ICON_NAMES[t]}.png" alt="${esc(t)}" loading="lazy" />${esc(t)}</span>`).join("")}
             </div>
           </div>
         </div>
@@ -2359,10 +2359,10 @@ const SECTION_LINKS = {
         </button>`)
     ].join("");
 
-    const vfxSets = (D.mechanics.pokeWorldAssets && D.mechanics.pokeWorldAssets.vfx && D.mechanics.pokeWorldAssets.vfx.sets) || [];
+    const vfxSets = (D.mechanics.assetStats && D.mechanics.assetStats.vfx && D.mechanics.assetStats.vfx.sets) || [];
     const vfxBarHtml = vfxSubDirObj ? `
       <div class="gallery-toolbar" style="margin-top:-4px;">
-        <span class="muted" style="font-size:12px;">💥 PWCE 特效帧子集：</span>
+        <span class="muted" style="font-size:12px;">💥 VfxFrames 特效帧子集：</span>
         <button type="button" class="dir-btn ${g.vfxSet === "all" ? "active" : ""}" data-gallery-vfxset="all">全部特效组</button>
         ${vfxSets.map((vs) => `<button type="button" class="dir-btn ${g.vfxSet === vs ? "active" : ""}" data-gallery-vfxset="${esc(vs)}">${esc(vs)}</button>`).join("")}
       </div>` : "";
@@ -2386,7 +2386,7 @@ const SECTION_LINKS = {
       const refBtn = refParts.length >= 2
         ? `<button type="button" class="link-btn" style="font-size:11px;padding:1px 6px;" data-open-kind="${esc(refParts[0])}" data-open-key="${esc(refParts.slice(1).join(":"))}">词条 ➜</button>`
         : "";
-      const isPixel = /Pokemon|AnimSheets|Effects|Mote|UI|Item|Plant|Terrain|PokeWorld/i.test(d.prefix + r[1]);
+      const isPixel = /Pokemon|AnimSheets|Effects|Mote|UI|Item|Plant|Terrain|VfxFrames/i.test(d.prefix + r[1]);
       return `
         <div class="gallery-card">
           <div class="gallery-thumb ${g.checker ? "checker-bg" : ""}">
@@ -2408,7 +2408,7 @@ const SECTION_LINKS = {
           <span class="pill pill-green">共 ${G.total.toLocaleString()} 张 .png · 零遗漏展示</span>
         </div>
         <p style="margin-top:0;color:var(--ink-secondary);font-size:13px;">
-          自动扫描模组根目录下的 <strong>${dirs.filter((x) => x.count > 0).length}</strong> 个贴图子目录（含标清/HD/闪光/性别/特殊形态/512×1024 四态动作图集/驮包/枯骨/PWCE 特效帧/建筑四向/服饰穿戴/树果幼苗/UI/封面）。点击任意缩略图均可高清放大并拖拽缩放。
+          自动扫描模组根目录下的 <strong>${dirs.filter((x) => x.count > 0).length}</strong> 个贴图子目录（含标清/HD/闪光/性别/特殊形态/512×1024 四态动作图集/驮包/枯骨/VfxFrames 特效帧/建筑四向/服饰穿戴/树果幼苗/UI/封面）。点击任意缩略图均可高清放大并拖拽缩放。
         </p>
         <div class="gallery-cat-pills">${catPillsHtml}</div>
         <div class="gallery-toolbar">

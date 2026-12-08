@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef>
-    <defName>PKC_PokeWorldVfx</defName>
-    <label>PokeWorld 帧特效</label>
+    <defName>PKC_VfxFrames</defName>
+    <label>VfxFrames 帧特效</label>
     <thingClass>RimPoke.Thing_PokemonFrameVfx</thingClass>
     <category>Mote</category>
     <altitudeLayer>MoteOverhead</altitudeLayer>

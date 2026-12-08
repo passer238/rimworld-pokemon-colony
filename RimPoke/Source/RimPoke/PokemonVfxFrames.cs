@@ -6,8 +6,8 @@ using Verse;
 
 namespace RimPoke
 {
-    // PokeWorld PWCE 帧序列特效播放器（全面激活 1,062 帧 + 18 属性差异化映射）。
-    // 贴图位于 Textures/Effects/PokeWorld/PWCE/<Set>/，帧名从 00.png 开始。
+    // VfxFrames 帧序列特效播放器（全面激活 1,062 帧 + 18 属性差异化映射）。
+    // 贴图位于 Textures/Effects/VfxFrames/<Set>/，帧名从 00.png 开始。
     public class Thing_PokemonFrameVfx : Thing
     {
         public string frameSet = "";
@@ -27,7 +27,7 @@ namespace RimPoke
 
         private static Material GetFrameMaterial(string set, string frame)
         {
-            string texPath = "Effects/PokeWorld/PWCE/" + set + "/" + frame;
+            string texPath = "Effects/VfxFrames/" + set + "/" + frame;
             Material mat;
             if (MatCache.TryGetValue(texPath, out mat)) return mat;
             if (ContentFinder<Texture2D>.Get(texPath, false) == null) return null;
@@ -85,7 +85,7 @@ namespace RimPoke
         }
     }
 
-    public static class PokemonPwVfx
+    public static class PokemonVfxFrames
     {
         public static int SpawnedCount = 0;
         private static readonly HashSet<string> CheckedSets = new HashSet<string>();
@@ -120,7 +120,7 @@ namespace RimPoke
             if (string.IsNullOrEmpty(set)) return false;
             if (CheckedSets.Contains(set)) return ExistingSets.Contains(set);
             CheckedSets.Add(set);
-            bool ok = ContentFinder<Texture2D>.Get("Effects/PokeWorld/PWCE/" + set + "/00", false) != null;
+            bool ok = ContentFinder<Texture2D>.Get("Effects/VfxFrames/" + set + "/00", false) != null;
             if (ok) ExistingSets.Add(set);
             return ok;
         }
@@ -132,7 +132,7 @@ namespace RimPoke
             if (FrameCountCache.TryGetValue(set, out cached)) return cached;
             int count = 0;
             while (ContentFinder<Texture2D>.Get(
-                "Effects/PokeWorld/PWCE/" + set + "/" + count.ToString("00"), false) != null)
+                "Effects/VfxFrames/" + set + "/" + count.ToString("00"), false) != null)
             {
                 count++;
             }
@@ -574,8 +574,8 @@ namespace RimPoke
         {
             if (map == null || !cell.InBounds(map)) return null;
             if (!SetExists(set)) return null;
-            ThingDef fxDef = PokemonDefOf.PKC_PokeWorldVfx;
-            if (fxDef == null) fxDef = DefDatabase<ThingDef>.GetNamed("PKC_PokeWorldVfx", false);
+            ThingDef fxDef = PokemonDefOf.PKC_VfxFrames;
+            if (fxDef == null) fxDef = DefDatabase<ThingDef>.GetNamed("PKC_VfxFrames", false);
             if (fxDef == null) return null;
             int availableFrames = GetFrameCount(set);
             if (availableFrames <= 0) return null;

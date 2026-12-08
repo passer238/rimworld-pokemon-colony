@@ -35,7 +35,6 @@ Wiki 已内置在 `RimPoke/Wiki`，无需额外安装。
 RimPoke/
   About/          模组元数据、封面与图标
   AnimSheets/     512×1024 四态动画图集
-  Data/           PokeWorld 骑乘/钓鱼/招式数据
   Defs/           RimWorld XML 定义
   Languages/      本地化文本
   Patches/        XML Patch

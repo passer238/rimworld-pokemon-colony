@@ -126,7 +126,7 @@ namespace RimPoke
             PokemonVfxHelper.SpawnShockwaveRing(map, vpos, new Color(1.0f, 0.72f, 0.88f), this.Props.radius, 28);
             FleckMaker.ThrowLightningGlow(vpos, map, 2.5f);
             FleckMaker.ThrowDustPuffThick(vpos, map, 2.2f, new Color(1.0f, 0.72f, 0.85f));
-            PokemonPwAudio.PlaySfx("HealJingle", map, this.parent.Position);
+            PokemonAudio.PlaySfx("HealJingle", map, this.parent.Position);
             Messages.Message(
                 string.Format("回复完成！宝可梦中心回复机治愈了 {0} 只己方伙伴（外伤/异常/濒死与招式冷却全数恢复）。", healedCount),
                 this.parent,

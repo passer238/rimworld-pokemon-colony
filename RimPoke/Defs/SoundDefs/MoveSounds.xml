@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
+  <!--======== Ranged ============-->
   <!-- Normal Moves -->
 
   <SoundDef>
-    <defName>PW_Struggle</defName>
+    <defName>Sfx_HyperBeam</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Struggle</clipPath>
+            <clipPath>Moves/HyperBeam</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -23,185 +24,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_Pound</defName>
+    <defName>Sfx_Swift</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Pound</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Scratch</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Scratch</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Headbutt</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Headbutt</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_FuryAttack</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FuryAttack</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Tackle</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Tackle</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_TakeDown</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/TakeDown</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_DoubleEdge</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/DoubleEdge</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_QuickAttack</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/QuickAttack</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_FurySwipes</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FurySwipes</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Slash</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Slash</clipPath>
+            <clipPath>Moves/Swift</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -214,150 +44,18 @@
 
   <!-- Fighting Moves -->
 
-  <SoundDef>
-    <defName>PW_CloseCombat</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/CloseCombat</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_HammerArm</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/HammerArm</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Superpower</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Superpower</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Revenge</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Revenge</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_WakeUpSlap</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/WakeUpSlap</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_LowKick</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/LowKick</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_DoubleKick</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/DoubleKick</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
 
   <!-- Flying Moves -->
 
   <SoundDef>
-    <defName>PW_Peck</defName>
+    <defName>Sfx_AirSlash</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Peck</clipPath>
+            <clipPath>Moves/AirSlash</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -369,33 +67,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_WingAttack</defName>
+    <defName>Sfx_Gust</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/WingAttack</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Acrobatics</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Acrobatics</clipPath>
+            <clipPath>Moves/Gust</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -409,14 +88,14 @@
   <!-- Poison Moves -->
 
   <SoundDef>
-    <defName>PW_PoisonSting</defName>
+    <defName>Sfx_Smog</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/PoisonSting</clipPath>
+            <clipPath>Moves/Smog</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -428,14 +107,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_PoisonJab</defName>
+    <defName>Sfx_Acid</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/PoisonJab</clipPath>
+            <clipPath>Moves/Acid</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -449,14 +128,14 @@
   <!-- Ground Moves -->
 
   <SoundDef>
-    <defName>PW_MudSlap</defName>
+    <defName>Sfx_EarthPower</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/MudSlap</clipPath>
+            <clipPath>Moves/EarthPower</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -468,14 +147,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_Earthquake</defName>
+    <defName>Sfx_MudBomb</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Earthquake</clipPath>
+            <clipPath>Moves/MudBomb</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -487,14 +166,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_SandTomb</defName>
+    <defName>Sfx_MudShot</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/SandTomb</clipPath>
+            <clipPath>Moves/MudShot</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -508,14 +187,14 @@
   <!-- Rock Moves -->
 
   <SoundDef>
-    <defName>PW_Rollout</defName>
+    <defName>Sfx_AncientPower</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Rollout</clipPath>
+            <clipPath>Moves/AncientPower</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -527,71 +206,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_RockSlide</defName>
+    <defName>Sfx_PowerGem</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/RockSlide</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_StoneEdge</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/StoneEdge</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_RockThrow</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/RockThrow</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_RockBlast</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/RockBlast</clipPath>
+            <clipPath>Moves/PowerGem</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -605,14 +227,14 @@
   <!-- Bug Moves -->
 
   <SoundDef>
-    <defName>PW_FuryCutter</defName>
+    <defName>Sfx_BugBuzz</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FuryCutter</clipPath>
+            <clipPath>Moves/BugBuzz</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -624,52 +246,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_BugBite</defName>
+    <defName>Sfx_SignalBeam</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/BugBite</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_LeechLife</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/LeechLife</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_XScissor</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/XScissor</clipPath>
+            <clipPath>Moves/SignalBeam</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -683,14 +267,14 @@
   <!-- Ghost Moves -->
 
   <SoundDef>
-    <defName>PW_Astonish</defName>
+    <defName>Sfx_Hex</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Astonish</clipPath>
+            <clipPath>Moves/Hex</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -702,33 +286,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_Lick</defName>
+    <defName>Sfx_ShadowBall</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Lick</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_ShadowSneak</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/ShadowSneak</clipPath>
+            <clipPath>Moves/ShadowBall</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -742,71 +307,14 @@
   <!-- Steel Moves -->
 
   <SoundDef>
-    <defName>PW_MetalClaw</defName>
+    <defName>Sfx_FlashCannon</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/MetalClaw</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_GyroBall</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/GyroBall</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_HeavySlam</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/HeavySlam</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_IronHead</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/IronHead</clipPath>
+            <clipPath>Moves/FlashCannon</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -820,14 +328,14 @@
   <!-- Fire Moves -->
 
   <SoundDef>
-    <defName>PW_FireFang</defName>
+    <defName>Sfx_Ember</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FireFang</clipPath>
+            <clipPath>Moves/Ember</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -839,14 +347,71 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_FirePunch</defName>
+    <defName>Sfx_Flamethrower</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FirePunch</clipPath>
+            <clipPath>Moves/Flamethrower</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_LavaPlume</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/LavaPlume</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Inferno</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Inferno</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_FireBlast</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/FireBlast</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -860,14 +425,90 @@
   <!-- Water Moves -->
 
   <SoundDef>
-    <defName>PW_AquaTail</defName>
+    <defName>Sfx_WaterGun</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/AquaTail</clipPath>
+            <clipPath>Moves/WaterGun</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_HydroPump</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/HydroPump</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_WaterPulse</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/WaterPulse</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_BubbleBeam</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/BubbleBeam</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Bubble</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Bubble</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -881,14 +522,14 @@
   <!-- Grass Moves -->
 
   <SoundDef>
-    <defName>PW_RazorLeaf</defName>
+    <defName>Sfx_Absorb</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/RazorLeaf</clipPath>
+            <clipPath>Moves/Absorb</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -900,14 +541,90 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_VineWhip</defName>
+    <defName>Sfx_MegaDrain</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/VineWhip</clipPath>
+            <clipPath>Moves/MegaDrain</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_GigaDrain</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/GigaDrain</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_MagicalLeaf</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/MagicalLeaf</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_LeafStorm</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/LeafStorm</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_SolarBeam</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/SolarBeam</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -921,14 +638,14 @@
   <!-- Electric Moves -->
 
   <SoundDef>
-    <defName>PW_ThunderFang</defName>
+    <defName>Sfx_Discharge</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/ThunderFang</clipPath>
+            <clipPath>Moves/Discharge</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -940,14 +657,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_Spark</defName>
+    <defName>Sfx_ZapCannon</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Spark</clipPath>
+            <clipPath>Moves/ZapCannon</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -959,14 +676,71 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_ThunderPunch</defName>
+    <defName>Sfx_ThunderShock</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/ThunderPunch</clipPath>
+            <clipPath>Moves/ThunderShock</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_ElectroBall</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/ElectroBall</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Thunder</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Thunder</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Thunderbolt</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Thunderbolt</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -980,14 +754,90 @@
   <!-- Psychic Moves -->
 
   <SoundDef>
-    <defName>PW_ZenHeadbutt</defName>
+    <defName>Sfx_Confusion</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/ZenHeadbutt</clipPath>
+            <clipPath>Moves/Confusion</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Psychic</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Psychic</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Psybeam</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Psybeam</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Extrasensory</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Extrasensory</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Psywave</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Psywave</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1001,14 +851,14 @@
   <!-- Ice Moves -->
 
   <SoundDef>
-    <defName>PW_IceFang</defName>
+    <defName>Sfx_PowderSnow</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/IceFang</clipPath>
+            <clipPath>Moves/PowderSnow</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1020,14 +870,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_IceShard</defName>
+    <defName>Sfx_Blizzard</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/IceShard</clipPath>
+            <clipPath>Moves/Blizzard</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1039,14 +889,52 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_IcePunch</defName>
+    <defName>Sfx_IcyWind</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/IcePunch</clipPath>
+            <clipPath>Moves/IcyWind</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_AuroraBeam</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/AuroraBeam</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_IceBeam</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/IceBeam</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1060,14 +948,14 @@
   <!-- Dragon Moves -->
 
   <SoundDef>
-    <defName>PW_DragonClaw</defName>
+    <defName>Sfx_Twister</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/DragonClaw</clipPath>
+            <clipPath>Moves/Twister</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1079,14 +967,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_Outrage</defName>
+    <defName>Sfx_DragonPulse</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Outrage</clipPath>
+            <clipPath>Moves/DragonPulse</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1098,14 +986,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_DragonRush</defName>
+    <defName>Sfx_DragonRage</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/DragonRush</clipPath>
+            <clipPath>Moves/DragonRage</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1117,14 +1005,14 @@
   </SoundDef>
 
   <SoundDef>
-    <defName>PW_DragonTail</defName>
+    <defName>Sfx_DragonBreath</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/DragonTail</clipPath>
+            <clipPath>Moves/DragonBreath</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1138,109 +1026,14 @@
   <!-- Dark Moves -->
 
   <SoundDef>
-    <defName>PW_Bite</defName>
+    <defName>Sfx_DarkPulse</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Bite</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Crunch</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Crunch</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_FeintAttack</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/FeintAttack</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_Pursuit</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/Pursuit</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_SuckerPunch</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/SuckerPunch</clipPath>
-          </li>
-        </grains>
-        <volumeRange>14~22</volumeRange>
-        <pitchRange>0.9770588~1.137647</pitchRange>
-        <distRange>0~50.40025</distRange>
-        <sustainLoop>False</sustainLoop>
-      </li>
-    </subSounds>
-  </SoundDef>
-
-  <SoundDef>
-    <defName>PW_NightSlash</defName>
-    <context>MapOnly</context>
-    <maxSimultaneous>3</maxSimultaneous>
-    <subSounds>
-      <li>
-        <grains>
-          <li Class="AudioGrain_Clip">
-            <clipPath>Moves/NightSlash</clipPath>
+            <clipPath>Moves/DarkPulse</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1254,14 +1047,14 @@
   <!-- Fairy Moves -->
 
   <SoundDef>
-    <defName>PW_PlayRough</defName>
+    <defName>Sfx_Moonblast</defName>
     <context>MapOnly</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>Moves/PlayRough</clipPath>
+            <clipPath>Moves/Moonblast</clipPath>
           </li>
         </grains>
         <volumeRange>14~22</volumeRange>
@@ -1271,5 +1064,44 @@
       </li>
     </subSounds>
   </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_FairyWind</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/FairyWind</clipPath>
+          </li>
+        </grains>
+        <volumeRange>14~22</volumeRange>
+        <pitchRange>0.9770588~1.137647</pitchRange>
+        <distRange>0~50.40025</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>Sfx_Explosion</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Moves/Explosion</clipPath>
+          </li>
+        </grains>
+        <volumeRange>16~24</volumeRange>
+        <pitchRange>0.95~1.08</pitchRange>
+        <distRange>0~55</distRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
 
 </Defs>

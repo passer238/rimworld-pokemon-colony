@@ -4,7 +4,7 @@ using Verse;
 
 namespace RimPoke
 {
-    // PokeWorld 骑乘/飞行物种表的运行时开关。
+    // 骑乘/飞行物种表的运行时开关。
     // 这里实现为可切换的姿态 Hediff：速度/闪避增益，保留后续接入真正骑手/空战逻辑的接口。
     public static class PokemonRideHelper
     {
