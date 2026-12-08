@@ -404,7 +404,7 @@ namespace RimPoke
                 }
                 else if (gmax.effectKind == "windrage_clear")
                 {
-                    ClearEnemyHazardsAround(impactPos, map, 7.5f);
+                    ClearEnemyHazardsAround(caster, impactPos, map, 7.5f);
                     ApplyBuffToAlliesAround(caster, map, 7.0f, "PKC_TailwindAura");
                 }
                 else if (gmax.effectKind == "goldrush" && caster.Faction == Faction.OfPlayer && ThingDefOf.Silver != null)
@@ -542,6 +542,8 @@ namespace RimPoke
             float dmgSetting = RimPokeMod.Settings.moveDamageMultiplier;
             int hits = 0;
 
+            string zAtkAb = comp.GetEffectiveAbilityName(caster);
+            bool zIgnoreDef = PokemonTraitRuntime.IsMoldBreaker(zAtkAb);
             foreach (IntVec3 c in GenRadial.RadialCellsAround(center, spec.radius, true))
             {
                 if (!c.InBounds(map)) continue;
@@ -553,22 +555,48 @@ namespace RimPoke
                     if (safeFriend)
                     {
                         if (!GenHostility.HostileTo(caster, victim)) continue;
-                        if (caster.Faction == Faction.OfPlayer && victim.Faction == Faction.OfPlayer) continue;
+                        if (PokemonTraitRuntime.IsSameValidFaction(caster, victim)) continue;
+                    }
+                    else if (caster.Faction != Faction.OfPlayer && PokemonTraitRuntime.IsSameValidFaction(caster, victim))
+                    {
+                        continue;
                     }
 
                     CompPokemon defComp = victim.TryGetComp<CompPokemon>();
-                    float eff = 1.0f;
-                    if (defComp != null)
+                    string zDefAb = defComp != null ? defComp.GetEffectiveAbilityName(victim) : "";
+                    float rawEff = 1.0f;
+                    if (spec.moveType == "星晶")
+                    {
+                        rawEff = (defComp != null && defComp.IsTerastallized(victim)) ? 2.0f : 1.15f;
+                    }
+                    else if (defComp != null)
                     {
                         string dt1, dt2;
                         defComp.GetDefenseTypes(victim, out dt1, out dt2);
-                        eff = PokemonTypeChart.GetEffectiveness(spec.moveType, dt1, dt2);
-                        if (eff <= 0.01f) eff = 0.50f;
+                        rawEff = Projectile_PokemonMove.ComputeRawTypeEffectiveness(spec.moveType, dt1, dt2, zAtkAb);
                     }
+
+                    // 接入属性吸收 / 飘浮 / 气球 / 神奇守护等特性免疫
+                    if (defComp != null)
+                    {
+                        string zImmNote;
+                        if (PokemonTraitRuntime.CheckMoveImmunity(caster, victim, defComp, zAtkAb, zDefAb, spec.moveType, spec.moveName, rawEff, out zImmNote)
+                            || (!zIgnoreDef && zDefAb == "神奇守护" && rawEff < 1.85f))
+                        {
+                            string showImm = !string.IsNullOrEmpty(zImmNote) ? zImmNote : "神奇守护免伤";
+                            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, string.Format("{0}·{1}!", spec.moveName, showImm), typeInfo.textColor, 2.2f);
+                            continue;
+                        }
+                    }
+
+                    float eff = rawEff <= 0.01f ? 0.50f : rawEff;
+                    float defTraitMult = defComp != null
+                        ? PokemonTraitRuntime.GetDefenseDamageMultiplier(caster, victim, zAtkAb, zDefAb, spec.moveType, spec.moveName, "", isPhys)
+                        : 1.0f;
                     float statRatio = comp.GetStatRatioForDamage(isPhys, defComp);
                     float stab = comp.HasType(spec.moveType) ? 1.30f : 1.05f;
                     float dmg = spec.basePower * (0.85f + Mathf.Min(comp.EffectiveLevel, 80) * 0.015f)
-                        * statRatio * stab * eff * zRingMult * dmgSetting;
+                        * statRatio * stab * eff * defTraitMult * zRingMult * dmgSetting;
 
                     bool hasProtect = victim.health != null && victim.health.hediffSet != null
                         && ((PokemonDefOf.PKC_ProtectShield != null && victim.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ProtectShield) != null)
@@ -589,24 +617,29 @@ namespace RimPoke
                         MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "Z强力穿透守住!", new Color(1.0f, 0.85f, 0.35f), 2.1f);
                     }
 
+                    bool wasDownedZ = victim.Downed;
                     DamageInfo dinfo = new DamageInfo(
                         typeInfo.damageDef != null ? typeInfo.damageDef : DamageDefOf.Blunt,
                         dmg, 0.70f, -1f, caster, null, null,
                         DamageInfo.SourceCategory.ThingOrUnknown, victim, true, true, QualityCategory.Normal, true, false
                     );
-                    victim.TakeDamage(dinfo);
+                    PokemonTraitRuntime.ApplyPokemonMoveDamage(victim, dinfo, isPhys, zAtkAb);
                     hits++;
 
+                    if (defComp != null && dmg > 0f)
+                    {
+                        PokemonTraitRuntime.OnHitByElementalMove(caster, victim, defComp, spec.moveType, isPhys, dmg);
+                    }
                     if (!victim.Dead)
                     {
-                        if (spec.specialTag == "burn") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_ElementBurn");
-                        else if (spec.specialTag == "paralyze" || spec.specialTag == "paralyze_high") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_Paralysis");
-                        else if (spec.specialTag == "frost") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_FrostChill");
-                        else if (spec.specialTag == "toxic") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_BadlyPoisoned");
-                        else if (spec.specialTag == "intimidate") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_Intimidated");
-                        else if (spec.specialTag == "def_down") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_DefDown");
+                        if (spec.specialTag == "burn") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_ElementBurn", caster);
+                        else if (spec.specialTag == "paralyze" || spec.specialTag == "paralyze_high") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_Paralysis", caster);
+                        else if (spec.specialTag == "frost") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_FrostChill", caster);
+                        else if (spec.specialTag == "toxic") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_BadlyPoisoned", caster);
+                        else if (spec.specialTag == "intimidate") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_Intimidated", caster);
+                        else if (spec.specialTag == "def_down") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_DefDown", caster);
                     }
-                    else if (caster.Faction == Faction.OfPlayer)
+                    if (!wasDownedZ && (victim.Dead || victim.Downed) && caster.Faction == Faction.OfPlayer)
                     {
                         comp.GrantEvFromDefeated(victim);
                     }
@@ -640,7 +673,7 @@ namespace RimPoke
                 for (int i = 0; i < tl.Count; i++)
                 {
                     Pawn ally = tl[i] as Pawn;
-                    if (ally != null && !ally.Dead && ally.Faction == caster.Faction)
+                    if (ally != null && !ally.Dead && (ally == caster || PokemonTraitRuntime.IsSameValidFaction(ally, caster)))
                     {
                         Projectile_PokemonMove.ApplyStatusByDefNameStatic(ally, hediffDefName);
                     }
@@ -658,7 +691,7 @@ namespace RimPoke
                 for (int i = 0; i < tl.Count; i++)
                 {
                     Pawn ally = tl[i] as Pawn;
-                    if (ally != null && !ally.Dead && ally.Faction == caster.Faction)
+                    if (ally != null && !ally.Dead && (ally == caster || PokemonTraitRuntime.IsSameValidFaction(ally, caster)))
                     {
                         Projectile_PokemonMove.HealPawnWoundsStatic(ally, amt);
                     }
@@ -679,15 +712,16 @@ namespace RimPoke
                     Pawn v = tl[i] as Pawn;
                     if (v == null || v == caster || v.Dead) continue;
                     if (safe && !GenHostility.HostileTo(caster, v)) continue;
-                    if (caster.Faction == Faction.OfPlayer && safe && v.Faction == Faction.OfPlayer) continue;
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(v, hediffDefName);
+                    if (PokemonTraitRuntime.IsSameValidFaction(caster, v) && (safe || caster.Faction != Faction.OfPlayer)) continue;
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(v, hediffDefName, caster);
                 }
             }
         }
 
-        private static void ClearEnemyHazardsAround(IntVec3 center, Map map, float rad)
+        private static void ClearEnemyHazardsAround(Pawn caster, IntVec3 center, Map map, float rad)
         {
             if (map == null) return;
+            bool isCasterPlayer = caster != null && caster.Faction == Faction.OfPlayer;
             foreach (IntVec3 c in GenRadial.RadialCellsAround(center, rad, true))
             {
                 if (!c.InBounds(map)) continue;
@@ -695,7 +729,7 @@ namespace RimPoke
                 for (int i = 0; i < tl.Count; i++)
                 {
                     Building_FieldHazard hz = tl[i] as Building_FieldHazard;
-                    if (hz != null && !hz.Destroyed)
+                    if (hz != null && !hz.Destroyed && (caster == null || hz.friendlyToPlayer != isCasterPlayer))
                     {
                         hz.Destroy(DestroyMode.Vanish);
                     }

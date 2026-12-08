@@ -100,7 +100,11 @@ namespace RimPoke
                     if (p != null && !p.Dead && p.Faction == Faction.OfPlayer)
                     {
                         CompPokemon cp = p.TryGetComp<CompPokemon>();
-                        if (cp != null && (cp.abilityName == "火焰之躯" || cp.abilityName == "熔岩铠甲" || cp.abilityName == "蒸汽机" || cp.HasType("火"))) return true;
+                        if (cp != null)
+                        {
+                            string pAb = cp.GetEffectiveAbilityName(p);
+                            if (pAb == "火焰之躯" || pAb == "熔岩铠甲" || pAb == "蒸汽机" || cp.HasType("火")) return true;
+                        }
                     }
                     if (tl[i].def.defName == "PKC_CampBrazier" || tl[i].def.defName == "PKC_Greenhouse" || tl[i].def.defName == "PKC_CampHearth")
                     {

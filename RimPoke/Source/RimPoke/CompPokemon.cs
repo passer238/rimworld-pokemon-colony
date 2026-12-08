@@ -203,6 +203,16 @@ namespace RimPoke
         public bool animHasSheetCached = false;
         public Material animRuntimeTintMat = null;
         public Material[] animRuntimeTintMats = null;
+        // A 类特性运行时状态（非持久化，脱战自动归零）
+        public int lastDownloadTargetId = -1;
+        public int nextDownloadTick = 0;
+        public string tracedAbilityName = "";
+        public int tracedAbilityUntilTick = 0;
+        public int nextTraceFallbackTick = 0;
+        public int nextSpicySprayTick = 0;
+        public int nextSteadfastTick = 0;
+        public int nextDancerEchoTick = 0;
+        public int nextWeakArmorTick = 0;
 
         public void TriggerLungeAnim(Vector3 dir)
         {
@@ -334,7 +344,7 @@ namespace RimPoke
                 || (this.Props != null && this.Props.stoneEvolutions != null && this.Props.stoneEvolutions.Count > 0);
         }
 
-        public string GetEffectiveAbilityName(Pawn pawn)
+        public string GetRawEffectiveAbilityName(Pawn pawn)
         {
             if (pawn != null && !pawn.Dead && pawn.health != null && pawn.health.hediffSet != null)
             {
@@ -362,6 +372,26 @@ namespace RimPoke
                 return PokemonTraitRuntime.NormalizeAbilityName(formOverrideAb);
             }
             return PokemonTraitRuntime.NormalizeAbilityName(this.abilityName);
+        }
+
+        public string GetEffectiveAbilityName(Pawn pawn)
+        {
+            string resolved = this.GetRawEffectiveAbilityName(pawn);
+            if (resolved == "复制"
+                && !string.IsNullOrEmpty(this.tracedAbilityName)
+                && Find.TickManager != null
+                && Find.TickManager.TicksGame < this.tracedAbilityUntilTick)
+            {
+                resolved = this.tracedAbilityName;
+            }
+            if (!string.IsNullOrEmpty(resolved)
+                && !PokemonTraitRuntime.IsAbilityUnsuppressableByGas(resolved)
+                && pawn != null && pawn.Spawned && pawn.Map != null
+                && PokemonTraitRuntime.HasEnemyGasSuppression(pawn, pawn.Map))
+            {
+                return "";
+            }
+            return resolved;
         }
 
         public void GetActiveTypes(Pawn pawn, out string t1, out string t2)
@@ -1404,7 +1434,9 @@ namespace RimPoke
                         if (PokemonDefOf.PKC_SpAtkDown != null && p.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkDown) != null)
                             buffMult *= 0.80f;
                     }
-                    if ((ab == "太阳之力" || ab == "日照" || ab == "终结之地") && p.Map != null && p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null
+                    if ((ab == "太阳之力" || ab == "日照" || ab == "终结之地") && p.Map != null
+                        && !PokemonTraitRuntime.IsWeatherSuppressed(p.Map, p, null)
+                        && p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null
                         && p.Map.weatherManager.curWeather.rainRate < 0.05f && GenLocalDate.HourInteger(p.Map) >= 7 && GenLocalDate.HourInteger(p.Map) <= 18)
                     {
                         abilityMult *= 1.30f;
@@ -1418,7 +1450,8 @@ namespace RimPoke
         private bool IsProtosynthesisActive(Pawn p)
         {
             if (p == null || !p.Spawned || p.Map == null) return false;
-            if (p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null
+            if (!PokemonTraitRuntime.IsWeatherSuppressed(p.Map, p, null)
+                && p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null
                 && p.Map.weatherManager.curWeather.rainRate < 0.05f
                 && p.Map.weatherManager.curWeather.snowRate < 0.05f
                 && GenLocalDate.HourInteger(p.Map) >= 7 && GenLocalDate.HourInteger(p.Map) <= 18)
@@ -1437,7 +1470,8 @@ namespace RimPoke
             {
                 return true;
             }
-            if (p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null)
+            if (!PokemonTraitRuntime.IsWeatherSuppressed(p.Map, p, null)
+                && p.Map.weatherManager != null && p.Map.weatherManager.curWeather != null)
             {
                 string wn = p.Map.weatherManager.curWeather.defName ?? "";
                 if (wn.IndexOf("Thunder", StringComparison.OrdinalIgnoreCase) >= 0
@@ -1499,8 +1533,6 @@ namespace RimPoke
             Pawn p = this.parent as Pawn;
             string ab = this.GetEffectiveAbilityName(p);
             float abilityMult = 1.0f;
-            if (isPhysical && ab == "毛皮大衣") abilityMult *= 1.50f;
-            if (!isPhysical && ab == "冰鳞粉") abilityMult *= 1.50f;
             if (p != null && p.Spawned && p.Map != null)
             {
                 if (ab == "古代活性" && this.IsProtosynthesisActive(p)) abilityMult *= 1.25f;
@@ -2195,12 +2227,19 @@ namespace RimPoke
                     }
                 }
                 string ppAb = this.GetEffectiveAbilityName(pawn);
+                Pawn preInstPawnForAb = dinfo.Instigator as Pawn;
+                string preAtkAbForDisguise = PokemonTraitRuntime.InPokemonMoveDamage
+                    ? PokemonTraitRuntime.CurrentMoveAttackerAb
+                    : (preInstPawnForAb != null && preInstPawnForAb.TryGetComp<CompPokemon>() != null
+                        ? PokemonTraitRuntime.NormalizeAbilityName(preInstPawnForAb.TryGetComp<CompPokemon>().GetEffectiveAbilityName(preInstPawnForAb))
+                        : "");
                 if (ppAb == "魔法防守" && dinfo.Amount > 0f && (dinfo.Instigator == pawn || dinfo.Instigator is Fire))
                 {
                     absorbed = true;
                     return;
                 }
-                if (ppAb == "画皮" && dinfo.Amount > 0.5f && dinfo.Instigator != pawn
+                if (ppAb == "画皮" && !PokemonTraitRuntime.IsMoldBreaker(preAtkAbForDisguise)
+                    && dinfo.Amount > 0.5f && dinfo.Instigator != pawn
                     && Find.TickManager.TicksGame >= this.disguiseBrokenUntilTick)
                 {
                     this.disguiseBrokenUntilTick = Find.TickManager.TicksGame + 15000;
@@ -2240,54 +2279,104 @@ namespace RimPoke
                 }
             }
 
-            // 特性防御/减伤与免疫
+            // 特性防御/减伤与免疫（宝可梦招式伤害已在 ComputeMoveDamage 统一结算，严禁双重叠乘与破格失效）
             string ab = this.GetEffectiveAbilityName(pawn);
-            if (dinfo.Def == DamageDefOf.Flame && (ab == "引火" || ab == "耐热" || ab == "焦香之躯" || ab == "始源之海"))
+            bool fromPokeMove = PokemonTraitRuntime.InPokemonMoveDamage;
+            Pawn instigatorPawnPre = dinfo.Instigator as Pawn;
+            string preAtkAb = fromPokeMove
+                ? PokemonTraitRuntime.CurrentMoveAttackerAb
+                : (instigatorPawnPre != null && instigatorPawnPre.TryGetComp<CompPokemon>() != null
+                    ? PokemonTraitRuntime.NormalizeAbilityName(instigatorPawnPre.TryGetComp<CompPokemon>().GetEffectiveAbilityName(instigatorPawnPre))
+                    : "");
+            bool preIgnoreDef = PokemonTraitRuntime.IsMoldBreaker(preAtkAb);
+
+            if (!fromPokeMove)
             {
-                if (ab == "始源之海")
+                if (!preIgnoreDef)
                 {
-                    absorbed = true;
-                    return;
-                }
-                if (ab == "引火")
-                {
-                    absorbed = true;
-                    if (PokemonDefOf.PKC_FlashFireBoost != null && pawn.health != null && pawn.health.hediffSet != null
-                        && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FlashFireBoost) == null)
+                    if (dinfo.Def == DamageDefOf.Flame && (ab == "引火" || ab == "耐热" || ab == "焦香之躯" || ab == "始源之海"))
                     {
-                        pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlashFireBoost, pawn, null), null, null, null);
+                        if (ab == "始源之海")
+                        {
+                            absorbed = true;
+                            return;
+                        }
+                        if (ab == "引火")
+                        {
+                            absorbed = true;
+                            if (PokemonDefOf.PKC_FlashFireBoost != null && pawn.health != null && pawn.health.hediffSet != null
+                                && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FlashFireBoost) == null)
+                            {
+                                pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlashFireBoost, pawn, null), null, null, null);
+                            }
+                            return;
+                        }
+                        if (ab == "焦香之躯")
+                        {
+                            absorbed = true;
+                            Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_IronDefenseBuff");
+                            if (pawn.Spawned && pawn.Map != null)
+                            {
+                                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "焦香之躯·铁壁!", new Color(1.0f, 0.78f, 0.45f), 2.0f);
+                            }
+                            return;
+                        }
+                        if (ab == "耐热") dinfo.SetAmount(dinfo.Amount * 0.5f);
                     }
-                    return;
+                    if (dinfo.Def == DamageDefOf.ElectricalBurn && (ab == "蓄电" || ab == "避雷针" || ab == "电气引擎"))
+                    {
+                        absorbed = true;
+                        if (ab == "避雷针" && PokemonDefOf.PKC_SpAtkUp != null && pawn.health != null && pawn.health.hediffSet != null)
+                        {
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpAtkUp, pawn, null), null, null, null);
+                        }
+                        else if (ab == "电气引擎" && PokemonDefOf.PKC_SpeedUp != null && pawn.health != null && pawn.health.hediffSet != null)
+                        {
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
+                        }
+                        else if (ab == "蓄电")
+                        {
+                            Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 12f);
+                        }
+                        return;
+                    }
+                    if ((dinfo.Def == DamageDefOf.Flame || dinfo.Def == DamageDefOf.Frostbite) && ab == "厚脂肪")
+                    {
+                        dinfo.SetAmount(dinfo.Amount * 0.5f);
+                    }
+                    if (ab == "毛皮大衣" && (dinfo.Def == DamageDefOf.Blunt || dinfo.Def == DamageDefOf.Cut || dinfo.Def == DamageDefOf.Scratch || dinfo.Def == DamageDefOf.Bite || dinfo.Def == DamageDefOf.Stab))
+                    {
+                        dinfo.SetAmount(dinfo.Amount * 0.58f);
+                    }
+                    if (ab == "多重鳞片" && pawn.health != null && pawn.health.summaryHealth != null
+                        && pawn.health.summaryHealth.SummaryHealthPercent >= 0.92f)
+                    {
+                        dinfo.SetAmount(dinfo.Amount * 0.5f);
+                    }
                 }
-                if (ab == "耐热") dinfo.SetAmount(dinfo.Amount * 0.5f);
-            }
-            if (dinfo.Def == DamageDefOf.ElectricalBurn && (ab == "蓄电" || ab == "避雷针" || ab == "电气引擎"))
-            {
-                absorbed = true;
-                if (ab == "避雷针" && PokemonDefOf.PKC_SpAtkUp != null && pawn.health != null && pawn.health.hediffSet != null)
+                // 幻影防守不受破格无视
+                if (ab == "幻影防守" && pawn.health != null && pawn.health.summaryHealth != null
+                    && pawn.health.summaryHealth.SummaryHealthPercent >= 0.92f)
                 {
-                    pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpAtkUp, pawn, null), null, null, null);
+                    dinfo.SetAmount(dinfo.Amount * 0.5f);
                 }
-                else if (ab == "电气引擎" && PokemonDefOf.PKC_SpeedUp != null && pawn.health != null && pawn.health.hediffSet != null)
+                if (pawn.health != null && pawn.health.hediffSet != null)
                 {
-                    pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
+                    if (PokemonDefOf.PKC_ReflectWall != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ReflectWall) != null)
+                        dinfo.SetAmount(dinfo.Amount * 0.75f);
+                    if (PokemonDefOf.PKC_AuroraVeilWall != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_AuroraVeilWall) != null)
+                        dinfo.SetAmount(dinfo.Amount * 0.78f);
                 }
-                return;
+                float atkN, defN, spAN, spDN, spdN;
+                PokemonNatureHelper.GetFiveStatModifiers(this.natureName, out atkN, out defN, out spAN, out spDN, out spdN);
+                float avgDefN = (defN + spDN) * 0.5f;
+                if (!Mathf.Approximately(avgDefN, 1.0f))
+                {
+                    dinfo.SetAmount(dinfo.Amount / avgDefN);
+                }
             }
-            if ((dinfo.Def == DamageDefOf.Flame || dinfo.Def == DamageDefOf.Frostbite) && ab == "厚脂肪")
-            {
-                dinfo.SetAmount(dinfo.Amount * 0.5f);
-            }
-            if (ab == "毛皮大衣" && (dinfo.Def == DamageDefOf.Blunt || dinfo.Def == DamageDefOf.Cut || dinfo.Def == DamageDefOf.Scratch || dinfo.Def == DamageDefOf.Bite || dinfo.Def == DamageDefOf.Stab))
-            {
-                dinfo.SetAmount(dinfo.Amount * 0.62f);
-            }
-            if ((ab == "多重鳞片" || ab == "幻影防守") && pawn.health != null && pawn.health.summaryHealth != null
-                && pawn.health.summaryHealth.SummaryHealthPercent >= 0.92f)
-            {
-                dinfo.SetAmount(dinfo.Amount * 0.5f);
-            }
-            if (ab == "结实" && dinfo.Amount >= 22f)
+
+            if (!preIgnoreDef && ab == "结实" && dinfo.Amount >= 22f)
             {
                 dinfo.SetAmount(dinfo.Amount * 0.55f);
             }
@@ -2304,21 +2393,6 @@ namespace RimPoke
                     }
                 }
             }
-            if (pawn.health != null && pawn.health.hediffSet != null)
-            {
-                if (PokemonDefOf.PKC_ReflectWall != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ReflectWall) != null)
-                    dinfo.SetAmount(dinfo.Amount * 0.75f);
-                if (PokemonDefOf.PKC_AuroraVeilWall != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_AuroraVeilWall) != null)
-                    dinfo.SetAmount(dinfo.Amount * 0.78f);
-            }
-
-            float atkN, defN, spAN, spDN, spdN;
-            PokemonNatureHelper.GetFiveStatModifiers(this.natureName, out atkN, out defN, out spAN, out spDN, out spdN);
-            float avgDefN = (defN + spDN) * 0.5f;
-            if (!Mathf.Approximately(avgDefN, 1.0f))
-            {
-                dinfo.SetAmount(dinfo.Amount / avgDefN);
-            }
             if (this.HasRimTrait("坚韧"))
             {
                 dinfo.SetAmount(dinfo.Amount * 0.75f);
@@ -2330,45 +2404,6 @@ namespace RimPoke
             if (this.isAlpha)
             {
                 dinfo.SetAmount(dinfo.Amount * 0.85f);
-            }
-
-            // 近战攻击触发展现受击反伤特性
-            Pawn instigatorPawn = dinfo.Instigator as Pawn;
-            bool isMeleeContact = instigatorPawn != null && !instigatorPawn.Dead && instigatorPawn != pawn
-                && !(dinfo.Def != null && dinfo.Def.isRanged)
-                && !(dinfo.Weapon != null && dinfo.Weapon.IsRangedWeapon)
-                && instigatorPawn.Position.DistanceToSquared(pawn.Position) <= 4.5f;
-            PokemonTraitRuntime.OnPostDamageTaken(pawn, this, instigatorPawn, dinfo.Amount, isMeleeContact, dinfo.Def);
-            if (isMeleeContact)
-            {
-                string meleeAtkAb = instigatorPawn.TryGetComp<CompPokemon>() != null
-                    ? PokemonTraitRuntime.NormalizeAbilityName(instigatorPawn.TryGetComp<CompPokemon>().GetEffectiveAbilityName(instigatorPawn))
-                    : "";
-                if ((ab == "粗糙皮肤" || ab == "铁刺") && !instigatorPawn.Dead && meleeAtkAb != "远隔" && meleeAtkAb != "魔法防守")
-                {
-                    DamageInfo roughDmg = new DamageInfo(DamageDefOf.Scratch, 4.5f, 0.2f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, instigatorPawn, false, false, QualityCategory.Normal, false, false);
-                    ApplyReactiveDamage(instigatorPawn, roughDmg);
-                }
-                if (string.Equals(this.heldItemDefName, "PKC_RockyHelmet", StringComparison.Ordinal) && dinfo.Amount >= 2f && !instigatorPawn.Dead && meleeAtkAb != "远隔")
-                {
-                    DamageInfo helmDmg = new DamageInfo(DamageDefOf.Blunt, 11f, 0.2f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, instigatorPawn, false, false, QualityCategory.Normal, false, false);
-                    ApplyReactiveDamage(instigatorPawn, helmDmg);
-                    if (pawn.Spawned && pawn.Map != null)
-                    {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "凸凸头盔·反伤!", new Color(0.95f, 0.72f, 0.42f), 2.1f);
-                    }
-                }
-            }
-
-            if (this.IsAirBalloonActive() && dinfo.Amount >= 2f)
-            {
-                this.heldItemCooldownUntilTick = Find.TickManager.TicksGame + 2500;
-                this.TriggerUnburdenIfApplicable(pawn);
-                if (pawn.Spawned && pawn.Map != null)
-                {
-                    FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气球破裂(充气冷却)!", new Color(1.0f, 0.62f, 0.68f), 2.2f);
-                }
             }
 
             if (!this.tankGuardMode && dinfo.Amount > 2f && dinfo.Instigator != null && dinfo.Instigator != pawn
@@ -2440,6 +2475,7 @@ namespace RimPoke
                     absorbed = true;
                     this.TryTriggerDestinyBond(pawn);
                     pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Fainted, pawn, null), null, null, null);
+                    this.HandlePostDamageReactions(pawn, dinfo, dinfo.Amount);
                     Pawn master = pawn.playerSettings != null ? pawn.playerSettings.Master : null;
                     if (master != null && !master.Dead && master.needs != null && master.needs.mood != null
                         && master.needs.mood.thoughts != null && master.needs.mood.thoughts.memories != null
@@ -2464,16 +2500,74 @@ namespace RimPoke
         public override void PostPostApplyDamage(DamageInfo dinfo, float totalDamageDealt)
         {
             base.PostPostApplyDamage(dinfo, totalDamageDealt);
+            Pawn selfPawn = this.parent as Pawn;
             if (totalDamageDealt > 0.1f)
             {
                 this.TriggerHurtAnim();
-                Pawn selfPawn = this.parent as Pawn;
                 if (selfPawn != null && dinfo.Instigator != null)
                 {
                     this.TriggerKnockbackAnim(selfPawn.DrawPos - dinfo.Instigator.DrawPos, 0.24f);
                 }
+                if (selfPawn != null)
+                {
+                    this.HandlePostDamageReactions(selfPawn, dinfo, totalDamageDealt);
+                }
             }
-            PokemonWildEcologyHelper.TriggerWildMotherDefense(this.parent as Pawn, this, dinfo);
+            PokemonWildEcologyHelper.TriggerWildMotherDefense(selfPawn, this, dinfo);
+        }
+
+        private void HandlePostDamageReactions(Pawn pawn, DamageInfo dinfo, float dealt)
+        {
+            if (pawn == null || dealt <= 0.1f) return;
+            Pawn instigatorPawn = dinfo.Instigator as Pawn;
+            bool isMeleeContact = false;
+            if (instigatorPawn != null && !instigatorPawn.Dead && instigatorPawn != pawn
+                && instigatorPawn.Spawned && pawn.Spawned && instigatorPawn.Map == pawn.Map
+                && instigatorPawn.Position.DistanceToSquared(pawn.Position) <= 4.5f)
+            {
+                if (PokemonTraitRuntime.InPokemonMoveDamage)
+                {
+                    isMeleeContact = PokemonTraitRuntime.CurrentMoveIsPhysical;
+                }
+                else
+                {
+                    isMeleeContact = !(dinfo.Def != null && dinfo.Def.isRanged)
+                        && !(dinfo.Weapon != null && dinfo.Weapon.IsRangedWeapon);
+                }
+            }
+            string ab = this.GetEffectiveAbilityName(pawn);
+            PokemonTraitRuntime.OnPostDamageTaken(pawn, this, instigatorPawn, dealt, isMeleeContact, dinfo.Def);
+            if (isMeleeContact && instigatorPawn != null && !instigatorPawn.Dead)
+            {
+                CompPokemon atkCp = instigatorPawn.TryGetComp<CompPokemon>();
+                string meleeAtkAb = atkCp != null
+                    ? PokemonTraitRuntime.NormalizeAbilityName(atkCp.GetEffectiveAbilityName(instigatorPawn))
+                    : "";
+                if ((ab == "粗糙皮肤" || ab == "铁刺") && meleeAtkAb != "远隔" && meleeAtkAb != "魔法防守")
+                {
+                    DamageInfo roughDmg = new DamageInfo(DamageDefOf.Scratch, 4.5f, 0.2f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, instigatorPawn, false, false, QualityCategory.Normal, false, false);
+                    ApplyReactiveDamage(instigatorPawn, roughDmg);
+                }
+                if (string.Equals(this.heldItemDefName, "PKC_RockyHelmet", StringComparison.Ordinal) && dealt >= 2f && !instigatorPawn.Dead && meleeAtkAb != "远隔")
+                {
+                    DamageInfo helmDmg = new DamageInfo(DamageDefOf.Blunt, 11f, 0.2f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, instigatorPawn, false, false, QualityCategory.Normal, false, false);
+                    ApplyReactiveDamage(instigatorPawn, helmDmg);
+                    if (pawn.Spawned && pawn.Map != null)
+                    {
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "凸凸头盔·反伤!", new Color(0.95f, 0.72f, 0.42f), 2.1f);
+                    }
+                }
+            }
+            if (!pawn.Dead && this.IsAirBalloonActive() && dealt >= 2f)
+            {
+                this.heldItemCooldownUntilTick = Find.TickManager.TicksGame + 2500;
+                this.TriggerUnburdenIfApplicable(pawn);
+                if (pawn.Spawned && pawn.Map != null)
+                {
+                    FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
+                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气球破裂(充气冷却)!", new Color(1.0f, 0.62f, 0.68f), 2.2f);
+                }
+            }
         }
 
         public override void Notify_UsedVerb(Pawn pawn, Verb verb)
@@ -2503,12 +2597,21 @@ namespace RimPoke
                 return;
             }
             reactiveDamageDepth++;
+            bool prevInMove = PokemonTraitRuntime.InPokemonMoveDamage;
+            bool prevIsPhys = PokemonTraitRuntime.CurrentMoveIsPhysical;
+            string prevAtkAb = PokemonTraitRuntime.CurrentMoveAttackerAb;
+            PokemonTraitRuntime.InPokemonMoveDamage = false;
+            PokemonTraitRuntime.CurrentMoveIsPhysical = false;
+            PokemonTraitRuntime.CurrentMoveAttackerAb = "";
             try
             {
                 target.TakeDamage(dinfo);
             }
             finally
             {
+                PokemonTraitRuntime.InPokemonMoveDamage = prevInMove;
+                PokemonTraitRuntime.CurrentMoveIsPhysical = prevIsPhys;
+                PokemonTraitRuntime.CurrentMoveAttackerAb = prevAtkAb;
                 reactiveDamageDepth--;
             }
         }
@@ -2609,26 +2712,27 @@ namespace RimPoke
                 FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), pawn.Map, 1.1f);
             }
 
-            if (pawn.Downed || pawn.Faction != Faction.OfPlayer)
+            if (pawn.Downed)
             {
                 return;
             }
-
-            if (pawn.Map != null)
+            if (pawn.Map == null)
             {
-                PokemonHeldItemHelper.SyncHeldItemPassiveHediffs(pawn, this);
-                PokemonRimTraitHelper.SyncTraitHediffs(pawn, this);
-                PokemonFusionAndFormsHelper.TickDynamicAndItemForms(pawn, this, now);
-                string curFormTex = PawnRenderNode_PokemonBody.ResolveActiveFormTexKey(pawn, this);
-                if (!string.Equals(curFormTex, this.lastRenderedFormTexKey, StringComparison.Ordinal))
+                return;
+            }
+            if (pawn.Faction != Faction.OfPlayer)
+            {
+                this.TickCombatTraitsAndForms(pawn, now, false);
+                return;
+            }
+
+            {
+                this.TickCombatTraitsAndForms(pawn, now, true);
+                if (pawn.Dead || pawn.Downed || !pawn.Spawned || pawn.Map == null)
                 {
-                    this.lastRenderedFormTexKey = curFormTex;
-                    this.animHasSheetCached = PokemonAnimAtlasCache.HasSheetFor(pawn, this);
-                    if (pawn.Drawer != null && pawn.Drawer.renderer != null)
-                    {
-                        pawn.Drawer.renderer.SetAllGraphicsDirty();
-                    }
+                    return;
                 }
+                PokemonRimTraitHelper.SyncTraitHediffs(pawn, this);
 
                 if (now >= this.nextHabitatEvalTick)
                 {
@@ -2693,135 +2797,6 @@ namespace RimPoke
                     if (hasLuckyEgg)
                     {
                         bonusXp = 4;
-                    }
-                    bool hasLeftovers = string.Equals(this.heldItemDefName, "PKC_Leftovers", StringComparison.Ordinal)
-                        || (PokemonDefOf.PKC_LeftoversBuff != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_LeftoversBuff) != null);
-                    if (hasLeftovers)
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 5f);
-                    }
-                    if (PokemonDefOf.PKC_Terrain_Grassy != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Grassy) != null)
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.5f);
-                    }
-                    if (PokemonDefOf.PKC_Terrain_Electric != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Electric) != null
-                        && PokemonDefOf.PKC_SporeSleep != null)
-                    {
-                        Hediff sleepH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SporeSleep);
-                        if (sleepH != null) pawn.health.RemoveHediff(sleepH);
-                    }
-                    if (PokemonDefOf.PKC_Terrain_Misty != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Misty) != null)
-                    {
-                        this.RemoveNegativeStatusHediff(pawn);
-                    }
-
-                    // 自动吃下携带一次性树果（文柚果半血回血 / 木子果瞬间解异常）
-                    if (string.Equals(this.heldItemDefName, "PKC_SitrusBerry", StringComparison.Ordinal)
-                        && pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent <= 0.50f)
-                    {
-                        this.heldItemDefName = "";
-                        this.TriggerUnburdenIfApplicable(pawn);
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 38f);
-                        RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
-                        FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "吃下文柚果·回血!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
-                    }
-                    else if (string.Equals(this.heldItemDefName, "PKC_LumBerry", StringComparison.Ordinal)
-                        && (this.HasAnyNegativeStatusHediff(pawn) || RimPokeMechanics.HasAnyBattleStrain(pawn)))
-                    {
-                        this.heldItemDefName = "";
-                        this.TriggerUnburdenIfApplicable(pawn);
-                        while (this.RemoveNegativeStatusHediff(pawn)) { }
-                        RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
-                        FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "吃下木子果·解除异常!", new Color(0.55f, 0.96f, 0.55f), 2.3f);
-                    }
-                    else if (string.Equals(this.heldItemDefName, "PKC_RawstBerry", StringComparison.Ordinal)
-                        && PokemonDefOf.PKC_ElementBurn != null)
-                    {
-                        Hediff burnH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElementBurn);
-                        if (burnH != null)
-                        {
-                            this.heldItemDefName = "";
-                            this.TriggerUnburdenIfApplicable(pawn);
-                            pawn.health.RemoveHediff(burnH);
-                            FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "吃下莓莓果·退烧灼伤!", new Color(0.55f, 0.96f, 0.65f), 2.3f);
-                        }
-                    }
-                    else if (string.Equals(this.heldItemDefName, "PKC_AspearBerry", StringComparison.Ordinal)
-                        && PokemonDefOf.PKC_FrostChill != null)
-                    {
-                        Hediff frostH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FrostChill);
-                        if (frostH != null)
-                        {
-                            this.heldItemDefName = "";
-                            this.TriggerUnburdenIfApplicable(pawn);
-                            pawn.health.RemoveHediff(frostH);
-                            FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "吃下利木果·融冰解冻!", new Color(1.0f, 0.92f, 0.45f), 2.3f);
-                        }
-                    }
-                    else if (string.Equals(this.heldItemDefName, "PKC_LiechiBerry", StringComparison.Ordinal)
-                        && pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent <= 0.35f)
-                    {
-                        this.heldItemDefName = "";
-                        this.TriggerUnburdenIfApplicable(pawn);
-                        if (PokemonDefOf.PKC_SwordsDanceBuff != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SwordsDanceBuff) == null)
-                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SwordsDanceBuff, pawn, null), null, null, null);
-                        if (PokemonDefOf.PKC_SpAtkUp != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkUp) == null)
-                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpAtkUp, pawn, null), null, null, null);
-                        if (PokemonDefOf.PKC_SpeedUp != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
-                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
-                        FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), pawn.Map, 1.5f);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "吃下枝荔果·危机爆发!", new Color(1.0f, 0.58f, 0.35f), 2.4f);
-                    }
-
-                    if (string.Equals(this.heldItemDefName, "PKC_BlackSludge", StringComparison.Ordinal))
-                    {
-                        if (this.HasType("毒"))
-                        {
-                            Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 7f);
-                        }
-                        else if (pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent > 0.35f
-                            && this.GetEffectiveAbilityName(pawn) != "魔法防守")
-                        {
-                            DamageInfo sludgeDmg = new DamageInfo(DamageDefOf.Blunt, 2.5f, 0f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, pawn, false, false, QualityCategory.Normal, false, false);
-                            pawn.TakeDamage(sludgeDmg);
-                        }
-                    }
-
-                    string tickAb = this.GetEffectiveAbilityName(pawn);
-                    if (tickAb == "毒疗")
-                    {
-                        Hediff toxH = pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup);
-                        Hediff badTox = PokemonDefOf.PKC_BadlyPoisoned != null ? pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_BadlyPoisoned) : null;
-                        if (toxH != null || badTox != null)
-                        {
-                            Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 9f);
-                            if (toxH != null && toxH.Severity > 0.15f) toxH.Severity = 0.15f;
-                            if (badTox != null) pawn.health.RemoveHediff(badTox);
-                        }
-                    }
-
-                    bool inBattleOrb = pawn.Drafted || (pawn.mindState != null && pawn.mindState.enemyTarget != null);
-                    if (inBattleOrb)
-                    {
-                        if (string.Equals(this.heldItemDefName, "PKC_FlameOrb", StringComparison.Ordinal)
-                            && PokemonDefOf.PKC_ElementBurn != null
-                            && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElementBurn) == null)
-                        {
-                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_ElementBurn, pawn, null), null, null, null);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "火焰宝珠·点燃毅力!", new Color(1.0f, 0.52f, 0.28f), 2.1f);
-                        }
-                        else if (string.Equals(this.heldItemDefName, "PKC_ToxicOrb", StringComparison.Ordinal)
-                            && pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup) == null)
-                        {
-                            Hediff toxOrb = HediffMaker.MakeHediff(HediffDefOf.ToxicBuildup, pawn, null);
-                            toxOrb.Severity = 0.18f;
-                            pawn.health.AddHediff(toxOrb, null, null, null);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "剧毒宝珠·注入毒素!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
-                        }
                     }
                 }
 
@@ -3044,34 +3019,7 @@ namespace RimPoke
 
                 string curAb = this.GetEffectiveAbilityName(pawn);
 
-                // 威吓特性：周围敌对目标附加 PKC_Intimidated（统一由 ApplyStatusByDefNameStatic 处理精神力/黄金之躯/不服输/好胜/唱反调/看门犬/镜甲）
-                if (curAb == "威吓" && PokemonDefOf.PKC_Intimidated != null && now >= this.nextIntimidateTick)
-                {
-                    this.nextIntimidateTick = now + 500;
-                    foreach (IntVec3 c in GenRadial.RadialCellsAround(pawn.Position, 8.0f, true))
-                    {
-                        if (!c.InBounds(pawn.Map)) continue;
-                        List<Thing> tl = c.GetThingList(pawn.Map);
-                        for (int i = 0; i < tl.Count; i++)
-                        {
-                            Pawn enemy = tl[i] as Pawn;
-                            if (enemy != null && !enemy.Dead && GenHostility.HostileTo(pawn, enemy)
-                                && enemy.health != null && enemy.health.hediffSet != null)
-                            {
-                                if (enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Intimidated) != null)
-                                {
-                                    continue;
-                                }
-                                CompPokemon eComp = enemy.TryGetComp<CompPokemon>();
-                                string eAb = eComp != null ? eComp.GetEffectiveAbilityName(enemy) : "";
-                                if (eAb == "精神力" || eAb == "黄金之躯") continue;
-                                Projectile_PokemonMove.ApplyStatusByDefNameStatic(enemy, PokemonDefOf.PKC_Intimidated.defName, pawn);
-                            }
-                        }
-                    }
-                }
-
-                // 捡拾特性：每 25000 ticks（约半天）随机拾取营地惊喜道具
+                // 捡拾特性：每 25000 ticks（约半天）随机拾取营地惊喜道具（仅玩家阵营）
                 if (curAb == "捡拾" && now >= this.nextPickupTick)
                 {
                     if (this.nextPickupTick > 0)
@@ -3080,118 +3028,294 @@ namespace RimPoke
                     }
                     this.nextPickupTick = now + 25000;
                 }
+            }
+        }
 
-                // 官方持续/天候特性运行逻辑
-                if ((curAb == "日照" || curAb == "降雨" || curAb == "扬沙" || curAb == "降雪") && now >= this.nextWeatherAbilityTick)
+        private void TickCombatTraitsAndForms(Pawn pawn, int now, bool isPlayerFaction)
+        {
+            if (pawn == null || pawn.Dead || pawn.Downed || !pawn.Spawned || pawn.Map == null) return;
+            Map map = pawn.Map;
+
+            PokemonHeldItemHelper.SyncHeldItemPassiveHediffs(pawn, this);
+            PokemonFusionAndFormsHelper.TickDynamicAndItemForms(pawn, this, now);
+            string curFormTex = PawnRenderNode_PokemonBody.ResolveActiveFormTexKey(pawn, this);
+            if (!string.Equals(curFormTex, this.lastRenderedFormTexKey, StringComparison.Ordinal))
+            {
+                this.lastRenderedFormTexKey = curFormTex;
+                this.animHasSheetCached = PokemonAnimAtlasCache.HasSheetFor(pawn, this);
+                if (pawn.Drawer != null && pawn.Drawer.renderer != null)
                 {
-                    this.nextWeatherAbilityTick = now + 15000;
-                    string targetW = curAb == "日照" ? "Clear" : (curAb == "降雨" ? "Rain" : (curAb == "扬沙" ? "Fog" : "SnowGentle"));
-                    WeatherDef wd = DefDatabase<WeatherDef>.GetNamed(targetW, false);
-                    if (wd != null && pawn.Map.weatherManager != null && pawn.Map.weatherManager.curWeather != wd)
-                    {
-                        pawn.Map.weatherManager.TransitionTo(wd);
-                    }
+                    pawn.Drawer.renderer.SetAllGraphicsDirty();
+                }
+            }
+
+            if (pawn.health != null && pawn.health.hediffSet != null)
+            {
+                bool hasLeftovers = string.Equals(this.heldItemDefName, "PKC_Leftovers", StringComparison.Ordinal)
+                    || (PokemonDefOf.PKC_LeftoversBuff != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_LeftoversBuff) != null);
+                if (hasLeftovers)
+                {
+                    Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 5f);
+                }
+                if (PokemonDefOf.PKC_Terrain_Grassy != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Grassy) != null)
+                {
+                    Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.5f);
+                }
+                if (PokemonDefOf.PKC_Terrain_Electric != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Electric) != null
+                    && PokemonDefOf.PKC_SporeSleep != null)
+                {
+                    Hediff sleepH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SporeSleep);
+                    if (sleepH != null) pawn.health.RemoveHediff(sleepH);
+                }
+                if (PokemonDefOf.PKC_Terrain_Misty != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Misty) != null)
+                {
+                    this.RemoveNegativeStatusHediff(pawn);
                 }
 
-                // 四大场地制造者特性：接敌或征召时自动展开专属场地
-                if ((curAb == "电气制造者" || curAb == "青草制造者" || curAb == "薄雾制造者" || curAb == "精神制造者")
-                    && now >= this.nextTerrainMakerTick)
+                // 自动吃下携带一次性树果（受敌方紧张感 / 人马一体封锁）
+                if (!string.IsNullOrEmpty(this.heldItemDefName) && !PokemonTraitRuntime.HasEnemyUnnerve(pawn, map))
                 {
-                    bool combatActive = pawn.Drafted || (pawn.mindState != null && pawn.mindState.enemyTarget != null);
-                    if (!combatActive)
+                    if (string.Equals(this.heldItemDefName, "PKC_SitrusBerry", StringComparison.Ordinal)
+                        && pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent <= 0.50f)
                     {
-                        foreach (IntVec3 hc in GenRadial.RadialCellsAround(pawn.Position, 14f, true))
+                        this.heldItemDefName = "";
+                        this.TriggerUnburdenIfApplicable(pawn);
+                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 38f);
+                        RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
+                        FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下文柚果·回血!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
+                    }
+                    else if (string.Equals(this.heldItemDefName, "PKC_LumBerry", StringComparison.Ordinal)
+                        && (this.HasAnyNegativeStatusHediff(pawn) || RimPokeMechanics.HasAnyBattleStrain(pawn)))
+                    {
+                        this.heldItemDefName = "";
+                        this.TriggerUnburdenIfApplicable(pawn);
+                        while (this.RemoveNegativeStatusHediff(pawn)) { }
+                        RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
+                        FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下木子果·解除异常!", new Color(0.55f, 0.96f, 0.55f), 2.3f);
+                    }
+                    else if (string.Equals(this.heldItemDefName, "PKC_RawstBerry", StringComparison.Ordinal)
+                        && PokemonDefOf.PKC_ElementBurn != null)
+                    {
+                        Hediff burnH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElementBurn);
+                        if (burnH != null)
                         {
-                            if (!hc.InBounds(pawn.Map)) continue;
-                            List<Thing> htl = hc.GetThingList(pawn.Map);
-                            for (int hi = 0; hi < htl.Count; hi++)
-                            {
-                                Pawn hp = htl[hi] as Pawn;
-                                if (hp != null && !hp.Dead && GenHostility.HostileTo(pawn, hp))
-                                {
-                                    combatActive = true;
-                                    break;
-                                }
-                            }
-                            if (combatActive) break;
+                            this.heldItemDefName = "";
+                            this.TriggerUnburdenIfApplicable(pawn);
+                            pawn.health.RemoveHediff(burnH);
+                            FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
+                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下莓莓果·退烧灼伤!", new Color(0.55f, 0.96f, 0.65f), 2.3f);
                         }
                     }
-                    if (combatActive)
+                    else if (string.Equals(this.heldItemDefName, "PKC_AspearBerry", StringComparison.Ordinal)
+                        && PokemonDefOf.PKC_FrostChill != null)
                     {
-                        this.nextTerrainMakerTick = now + 2500;
-                        if (curAb == "电气制造者" && PokemonDefOf.PKC_Terrain_Electric != null)
-                            this.ApplyTerrainAura(pawn, pawn.Map, PokemonDefOf.PKC_Terrain_Electric, "电气场地展开!", new Color(1.0f, 0.92f, 0.35f));
-                        else if (curAb == "青草制造者" && PokemonDefOf.PKC_Terrain_Grassy != null)
-                            this.ApplyTerrainAura(pawn, pawn.Map, PokemonDefOf.PKC_Terrain_Grassy, "青草场地展开!", new Color(0.45f, 0.95f, 0.45f));
-                        else if (curAb == "薄雾制造者" && PokemonDefOf.PKC_Terrain_Misty != null)
-                            this.ApplyTerrainAura(pawn, pawn.Map, PokemonDefOf.PKC_Terrain_Misty, "薄雾场地展开!", new Color(0.98f, 0.68f, 0.92f));
-                        else if (curAb == "精神制造者" && PokemonDefOf.PKC_Terrain_Psychic != null)
-                            this.ApplyTerrainAura(pawn, pawn.Map, PokemonDefOf.PKC_Terrain_Psychic, "精神场地展开!", new Color(0.85f, 0.55f, 1.0f));
+                        Hediff frostH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FrostChill);
+                        if (frostH != null)
+                        {
+                            this.heldItemDefName = "";
+                            this.TriggerUnburdenIfApplicable(pawn);
+                            pawn.health.RemoveHediff(frostH);
+                            FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
+                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下利木果·融冰解冻!", new Color(1.0f, 0.92f, 0.45f), 2.3f);
+                        }
+                    }
+                    else if (string.Equals(this.heldItemDefName, "PKC_LiechiBerry", StringComparison.Ordinal)
+                        && pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent <= 0.35f)
+                    {
+                        this.heldItemDefName = "";
+                        this.TriggerUnburdenIfApplicable(pawn);
+                        if (PokemonDefOf.PKC_SwordsDanceBuff != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SwordsDanceBuff) == null)
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SwordsDanceBuff, pawn, null), null, null, null);
+                        if (PokemonDefOf.PKC_SpAtkUp != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpAtkUp) == null)
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpAtkUp, pawn, null), null, null, null);
+                        if (PokemonDefOf.PKC_SpeedUp != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
+                        FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), map, 1.5f);
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下枝荔果·危机爆发!", new Color(1.0f, 0.58f, 0.35f), 2.4f);
                     }
                 }
 
-                // 天气速度特性（叶绿素 / 拨沙 / 拨雪 / 悠游自如）
-                if (PokemonDefOf.PKC_SpeedUp != null && pawn.Map.weatherManager != null && pawn.Map.weatherManager.curWeather != null
-                    && pawn.health != null && pawn.health.hediffSet != null
-                    && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
+                if (string.Equals(this.heldItemDefName, "PKC_BlackSludge", StringComparison.Ordinal))
                 {
-                    WeatherDef cw = pawn.Map.weatherManager.curWeather;
-                    bool speedTriggered = false;
+                    if (this.HasType("毒"))
+                    {
+                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 7f);
+                    }
+                    else if (pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent > 0.35f
+                        && this.GetEffectiveAbilityName(pawn) != "魔法防守")
+                    {
+                        DamageInfo sludgeDmg = new DamageInfo(DamageDefOf.Blunt, 2.5f, 0f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, pawn, false, false, QualityCategory.Normal, false, false);
+                        pawn.TakeDamage(sludgeDmg);
+                        if (pawn.Dead || pawn.Downed || !pawn.Spawned) return;
+                    }
+                }
+
+                bool inBattleOrb = pawn.Drafted || (pawn.mindState != null && pawn.mindState.enemyTarget != null);
+                if (inBattleOrb)
+                {
+                    if (string.Equals(this.heldItemDefName, "PKC_FlameOrb", StringComparison.Ordinal)
+                        && PokemonDefOf.PKC_ElementBurn != null
+                        && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElementBurn) == null)
+                    {
+                        pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_ElementBurn, pawn, null), null, null, null);
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "火焰宝珠·点燃毅力!", new Color(1.0f, 0.52f, 0.28f), 2.1f);
+                    }
+                    else if (string.Equals(this.heldItemDefName, "PKC_ToxicOrb", StringComparison.Ordinal)
+                        && pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup) == null)
+                    {
+                        Hediff toxOrb = HediffMaker.MakeHediff(HediffDefOf.ToxicBuildup, pawn, null);
+                        toxOrb.Severity = 0.18f;
+                        pawn.health.AddHediff(toxOrb, null, null, null);
+                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "剧毒宝珠·注入毒素!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
+                    }
+                }
+            }
+
+            string curAb = this.GetEffectiveAbilityName(pawn);
+            bool weatherSuppressed = PokemonTraitRuntime.IsWeatherSuppressed(map, pawn, null);
+
+            // 威吓特性：周围敌对目标附加 PKC_Intimidated（跳过精神力/黄金之躯，并避免对唱反调/看门犬/镜甲每 500 tick 无限刷强化）
+            if (curAb == "威吓" && PokemonDefOf.PKC_Intimidated != null && now >= this.nextIntimidateTick)
+            {
+                this.nextIntimidateTick = now + 500;
+                foreach (IntVec3 c in GenRadial.RadialCellsAround(pawn.Position, 8.0f, true))
+                {
+                    if (!c.InBounds(map)) continue;
+                    List<Thing> tl = c.GetThingList(map);
+                    for (int i = 0; i < tl.Count; i++)
+                    {
+                        Pawn enemy = tl[i] as Pawn;
+                        if (enemy != null && !enemy.Dead && !enemy.Downed && GenHostility.HostileTo(pawn, enemy)
+                            && enemy.health != null && enemy.health.hediffSet != null)
+                        {
+                            if (enemy.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Intimidated) != null)
+                            {
+                                continue;
+                            }
+                            CompPokemon eComp = enemy.TryGetComp<CompPokemon>();
+                            string eAb = eComp != null ? eComp.GetEffectiveAbilityName(enemy) : "";
+                            if (eAb == "精神力" || eAb == "黄金之躯" || eAb == "唱反调" || eAb == "看门犬" || eAb == "镜甲") continue;
+                            Projectile_PokemonMove.ApplyStatusByDefNameStatic(enemy, PokemonDefOf.PKC_Intimidated.defName, pawn);
+                        }
+                    }
+                }
+            }
+
+            // 官方持续/天候特性运行逻辑（含绯红脉动开晴天；非玩家仅在接敌时触发以免野生频繁改天气）
+            if ((curAb == "日照" || curAb == "绯红脉动" || curAb == "降雨" || curAb == "扬沙" || curAb == "降雪")
+                && !weatherSuppressed && now >= this.nextWeatherAbilityTick)
+            {
+                bool allowWeatherChange = isPlayerFaction || (pawn.mindState != null && pawn.mindState.enemyTarget != null);
+                if (allowWeatherChange)
+                {
+                    this.nextWeatherAbilityTick = now + 15000;
+                    string targetW = (curAb == "日照" || curAb == "绯红脉动") ? "Clear" : (curAb == "降雨" ? "Rain" : (curAb == "扬沙" ? "Fog" : "SnowGentle"));
+                    WeatherDef wd = DefDatabase<WeatherDef>.GetNamed(targetW, false);
+                    if (wd != null && map.weatherManager != null && map.weatherManager.curWeather != wd)
+                    {
+                        map.weatherManager.TransitionTo(wd);
+                    }
+                }
+            }
+
+            // 四大场地制造者特性：接敌或征召时自动展开专属场地
+            if ((curAb == "电气制造者" || curAb == "青草制造者" || curAb == "薄雾制造者" || curAb == "精神制造者")
+                && now >= this.nextTerrainMakerTick)
+            {
+                bool combatActive = pawn.Drafted || (pawn.mindState != null && pawn.mindState.enemyTarget != null);
+                if (!combatActive)
+                {
+                    foreach (IntVec3 hc in GenRadial.RadialCellsAround(pawn.Position, 14f, true))
+                    {
+                        if (!hc.InBounds(map)) continue;
+                        List<Thing> htl = hc.GetThingList(map);
+                        for (int hi = 0; hi < htl.Count; hi++)
+                        {
+                            Pawn hp = htl[hi] as Pawn;
+                            if (hp != null && !hp.Dead && !hp.Downed && GenHostility.HostileTo(pawn, hp))
+                            {
+                                combatActive = true;
+                                break;
+                            }
+                        }
+                        if (combatActive) break;
+                    }
+                }
+                if (combatActive)
+                {
+                    this.nextTerrainMakerTick = now + 2500;
+                    if (curAb == "电气制造者" && PokemonDefOf.PKC_Terrain_Electric != null)
+                        this.ApplyTerrainAura(pawn, map, PokemonDefOf.PKC_Terrain_Electric, "电气场地展开!", new Color(1.0f, 0.92f, 0.35f));
+                    else if (curAb == "青草制造者" && PokemonDefOf.PKC_Terrain_Grassy != null)
+                        this.ApplyTerrainAura(pawn, map, PokemonDefOf.PKC_Terrain_Grassy, "青草场地展开!", new Color(0.45f, 0.95f, 0.45f));
+                    else if (curAb == "薄雾制造者" && PokemonDefOf.PKC_Terrain_Misty != null)
+                        this.ApplyTerrainAura(pawn, map, PokemonDefOf.PKC_Terrain_Misty, "薄雾场地展开!", new Color(0.98f, 0.68f, 0.92f));
+                    else if (curAb == "精神制造者" && PokemonDefOf.PKC_Terrain_Psychic != null)
+                        this.ApplyTerrainAura(pawn, map, PokemonDefOf.PKC_Terrain_Psychic, "精神场地展开!", new Color(0.85f, 0.55f, 1.0f));
+                }
+            }
+
+            // 天气/场地速度特性（叶绿素 / 拨沙 / 拨雪 / 悠游自如 / 冲浪之尾）
+            if (PokemonDefOf.PKC_SpeedUp != null
+                && pawn.health != null && pawn.health.hediffSet != null
+                && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
+            {
+                bool speedTriggered = false;
+                if (curAb == "冲浪之尾" && PokemonTraitRuntime.IsElectricSurgeActive(pawn))
+                {
+                    speedTriggered = true;
+                }
+                else if (!weatherSuppressed && map.weatherManager != null && map.weatherManager.curWeather != null)
+                {
+                    WeatherDef cw = map.weatherManager.curWeather;
                     if (curAb == "叶绿素" && cw.rainRate < 0.05f && cw.snowRate < 0.05f
-                        && GenLocalDate.HourInteger(pawn.Map) >= 7 && GenLocalDate.HourInteger(pawn.Map) <= 18)
+                        && GenLocalDate.HourInteger(map) >= 7 && GenLocalDate.HourInteger(map) <= 18)
                         speedTriggered = true;
                     else if (curAb == "拨沙" && (cw.windSpeedFactor >= 1.20f
                         || cw.defName.IndexOf("Fog", StringComparison.OrdinalIgnoreCase) >= 0
                         || cw.defName.IndexOf("DryThunderstorm", StringComparison.OrdinalIgnoreCase) >= 0))
                         speedTriggered = true;
-                    else if (curAb == "拨雪" && (cw.snowRate > 0.05f || pawn.Position.GetTemperature(pawn.Map) <= 2f))
+                    else if (curAb == "拨雪" && (cw.snowRate > 0.05f || pawn.Position.GetTemperature(map) <= 2f))
                         speedTriggered = true;
                     else if (curAb == "悠游自如" && cw.rainRate > 0.05f)
                         speedTriggered = true;
-
-                    if (speedTriggered)
-                    {
-                        pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
-                    }
                 }
 
-                if (pawn.health != null && pawn.health.hediffSet != null)
+                if (speedTriggered)
                 {
-                    if ((curAb == "自然回复" || curAb == "蜕皮") && Rand.Chance(curAb == "蜕皮" ? 0.35f : 0.45f))
-                    {
-                        List<Hediff> hsCheck = new List<Hediff>(pawn.health.hediffSet.hediffs);
-                        for (int i = 0; i < hsCheck.Count; i++)
-                        {
-                            Hediff hh = hsCheck[i];
-                            if ((PokemonDefOf.PKC_Paralysis != null && hh.def == PokemonDefOf.PKC_Paralysis)
-                                || (PokemonDefOf.PKC_SporeSleep != null && hh.def == PokemonDefOf.PKC_SporeSleep)
-                                || (PokemonDefOf.PKC_ElementBurn != null && hh.def == PokemonDefOf.PKC_ElementBurn)
-                                || (PokemonDefOf.PKC_FrostChill != null && hh.def == PokemonDefOf.PKC_FrostChill)
-                                || hh.def == HediffDefOf.ToxicBuildup)
-                            {
-                                pawn.health.RemoveHediff(hh);
-                                break;
-                            }
-                        }
-                    }
-                    if (curAb == "再生力")
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 3.0f);
-                    }
-                    else if (curAb == "毒疗" && pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup) != null)
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 6.0f);
-                    }
-                    else if (curAb == "雨盘" && pawn.Map.weatherManager != null && pawn.Map.weatherManager.curWeather != null && pawn.Map.weatherManager.curWeather.rainRate > 0.1f)
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.0f);
-                    }
-                    else if (curAb == "冰冻之躯" && pawn.Map.weatherManager != null && pawn.Map.weatherManager.curWeather != null && pawn.Map.weatherManager.curWeather.snowRate > 0.1f)
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.0f);
-                    }
-                    PokemonTraitRuntime.TickPeriodicAura(pawn, this, now);
+                    pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
                 }
+            }
+
+            if (pawn.health != null && pawn.health.hediffSet != null)
+            {
+                if (curAb == "毒疗")
+                {
+                    Hediff toxH = pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup);
+                    Hediff badTox = PokemonDefOf.PKC_BadlyPoisoned != null ? pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_BadlyPoisoned) : null;
+                    if (toxH != null || badTox != null)
+                    {
+                        Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 9f);
+                        if (toxH != null && toxH.Severity > 0.15f) toxH.Severity = 0.15f;
+                        if (badTox != null) pawn.health.RemoveHediff(badTox);
+                    }
+                }
+                else if (curAb == "再生力")
+                {
+                    Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 3.0f);
+                }
+                else if (!weatherSuppressed && curAb == "雨盘" && map.weatherManager != null && map.weatherManager.curWeather != null && map.weatherManager.curWeather.rainRate > 0.1f)
+                {
+                    Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.0f);
+                }
+                else if (!weatherSuppressed && curAb == "冰冻之躯" && map.weatherManager != null && map.weatherManager.curWeather != null && map.weatherManager.curWeather.snowRate > 0.1f)
+                {
+                    Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.0f);
+                }
+                // 自然回复 / 蜕皮统一在 TickPeriodicAura 中结算，不再重复执行
+                PokemonTraitRuntime.TickPeriodicAura(pawn, this, now);
             }
         }
 
@@ -4192,6 +4316,12 @@ namespace RimPoke
                 PokemonAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
                 PokemonAudio.PlayCry(pawn);
                 Messages.Message(string.Format("进化之辉闪耀！{0} 爆发了【{1}】！", pawn.LabelShortCap, formLabel), pawn, MessageTypeDefOf.PositiveEvent, false);
+                if (this.GetRawEffectiveAbilityName(pawn) == "复制")
+                {
+                    this.tracedAbilityName = "";
+                    this.tracedAbilityUntilTick = 0;
+                    PokemonTraitRuntime.TryTriggerTrace(pawn, this, Find.TickManager.TicksGame);
+                }
             }
         }
 
@@ -4231,8 +4361,19 @@ namespace RimPoke
                 this.Props.baseSpA, this.Props.baseSpD, this.Props.baseSpe, this.GetTotalEv());
             sb.AppendLine();
             string effAb = this.GetEffectiveAbilityName(selfPawn);
-            string abShow = string.IsNullOrEmpty(effAb) ? "同步" : effAb;
-            string abSlotTag = (this.abilitySlot == 2 && effAb == this.abilityName) ? "[隐藏]" : "";
+            string rawAb = this.GetRawEffectiveAbilityName(selfPawn);
+            bool gasSuppressed = !string.IsNullOrEmpty(rawAb)
+                && string.IsNullOrEmpty(effAb)
+                && selfPawn != null && selfPawn.Spawned && selfPawn.Map != null
+                && PokemonTraitRuntime.HasEnemyGasSuppression(selfPawn, selfPawn.Map);
+            string abShow = gasSuppressed
+                ? (rawAb + "(被气体压制)")
+                : (string.IsNullOrEmpty(effAb) ? "同步" : effAb);
+            if (!gasSuppressed && rawAb == "复制" && effAb != "复制")
+            {
+                abShow = effAb + "(复制)";
+            }
+            string abSlotTag = (this.abilitySlot == 2 && rawAb == PokemonTraitRuntime.NormalizeAbilityName(this.abilityName)) ? "[隐藏]" : "";
             sb.AppendFormat("性格：{0} | 特性：{1}{2} | 个体：{3}",
                 PokemonNatureHelper.GetNatureTag(this.natureName),
                 abShow,

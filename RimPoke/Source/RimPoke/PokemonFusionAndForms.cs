@@ -236,7 +236,7 @@ namespace RimPoke
                 Add("arceus_" + tKey, string.Format("阿尔宙斯（{0}石板）", tCn), tCn, "",
                     1.16f, 1.16f, 1.16f, "多属性", "PKC_Ab_Judgment", "", tCn, 1.08f, tc, tKey != "normal");
                 Add("silvally_" + tKey, string.Format("银伴战兽（{0}记忆）", tCn), tCn, "",
-                    1.14f, 1.14f, 1.10f, "AR系统", "PKC_Ab_MultiAttack", "", tCn, 1.04f, tc, tKey != "normal");
+                    1.14f, 1.14f, 1.10f, "ＡＲ系统", "PKC_Ab_MultiAttack", "", tCn, 1.04f, tc, tKey != "normal");
             }
 
             // ========== 方案 C：8 种实时战斗动态变形 + 5 种环境/季节/拍档形态 ==========
@@ -381,12 +381,28 @@ namespace RimPoke
                 return spec.dynamicMoveType;
             if (abilityDefName == "PKC_Ab_TechnoBlast" && spk == "genesect" && spec != null && !string.IsNullOrEmpty(spec.dynamicMoveType))
                 return spec.dynamicMoveType;
-            if (abilityDefName == "PKC_Ab_RevelationDance" && spk == "oricorio" && spec != null && !string.IsNullOrEmpty(spec.dynamicMoveType))
-                return spec.dynamicMoveType;
+            if (abilityDefName == "PKC_Ab_RevelationDance")
+            {
+                if (spk == "oricorio" && spec != null && !string.IsNullOrEmpty(spec.dynamicMoveType))
+                    return spec.dynamicMoveType;
+                string revT1, revT2;
+                cp.GetActiveTypes(caster, out revT1, out revT2);
+                if (!string.IsNullOrEmpty(revT1))
+                    return revT1;
+            }
             if (abilityDefName == "PKC_Ab_AuraWheel" && spk == "morpeko")
                 return cp.activeSpecialForm == "morpeko_hangry" ? "恶" : "电";
             if (abilityDefName == "PKC_Ab_TeraStarstorm" && spk == "terapagos" && cp.activeSpecialForm == "terapagos_stellar")
                 return "星晶";
+
+            if (cp.GetEffectiveAbilityName(caster) == "湿润之声")
+            {
+                AbilityDef soundAd = DefDatabase<AbilityDef>.GetNamed(abilityDefName, false);
+                if (soundAd != null && PokemonTraitRuntime.IsSoundMove(soundAd.label))
+                {
+                    return "水";
+                }
+            }
 
             return defaultMoveType;
         }
@@ -804,10 +820,10 @@ namespace RimPoke
                 return;
             }
 
-            // --- 2. 基格尔德群聚变形（半血自动晋升完全体并回复部分伤势） ---
+            // --- 2. 基格尔德群聚变形（仅特性为「群聚变形」时半血自动晋升完全体并回复部分伤势） ---
             if (spk == "zygarde")
             {
-                if (hpPct <= 0.55f && cp.activeSpecialForm != "zygarde_complete")
+                if (cp.GetEffectiveAbilityName(pawn) == "群聚变形" && hpPct <= 0.55f && cp.activeSpecialForm != "zygarde_complete")
                 {
                     SetDynamicFormSilent(pawn, cp, "zygarde_complete", "★群聚变形·基格尔德完全体!", new Color(0.55f, 1.00f, 0.78f));
                     Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 35f);
@@ -905,9 +921,9 @@ namespace RimPoke
             }
             if (spk == "darmanitan")
             {
-                if (hpPct <= 0.50f)
+                if (hpPct <= 0.50f && cp.GetEffectiveAbilityName(pawn) == "达摩模式")
                     SetDynamicFormSilent(pawn, cp, "darmanitan_zen", "达摩模式·冥想爆发!", new Color(0.82f, 0.76f, 1.0f));
-                else if (cp.activeSpecialForm == "darmanitan_zen")
+                else if (hpPct > 0.50f && cp.activeSpecialForm == "darmanitan_zen")
                     SetDynamicFormSilent(pawn, cp, "", "", Color.white);
                 return;
             }
@@ -921,9 +937,10 @@ namespace RimPoke
             }
             if (spk == "eiscue")
             {
-                bool coldOrSnow = (map.weatherManager != null && map.weatherManager.curWeather != null && map.weatherManager.curWeather.snowRate > 0.05f)
+                bool weatherSuppressedEis = PokemonTraitRuntime.IsWeatherSuppressed(map, pawn, null);
+                bool coldOrSnow = (!weatherSuppressedEis && map.weatherManager != null && map.weatherManager.curWeather != null && map.weatherManager.curWeather.snowRate > 0.05f)
                     || pawn.Position.GetTemperature(map) <= 0f;
-                if (coldOrSnow && now < cp.iceFaceBrokenUntilTick)
+                if (coldOrSnow && now < cp.iceFaceBrokenUntilTick && cp.GetEffectiveAbilityName(pawn) == "结冻头")
                 {
                     cp.iceFaceBrokenUntilTick = 0;
                     SetDynamicFormSilent(pawn, cp, "eiscue_ice", "风雪重铸·结冻头再生!", new Color(0.74f, 0.96f, 1.0f));
@@ -960,17 +977,20 @@ namespace RimPoke
             if (spk == "dondozo")
             {
                 Pawn nearbyTatsu = null;
-                IReadOnlyList<Pawn> allies = map.mapPawns.SpawnedPawnsInFaction(pawn.Faction);
-                for (int i = 0; i < allies.Count; i++)
+                IReadOnlyList<Pawn> allies = PokemonTraitRuntime.SafeGetFactionPawns(map, pawn.Faction);
+                if (allies != null)
                 {
-                    Pawn ally = allies[i];
-                    if (ally == null || ally == pawn || ally.Dead || ally.Downed) continue;
-                    CompPokemon acp = ally.TryGetComp<CompPokemon>();
-                    if (acp != null && acp.Props != null && acp.Props.speciesKey == "tatsugiri"
-                        && ally.Position.DistanceToSquared(pawn.Position) <= 144f)
+                    for (int i = 0; i < allies.Count; i++)
                     {
-                        nearbyTatsu = ally;
-                        break;
+                        Pawn ally = allies[i];
+                        if (ally == null || ally == pawn || ally.Dead || ally.Downed) continue;
+                        CompPokemon acp = ally.TryGetComp<CompPokemon>();
+                        if (acp != null && acp.Props != null && acp.Props.speciesKey == "tatsugiri"
+                            && ally.Position.DistanceToSquared(pawn.Position) <= 144f)
+                        {
+                            nearbyTatsu = ally;
+                            break;
+                        }
                     }
                 }
                 if (nearbyTatsu != null && (inCombat || IsPawnInCombat(nearbyTatsu)))
@@ -1002,6 +1022,14 @@ namespace RimPoke
             // --- 9. 环境与季节自动形态 ---
             if (spk == "castform")
             {
+                if (PokemonTraitRuntime.IsWeatherSuppressed(map, pawn, null) || cp.GetEffectiveAbilityName(pawn) != "阴晴不定")
+                {
+                    if (!string.IsNullOrEmpty(cp.activeSpecialForm))
+                    {
+                        SetDynamicFormSilent(pawn, cp, "", "", Color.white);
+                    }
+                    return;
+                }
                 WeatherDef w = map.weatherManager != null ? map.weatherManager.curWeather : null;
                 float temp = pawn.Position.GetTemperature(map);
                 if ((w != null && w.snowRate > 0.05f) || temp <= 0f)
@@ -1016,24 +1044,29 @@ namespace RimPoke
             }
             if (spk == "cherrim")
             {
+                bool weatherSuppressedCh = PokemonTraitRuntime.IsWeatherSuppressed(map, pawn, null);
                 WeatherDef w = map.weatherManager != null ? map.weatherManager.curWeather : null;
-                bool sunnyDay = (w == null || (w.rainRate < 0.05f && w.snowRate < 0.05f))
+                bool sunnyDay = !weatherSuppressedCh && cp.GetEffectiveAbilityName(pawn) == "花之礼"
+                    && (w == null || (w.rainRate < 0.05f && w.snowRate < 0.05f))
                     && GenLocalDate.HourInteger(map) >= 7 && GenLocalDate.HourInteger(map) <= 18;
                 if (sunnyDay)
                 {
                     SetDynamicFormSilent(pawn, cp, "cherrim_sunshine", "花之礼·晴天绽放!", new Color(1.0f, 0.78f, 0.88f));
                     if (PokemonDefOf.PKC_FlowerGiftBuff != null)
                     {
-                        IReadOnlyList<Pawn> allies = map.mapPawns.SpawnedPawnsInFaction(pawn.Faction);
-                        for (int i = 0; i < allies.Count; i++)
+                        IReadOnlyList<Pawn> allies = PokemonTraitRuntime.SafeGetFactionPawns(map, pawn.Faction);
+                        if (allies != null)
                         {
-                            Pawn ally = allies[i];
-                            if (ally == null || ally.Dead || ally.health == null || ally.health.hediffSet == null) continue;
-                            if (ally.Position.DistanceToSquared(pawn.Position) <= 49f)
+                            for (int i = 0; i < allies.Count; i++)
                             {
-                                Hediff oldFg = ally.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FlowerGiftBuff);
-                                if (oldFg != null) ally.health.RemoveHediff(oldFg);
-                                ally.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlowerGiftBuff, ally, null), null, null, null);
+                                Pawn ally = allies[i];
+                                if (ally == null || ally.Dead || ally.health == null || ally.health.hediffSet == null) continue;
+                                if (ally.Position.DistanceToSquared(pawn.Position) <= 49f)
+                                {
+                                    Hediff oldFg = ally.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_FlowerGiftBuff);
+                                    if (oldFg != null) ally.health.RemoveHediff(oldFg);
+                                    ally.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlowerGiftBuff, ally, null), null, null, null);
+                                }
                             }
                         }
                     }
@@ -1130,23 +1163,35 @@ namespace RimPoke
             string spk = cp.Props != null ? (cp.Props.speciesKey ?? "") : "";
             int now = Find.TickManager.TicksGame;
 
-            // 冰砌鹅·结冻头：抵挡物理近战/撞击伤害一次并进入解冻头提速
-            if (spk == "eiscue" && now >= cp.iceFaceBrokenUntilTick && dinfo.Instigator != pawn)
+            // 冰砌鹅·结冻头：抵挡物理伤害一次并进入解冻头提速（遵循破格穿透；招式路径直接读取真实物理/特殊标记）
+            if (spk == "eiscue" && cp.GetEffectiveAbilityName(pawn) == "结冻头"
+                && now >= cp.iceFaceBrokenUntilTick && dinfo.Instigator != pawn)
             {
-                bool isPhysicalHit = dinfo.Def == DamageDefOf.Blunt || dinfo.Def == DamageDefOf.Cut
-                    || dinfo.Def == DamageDefOf.Stab || dinfo.Def == DamageDefOf.Scratch
-                    || dinfo.Def == DamageDefOf.Bite || dinfo.Def == DamageDefOf.Crush;
-                if (isPhysicalHit)
+                Pawn instP = dinfo.Instigator as Pawn;
+                string atkAbIce = PokemonTraitRuntime.InPokemonMoveDamage
+                    ? PokemonTraitRuntime.CurrentMoveAttackerAb
+                    : (instP != null && instP.TryGetComp<CompPokemon>() != null
+                        ? PokemonTraitRuntime.NormalizeAbilityName(instP.TryGetComp<CompPokemon>().GetEffectiveAbilityName(instP))
+                        : "");
+                if (!PokemonTraitRuntime.IsMoldBreaker(atkAbIce))
                 {
-                    cp.iceFaceBrokenUntilTick = now + 12000;
-                    absorbed = true;
-                    SetDynamicFormSilent(pawn, cp, "eiscue_noice", "结冻头碎裂·免疫物理打击!", new Color(0.78f, 0.96f, 1.0f));
-                    if (PokemonDefOf.PKC_SpeedUp != null && pawn.health != null && pawn.health.hediffSet != null
-                        && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
+                    bool isPhysicalHit = PokemonTraitRuntime.InPokemonMoveDamage
+                        ? PokemonTraitRuntime.CurrentMoveIsPhysical
+                        : (dinfo.Def == DamageDefOf.Blunt || dinfo.Def == DamageDefOf.Cut
+                            || dinfo.Def == DamageDefOf.Stab || dinfo.Def == DamageDefOf.Scratch
+                            || dinfo.Def == DamageDefOf.Bite || dinfo.Def == DamageDefOf.Crush);
+                    if (isPhysicalHit)
                     {
-                        pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
+                        cp.iceFaceBrokenUntilTick = now + 12000;
+                        absorbed = true;
+                        SetDynamicFormSilent(pawn, cp, "eiscue_noice", "结冻头碎裂·免疫物理打击!", new Color(0.78f, 0.96f, 1.0f));
+                        if (PokemonDefOf.PKC_SpeedUp != null && pawn.health != null && pawn.health.hediffSet != null
+                            && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
+                        {
+                            pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
+                        }
+                        return true;
                     }
-                    return true;
                 }
             }
 
@@ -1161,8 +1206,23 @@ namespace RimPoke
                 {
                     DamageInfo spitDmg = new DamageInfo(mode == 2 ? DamageDefOf.ElectricalBurn : DamageDefOf.Blunt,
                         18f, 0.35f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, attacker, false, false, QualityCategory.Normal, false, false);
-                    attacker.TakeDamage(spitDmg);
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, mode == 2 ? "PKC_Paralysis" : "PKC_DefDown");
+                    bool prevInMove = PokemonTraitRuntime.InPokemonMoveDamage;
+                    bool prevIsPhys = PokemonTraitRuntime.CurrentMoveIsPhysical;
+                    string prevAtkAb = PokemonTraitRuntime.CurrentMoveAttackerAb;
+                    PokemonTraitRuntime.InPokemonMoveDamage = false;
+                    PokemonTraitRuntime.CurrentMoveIsPhysical = false;
+                    PokemonTraitRuntime.CurrentMoveAttackerAb = "";
+                    try
+                    {
+                        attacker.TakeDamage(spitDmg);
+                    }
+                    finally
+                    {
+                        PokemonTraitRuntime.InPokemonMoveDamage = prevInMove;
+                        PokemonTraitRuntime.CurrentMoveIsPhysical = prevIsPhys;
+                        PokemonTraitRuntime.CurrentMoveAttackerAb = prevAtkAb;
+                    }
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, mode == 2 ? "PKC_Paralysis" : "PKC_DefDown", pawn);
                 }
             }
 

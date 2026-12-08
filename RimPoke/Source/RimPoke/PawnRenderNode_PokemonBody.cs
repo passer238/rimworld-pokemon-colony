@@ -13,7 +13,8 @@ namespace RimPoke
             if (cp == null || cp.Props == null) return false;
             string t1 = cp.Props.primaryType ?? "";
             string t2 = cp.Props.secondaryType ?? "";
-            string ab = cp.abilityName ?? "";
+            Pawn ownerPawn = cp.parent as Pawn;
+            string ab = cp.GetEffectiveAbilityName(ownerPawn);
             return t1 == "飞行" || t2 == "飞行" || t1 == "幽灵" || t2 == "幽灵"
                 || PokemonTraitRuntime.IsFloatingTrait(ab)
                 || cp.activeSpecialForm == "giratina_origin"

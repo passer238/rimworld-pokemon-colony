@@ -182,7 +182,8 @@ namespace RimPoke
             }
 
             Map map = target.Map ?? (attacker != null ? attacker.Map : null);
-            bool isRaining = map != null && map.weatherManager != null && map.weatherManager.curWeather != null
+            bool isRaining = map != null && !PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, target)
+                && map.weatherManager != null && map.weatherManager.curWeather != null
                 && map.weatherManager.curWeather.rainRate > 0.10f;
             bool isWet = HasHediff(target, PokemonDefOf.PKC_Mark_Wet) || isRaining;
             bool isChilled = HasHediff(target, PokemonDefOf.PKC_Mark_Chilled) || HasHediff(target, PokemonDefOf.PKC_FrostChill);
@@ -247,7 +248,7 @@ namespace RimPoke
         {
             if (attacker == null || map == null || !attacker.Spawned) return false;
             float radSq = rad * rad;
-            IReadOnlyList<Pawn> allies = map.mapPawns.SpawnedPawnsInFaction(attacker.Faction);
+            IReadOnlyList<Pawn> allies = PokemonTraitRuntime.SafeGetFactionPawns(map, attacker.Faction);
             if (allies == null) return false;
             for (int i = 0; i < allies.Count; i++)
             {
@@ -293,13 +294,13 @@ namespace RimPoke
                         DamageDef ddef = (other.RaceProps != null && other.RaceProps.IsMechanoid && DamageDefOf.EMP != null) ? DamageDefOf.EMP : DamageDefOf.Burn;
                         DamageInfo dinfo = new DamageInfo(ddef, arcDmg, 0f, -1f, attacker, null, null, DamageInfo.SourceCategory.ThingOrUnknown, other, false, false, QualityCategory.Normal, false, false);
                         other.TakeDamage(dinfo);
-                        if (Rand.Chance(0.35f)) Projectile_PokemonMove.ApplyStatusByDefNameStatic(other, "PKC_Paralysis");
+                        if (Rand.Chance(0.35f)) Projectile_PokemonMove.ApplyStatusByDefNameStatic(other, "PKC_Paralysis", attacker);
                         arcs++;
                     }
                 }
                 if (target != null && !target.Dead && Rand.Chance(0.45f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_Paralysis");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_Paralysis", attacker);
                 }
             }
             else if (comboTag == "融冰爆汽!")
@@ -314,9 +315,9 @@ namespace RimPoke
                 FleckMaker.ThrowSmoke(pos.ToVector3Shifted(), map, 2.2f);
                 FleckMaker.ThrowSmoke(pos.ToVector3Shifted(), map, 1.8f);
             }
-            else if (comboTag == "深度冻结!" && target != null && !target.Dead && target.stances != null && target.stances.stagger != null)
+            else if (comboTag == "深度冻结!" && target != null && !target.Dead)
             {
-                target.stances.stagger.StaggerFor(140);
+                PokemonTraitRuntime.TryApplyFlinch(target, 140, false);
             }
             else if (comboTag == "沼气爆燃!" && attacker != null && dealtDamage > 0f)
             {
@@ -338,8 +339,8 @@ namespace RimPoke
             }
             else if (comboTag == "烈焰燃尽!" && target != null && !target.Dead)
             {
-                Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_ElementBurn");
-                Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_DefDown");
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_ElementBurn", attacker);
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_DefDown", attacker);
             }
             else if (comboTag == "风暴扩散!" && attacker != null && target != null && !target.Dead)
             {
@@ -360,19 +361,19 @@ namespace RimPoke
                             Pawn other = tl[i] as Pawn;
                             if (other != null && other != target && other != attacker && !other.Dead && GenHostility.HostileTo(attacker, other))
                             {
-                                Projectile_PokemonMove.ApplyStatusByDefNameStatic(other, spreadDef);
+                                Projectile_PokemonMove.ApplyStatusByDefNameStatic(other, spreadDef, attacker);
                             }
                         }
                     }
                 }
             }
-            else if (comboTag == "精神崩裂!" && target != null && !target.Dead && target.stances != null && target.stances.stagger != null)
+            else if (comboTag == "精神崩裂!" && target != null && !target.Dead)
             {
-                target.stances.stagger.StaggerFor(75);
+                PokemonTraitRuntime.TryApplyFlinch(target, 75, false);
             }
             else if (comboTag == "圣域镇压!" && attacker != null)
             {
-                IReadOnlyList<Pawn> allies = map.mapPawns.SpawnedPawnsInFaction(attacker.Faction);
+                IReadOnlyList<Pawn> allies = PokemonTraitRuntime.SafeGetFactionPawns(map, attacker.Faction);
                 if (allies != null)
                 {
                     for (int i = 0; i < allies.Count; i++)
@@ -391,7 +392,7 @@ namespace RimPoke
                 }
                 if (target != null && !target.Dead && GenHostility.HostileTo(attacker, target))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_Intimidated");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_Intimidated", attacker);
                 }
             }
 

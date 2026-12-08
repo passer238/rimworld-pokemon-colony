@@ -26,6 +26,7 @@ namespace RimPoke
         public bool overrideIsOhko = false;
         public string overrideSpecialBehavior = "";
         public string overrideAbilityDefName = "";
+        public int overrideMetronomeCount = -1;
         private int trailTickCounter = 0;
 
         private static readonly Dictionary<string, Material> ShapeMats =
@@ -374,7 +375,7 @@ namespace RimPoke
             return RollMoveHit(attacker, null, map, accuracy, alwaysHitInWeather, false);
         }
 
-        public static bool RollMoveHit(Pawn attacker, Pawn defender, Map map, int accuracy, string alwaysHitInWeather, bool isStatusMove)
+        public static bool IsMoveAlwaysHit(Pawn attacker, Pawn defender, Map map, int accuracy, string alwaysHitInWeather)
         {
             if (accuracy <= 0)
             {
@@ -403,6 +404,34 @@ namespace RimPoke
                     return true;
                 }
             }
+            return false;
+        }
+
+        public static float ComputeRawTypeEffectiveness(string moveType, string defT1, string defT2, string atkAbility)
+        {
+            float eff = PokemonTypeChart.GetEffectiveness(moveType, defT1, defT2);
+            if ((atkAbility == "心眼" || atkAbility == "胆量")
+                && eff <= 0.01f
+                && (moveType == "一般" || moveType == "格斗")
+                && (defT1 == "幽灵" || defT2 == "幽灵"))
+            {
+                string otherType = defT1 == "幽灵" ? defT2 : defT1;
+                if (string.IsNullOrEmpty(otherType) || otherType == "幽灵")
+                {
+                    return 1.0f;
+                }
+                return PokemonTypeChart.GetEffectiveness(moveType, otherType, "");
+            }
+            return eff;
+        }
+
+        public static bool RollMoveHit(Pawn attacker, Pawn defender, Map map, int accuracy, string alwaysHitInWeather, bool isStatusMove)
+        {
+            if (IsMoveAlwaysHit(attacker, defender, map, accuracy, alwaysHitInWeather))
+            {
+                return true;
+            }
+            CompPokemon atkComp = attacker != null ? attacker.TryGetComp<CompPokemon>() : null;
             float accChance = accuracy / 100f;
             accChance *= PokemonTraitRuntime.GetAccuracyMultiplier(attacker, atkComp, defender, isStatusMove);
             if (atkComp != null)
@@ -486,11 +515,14 @@ namespace RimPoke
                 || string.Equals(defName, "PKC_BlindDaze", StringComparison.Ordinal)
                 || string.Equals(defName, "ToxicBuildup", StringComparison.Ordinal);
             string targetAb = cpCheck != null ? cpCheck.GetEffectiveAbilityName(p) : "";
-            if (targetAb == "精神力" && string.Equals(defName, "PKC_Intimidated", StringComparison.Ordinal))
+            CompPokemon atkCpCheck = attacker != null ? attacker.TryGetComp<CompPokemon>() : null;
+            string atkAbCheck = atkCpCheck != null ? atkCpCheck.GetEffectiveAbilityName(attacker) : "";
+            bool ignoreDefStatus = PokemonTraitRuntime.IsMoldBreaker(atkAbCheck);
+            if (!ignoreDefStatus && targetAb == "精神力" && string.Equals(defName, "PKC_Intimidated", StringComparison.Ordinal))
             {
                 return;
             }
-            if (targetAb == "唱反调" && isStatDown)
+            if (!ignoreDefStatus && targetAb == "唱反调" && isStatDown)
             {
                 string revDef = "PKC_SwordsDanceBuff";
                 if (string.Equals(defName, "PKC_SpAtkDown", StringComparison.Ordinal)) revDef = "PKC_SpAtkUp";
@@ -522,6 +554,7 @@ namespace RimPoke
             {
                 return;
             }
+            bool statusApplied = false;
             if (hd == HediffDefOf.ToxicBuildup)
             {
                 Hediff h = p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup);
@@ -535,13 +568,21 @@ namespace RimPoke
                 {
                     h.Severity = Mathf.Min(1f, h.Severity + 0.20f);
                 }
+                statusApplied = true;
             }
             else if (p.health.hediffSet.GetFirstHediffOfDef(hd) == null)
             {
                 p.health.AddHediff(HediffMaker.MakeHediff(hd, p, null), null, null, null);
+                statusApplied = true;
             }
 
-            if (isStatDown && (targetAb == "不服输" || targetAb == "好胜"))
+            if (statusApplied)
+            {
+                PokemonTraitRuntime.TryPropagateSynchronize(p, defName, attacker);
+            }
+
+            if (statusApplied && isStatDown && attacker != null && attacker != p
+                && GenHostility.HostileTo(p, attacker) && (targetAb == "不服输" || targetAb == "好胜"))
             {
                 HediffDef counterHd = targetAb == "不服输" ? PokemonDefOf.PKC_SwordsDanceBuff : PokemonDefOf.PKC_SpAtkUp;
                 if (counterHd != null && p.health.hediffSet.GetFirstHediffOfDef(counterHd) == null)
@@ -635,6 +676,26 @@ namespace RimPoke
             string moveName,
             float recoilRatio)
         {
+            return ComputeMoveDamage(
+                attacker, targetPawn, moveType, moveCategory, overrideBasePower, info,
+                out absorbedByAbility, suppressCritToast, abilityDefName, moveName, recoilRatio, -1
+            );
+        }
+
+        public static float ComputeMoveDamage(
+            Pawn attacker,
+            Pawn targetPawn,
+            string moveType,
+            string moveCategory,
+            float overrideBasePower,
+            TypeMoveInfo info,
+            out bool absorbedByAbility,
+            bool suppressCritToast,
+            string abilityDefName,
+            string moveName,
+            float recoilRatio,
+            int metronomeCountOverride)
+        {
             absorbedByAbility = false;
             int level = 10;
             int moveTier = 0;
@@ -650,21 +711,13 @@ namespace RimPoke
             float skinMult = 1.0f;
             if (atkComp != null)
             {
-                moveType = PokemonFusionAndFormsHelper.ResolveDynamicMoveType(attacker, atkComp, abilityDefName, moveType);
+                moveType = PokemonTraitRuntime.ResolveEffectiveMoveType(attacker, atkComp, abilityDefName, moveName, moveType, out skinMult);
                 level = atkComp.EffectiveLevel;
                 moveTier = atkComp.movePowerTier;
                 ivPot = atkComp.ivPotential;
                 isShiny = atkComp.isShiny;
                 isSpecial = atkComp.Props.isLegendary || atkComp.Props.isRareSpecial;
                 atkAbility = atkComp.GetEffectiveAbilityName(attacker);
-                if (moveType == "一般")
-                {
-                    if (atkAbility == "妖精皮肤") { moveType = "妖精"; skinMult = 1.20f; }
-                    else if (atkAbility == "飞行皮肤") { moveType = "飞行"; skinMult = 1.20f; }
-                    else if (atkAbility == "冰冻皮肤") { moveType = "冰"; skinMult = 1.20f; }
-                    else if (atkAbility == "电气皮肤") { moveType = "电"; skinMult = 1.20f; }
-                    else if (atkAbility == "龙皮肤") { moveType = "龙"; skinMult = 1.20f; }
-                }
                 stab = atkComp.HasType(moveType);
                 if (!stab && attacker.health != null && attacker.health.hediffSet != null
                     && PokemonDefOf.PKC_TransformedForm != null
@@ -693,46 +746,51 @@ namespace RimPoke
             }
 
             CompPokemon defComp = targetPawn != null ? targetPawn.TryGetComp<CompPokemon>() : null;
-            float effectiveness = 1.0f;
+            bool ignoreDef = PokemonTraitRuntime.IsMoldBreaker(atkAbility);
+            float rawTypeEffectiveness = 1.0f;
+            float defAbilityEffMult = 1.0f;
             if (moveType == "星晶")
             {
-                effectiveness = (defComp != null && defComp.IsTerastallized(targetPawn)) ? 2.0f : 1.15f;
+                rawTypeEffectiveness = (defComp != null && defComp.IsTerastallized(targetPawn)) ? 2.0f : 1.15f;
             }
             else if (defComp != null)
             {
                 string defT1, defT2;
                 defComp.GetDefenseTypes(targetPawn, out defT1, out defT2);
-                effectiveness = PokemonTypeChart.GetEffectiveness(moveType, defT1, defT2);
+                rawTypeEffectiveness = ComputeRawTypeEffectiveness(moveType, defT1, defT2, atkAbility);
                 string defAbPre = defComp.GetEffectiveAbilityName(targetPawn);
-                if ((atkAbility == "心眼" || atkAbility == "胆量") && effectiveness <= 0.01f && (moveType == "一般" || moveType == "格斗") && (defT1 == "幽灵" || defT2 == "幽灵"))
+                // 德尔塔气流与棱镜装甲不受破格无视，且不改写 rawTypeEffectiveness
+                if (defAbPre == "德尔塔气流" && rawTypeEffectiveness >= 1.9f && (defT1 == "飞行" || defT2 == "飞行") && (moveType == "电" || moveType == "冰" || moveType == "岩石"))
                 {
-                    effectiveness = 1.0f;
+                    defAbilityEffMult *= 0.5f;
                 }
-                if (defAbPre == "德尔塔气流" && effectiveness >= 1.9f && (defT1 == "飞行" || defT2 == "飞行") && (moveType == "电" || moveType == "冰" || moveType == "岩石"))
+                if (defAbPre == "棱镜装甲" && rawTypeEffectiveness >= 1.9f)
                 {
-                    effectiveness *= 0.5f;
+                    defAbilityEffMult *= 0.75f;
                 }
-                if (defAbPre == "太晶甲壳" && targetPawn.health != null && targetPawn.health.summaryHealth != null && targetPawn.health.summaryHealth.SummaryHealthPercent >= 0.95f)
+                if (!ignoreDef)
                 {
-                    effectiveness = Mathf.Min(effectiveness, 0.5f);
-                }
-                if (!PokemonTraitRuntime.IsMoldBreaker(atkAbility))
-                {
+                    if (defAbPre == "太晶甲壳" && rawTypeEffectiveness > 0.5f
+                        && targetPawn.health != null && targetPawn.health.summaryHealth != null
+                        && targetPawn.health.summaryHealth.SummaryHealthPercent >= 0.95f)
+                    {
+                        defAbilityEffMult *= (0.5f / rawTypeEffectiveness);
+                    }
                     if (defAbPre == "厚脂肪" && (moveType == "火" || moveType == "冰"))
                     {
-                        effectiveness *= 0.5f;
+                        defAbilityEffMult *= 0.5f;
                     }
                     if (defAbPre == "耐热" && moveType == "火")
                     {
-                        effectiveness *= 0.5f;
+                        defAbilityEffMult *= 0.5f;
                     }
                     if (defAbPre == "干燥皮肤" && moveType == "火")
                     {
-                        effectiveness *= 1.25f;
+                        defAbilityEffMult *= 1.25f;
                     }
-                    if ((defAbPre == "过滤" || defAbPre == "坚硬岩石" || defAbPre == "棱镜装甲") && effectiveness >= 1.9f)
+                    if ((defAbPre == "过滤" || defAbPre == "坚硬岩石") && rawTypeEffectiveness >= 1.9f)
                     {
-                        effectiveness *= 0.75f;
+                        defAbilityEffMult *= 0.75f;
                     }
                 }
             }
@@ -740,19 +798,19 @@ namespace RimPoke
             {
                 string defAbImm = defComp.GetEffectiveAbilityName(targetPawn);
                 string immNote;
-                if (PokemonTraitRuntime.CheckMoveImmunity(attacker, targetPawn, defComp, atkAbility, defAbImm, moveType, moveName, effectiveness, out immNote))
+                if (PokemonTraitRuntime.CheckMoveImmunity(attacker, targetPawn, defComp, atkAbility, defAbImm, moveType, moveName, rawTypeEffectiveness, out immNote))
                 {
                     absorbedByAbility = true;
                     return 0f;
                 }
             }
-            if (effectiveness <= 0.01f)
+            if (rawTypeEffectiveness <= 0.01f)
             {
                 return 0f;
             }
-            if (effectiveness <= 0.55f && atkAbility == "有色眼镜")
+            if (rawTypeEffectiveness <= 0.55f && atkAbility == "有色眼镜")
             {
-                effectiveness *= 1.50f;
+                defAbilityEffMult *= 1.50f;
             }
 
             float baseP = overrideBasePower > 0.1f ? overrideBasePower : info.basePower;
@@ -775,7 +833,8 @@ namespace RimPoke
                 && attacker.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_WatchPostBuff) != null) ? 1.10f : 1.0f;
             float setDmgMult = RimPokeMod.Settings.moveDamageMultiplier;
             Map map = attacker != null ? attacker.Map : null;
-            float weatherFactor = PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, targetPawn)
+            bool weatherSuppressed = PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, targetPawn);
+            float weatherFactor = weatherSuppressed
                 ? 1.0f : PokemonTypeChart.GetWeatherMultiplier(map, moveType);
             string defAbForCrit = defComp != null ? defComp.GetEffectiveAbilityName(targetPawn) : "";
             float extraCrit;
@@ -877,11 +936,15 @@ namespace RimPoke
                 string hd = atkComp.heldItemDefName;
                 string spk = atkComp.Props.speciesKey ?? "";
                 if (hd == "PKC_LifeOrb") heldDmgFactor *= 1.30f;
-                else if (hd == "PKC_ExpertBelt" && effectiveness >= 1.9f) heldDmgFactor *= 1.25f;
+                else if (hd == "PKC_ExpertBelt" && rawTypeEffectiveness >= 1.9f) heldDmgFactor *= 1.25f;
                 else if (hd == "PKC_WideLens") heldDmgFactor *= 1.10f;
-                else if (hd == "PKC_MetronomeItem" && atkComp.consecutiveMoveCount > 0)
+                else if (hd == "PKC_MetronomeItem")
                 {
-                    heldDmgFactor *= (1.0f + Mathf.Min(5, atkComp.consecutiveMoveCount) * 0.12f);
+                    int metCnt = metronomeCountOverride >= 0 ? metronomeCountOverride : atkComp.consecutiveMoveCount;
+                    if (metCnt > 0)
+                    {
+                        heldDmgFactor *= (1.0f + Mathf.Min(5, metCnt) * 0.12f);
+                    }
                 }
                 else if (hd == "PKC_SoulDew" && (spk == "latias" || spk == "latios") && (moveType == "超能力" || moveType == "龙"))
                 {
@@ -897,22 +960,22 @@ namespace RimPoke
                 {
                     heldDmgFactor *= 1.35f;
                 }
-                else if (hd == "PKC_HeatRock" && moveType == "火" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
+                else if (!weatherSuppressed && hd == "PKC_HeatRock" && moveType == "火" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
                     && map.weatherManager.curWeather.rainRate < 0.05f && GenLocalDate.HourInteger(map) >= 7 && GenLocalDate.HourInteger(map) <= 18)
                 {
                     heldDmgFactor *= 1.15f;
                 }
-                else if (hd == "PKC_DampRock" && moveType == "水" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
+                else if (!weatherSuppressed && hd == "PKC_DampRock" && moveType == "水" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
                     && map.weatherManager.curWeather.rainRate > 0.05f)
                 {
                     heldDmgFactor *= 1.15f;
                 }
-                else if (hd == "PKC_IcyRock" && moveType == "冰" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
+                else if (!weatherSuppressed && hd == "PKC_IcyRock" && moveType == "冰" && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
                     && (map.weatherManager.curWeather.snowRate > 0.05f || map.mapTemperature.OutdoorTemp <= 2f))
                 {
                     heldDmgFactor *= 1.15f;
                 }
-                else if (hd == "PKC_SmoothRock" && (moveType == "岩石" || moveType == "地面" || moveType == "钢")
+                else if (!weatherSuppressed && hd == "PKC_SmoothRock" && (moveType == "岩石" || moveType == "地面" || moveType == "钢")
                     && map != null && map.weatherManager != null && map.weatherManager.curWeather != null
                     && map.weatherManager.curWeather.windSpeedFactor >= 1.2f)
                 {
@@ -943,8 +1006,8 @@ namespace RimPoke
                 }
             }
 
-            float brainForceFactor = (atkAbility == "脑核之力" && effectiveness >= 1.9f) ? 1.30f : 1.0f;
-            float megaContactFactor = (atkAbility == "硬爪" || atkAbility == "亲子爱") ? 1.25f : 1.0f;
+            float brainForceFactor = (atkAbility == "脑核之力" && rawTypeEffectiveness >= 1.9f) ? 1.30f : 1.0f;
+            float megaContactFactor = (atkAbility == "硬爪") ? 1.25f : 1.0f;
             float v54TraitFactor = 1.0f;
             if (atkAbility == "火焰鬃毛" && moveType == "火") v54TraitFactor *= 1.50f;
             if (atkAbility == "一猩一意" && isPhysical) v54TraitFactor *= 1.40f;
@@ -956,7 +1019,7 @@ namespace RimPoke
             if (defComp != null)
             {
                 string defAb2 = defComp.GetEffectiveAbilityName(targetPawn);
-                if (defAb2 == "波导防护" && isPhysical) v54TraitFactor *= 0.50f;
+                if (!ignoreDef && defAb2 == "波导防护" && isPhysical) v54TraitFactor *= 0.50f;
                 if (defAb2 == "面影辉映") v54TraitFactor *= 0.82f;
                 if (defAb2 == "群聚变形" && targetPawn.health != null && targetPawn.health.summaryHealth != null && targetPawn.health.summaryHealth.SummaryHealthPercent <= 0.50f) v54TraitFactor *= 0.72f;
                 if (defAb2 == "灾祸之简" && isPhysical) v54TraitFactor *= 0.75f;
@@ -965,17 +1028,20 @@ namespace RimPoke
             if (atkAbility == "灾祸之剑" && isPhysical) v54TraitFactor *= 1.25f;
             if (atkComp != null && attacker != null && attacker.Map != null && attacker.Spawned)
             {
-                IReadOnlyList<Pawn> nearbyAllies = attacker.Map.mapPawns.SpawnedPawnsInFaction(attacker.Faction);
-                for (int ai = 0; ai < nearbyAllies.Count; ai++)
+                IReadOnlyList<Pawn> nearbyAllies = PokemonTraitRuntime.SafeGetFactionPawns(attacker.Map, attacker.Faction);
+                if (nearbyAllies != null)
                 {
-                    Pawn ally = nearbyAllies[ai];
-                    if (ally == null || ally == attacker || ally.Dead || !ally.Spawned) continue;
-                    if (ally.Position.DistanceToSquared(attacker.Position) > 25) continue;
-                    CompPokemon ac = ally.TryGetComp<CompPokemon>();
-                    if (ac != null && ac.GetEffectiveAbilityName(ally) == "能量点")
+                    for (int ai = 0; ai < nearbyAllies.Count; ai++)
                     {
-                        v54TraitFactor *= 1.25f;
-                        break;
+                        Pawn ally = nearbyAllies[ai];
+                        if (ally == null || ally == attacker || ally.Dead || !ally.Spawned) continue;
+                        if (ally.Position.DistanceToSquared(attacker.Position) > 25) continue;
+                        CompPokemon ac = ally.TryGetComp<CompPokemon>();
+                        if (ac != null && ac.GetEffectiveAbilityName(ally) == "能量点")
+                        {
+                            v54TraitFactor *= 1.25f;
+                            break;
+                        }
                     }
                 }
             }
@@ -1011,7 +1077,7 @@ namespace RimPoke
                 * dynamaxMult * shinyFactor * specialFactor
                 * typeBoostFactor * wallDefFactor * terrainFactor * heldDmgFactor * watchPostFactor
                 * trainerSynergyFactor * mechCounterFactor * insectCounterFactor * comboFactor * terrainLightFactor
-                * squadDmgFactor * squadDefFactor * setDmgMult * effectiveness;
+                * squadDmgFactor * squadDefFactor * setDmgMult * rawTypeEffectiveness * defAbilityEffMult;
         }
 
         public static void ApplyElementalEnvironmentEffect(Pawn attacker, Pawn targetPawn, IntVec3 pos, Map map, string moveType, float power)
@@ -1148,24 +1214,33 @@ namespace RimPoke
             }
 
             CompPokemon atkComp = attacker != null ? attacker.TryGetComp<CompPokemon>() : null;
-            string moveType = this.overrideMoveType;
-            if (string.IsNullOrEmpty(moveType) && atkComp != null)
+            string rawMoveType = this.overrideMoveType;
+            if (string.IsNullOrEmpty(rawMoveType) && atkComp != null)
             {
-                moveType = string.IsNullOrEmpty(atkComp.Props.primaryType) ? "一般" : atkComp.Props.primaryType;
+                rawMoveType = string.IsNullOrEmpty(atkComp.Props.primaryType) ? "一般" : atkComp.Props.primaryType;
             }
-            if (string.IsNullOrEmpty(moveType))
+            if (string.IsNullOrEmpty(rawMoveType))
             {
-                moveType = "一般";
+                rawMoveType = "一般";
             }
+            float outerSkinMult;
+            string rawShownName = !string.IsNullOrEmpty(this.overrideMoveName) ? this.overrideMoveName : "";
+            string moveType = atkComp != null
+                ? PokemonTraitRuntime.ResolveEffectiveMoveType(attacker, atkComp, this.overrideAbilityDefName, rawShownName, rawMoveType, out outerSkinMult)
+                : rawMoveType;
 
             TypeMoveInfo info = PokemonTypeChart.GetTypeMoveInfo(moveType);
             string shownMoveName = !string.IsNullOrEmpty(this.overrideMoveName) ? this.overrideMoveName : info.moveName;
             Pawn targetPawn = hitThing as Pawn;
             CompPokemon defComp = targetPawn != null ? targetPawn.TryGetComp<CompPokemon>() : null;
+            string impAtkAb = atkComp != null ? atkComp.GetEffectiveAbilityName(attacker) : "";
+            string impDefAb = defComp != null ? defComp.GetEffectiveAbilityName(targetPawn) : "";
+            bool weatherSuppressed = PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, targetPawn);
 
             // 命中率与天气必中判定（接入无防守/复眼/奇迹皮肤/蹒跚）
             bool isStatusMoveImpact = string.Equals(this.overrideMoveCategory, "Status", StringComparison.Ordinal);
-            if (!RollMoveHit(attacker, targetPawn, map, this.overrideAccuracy, this.overrideAlwaysHitWeather, isStatusMoveImpact))
+            bool alwaysHit = IsMoveAlwaysHit(attacker, targetPawn, map, this.overrideAccuracy, this.overrideAlwaysHitWeather);
+            if (!alwaysHit && !RollMoveHit(attacker, targetPawn, map, this.overrideAccuracy, this.overrideAlwaysHitWeather, isStatusMoveImpact))
             {
                 if (map != null && pos.InBounds(map))
                 {
@@ -1175,10 +1250,46 @@ namespace RimPoke
                 return;
             }
 
+            // 闪避判定前移至 ComputeMoveDamage 之前，避免闪避后仍触发属性吸收回血/加 Buff；必中招式豁免闪避
+            if (!alwaysHit && defComp != null)
+            {
+                bool ignoreDefDodge = PokemonTraitRuntime.IsMoldBreaker(impAtkAb);
+                if (!ignoreDefDodge && !weatherSuppressed && map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
+                {
+                    WeatherDef cwImp = map.weatherManager.curWeather;
+                    bool snowDodge = (impDefAb == "雪隐") && (cwImp.snowRate > 0.05f || (pos.InBounds(map) && pos.GetTemperature(map) <= 2f));
+                    bool sandDodge = (impDefAb == "沙隐") && (cwImp.windSpeedFactor >= 1.20f
+                        || cwImp.defName.IndexOf("Fog", StringComparison.OrdinalIgnoreCase) >= 0
+                        || cwImp.defName.IndexOf("DryThunderstorm", StringComparison.OrdinalIgnoreCase) >= 0);
+                    if ((snowDodge || sandDodge) && Rand.Chance(0.20f))
+                    {
+                        if (pos.InBounds(map))
+                        {
+                            MoteMaker.ThrowText(pos.ToVector3Shifted(), map, snowDodge ? "雪隐·闪避!" : "沙隐·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
+                        }
+                        base.Impact(hitThing, blockedByShield);
+                        return;
+                    }
+                }
+                float envSquadDodge = PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(targetPawn, map)
+                    + PokemonSquadSynergyHelper.GetSquadDodgeBonus(targetPawn);
+                if (envSquadDodge > 0.01f && Rand.Chance(Mathf.Min(0.45f, envSquadDodge)))
+                {
+                    if (pos.InBounds(map))
+                    {
+                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "地形身法·闪避!", new Color(0.75f, 0.88f, 1.0f), 2.0f);
+                    }
+                    base.Impact(hitThing, blockedByShield);
+                    return;
+                }
+            }
+
             bool absorbedByAbility = false;
+            // 传入 rawMoveType，确保 ComputeMoveDamage 内部通过 ResolveEffectiveMoveType 保留皮肤 1.20x 倍率且不重复叠加
             float singleDamage = ComputeMoveDamage(
-                attacker, targetPawn, moveType, this.overrideMoveCategory, this.overrideBasePower, info,
-                out absorbedByAbility, false, this.overrideAbilityDefName, shownMoveName, this.overrideRecoilRatio
+                attacker, targetPawn, rawMoveType, this.overrideMoveCategory, this.overrideBasePower, info,
+                out absorbedByAbility, false, this.overrideAbilityDefName, shownMoveName, this.overrideRecoilRatio,
+                this.overrideMetronomeCount
             );
             string evalComboTag;
             bool evalDreamHeal;
@@ -1210,44 +1321,17 @@ namespace RimPoke
             }
 
             float effectiveness = 1.0f;
-            if (defComp != null)
+            if (moveType == "星晶")
+            {
+                effectiveness = (defComp != null && defComp.IsTerastallized(targetPawn)) ? 2.0f : 1.15f;
+            }
+            else if (defComp != null)
             {
                 string impT1, impT2;
                 defComp.GetDefenseTypes(targetPawn, out impT1, out impT2);
-                effectiveness = PokemonTypeChart.GetEffectiveness(moveType, impT1, impT2);
-                string impAtkAb = atkComp != null ? atkComp.GetEffectiveAbilityName(attacker) : "";
-                string impDefAb = defComp.GetEffectiveAbilityName(targetPawn);
-                bool noGuardBypass = (impAtkAb == "无防守" || impDefAb == "无防守");
-                if (!noGuardBypass && map != null && map.weatherManager != null && map.weatherManager.curWeather != null)
-                {
-                    WeatherDef cwImp = map.weatherManager.curWeather;
-                    bool snowDodge = (impDefAb == "雪隐") && (cwImp.snowRate > 0.05f || (pos.InBounds(map) && pos.GetTemperature(map) <= 2f));
-                    bool sandDodge = (impDefAb == "沙隐") && (cwImp.windSpeedFactor >= 1.20f
-                        || cwImp.defName.IndexOf("Fog", StringComparison.OrdinalIgnoreCase) >= 0
-                        || cwImp.defName.IndexOf("DryThunderstorm", StringComparison.OrdinalIgnoreCase) >= 0);
-                    if ((snowDodge || sandDodge) && Rand.Chance(0.20f))
-                    {
-                        if (pos.InBounds(map))
-                        {
-                            MoteMaker.ThrowText(pos.ToVector3Shifted(), map, snowDodge ? "雪隐·闪避!" : "沙隐·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
-                        }
-                        base.Impact(hitThing, blockedByShield);
-                        return;
-                    }
-                }
-                float envSquadDodge = noGuardBypass ? 0f : (PokemonElementalComboHelper.GetTerrainAndLightDodgeBonus(targetPawn, map)
-                    + PokemonSquadSynergyHelper.GetSquadDodgeBonus(targetPawn));
-                if (envSquadDodge > 0.01f && Rand.Chance(Mathf.Min(0.45f, envSquadDodge)))
-                {
-                    if (pos.InBounds(map))
-                    {
-                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "地形身法·闪避!", new Color(0.75f, 0.88f, 1.0f), 2.0f);
-                    }
-                    base.Impact(hitThing, blockedByShield);
-                    return;
-                }
+                effectiveness = ComputeRawTypeEffectiveness(moveType, impT1, impT2, impAtkAb);
             }
-            float weatherFactor = PokemonTraitRuntime.IsWeatherSuppressed(map, attacker, targetPawn)
+            float weatherFactor = weatherSuppressed
                 ? 1.0f : PokemonTypeChart.GetWeatherMultiplier(map, moveType);
 
             int hitCount = RollHitCount(this.overrideHitCountMin, this.overrideHitCountMax);
@@ -1272,7 +1356,7 @@ namespace RimPoke
                     falseSwipeSpared = true;
                     if (!targetPawn.Downed && PokemonDefOf.PKC_SporeSleep != null)
                     {
-                        ApplyStatusByDefNameStatic(targetPawn, PokemonDefOf.PKC_SporeSleep.defName);
+                        ApplyStatusByDefNameStatic(targetPawn, PokemonDefOf.PKC_SporeSleep.defName, attacker);
                     }
                     if (map != null && pos.InBounds(map))
                     {
@@ -1286,6 +1370,7 @@ namespace RimPoke
             }
 
             if (singleDamage > 0f && defComp != null && effectiveness >= 1.9f
+                && !PokemonTraitRuntime.HasEnemyUnnerve(targetPawn, map)
                 && string.Equals(PokemonHeldItemHelper.GetResistBerryElement(defComp.heldItemDefName), moveType, StringComparison.Ordinal))
             {
                 singleDamage *= 0.50f;
@@ -1297,6 +1382,8 @@ namespace RimPoke
                 }
             }
 
+            bool isPhysicalMoveImpact = string.Equals(this.overrideMoveCategory, "Physical", StringComparison.Ordinal);
+            bool wasTargetDowned = targetPawn != null && targetPawn.Downed;
             float totalDealt = 0f;
             if (singleDamage > 0f)
             {
@@ -1319,8 +1406,86 @@ namespace RimPoke
                         this.intendedTarget.Thing,
                         true, true, QualityCategory.Normal, true, false
                     );
-                    hitThing.TakeDamage(dinfo);
+                    PokemonTraitRuntime.ApplyPokemonMoveDamage(hitThing, dinfo, isPhysicalMoveImpact, impAtkAb);
                     totalDealt += singleDamage;
+                }
+                // 亲子爱：单目标单段攻击招式命中后追加一次 35% 威力的真实二段追击（不计入 totalDealt，不重复触发吸血、反伤、贝壳铃、异常与畏缩）
+                if (!isFalseSwipe && !this.overrideIsOhko && hitCount == 1
+                    && atkComp != null && attacker != null && !attacker.Dead
+                    && atkComp.GetEffectiveAbilityName(attacker) == "亲子爱"
+                    && !hitThing.Destroyed && (targetPawn == null || !targetPawn.Dead))
+                {
+                    float secondDmg = singleDamage * 0.35f;
+                    if (secondDmg > 0.1f)
+                    {
+                        DamageInfo dinfo2 = new DamageInfo(
+                            ddef,
+                            secondDmg,
+                            0.35f,
+                            this.ExactRotation.eulerAngles.y,
+                            this.launcher,
+                            null,
+                            this.equipmentDef,
+                            DamageInfo.SourceCategory.ThingOrUnknown,
+                            this.intendedTarget.Thing,
+                            true, true, QualityCategory.Normal, true, false
+                        );
+                        PokemonTraitRuntime.ApplyPokemonMoveDamage(hitThing, dinfo2, isPhysicalMoveImpact, impAtkAb);
+                        if (map != null && pos.InBounds(map))
+                        {
+                            MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "亲子爱·二段追击!", new Color(1.0f, 0.80f, 0.45f), 2.0f);
+                        }
+                    }
+                }
+            }
+
+            // 清除之烟 / 高速旋转：单目标命中后仅清除目标正面增益与壁垒（不误清敌方入场减速）；高速旋转额外清扫施法者周围场地陷阱
+            if (totalDealt > 0f && string.Equals(this.overrideSpecialBehavior, "clear_effects", StringComparison.Ordinal))
+            {
+                if (targetPawn != null && !targetPawn.Dead)
+                {
+                    CompAbilityEffect_PokemonMove.ClearPositiveBuffsOnly(targetPawn);
+                    if (map != null && pos.InBounds(map))
+                    {
+                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·清除增益!", info.textColor, 2.0f);
+                    }
+                }
+                if (string.Equals(this.overrideAbilityDefName, "PKC_Ab_RapidSpin", StringComparison.Ordinal)
+                    && attacker != null && !attacker.Dead && attacker.Spawned && map != null)
+                {
+                    int clearedHz = 0;
+                    foreach (IntVec3 hc in GenRadial.RadialCellsAround(attacker.Position, 2.2f, true))
+                    {
+                        if (!hc.InBounds(map)) continue;
+                        List<Thing> htl = new List<Thing>(hc.GetThingList(map));
+                        for (int hi = 0; hi < htl.Count; hi++)
+                        {
+                            Building_FieldHazard hz = htl[hi] as Building_FieldHazard;
+                            if (hz != null && !hz.Destroyed)
+                            {
+                                hz.Destroy(DestroyMode.Vanish);
+                                clearedHz++;
+                            }
+                        }
+                    }
+                    if (attacker.health != null && attacker.health.hediffSet != null)
+                    {
+                        List<Hediff> ahs = new List<Hediff>(attacker.health.hediffSet.hediffs);
+                        for (int ai = 0; ai < ahs.Count; ai++)
+                        {
+                            Hediff ah = ahs[ai];
+                            if (ah != null && ((PokemonDefOf.PKC_EntryHazardDebuff != null && ah.def == PokemonDefOf.PKC_EntryHazardDebuff)
+                                || (PokemonDefOf.PKC_RootSnare != null && ah.def == PokemonDefOf.PKC_RootSnare)))
+                            {
+                                attacker.health.RemoveHediff(ah);
+                                clearedHz++;
+                            }
+                        }
+                    }
+                    if (clearedHz > 0 && attacker.Position.InBounds(map))
+                    {
+                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, "高速旋转·清障脱困!", new Color(0.75f, 0.95f, 1.0f), 2.0f);
+                    }
                 }
             }
 
@@ -1346,14 +1511,9 @@ namespace RimPoke
                 float flinchChance = string.Equals(atkComp.heldItemDefName, "PKC_KingsRock", StringComparison.Ordinal)
                     ? 0.15f
                     : (string.Equals(atkComp.heldItemDefName, "PKC_RazorFang", StringComparison.Ordinal) ? 0.12f : 0f);
-                string flinchTargetAb = defComp != null ? defComp.GetEffectiveAbilityName(targetPawn) : "";
-                if (flinchChance > 0f && flinchTargetAb != "精神力" && Rand.Chance(flinchChance) && targetPawn.stances != null && targetPawn.stances.stagger != null)
+                if (flinchChance > 0f && Rand.Chance(flinchChance))
                 {
-                    targetPawn.stances.stagger.StaggerFor(85);
-                    if (map != null && pos.InBounds(map))
-                    {
-                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "畏缩硬直!", new Color(1.0f, 0.85f, 0.45f), 2.0f);
-                    }
+                    PokemonTraitRuntime.TryApplyFlinch(targetPawn, 85, true);
                 }
             }
 
@@ -1431,8 +1591,12 @@ namespace RimPoke
             }
             if (atkComp != null && targetPawn != null && totalDealt > 0f)
             {
-                bool isProjectileMelee = attacker != null && attacker.Position.DistanceToSquared(targetPawn.Position) <= 6.5f;
-                PokemonTraitRuntime.OnDealDamagePost(attacker, atkComp, targetPawn, totalDealt, isProjectileMelee);
+                bool isProjectileMelee = isPhysicalMoveImpact && attacker != null && attacker.Position.DistanceToSquared(targetPawn.Position) <= 6.5f;
+                PokemonTraitRuntime.OnDealDamagePost(attacker, atkComp, targetPawn, totalDealt, isProjectileMelee, wasTargetDowned);
+            }
+            if (defComp != null && targetPawn != null && totalDealt > 0f)
+            {
+                PokemonTraitRuntime.OnHitByElementalMove(attacker, targetPawn, defComp, moveType, isPhysicalMoveImpact, totalDealt);
             }
 
             if (string.Equals(this.overrideSpecialBehavior, "payday", StringComparison.Ordinal)
@@ -1462,7 +1626,7 @@ namespace RimPoke
                     this.overrideAbilityDefName,
                     shownMoveName,
                     this.overrideMoveCategory,
-                    this.overrideMoveType,
+                    moveType,
                     info,
                     effectiveness
                 );
@@ -1479,10 +1643,6 @@ namespace RimPoke
 
             if (atkComp != null && attacker != null && !attacker.Dead)
             {
-                if (atkComp.GetEffectiveAbilityName(attacker) == "加速")
-                {
-                    ApplyStatusByDefNameStatic(attacker, "PKC_SpeedUp");
-                }
                 if (totalDealt > 0f && map != null && pos.InBounds(map)
                     && PokemonDefOf.PKC_Dynamaxed != null && attacker.health != null && attacker.health.hediffSet != null
                     && attacker.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Dynamaxed) != null)
@@ -1497,12 +1657,11 @@ namespace RimPoke
                     attacker, targetPawn, pos, map, moveType, this.overrideAbilityDefName, totalDealt, evalComboTag, evalDreamHeal);
                 PokemonElementalComboHelper.TryDamageEnemyCoverAt(attacker, pos, map, moveType, singleDamage);
             }
-            if (atkComp != null && attacker != null && attacker.Faction == Faction.OfPlayer && totalDealt > 0f)
+            if (atkComp != null && attacker != null && totalDealt > 0f)
             {
-                atkComp.AddExperience(6, true);
-                if (targetPawn != null && (targetPawn.Dead || targetPawn.Downed))
+                bool justDefeated = targetPawn != null && !wasTargetDowned && (targetPawn.Dead || targetPawn.Downed);
+                if (justDefeated && !attacker.Dead)
                 {
-                    atkComp.GrantEvFromDefeated(targetPawn);
                     string killAtkAb = atkComp.GetEffectiveAbilityName(attacker);
                     if (killAtkAb == "自信过度")
                     {
@@ -1519,11 +1678,19 @@ namespace RimPoke
                         }
                     }
                     atkComp.TryAutoAwakenBattleBondOnKill(attacker);
-                    RimPokeMechanics.TryDarkTypePickpocketLoot(attacker, targetPawn, map);
                 }
-                if (this.overrideBasePower >= 80f)
+                if (attacker.Faction == Faction.OfPlayer)
                 {
-                    RimPokeMechanics.TryInflictBattleStrain(attacker, atkComp, true);
+                    atkComp.AddExperience(6, true);
+                    if (justDefeated)
+                    {
+                        atkComp.GrantEvFromDefeated(targetPawn);
+                        RimPokeMechanics.TryDarkTypePickpocketLoot(attacker, targetPawn, map);
+                    }
+                    if (this.overrideBasePower >= 22f)
+                    {
+                        RimPokeMechanics.TryInflictBattleStrain(attacker, atkComp, true);
+                    }
                 }
             }
             if (defComp != null && targetPawn != null && !targetPawn.Dead && targetPawn.Faction == Faction.OfPlayer && totalDealt > 0f)
@@ -1661,7 +1828,7 @@ namespace RimPoke
             if (PokemonDefOf.PKC_CastElementalMove == null) return null;
             if (Find.TickManager.TicksGame < comp.nextMoveTick) return null;
 
-            Pawn bestTarget = this.FindNearestEnemy(pawn, 6.0f, 15.0f * 15.0f);
+            Pawn bestTarget = this.FindNearestEnemy(pawn, 0f, 15.0f * 15.0f);
             if (bestTarget == null) return null;
             return JobMaker.MakeJob(PokemonDefOf.PKC_CastElementalMove, bestTarget);
         }
@@ -1693,9 +1860,7 @@ namespace RimPoke
             bool isTaunted = PokemonDefOf.PKC_Taunted != null && pawn.health != null && pawn.health.hediffSet != null
                 && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Taunted) != null;
             bool blockStatus = isTaunted || (comp != null && string.Equals(comp.heldItemDefName, "PKC_AssaultVest", StringComparison.Ordinal));
-            bool onWatchPost = PokemonDefOf.PKC_WatchPostBuff != null && pawn.health != null && pawn.health.hediffSet != null
-                && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_WatchPostBuff) != null;
-            float rangeMult = onWatchPost ? 1.20f : 1.0f;
+            float rangeMult = 1.0f;
             float hpPct = pawn.health != null && pawn.health.summaryHealth != null
                 ? pawn.health.summaryHealth.SummaryHealthPercent
                 : 1.0f;
@@ -1736,14 +1901,24 @@ namespace RimPoke
                         CompAbilityEffect_PokemonMove eff = ab.CompOfType<CompAbilityEffect_PokemonMove>();
                         if (eff != null && (eff.Props.moveKind == "heal" || eff.Props.specialBehavior == "cleanse_heal"))
                         {
-                            return ab.GetJob(new LocalTargetInfo(chosenHealTarget), LocalTargetInfo.Invalid);
+                            if (eff.Props.specialBehavior == "rest" && (chosenHealTarget != pawn || hpPct >= 0.65f))
+                            {
+                                continue;
+                            }
+                            Pawn finalHealTarget = ab.def.targetRequired ? chosenHealTarget : pawn;
+                            if (!ab.def.targetRequired && chosenHealTarget != pawn && eff.Props.moveKind == "heal" && hpPct >= 0.82f)
+                            {
+                                // 自身目标型纯单体治疗不用于给满血自己奶队友（cleanse_heal 群体解异常允许放）
+                                if (eff.Props.specialBehavior != "cleanse_heal" && eff.Props.aoeRadius <= 0.1f) continue;
+                            }
+                            return ab.GetJob(new LocalTargetInfo(finalHealTarget), LocalTargetInfo.Invalid);
                         }
                     }
                 }
             }
 
             float maxFind = 16.0f * rangeMult;
-            Pawn bestTarget = this.FindNearestEnemy(pawn, 4.0f, maxFind * maxFind);
+            Pawn bestTarget = this.FindNearestEnemy(pawn, 0f, maxFind * maxFind);
             if (bestTarget == null)
             {
                 return null;
@@ -1780,6 +1955,10 @@ namespace RimPoke
             bool isTeraActive = comp != null && comp.IsTerastallized(pawn);
             string teraType = comp != null ? comp.GetTeraType() : "";
 
+            string aiAtkAb = comp != null ? comp.GetEffectiveAbilityName(pawn) : "";
+            string aiDefAb = tComp != null ? tComp.GetEffectiveAbilityName(bestTarget) : "";
+            bool aiWeatherSuppressed = PokemonTraitRuntime.IsWeatherSuppressed(pawn.Map, pawn, bestTarget);
+
             for (int i = 0; i < abilities.Count; i++)
             {
                 Ability ab = abilities[i];
@@ -1788,6 +1967,9 @@ namespace RimPoke
                 CompAbilityEffect_PokemonMove eff = ab.CompOfType<CompAbilityEffect_PokemonMove>();
                 if (eff == null) continue;
                 string mk = eff.Props.moveKind ?? "single";
+                string spec = eff.Props.specialBehavior ?? "";
+                // 杜绝 AI 主动释放自爆/牺牲技与无效果水溅跃
+                if (spec == "selfdestruct" || spec == "splash") continue;
                 if (blockStatus && string.Equals(eff.Props.moveCategory, "Status", StringComparison.Ordinal)) continue;
                 if (mk != "single" && mk != "aoe" && mk != "status") continue;
 
@@ -1795,18 +1977,36 @@ namespace RimPoke
                 float dSq = (bestTarget.Position - pawn.Position).LengthHorizontalSquared;
                 if (dSq > range * range) continue;
 
+                string aiMoveName = ab.def.label ?? "";
+                float aiSkinMult = 1.0f;
+                string effMoveType = comp != null
+                    ? PokemonTraitRuntime.ResolveEffectiveMoveType(pawn, comp, ab.def.defName, aiMoveName, eff.Props.moveType, out aiSkinMult)
+                    : eff.Props.moveType;
+
                 float mult = 1.0f;
-                if (tComp != null)
+                if (effMoveType == "星晶")
+                {
+                    mult = (tComp != null && tComp.IsTerastallized(bestTarget)) ? 2.0f : 1.15f;
+                }
+                else if (tComp != null)
                 {
                     string dt1, dt2;
                     tComp.GetDefenseTypes(bestTarget, out dt1, out dt2);
-                    mult = PokemonTypeChart.GetEffectiveness(eff.Props.moveType, dt1, dt2);
+                    mult = Projectile_PokemonMove.ComputeRawTypeEffectiveness(effMoveType, dt1, dt2, aiAtkAb);
                 }
-                if (mult <= 0.01f && mk != "status") continue;
+                bool isDamagingMove = mk != "status" && !string.Equals(eff.Props.moveCategory, "Status", StringComparison.Ordinal);
+                if (isDamagingMove)
+                {
+                    if (mult <= 0.01f) continue;
+                    if (tComp != null && PokemonTraitRuntime.IsMoveImmuneReadOnly(bestTarget, tComp, aiAtkAb, aiDefAb, effMoveType, aiMoveName, mult))
+                    {
+                        continue;
+                    }
+                }
 
                 float stab = 1.0f;
-                bool baseStab = comp != null && comp.HasType(eff.Props.moveType);
-                if (isTeraActive && string.Equals(teraType, eff.Props.moveType, StringComparison.Ordinal))
+                bool baseStab = comp != null && comp.HasType(effMoveType);
+                if (isTeraActive && string.Equals(teraType, effMoveType, StringComparison.Ordinal))
                 {
                     stab = baseStab ? 1.60f : 1.35f;
                 }
@@ -1814,30 +2014,29 @@ namespace RimPoke
                 {
                     stab = 1.25f;
                 }
-                float wMult = PokemonTypeChart.GetWeatherMultiplier(pawn.Map, eff.Props.moveType);
+                float wMult = aiWeatherSuppressed ? 1.0f : PokemonTypeChart.GetWeatherMultiplier(pawn.Map, effMoveType);
                 float baseP = eff.Props.powerOverride > 0f ? eff.Props.powerOverride
-                    : (mk == "status" ? 13f : PokemonTypeChart.GetTypeMoveInfo(eff.Props.moveType).basePower);
+                    : (mk == "status" ? 13f : PokemonTypeChart.GetTypeMoveInfo(effMoveType).basePower);
                 bool isPhys = string.Equals(eff.Props.moveCategory, "Physical", StringComparison.Ordinal);
                 float statMult = comp != null ? comp.GetStatRatioForDamage(isPhys, tComp) : 1.0f;
                 float aoeBonus = mk == "aoe" ? 1.35f : 1.0f;
                 float hitFactor = (eff.Props.hitCountMax > 1) ? ((eff.Props.hitCountMin + eff.Props.hitCountMax) * 0.5f) : 1.0f;
-                float splashPenalty = eff.Props.specialBehavior == "splash" ? 0.01f : 1.0f;
-                float finisherBonus = isTargetLowHp && (mk == "single" || mk == "aoe") && eff.Props.accuracy >= 85 ? 1.22f : 1.0f;
+                float finisherBonus = isTargetLowHp && isDamagingMove && eff.Props.accuracy >= 85 ? 1.22f : 1.0f;
                 string aiComboTag;
                 bool aiDreamHeal;
                 float comboAiFactor = PokemonElementalComboHelper.EvaluateComboMultiplier(
-                    pawn, bestTarget, eff.Props.moveType, ab.def.defName, out aiComboTag, out aiDreamHeal);
+                    pawn, bestTarget, effMoveType, ab.def.defName, out aiComboTag, out aiDreamHeal);
                 float tacticFactor = 1.0f;
                 if (tactic == 2 && (mk == "status" || !string.IsNullOrEmpty(eff.Props.applyHediffDefName) || !string.IsNullOrEmpty(eff.Props.foeDebuffHediff))
                     && !PokemonElementalComboHelper.HasAnyAilmentOrDebuff(bestTarget))
                 {
                     tacticFactor = 2.30f;
                 }
-                else if (tactic == 0 && (mk == "single" || mk == "aoe"))
+                else if (tactic == 0 && isDamagingMove)
                 {
                     tacticFactor = 1.20f;
                 }
-                float score = baseP * hitFactor * statMult * mult * stab * wMult * aoeBonus * splashPenalty
+                float score = baseP * hitFactor * statMult * mult * stab * aiSkinMult * wMult * aoeBonus
                     * finisherBonus * comboAiFactor * tacticFactor;
 
                 if (score > bestScore)
@@ -1849,7 +2048,8 @@ namespace RimPoke
 
             if (bestAbility != null)
             {
-                return bestAbility.GetJob(new LocalTargetInfo(bestTarget), LocalTargetInfo.Invalid);
+                Pawn castTarget = bestAbility.def.targetRequired ? bestTarget : pawn;
+                return bestAbility.GetJob(new LocalTargetInfo(castTarget), LocalTargetInfo.Invalid);
             }
             return null;
         }

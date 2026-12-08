@@ -23,7 +23,9 @@ namespace RimPoke
             { "乾燥皮肤", "干燥皮肤" },
             { "滤镜", "过滤" },
             { "干旱", "日照" },
-            { "食火", "引火" }
+            { "食火", "引火" },
+            { "AR系统", "ＡＲ系统" },
+            { "零之变形", "全能变身" }
         };
 
         private static readonly HashSet<string> CritImmuneDefAbilities = new HashSet<string>(StringComparer.Ordinal)
@@ -62,6 +64,673 @@ namespace RimPoke
             "种子机关枪", "岩石炮", "冰锥", "水炮", "精神强念", "气象球", "青草搅拌器",
             "花粉团", "烈焰弹", "酸性炸弹", "火焰弹"
         };
+
+        // 排除 PKC_Ab_LunarDance（本 Mod 实现为 selfdestruct 自爆濒死招式，不能强制舞者被动自爆倒地）
+        private static readonly HashSet<string> DanceMoveDefNames = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "PKC_Ab_SwordsDance", "PKC_Ab_DragonDance", "PKC_Ab_QuiverDance", "PKC_Ab_VictoryDance",
+            "PKC_Ab_FieryDance", "PKC_Ab_PetalDance", "PKC_Ab_RevelationDance", "PKC_Ab_AquaStep",
+            "PKC_Ab_FeatherDance", "PKC_Ab_TeeterDance", "PKC_Ab_ClangorousSoul"
+        };
+
+        private static readonly HashSet<string> SelfOnlyDanceMoveDefNames = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "PKC_Ab_SwordsDance", "PKC_Ab_DragonDance", "PKC_Ab_QuiverDance", "PKC_Ab_VictoryDance",
+            "PKC_Ab_ClangorousSoul"
+        };
+
+        private static readonly HashSet<string> UntraceableAbilities = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "复制", "奇幻变换", "多属性", "ＡＲ系统", "幻觉", "变身者", "画皮", "结冻头",
+            "战斗切换", "群聚变形", "鱼群", "牵绊变身", "界限盾壳", "异兽提升", "古代活性",
+            "夸克充能", "神奇守护", "花之礼", "阴晴不定", "全能变身", "发号施令", "太晶变形",
+            "化学变化气体", "同步"
+        };
+
+        private static readonly HashSet<string> UnsuppressableByGasAbilities = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "多属性", "ＡＲ系统", "画皮", "结冻头", "战斗切换", "群聚变形", "鱼群",
+            "牵绊变身", "界限盾壳", "奇幻变换", "太晶变形", "全能变身", "化学变化气体",
+            "强子引擎", "绯红脉动", "古代活性", "夸克充能"
+        };
+
+        private static bool IsDancerEchoExecuting = false;
+        private static bool IsSynchronizePropagating = false;
+        private static bool IsReactiveBurstExecuting = false;
+
+        // 宝可梦招式伤害线程上下文（隔离 PostPreApplyDamage 重复减伤并传递真实物理/破格标记）
+        [ThreadStatic]
+        public static bool InPokemonMoveDamage;
+        [ThreadStatic]
+        public static bool CurrentMoveIsPhysical;
+        [ThreadStatic]
+        public static string CurrentMoveAttackerAb;
+        [ThreadStatic]
+        private static bool InGasLookup;
+
+        // 化学变化气体地图级轻量缓存（主线程每 30 tick 刷新一次，无双弹瓦斯时 O(1) 返回）
+        private static int CachedGasMapId = -1;
+        private static int CachedGasTick = -9999;
+        private static bool CachedGasPresent = false;
+
+        /// <summary>
+        /// 安全的同阵营已生成 Pawn 查询：野生无阵营（faction == null）直接返回 null，避免红字与 NRE。
+        /// </summary>
+        public static IReadOnlyList<Pawn> SafeGetFactionPawns(Map map, Faction faction)
+        {
+            if (map == null || faction == null || map.mapPawns == null) return null;
+            return map.mapPawns.SpawnedPawnsInFaction(faction);
+        }
+
+        /// <summary>
+        /// 判断两个单位是否属于同一个有效非空阵营（防止野生 null == null 误判为友军）。
+        /// </summary>
+        public static bool IsSameValidFaction(Pawn a, Pawn b)
+        {
+            return a != null && b != null && a.Faction != null && a.Faction == b.Faction;
+        }
+
+        public static bool IsAbilityUnsuppressableByGas(string ab)
+        {
+            return string.IsNullOrEmpty(ab) || UnsuppressableByGasAbilities.Contains(NormalizeAbilityName(ab));
+        }
+
+        /// <summary>
+        /// 在宝可梦招式伤害上下文中执行 TakeDamage，支持嵌套安全恢复。
+        /// </summary>
+        public static void ApplyPokemonMoveDamage(Thing target, DamageInfo dinfo, bool isPhysical, string attackerAb)
+        {
+            if (target == null || target.Destroyed) return;
+            bool prevIn = InPokemonMoveDamage;
+            bool prevPhys = CurrentMoveIsPhysical;
+            string prevAb = CurrentMoveAttackerAb;
+            InPokemonMoveDamage = true;
+            CurrentMoveIsPhysical = isPhysical;
+            CurrentMoveAttackerAb = attackerAb ?? "";
+            try
+            {
+                target.TakeDamage(dinfo);
+            }
+            finally
+            {
+                InPokemonMoveDamage = prevIn;
+                CurrentMoveIsPhysical = prevPhys;
+                CurrentMoveAttackerAb = prevAb;
+            }
+        }
+
+        /// <summary>
+        /// 统一解析招式最终属性（动态形态属性 + 湿润之声 + 一般皮肤 + 五大属性皮肤），并输出皮肤倍率（湿润之声与一般皮肤倍率在 GetAttackDamageMultiplier 结算，不重复叠加）。
+        /// </summary>
+        public static string ResolveEffectiveMoveType(
+            Pawn attacker,
+            CompPokemon atkComp,
+            string abilityDefName,
+            string moveName,
+            string baseMoveType,
+            out float skinMult)
+        {
+            skinMult = 1.0f;
+            string t = string.IsNullOrEmpty(baseMoveType) ? "一般" : baseMoveType;
+            if (atkComp == null) return t;
+
+            t = PokemonFusionAndFormsHelper.ResolveDynamicMoveType(attacker, atkComp, abilityDefName, t);
+            string atkAb = NormalizeAbilityName(atkComp.GetEffectiveAbilityName(attacker));
+            if (atkAb == "湿润之声")
+            {
+                string checkName = moveName;
+                if (string.IsNullOrEmpty(checkName) && !string.IsNullOrEmpty(abilityDefName))
+                {
+                    AbilityDef ad = DefDatabase<AbilityDef>.GetNamed(abilityDefName, false);
+                    if (ad != null) checkName = ad.label;
+                }
+                if (IsSoundMove(checkName))
+                {
+                    return "水";
+                }
+            }
+            if ((atkAb == "一般皮肤" || atkAb == "般皮肤") && t != "星晶")
+            {
+                return "一般";
+            }
+            if (t == "一般")
+            {
+                if (atkAb == "妖精皮肤") { skinMult = 1.20f; return "妖精"; }
+                if (atkAb == "飞行皮肤") { skinMult = 1.20f; return "飞行"; }
+                if (atkAb == "冰冻皮肤") { skinMult = 1.20f; return "冰"; }
+                if (atkAb == "电气皮肤") { skinMult = 1.20f; return "电"; }
+                if (atkAb == "龙皮肤") { skinMult = 1.20f; return "龙"; }
+            }
+            return t;
+        }
+
+        /// <summary>
+        /// 检查目标周围 8.5 格内是否存在敌对「紧张感 / 人马一体」压制树果食用。
+        /// </summary>
+        public static bool HasEnemyUnnerve(Pawn pawn, Map map)
+        {
+            if (pawn == null || map == null || !pawn.Spawned || !UnityData.IsInMainThread) return false;
+            IReadOnlyList<Pawn> list = map.mapPawns.AllPawnsSpawned;
+            if (list == null) return false;
+            for (int i = 0; i < list.Count; i++)
+            {
+                Pawn o = list[i];
+                if (o == null || o == pawn || o.Dead || o.Downed || !GenHostility.HostileTo(pawn, o)) continue;
+                if (o.Position.DistanceToSquared(pawn.Position) > 72f) continue;
+                string oa = GetAb(o);
+                if (oa == "紧张感" || oa == "人马一体（黑马）" || oa == "人马一体（白马）") return true;
+            }
+            return false;
+        }
+
+        public static bool IsDanceMove(string abilityDefName)
+        {
+            return !string.IsNullOrEmpty(abilityDefName) && DanceMoveDefNames.Contains(abilityDefName);
+        }
+
+        public static bool IsElectricSurgeActive(Pawn pawn)
+        {
+            if (pawn == null || pawn.Dead || !pawn.Spawned || pawn.Map == null) return false;
+            if (HasEnemyGasSuppression(pawn, pawn.Map)) return false;
+            if (HasStatus(pawn, PokemonDefOf.PKC_Terrain_Electric)) return true;
+            if (IsWeatherSuppressed(pawn.Map, pawn, null)) return false;
+            WeatherDef cw = pawn.Map.weatherManager != null ? pawn.Map.weatherManager.curWeather : null;
+            return cw != null && cw.defName != null
+                && cw.defName.IndexOf("Thunderstorm", StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        /// <summary>
+        /// 统一畏缩硬直入口：处理精神力免疫与不屈之心提速（均尊重化学变化气体压制）。
+        /// </summary>
+        public static bool TryApplyFlinch(Pawn target, int ticks, bool showFlinchText)
+        {
+            if (target == null || target.Dead || target.Downed || ticks <= 0) return false;
+            if (target.stances == null || target.stances.stagger == null) return false;
+            CompPokemon cp = target.TryGetComp<CompPokemon>();
+            bool gasSuppressed = target.Spawned && target.Map != null && HasEnemyGasSuppression(target, target.Map);
+            string ab = (!gasSuppressed && cp != null) ? NormalizeAbilityName(cp.GetEffectiveAbilityName(target)) : "";
+            if (ab == "精神力")
+            {
+                if (showFlinchText && target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
+                {
+                    MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "精神力·免疫畏缩!", new Color(0.72f, 0.90f, 1.0f), 1.9f);
+                }
+                return false;
+            }
+            target.stances.stagger.StaggerFor(ticks);
+            if (showFlinchText && target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
+            {
+                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "畏缩硬直!", new Color(1.0f, 0.85f, 0.45f), 2.0f);
+            }
+            if (ab == "不屈之心" && cp != null && Find.TickManager != null)
+            {
+                int now = Find.TickManager.TicksGame;
+                if (now >= cp.nextSteadfastTick)
+                {
+                    cp.nextSteadfastTick = now + 60;
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_SpeedUp");
+                    if (target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
+                    {
+                        MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "不屈之心·速度跃升!", new Color(0.55f, 0.95f, 1.0f), 2.1f);
+                    }
+                }
+            }
+            return true;
+        }
+
+        /// <summary>
+        /// 招式属性受击钩子（正义之心：恶属性伤害升物攻；碎裂铠甲：物理招式伤害降防提速；遇水凝固：水属性升防；蒸汽机：火/水属性提速）。
+        /// </summary>
+        public static void OnHitByElementalMove(Pawn attacker, Pawn victim, CompPokemon defComp, string moveType, bool isPhysical, float totalDealt)
+        {
+            if (victim == null || victim.Dead || victim.Downed || defComp == null || totalDealt <= 0f) return;
+            if (victim.Spawned && victim.Map != null && HasEnemyGasSuppression(victim, victim.Map)) return;
+            string defAb = NormalizeAbilityName(defComp.GetEffectiveAbilityName(victim));
+            if (defAb == "正义之心" && moveType == "恶")
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SwordsDanceBuff");
+                if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
+                {
+                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "正义之心·攻击提升!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
+                }
+            }
+            else if (defAb == "遇水凝固" && moveType == "水")
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_IronDefenseBuff");
+                if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
+                {
+                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "遇水凝固·防御强化!", new Color(0.85f, 0.72f, 0.45f), 2.0f);
+                }
+            }
+            else if (defAb == "蒸汽机" && (moveType == "火" || moveType == "水"))
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
+                if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
+                {
+                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "蒸汽机·极速增压!", new Color(1.0f, 0.72f, 0.42f), 2.0f);
+                }
+            }
+            else if (defAb == "碎裂铠甲" && isPhysical && Find.TickManager != null)
+            {
+                int nowWa = Find.TickManager.TicksGame;
+                if (nowWa >= defComp.nextWeakArmorTick)
+                {
+                    defComp.nextWeakArmorTick = nowWa + 60;
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_DefDown");
+                }
+            }
+        }
+
+        /// <summary>
+        /// 同步特性：自身陷入中毒/麻痹/灼伤后，将其传染给施加者（带重入锁、化学变化气体与实际生效校验）。
+        /// </summary>
+        public static void TryPropagateSynchronize(Pawn victim, string statusDefName, Pawn attacker)
+        {
+            if (IsSynchronizePropagating || victim == null || victim.Dead || attacker == null || attacker.Dead || attacker == victim) return;
+            if (!victim.Spawned || victim.Map == null || !attacker.Spawned || attacker.Map != victim.Map) return;
+            if (HasEnemyGasSuppression(victim, victim.Map)) return;
+            bool syncable = string.Equals(statusDefName, "PKC_Paralysis", StringComparison.Ordinal)
+                || string.Equals(statusDefName, "PKC_ElementBurn", StringComparison.Ordinal)
+                || string.Equals(statusDefName, "PKC_BadlyPoisoned", StringComparison.Ordinal)
+                || string.Equals(statusDefName, "ToxicBuildup", StringComparison.Ordinal);
+            if (!syncable) return;
+            if (GetAb(victim) != "同步") return;
+
+            HediffDef syncHd = DefDatabase<HediffDef>.GetNamed(statusDefName, false);
+            if (syncHd == null) return;
+            bool hadBefore = HasStatus(attacker, syncHd);
+            float prevSev = 0f;
+            if (hadBefore && syncHd == HediffDefOf.ToxicBuildup && attacker.health != null && attacker.health.hediffSet != null)
+            {
+                Hediff existingTox = attacker.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup);
+                if (existingTox != null) prevSev = existingTox.Severity;
+            }
+
+            IsSynchronizePropagating = true;
+            try
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, statusDefName, victim);
+                bool tookEffect = (!hadBefore && HasStatus(attacker, syncHd));
+                if (!tookEffect && syncHd == HediffDefOf.ToxicBuildup && attacker.health != null && attacker.health.hediffSet != null)
+                {
+                    Hediff curTox = attacker.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup);
+                    if (curTox != null && curTox.Severity > prevSev + 0.01f) tookEffect = true;
+                }
+                if (tookEffect && victim.Position.InBounds(victim.Map))
+                {
+                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "同步·异常传染!", new Color(0.88f, 0.62f, 1.0f), 2.1f);
+                }
+            }
+            finally
+            {
+                IsSynchronizePropagating = false;
+            }
+        }
+
+        private static Pawn FindNearestHostilePawn(Pawn self, float radius, bool requirePokemon)
+        {
+            if (self == null || !self.Spawned || self.Map == null) return null;
+            float bestDistSq = radius * radius;
+            Pawn best = null;
+            IReadOnlyList<Pawn> all = self.Map.mapPawns.AllPawnsSpawned;
+            if (all == null) return null;
+            for (int i = 0; i < all.Count; i++)
+            {
+                Pawn o = all[i];
+                if (o == null || o == self || o.Dead || o.Downed) continue;
+                if (!GenHostility.HostileTo(self, o)) continue;
+                if (requirePokemon && o.TryGetComp<CompPokemon>() == null) continue;
+                float dsq = o.Position.DistanceToSquared(self.Position);
+                if (dsq <= bestDistSq)
+                {
+                    bestDistSq = dsq;
+                    best = o;
+                }
+            }
+            return best;
+        }
+
+        /// <summary>
+        /// 下载特性：比较对手物防与特防，对手物防较低则强化物攻，否则强化特攻。
+        /// </summary>
+        public static void TryTriggerDownload(Pawn pawn, CompPokemon cp, Pawn preferredTarget, int now)
+        {
+            if (pawn == null || pawn.Dead || pawn.Downed || !pawn.Spawned || pawn.Map == null || cp == null) return;
+            if (NormalizeAbilityName(cp.GetEffectiveAbilityName(pawn)) != "下载") return;
+            if (HasEnemyGasSuppression(pawn, pawn.Map)) return;
+
+            Map map = pawn.Map;
+            Pawn target = preferredTarget;
+            if (target == null || target.Dead || !target.Spawned || target.Map != map
+                || !GenHostility.HostileTo(pawn, target)
+                || target.Position.DistanceToSquared(pawn.Position) > 324f)
+            {
+                Pawn mt = pawn.mindState != null ? pawn.mindState.enemyTarget as Pawn : null;
+                if (mt != null && !mt.Dead && mt.Spawned && mt.Map == map
+                    && GenHostility.HostileTo(pawn, mt)
+                    && mt.Position.DistanceToSquared(pawn.Position) <= 324f)
+                {
+                    target = mt;
+                }
+                else
+                {
+                    target = FindNearestHostilePawn(pawn, 14f, false);
+                }
+            }
+            if (target == null || target.Dead)
+            {
+                cp.lastDownloadTargetId = -1;
+                return;
+            }
+            if (target.thingIDNumber == cp.lastDownloadTargetId && now < cp.nextDownloadTick)
+            {
+                return;
+            }
+
+            cp.lastDownloadTargetId = target.thingIDNumber;
+            cp.nextDownloadTick = now + 1800;
+
+            float defVal;
+            float spDefVal;
+            CompPokemon targetCp = target.TryGetComp<CompPokemon>();
+            if (targetCp != null)
+            {
+                defVal = targetCp.GetEffectiveDefensePowerScore(true, false);
+                spDefVal = targetCp.GetEffectiveDefensePowerScore(false, false);
+            }
+            else
+            {
+                defVal = target.GetStatValue(StatDefOf.ArmorRating_Sharp, true);
+                spDefVal = target.GetStatValue(StatDefOf.ArmorRating_Heat, true);
+            }
+
+            bool boostPhysical = defVal < spDefVal - 0.01f;
+            Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, boostPhysical ? "PKC_SwordsDanceBuff" : "PKC_SpAtkUp");
+            if (pawn.Position.InBounds(map))
+            {
+                MoteMaker.ThrowText(
+                    pawn.Position.ToVector3Shifted(),
+                    map,
+                    boostPhysical ? "下载分析·物攻强化!" : "下载分析·特攻强化!",
+                    boostPhysical ? new Color(1.0f, 0.62f, 0.35f) : new Color(0.55f, 0.88f, 1.0f),
+                    2.1f
+                );
+            }
+        }
+
+        private static bool TryExtractTraceableAbility(Pawn pawn, Pawn candidate, Map map, out string tracedAb)
+        {
+            tracedAb = "";
+            if (pawn == null || candidate == null || candidate == pawn || candidate.Dead || candidate.Downed || !candidate.Spawned || candidate.Map != map)
+            {
+                return false;
+            }
+            if (!GenHostility.HostileTo(pawn, candidate)) return false;
+            if (candidate.Position.DistanceToSquared(pawn.Position) > 196f) return false;
+            CompPokemon fc = candidate.TryGetComp<CompPokemon>();
+            if (fc == null) return false;
+            string foeAb = NormalizeAbilityName(fc.GetEffectiveAbilityName(candidate));
+            if (string.IsNullOrEmpty(foeAb) || UntraceableAbilities.Contains(foeAb)) return false;
+            tracedAb = foeAb;
+            return true;
+        }
+
+        /// <summary>
+        /// 复制特性：入战、首击前或 Mega 进化时复制 14 格内敌方宝可梦的可复制特性（持续 40 秒），无可用目标时临摹节奏提升特攻。
+        /// </summary>
+        public static void TryTriggerTrace(Pawn pawn, CompPokemon cp, int now)
+        {
+            if (pawn == null || pawn.Dead || pawn.Downed || !pawn.Spawned || pawn.Map == null || cp == null) return;
+            if (cp.GetRawEffectiveAbilityName(pawn) != "复制") return;
+            Map map = pawn.Map;
+            if (HasEnemyGasSuppression(pawn, map)) return;
+            if (!string.IsNullOrEmpty(cp.tracedAbilityName) && now < cp.tracedAbilityUntilTick) return;
+
+            string bestAb = "";
+            Pawn enemyTarget = pawn.mindState != null ? pawn.mindState.enemyTarget as Pawn : null;
+            if (!TryExtractTraceableAbility(pawn, enemyTarget, map, out bestAb))
+            {
+                IReadOnlyList<Pawn> all = map.mapPawns.AllPawnsSpawned;
+                if (all != null)
+                {
+                    float bestDistSq = 196f;
+                    for (int i = 0; i < all.Count; i++)
+                    {
+                        Pawn o = all[i];
+                        string candAb;
+                        if (!TryExtractTraceableAbility(pawn, o, map, out candAb)) continue;
+                        float dsq = o.Position.DistanceToSquared(pawn.Position);
+                        if (dsq <= bestDistSq)
+                        {
+                            bestDistSq = dsq;
+                            bestAb = candAb;
+                        }
+                    }
+                }
+            }
+
+            if (!string.IsNullOrEmpty(bestAb))
+            {
+                cp.tracedAbilityName = bestAb;
+                cp.tracedAbilityUntilTick = now + 2400;
+                if (pawn.Position.InBounds(map))
+                {
+                    MoteMaker.ThrowText(
+                        pawn.Position.ToVector3Shifted(),
+                        map,
+                        string.Format("复制·习得「{0}」!", bestAb),
+                        new Color(0.78f, 0.65f, 1.0f),
+                        2.2f
+                    );
+                }
+                return;
+            }
+
+            // 面对人类/机械族或无任何可复制特性敌方时的兜底：临摹节奏提升特攻
+            Pawn anyHostile = FindNearestHostilePawn(pawn, 14f, false);
+            if (anyHostile != null && now >= cp.nextTraceFallbackTick)
+            {
+                cp.nextTraceFallbackTick = now + 2400;
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_SpAtkUp");
+                if (pawn.Position.InBounds(map))
+                {
+                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "复制·节奏临摹(特攻↑)!", new Color(0.78f, 0.65f, 1.0f), 2.0f);
+                }
+            }
+        }
+
+        /// <summary>
+        /// 供非玩家（敌方/野生）宝可梦在 CompTick 周期调用的轻量实时特性同步（复制 / 冲浪之尾）。
+        /// </summary>
+        public static void TickNonPlayerCombatTraits(Pawn pawn, CompPokemon cp, int now)
+        {
+            if (pawn == null || pawn.Dead || pawn.Downed || !pawn.Spawned || pawn.Map == null || cp == null) return;
+            bool gasSuppressed = HasEnemyGasSuppression(pawn, pawn.Map);
+            string rawAb = cp.GetRawEffectiveAbilityName(pawn);
+            if (rawAb == "复制" && !gasSuppressed)
+            {
+                bool hasThreat = (pawn.mindState != null && pawn.mindState.enemyTarget != null)
+                    || FindNearestHostilePawn(pawn, 14f, false) != null;
+                if (hasThreat)
+                {
+                    TryTriggerTrace(pawn, cp, now);
+                }
+                else if (!string.IsNullOrEmpty(cp.tracedAbilityName))
+                {
+                    cp.tracedAbilityName = "";
+                    cp.tracedAbilityUntilTick = 0;
+                }
+            }
+            string effAb = NormalizeAbilityName(cp.GetEffectiveAbilityName(pawn));
+            if (effAb == "冲浪之尾" && IsElectricSurgeActive(pawn)
+                && PokemonDefOf.PKC_SpeedUp != null && !HasStatus(pawn, PokemonDefOf.PKC_SpeedUp))
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_SpeedUp");
+            }
+        }
+
+        private static bool IsValidDancerTarget(Pawn dancer, Pawn candidate, Map map, float maxRangeSq, bool requireLos)
+        {
+            if (dancer == null || candidate == null || candidate == dancer || candidate.Dead || !candidate.Spawned || candidate.Map != map)
+            {
+                return false;
+            }
+            if (!GenHostility.HostileTo(dancer, candidate))
+            {
+                return false;
+            }
+            if (candidate.Position.DistanceToSquared(dancer.Position) > maxRangeSq)
+            {
+                return false;
+            }
+            if (requireLos && !GenSight.LineOfSight(dancer.Position, candidate.Position, map, true))
+            {
+                return false;
+            }
+            return true;
+        }
+
+        private static Pawn FindBestDancerHostileTarget(Pawn dancer, Map map, float maxRangeSq, bool requireLos)
+        {
+            if (dancer == null || !dancer.Spawned || map == null) return null;
+            IReadOnlyList<Pawn> all = map.mapPawns.AllPawnsSpawned;
+            if (all == null) return null;
+            float bestDistSq = maxRangeSq;
+            Pawn best = null;
+            for (int i = 0; i < all.Count; i++)
+            {
+                Pawn o = all[i];
+                if (o == null || o == dancer || o.Dead || o.Downed || !o.Spawned || o.Map != map) continue;
+                if (!GenHostility.HostileTo(dancer, o)) continue;
+                float dsq = o.Position.DistanceToSquared(dancer.Position);
+                if (dsq > bestDistSq) continue;
+                if (requireLos && !GenSight.LineOfSight(dancer.Position, o.Position, map, true)) continue;
+                bestDistSq = dsq;
+                best = o;
+            }
+            return best;
+        }
+
+        /// <summary>
+        /// 舞者特性：场上任意单位使出跳舞招式后，14 格内存活舞者宝可梦立即免费复刻该跳舞招式（带重入锁、射程/视线校验与 180 tick 冷却）。
+        /// </summary>
+        public static void TriggerDancerEchoes(Pawn origCaster, AbilityDef moveDef, LocalTargetInfo origTarget)
+        {
+            if (IsDancerEchoExecuting || origCaster == null || !origCaster.Spawned || origCaster.Map == null || moveDef == null) return;
+            if (!IsDanceMove(moveDef.defName)) return;
+
+            CompProperties_AbilityPokemonMove moveProps = null;
+            if (moveDef.comps != null)
+            {
+                for (int ci = 0; ci < moveDef.comps.Count; ci++)
+                {
+                    CompProperties_AbilityPokemonMove mp = moveDef.comps[ci] as CompProperties_AbilityPokemonMove;
+                    if (mp != null)
+                    {
+                        moveProps = mp;
+                        break;
+                    }
+                }
+            }
+            if (moveProps != null && string.Equals(moveProps.specialBehavior, "selfdestruct", StringComparison.Ordinal))
+            {
+                return;
+            }
+            bool isStatusDance = moveProps != null && string.Equals(moveProps.moveCategory, "Status", StringComparison.Ordinal);
+
+            Map map = origCaster.Map;
+            int now = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
+            IReadOnlyList<Pawn> allPawns = map.mapPawns.AllPawnsSpawned;
+            if (allPawns == null || allPawns.Count == 0) return;
+
+            List<Pawn> dancers = null;
+            for (int i = 0; i < allPawns.Count; i++)
+            {
+                Pawn p = allPawns[i];
+                if (p == null || p == origCaster || p.Dead || p.Downed || !p.Spawned) continue;
+                if (p.Position.DistanceToSquared(origCaster.Position) > 196f) continue;
+                if (HasStatus(p, PokemonDefOf.PKC_SporeSleep) || HasStatus(p, PokemonDefOf.PKC_RestSleep) || HasStatus(p, PokemonDefOf.PKC_FrostChill)) continue;
+                if (isStatusDance && HasStatus(p, PokemonDefOf.PKC_Taunted)) continue;
+                CompPokemon dcp = p.TryGetComp<CompPokemon>();
+                if (dcp == null || NormalizeAbilityName(dcp.GetEffectiveAbilityName(p)) != "舞者") continue;
+                if (isStatusDance && string.Equals(dcp.heldItemDefName, "PKC_AssaultVest", StringComparison.Ordinal)) continue;
+                if (now < dcp.nextDancerEchoTick) continue;
+                if (HasEnemyGasSuppression(p, map)) continue;
+                if (dancers == null) dancers = new List<Pawn>();
+                dancers.Add(p);
+            }
+            if (dancers == null || dancers.Count == 0) return;
+
+            bool selfOnly = SelfOnlyDanceMoveDefNames.Contains(moveDef.defName);
+            float maxRange = (moveDef.verbProperties != null && moveDef.verbProperties.range > 0f) ? moveDef.verbProperties.range : 16.9f;
+            float maxRangeSq = maxRange * maxRange;
+            bool requireLos = moveDef.verbProperties != null && moveDef.verbProperties.requireLineOfSight;
+
+            IsDancerEchoExecuting = true;
+            try
+            {
+                for (int i = 0; i < dancers.Count; i++)
+                {
+                    Pawn dancer = dancers[i];
+                    if (dancer == null || dancer.Dead || dancer.Downed || !dancer.Spawned || dancer.Map != map) continue;
+                    CompPokemon dcp = dancer.TryGetComp<CompPokemon>();
+                    if (dcp == null) continue;
+
+                    LocalTargetInfo echoTarget;
+                    if (selfOnly)
+                    {
+                        echoTarget = new LocalTargetInfo(dancer);
+                    }
+                    else
+                    {
+                        Pawn tPawn = null;
+                        if (IsValidDancerTarget(dancer, origCaster, map, maxRangeSq, requireLos))
+                        {
+                            tPawn = origCaster;
+                        }
+                        else if (origTarget.Pawn != null && IsValidDancerTarget(dancer, origTarget.Pawn, map, maxRangeSq, requireLos))
+                        {
+                            tPawn = origTarget.Pawn;
+                        }
+                        else if (dancer.mindState != null && dancer.mindState.enemyTarget is Pawn)
+                        {
+                            Pawn mt = (Pawn)dancer.mindState.enemyTarget;
+                            if (IsValidDancerTarget(dancer, mt, map, maxRangeSq, requireLos)) tPawn = mt;
+                        }
+                        if (tPawn == null)
+                        {
+                            tPawn = FindBestDancerHostileTarget(dancer, map, maxRangeSq, requireLos);
+                        }
+                        if (tPawn == null) continue;
+                        echoTarget = new LocalTargetInfo(tPawn);
+                    }
+
+                    try
+                    {
+                        Ability_PokemonMove echoAb = new Ability_PokemonMove(dancer, moveDef);
+                        CompAbilityEffect_PokemonMove eff = echoAb.CompOfType<CompAbilityEffect_PokemonMove>();
+                        if (eff == null) continue;
+
+                        dcp.nextDancerEchoTick = now + 180;
+                        dcp.TriggerJoyAnim(0.45f);
+                        if (dancer.Position.InBounds(map))
+                        {
+                            MoteMaker.ThrowText(dancer.Position.ToVector3Shifted(), map, "舞者连锁·" + moveDef.label + "!", new Color(1.0f, 0.72f, 0.88f), 2.1f);
+                        }
+                        eff.Apply(echoTarget, echoTarget);
+                    }
+                    catch (Exception ex)
+                    {
+                        Log.Warning("[RimPoke] Dancer echo failed for " + moveDef.defName + ": " + ex.Message);
+                    }
+                }
+            }
+            finally
+            {
+                IsDancerEchoExecuting = false;
+            }
+        }
 
         /// <summary>
         /// 统一规范化特性中文名（兼容旧存档与旧代码别名，纯只读零分配，线程安全）。
@@ -145,13 +814,13 @@ namespace RimPoke
             {
                 return true;
             }
-            if (defComp != null && string.Equals(defComp.activeSpecialForm, "giratina_origin", StringComparison.Ordinal))
-            {
-                return true;
-            }
             if (IsMoldBreaker(atkAb))
             {
                 return false;
+            }
+            if (defComp != null && string.Equals(defComp.activeSpecialForm, "giratina_origin", StringComparison.Ordinal))
+            {
+                return true;
             }
             return IsFloatingTrait(defAb) || defAb == "食土";
         }
@@ -239,7 +908,7 @@ namespace RimPoke
             {
                 if (moveType == "火" && (defAb == "引火" || defAb == "始源之海" || defAb == "焦香之躯"))
                 {
-                    if (defAb == "引火" && PokemonDefOf.PKC_FlashFireBoost != null && !HasStatus(defender, PokemonDefOf.PKC_FlashFireBoost))
+                    if (defAb == "引火" && PokemonDefOf.PKC_FlashFireBoost != null && defender.health != null && !HasStatus(defender, PokemonDefOf.PKC_FlashFireBoost))
                     {
                         defender.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlashFireBoost, defender, null), null, null, null);
                         immunityNote = "引火炽燃";
@@ -340,23 +1009,47 @@ namespace RimPoke
         }
 
         /// <summary>
+        /// 只读免疫判定（供 AI 评分选招使用，绝不触发回血、加 Buff 等副作用）。
+        /// </summary>
+        public static bool IsMoveImmuneReadOnly(
+            Pawn defender,
+            CompPokemon defComp,
+            string atkAb,
+            string defAb,
+            string moveType,
+            string moveName,
+            float effectiveness)
+        {
+            if (defender == null || defender.Dead) return false;
+            atkAb = NormalizeAbilityName(atkAb);
+            defAb = NormalizeAbilityName(defAb);
+            bool ignoreDef = IsMoldBreaker(atkAb);
+
+            if (IsGroundedImmune(defender, defComp, defAb, atkAb, moveType))
+            {
+                return true;
+            }
+            if (!ignoreDef)
+            {
+                if (moveType == "火" && (defAb == "引火" || defAb == "始源之海" || defAb == "焦香之躯")) return true;
+                if (moveType == "水" && (defAb == "储水" || defAb == "引水" || defAb == "干燥皮肤" || defAb == "终结之地")) return true;
+                if (moveType == "电" && (defAb == "蓄电" || defAb == "避雷针" || defAb == "电气引擎")) return true;
+                if (moveType == "草" && defAb == "食草") return true;
+                if (defAb == "隔音" && IsSoundMove(moveName)) return true;
+                if (defAb == "防弹" && !string.IsNullOrEmpty(moveName) && BallOrBombMoveNames.Contains(moveName)) return true;
+                if ((defAb == "乘风" || defAb == "风力发电") && IsWindMove(moveName)) return true;
+                if (defAb == "神奇守护" && effectiveness < 1.85f && effectiveness > 0.0f) return true;
+            }
+            return false;
+        }
+
+        /// <summary>
         /// 判定状态/削弱是否被防御或进攻特性拦截/反弹/穿透（含锐利目光/黏着/吸盘/腐蚀穿免疫）。
         /// </summary>
         public static bool IsStatusBlockedByTrait(Pawn target, string statusDefName, Pawn attacker, out string reason)
         {
             reason = "";
             if (target == null || target.Dead || string.IsNullOrEmpty(statusDefName)) return false;
-
-            if (HasStatus(target, PokemonDefOf.PKC_SafeguardAura))
-            {
-                reason = "神秘结界·免疫异常";
-                return true;
-            }
-
-            CompPokemon cp = target.TryGetComp<CompPokemon>();
-            if (cp == null) return false;
-            string ab = NormalizeAbilityName(cp.GetEffectiveAbilityName(target));
-            string atkAb = attacker != null ? GetAb(attacker) : "";
 
             bool isStatDown = string.Equals(statusDefName, "PKC_Intimidated", StringComparison.Ordinal)
                 || string.Equals(statusDefName, "PKC_SpAtkDown", StringComparison.Ordinal)
@@ -373,8 +1066,28 @@ namespace RimPoke
             bool isDaze = string.Equals(statusDefName, "PKC_BlindDaze", StringComparison.Ordinal);
             bool isTauntOrDaze = string.Equals(statusDefName, "PKC_Taunted", StringComparison.Ordinal) || isDaze;
             bool isSnare = string.Equals(statusDefName, "PKC_RootSnare", StringComparison.Ordinal);
+            bool isLeech = string.Equals(statusDefName, "PKC_LeechSeeded", StringComparison.Ordinal);
+
+            // 神秘守护/幸运咒语：仅拦截明确负面异常状态，严禁拦截正面增益与自我睡觉(PKC_RestSleep)
+            if ((isSleep || isBurn || isPara || isPoison || isFreeze || isTauntOrDaze || isSnare || isLeech)
+                && HasStatus(target, PokemonDefOf.PKC_SafeguardAura))
+            {
+                reason = "神秘结界·免疫异常";
+                return true;
+            }
+
+            CompPokemon cp = target.TryGetComp<CompPokemon>();
+            if (cp == null) return false;
+            string ab = NormalizeAbilityName(cp.GetEffectiveAbilityName(target));
+            string atkAb = attacker != null ? GetAb(attacker) : "";
 
             if (isPoison && atkAb == "腐蚀")
+            {
+                return false;
+            }
+
+            // 破格系（含菌丝之力）：施放变化招式与附带异常时不受对手特性妨碍（神秘结界已在上方优先结算，不穿透结界）
+            if (IsMoldBreaker(atkAb))
             {
                 return false;
             }
@@ -388,13 +1101,34 @@ namespace RimPoke
                 }
             }
 
-            if (isDaze && ab == "锐利目光")
+            if (isDaze && (ab == "锐利目光" || ab == "发光"))
             {
-                reason = "锐利目光·洞察失准";
+                reason = ab + "·洞察失准";
                 return true;
             }
 
-            if (isStatDown && StatDropImmuneAbilities.Contains(ab))
+            // 花幕光环：8 格内存在花幕友军（或草系自身携带花幕）时，保护草属性友军免疫异常状态与能力降低
+            if ((isStatDown || isSleep || isBurn || isPara || isPoison || isFreeze)
+                && cp.HasType("草") && target.Map != null && target.Spawned && target.Faction != null)
+            {
+                IReadOnlyList<Pawn> alliesFv = SafeGetFactionPawns(target.Map, target.Faction);
+                if (alliesFv != null)
+                {
+                    for (int i = 0; i < alliesFv.Count; i++)
+                    {
+                        Pawn al = alliesFv[i];
+                        if (al == null || al.Dead || al.Downed) continue;
+                        if (al.Position.DistanceToSquared(target.Position) > 64f) continue;
+                        if (GetAb(al) == "花幕" && !HasEnemyGasSuppression(al, target.Map))
+                        {
+                            reason = "花幕·草系护佑";
+                            return true;
+                        }
+                    }
+                }
+            }
+
+            if (isStatDown && StatDropImmuneAbilities.Contains(ab) && (ab != "花幕" || cp.HasType("草")))
             {
                 if (ab == "看门犬" && attacker != null)
                 {
@@ -420,10 +1154,31 @@ namespace RimPoke
                 return true;
             }
 
-            if (isSleep && (ab == "不眠" || ab == "干劲" || ab == "绝对睡眠" || ab == "甜幕"))
+            if (isSleep)
             {
-                reason = ab + "·清醒";
-                return true;
+                if (ab == "不眠" || ab == "干劲" || ab == "绝对睡眠" || ab == "甜幕")
+                {
+                    reason = ab + "·清醒";
+                    return true;
+                }
+                if (target.Map != null && target.Spawned && target.Faction != null)
+                {
+                    IReadOnlyList<Pawn> alliesSv = SafeGetFactionPawns(target.Map, target.Faction);
+                    if (alliesSv != null)
+                    {
+                        for (int i = 0; i < alliesSv.Count; i++)
+                        {
+                            Pawn al = alliesSv[i];
+                            if (al == null || al == target || al.Dead || al.Downed) continue;
+                            if (al.Position.DistanceToSquared(target.Position) > 64f) continue;
+                            if (GetAb(al) == "甜幕" && !HasEnemyGasSuppression(al, target.Map))
+                            {
+                                reason = "甜幕·友军清醒";
+                                return true;
+                            }
+                        }
+                    }
+                }
             }
             if (isBurn && (ab == "水幕" || ab == "水泡" || ab == "热交换"))
             {
@@ -472,11 +1227,12 @@ namespace RimPoke
             if ((ab == "叶子防守" || ab == "防尘" || ab == "湿润之躯" || ab == "花幕")
                 && target.Map != null && (isSleep || isBurn || isPara || isPoison || isFreeze))
             {
-                bool sunny = target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
+                bool wSuppressed = IsWeatherSuppressed(target.Map, target, attacker);
+                bool sunny = !wSuppressed && target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
                     && target.Map.weatherManager.curWeather.rainRate < 0.05f && GenLocalDate.HourInteger(target.Map) >= 7 && GenLocalDate.HourInteger(target.Map) <= 18;
-                bool rainy = target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
+                bool rainy = !wSuppressed && target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
                     && target.Map.weatherManager.curWeather.rainRate > 0.05f;
-                if ((ab == "叶子防守" && sunny) || (ab == "湿润之躯" && rainy) || ab == "防尘" || ab == "花幕")
+                if ((ab == "叶子防守" && sunny) || (ab == "湿润之躯" && rainy) || ab == "防尘" || (ab == "花幕" && cp.HasType("草")))
                 {
                     reason = ab + "·护盾";
                     return true;
@@ -517,7 +1273,7 @@ namespace RimPoke
             else if (atkAb == "龙颚" && moveType == "龙") mult *= 1.32f;
             else if (atkAb == "搬岩" && moveType == "岩石") mult *= 1.30f;
             else if (atkAb == "庞克摇滚" && IsSoundMove(mn)) mult *= 1.30f;
-            else if (atkAb == "湿润之声" && !isPhysical && IsSoundMove(mn)) mult *= 1.22f;
+            else if (atkAb == "湿润之声" && IsSoundMove(mn)) mult *= 1.22f;
             else if ((atkAb == "一般皮肤" || atkAb == "般皮肤") && moveType == "一般") mult *= 1.22f;
             else if (atkAb == "活力" && isPhysical) mult *= 1.26f;
             else if (atkAb == "水泡" && moveType == "水") mult *= 1.50f;
@@ -535,8 +1291,23 @@ namespace RimPoke
             {
                 mult *= 1.10f;
             }
+            else if (atkAb == "不挠之剑" && isPhysical)
+            {
+                mult *= 1.25f;
+            }
+            else if (atkAb == "绯红脉动" && isPhysical)
+            {
+                bool sunPulse = attacker != null && attacker.Map != null && !IsWeatherSuppressed(attacker.Map, attacker, defender)
+                    && ((attacker.Map.weatherManager != null && attacker.Map.weatherManager.curWeather != null
+                        && attacker.Map.weatherManager.curWeather.rainRate < 0.05f
+                        && attacker.Map.weatherManager.curWeather.snowRate < 0.05f
+                        && GenLocalDate.HourInteger(attacker.Map) >= 7 && GenLocalDate.HourInteger(attacker.Map) <= 18)
+                        || (attacker.Spawned && attacker.Position.GetTemperature(attacker.Map) >= 26f));
+                mult *= sunPulse ? 1.30f : 1.12f;
+            }
             else if (atkAb == "沙之力" && (moveType == "地面" || moveType == "岩石" || moveType == "钢")
-                && attacker != null && attacker.Map != null && attacker.Map.weatherManager != null && attacker.Map.weatherManager.curWeather != null
+                && attacker != null && attacker.Map != null && !IsWeatherSuppressed(attacker.Map, attacker, defender)
+                && attacker.Map.weatherManager != null && attacker.Map.weatherManager.curWeather != null
                 && (attacker.Map.weatherManager.curWeather.windSpeedFactor >= 1.2f
                     || attacker.Map.weatherManager.curWeather.defName.IndexOf("Fog", StringComparison.OrdinalIgnoreCase) >= 0))
             {
@@ -577,7 +1348,8 @@ namespace RimPoke
             }
             else if (atkAb == "大将" && attacker != null && attacker.Map != null && attacker.Spawned)
             {
-                if (attacker.Map.mapPawns.SpawnedPawnsInFaction(attacker.Faction).Count >= 3) mult *= 1.20f;
+                IReadOnlyList<Pawn> overlordAllies = SafeGetFactionPawns(attacker.Map, attacker.Faction);
+                if (overlordAllies != null && overlordAllies.Count >= 3) mult *= 1.20f;
             }
             else if (atkAb == "软弱" && attacker != null && attacker.health != null && attacker.health.summaryHealth != null
                 && attacker.health.summaryHealth.SummaryHealthPercent <= 0.48f)
@@ -593,7 +1365,7 @@ namespace RimPoke
             // 队友光环增伤联动
             if (attacker != null && attacker.Map != null && attacker.Spawned)
             {
-                IReadOnlyList<Pawn> allies = attacker.Map.mapPawns.SpawnedPawnsInFaction(attacker.Faction);
+                IReadOnlyList<Pawn> allies = SafeGetFactionPawns(attacker.Map, attacker.Faction);
                 if (allies != null)
                 {
                     bool hasBattery = false;
@@ -619,7 +1391,7 @@ namespace RimPoke
                     if (hasBattery && !isPhysical) mult *= 1.20f;
                     if (hasVictory) mult *= 1.10f;
                     if (hasSteely) mult *= 1.25f;
-                    if (hasPlus && hasMinus && !isPhysical) mult *= 1.25f;
+                    if ((atkAb == "正电" || atkAb == "负电") && hasPlus && hasMinus && !isPhysical) mult *= 1.25f;
                     if (hasPartnerCheer) mult *= 1.10f;
                 }
             }
@@ -708,11 +1480,12 @@ namespace RimPoke
                     else if (isPhysical) mult *= 0.65f;
                 }
                 else if (defAb == "水泡" && moveType == "火") mult *= 0.50f;
+                else if (defAb == "洁净之盐" && moveType == "幽灵") mult *= 0.50f;
                 else if (defAb == "庞克摇滚" && IsSoundMove(moveName)) mult *= 0.50f;
                 else if (defAb == "草之毛皮" && isPhysical && HasStatus(defender, PokemonDefOf.PKC_Terrain_Grassy)) mult *= 0.68f;
                 else if (defAb == "神奇鳞片" && isPhysical && HasAnyMajorBadStatus(defender)) mult *= 0.68f;
                 else if (defAb == "轻金属" || defAb == "笨拙") mult *= 0.92f;
-                else if (defAb == "鲜艳之躯" || defAb == "女王的威严")
+                else if (defAb == "鲜艳之躯" || defAb == "女王的威严" || defAb == "尾甲")
                 {
                     bool isQuick = false;
                     if (!string.IsNullOrEmpty(abilityDefName))
@@ -721,20 +1494,32 @@ namespace RimPoke
                         if (ad != null && ad.verbProperties != null && ad.verbProperties.warmupTime <= 0.15f) isQuick = true;
                     }
                     if (isQuick) mult *= 0.55f;
-                    else mult *= 0.85f;
+                    else if (defAb != "尾甲") mult *= 0.85f;
                 }
-                else if ((defAb == "多重鳞片" || defAb == "幻影防守")
+                else if (defAb == "多重鳞片"
                     && defender != null && defender.health != null && defender.health.summaryHealth != null
                     && defender.health.summaryHealth.SummaryHealthPercent >= 0.90f)
                 {
                     mult *= 0.55f;
                 }
+                else if (defAb == "不屈之盾")
+                {
+                    mult *= 0.80f;
+                }
+            }
+
+            // 幻影防守不受破格无视
+            if (defAb == "幻影防守"
+                && defender != null && defender.health != null && defender.health.summaryHealth != null
+                && defender.health.summaryHealth.SummaryHealthPercent >= 0.90f)
+            {
+                mult *= 0.55f;
             }
 
             // 友情防守光环
             if (defender != null && defender.Map != null && defender.Spawned)
             {
-                IReadOnlyList<Pawn> allies = defender.Map.mapPawns.SpawnedPawnsInFaction(defender.Faction);
+                IReadOnlyList<Pawn> allies = SafeGetFactionPawns(defender.Map, defender.Faction);
                 if (allies != null)
                 {
                     for (int i = 0; i < allies.Count; i++)
@@ -765,21 +1550,24 @@ namespace RimPoke
             else if (atkAb == "活力") mult *= 0.86f;
             else if (atkAb == "胜利之星") mult *= 1.15f;
 
-            if (attacker != null && attacker.Map != null && attacker.Spawned)
+            if (attacker != null && attacker.Map != null && attacker.Spawned && attacker.Faction != null)
             {
-                IReadOnlyList<Pawn> allies = attacker.Map.mapPawns.SpawnedPawnsInFaction(attacker.Faction);
+                IReadOnlyList<Pawn> allies = SafeGetFactionPawns(attacker.Map, attacker.Faction);
                 if (allies != null)
                 {
+                    bool hasIlluminate = false;
+                    bool hasVictoryStar = false;
                     for (int i = 0; i < allies.Count; i++)
                     {
                         Pawn al = allies[i];
                         if (al == null || al.Dead || al.Downed || al.Position.DistanceToSquared(attacker.Position) > 64f) continue;
-                        if (GetAb(al) == "发光")
-                        {
-                            mult *= 1.08f;
-                            break;
-                        }
+                        string alAb = GetAb(al);
+                        if (alAb == "发光" && !HasEnemyGasSuppression(al, attacker.Map)) hasIlluminate = true;
+                        else if (al != attacker && alAb == "胜利之星" && !HasEnemyGasSuppression(al, attacker.Map)) hasVictoryStar = true;
+                        if (hasIlluminate && hasVictoryStar) break;
                     }
+                    if (hasIlluminate) mult *= 1.08f;
+                    if (hasVictoryStar) mult *= 1.08f;
                 }
             }
 
@@ -817,6 +1605,14 @@ namespace RimPoke
             else if (ab == "先行治疗" && isHealMove)
             {
                 mult *= 0.70f;
+            }
+            else if (ab == "冲浪之尾" && IsElectricSurgeActive(caster))
+            {
+                mult *= 0.72f;
+            }
+            else if (ab == "菌丝之力" && isStatusOnly)
+            {
+                mult *= 1.30f;
             }
             else if (ab == "慢出")
             {
@@ -866,15 +1662,41 @@ namespace RimPoke
 
             if (!victim.Dead && dmgAmount >= 2.0f)
             {
-                if (ab == "持久力" || ab == "遇水凝固")
+                if (ab == "持久力")
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_IronDefenseBuff");
                 }
-                else if (ab == "碎裂铠甲" && isMeleeContact)
+                else if (ab == "碎裂铠甲" && isMeleeContact && (map == null || !HasEnemyGasSuppression(victim, map)))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
+                    int nowWa = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
+                    if (nowWa >= defComp.nextWeakArmorTick)
+                    {
+                        defComp.nextWeakArmorTick = nowWa + 60;
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_DefDown");
+                    }
                 }
-                else if (ab == "蒸汽机" && (dmgDef == DamageDefOf.Flame || dmgDef == DamageDefOf.Burn))
+                else if (ab == "辣椒喷发" && attacker != null && !attacker.Dead && attacker != victim
+                    && map != null && attacker.Spawned && attacker.Map == map
+                    && GenHostility.HostileTo(victim, attacker)
+                    && !HasEnemyGasSuppression(victim, map))
+                {
+                    int nowSp = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
+                    if (nowSp >= defComp.nextSpicySprayTick && GetAb(attacker) != "魔法防守"
+                        && !HasStatus(attacker, PokemonDefOf.PKC_ElementBurn))
+                    {
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_ElementBurn", victim);
+                        if (HasStatus(attacker, PokemonDefOf.PKC_ElementBurn))
+                        {
+                            defComp.nextSpicySprayTick = nowSp + 120;
+                            if (attacker.Position.InBounds(map))
+                            {
+                                MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, "辣椒喷发·灼辣反噬!", new Color(1.0f, 0.42f, 0.22f), 2.1f);
+                            }
+                        }
+                    }
+                }
+                else if (ab == "蒸汽机" && !InPokemonMoveDamage && dmgDef == DamageDefOf.Flame)
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
                 }
@@ -926,46 +1748,73 @@ namespace RimPoke
                 string atkAb = GetAb(attacker);
                 if (atkAb == "远隔" || atkAb == "魔法防守") return;
 
-                if ((ab == "诱爆" || ab == "飞出的内在物") && (victim.Dead || victim.Downed) && atkAb != "湿气")
+                if ((ab == "诱爆" || ab == "飞出的内在物") && (victim.Dead || victim.Downed)
+                    && (ab == "飞出的内在物" || atkAb != "湿气") && !IsReactiveBurstExecuting)
                 {
-                    DamageInfo burstDmg = new DamageInfo(DamageDefOf.Blunt, 12f, 0.2f, -1f, victim, null, null, DamageInfo.SourceCategory.ThingOrUnknown, attacker, false, false, QualityCategory.Normal, false, false);
-                    attacker.TakeDamage(burstDmg);
-                    if (map != null && attacker.Position.InBounds(map))
+                    IsReactiveBurstExecuting = true;
+                    bool prevInMove = InPokemonMoveDamage;
+                    bool prevIsPhys = CurrentMoveIsPhysical;
+                    string prevAtkAb = CurrentMoveAttackerAb;
+                    InPokemonMoveDamage = false;
+                    CurrentMoveIsPhysical = false;
+                    CurrentMoveAttackerAb = "";
+                    try
                     {
-                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, ab + "·反爆重创!", new Color(1.0f, 0.50f, 0.32f), 2.1f);
+                        DamageInfo burstDmg = new DamageInfo(DamageDefOf.Blunt, 12f, 0.2f, -1f, victim, null, null, DamageInfo.SourceCategory.ThingOrUnknown, attacker, false, false, QualityCategory.Normal, false, false);
+                        attacker.TakeDamage(burstDmg);
+                        if (map != null && attacker.Spawned && attacker.Map == map && attacker.Position.InBounds(map))
+                        {
+                            MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, ab + "·反爆重创!", new Color(1.0f, 0.50f, 0.32f), 2.1f);
+                        }
+                    }
+                    finally
+                    {
+                        InPokemonMoveDamage = prevInMove;
+                        CurrentMoveIsPhysical = prevIsPhys;
+                        CurrentMoveAttackerAb = prevAtkAb;
+                        IsReactiveBurstExecuting = false;
                     }
                     return;
                 }
 
-                if (ab == "毒满地" && Rand.Chance(0.35f))
+                if (ab == "灭亡之躯" && !victim.Dead && GenHostility.HostileTo(victim, attacker))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_BadlyPoisoned");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_PerishCurse", victim);
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_PerishCurse", attacker);
+                    if (map != null && victim.Spawned && victim.Position.InBounds(map))
+                    {
+                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "灭亡之躯·共鸣诅咒!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
+                    }
+                }
+                else if (ab == "毒满地" && Rand.Chance(0.35f))
+                {
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_BadlyPoisoned", victim);
                 }
                 else if (ab == "静电" && Rand.Chance(0.30f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_Paralysis");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_Paralysis", victim);
                 }
                 else if (ab == "火焰之躯" && Rand.Chance(0.30f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_ElementBurn");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_ElementBurn", victim);
                 }
                 else if (ab == "毒刺" && Rand.Chance(0.30f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "ToxicBuildup");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "ToxicBuildup", victim);
                 }
                 else if (ab == "孢子" && Rand.Chance(0.28f))
                 {
                     float r = Rand.Value;
                     string sDef = r < 0.34f ? "PKC_Paralysis" : (r < 0.68f ? "PKC_SporeSleep" : "ToxicBuildup");
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, sDef);
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, sDef, victim);
                 }
                 else if (ab == "黏滑" || ab == "卷发" || ab == "棉絮" || ab == "吐沙")
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_RootSnare");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_RootSnare", victim);
                 }
                 else if ((ab == "迷人之躯" || ab == "木乃伊" || ab == "甩不掉的气味" || ab == "游魂") && Rand.Chance(0.30f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_BlindDaze");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_BlindDaze", victim);
                 }
                 else if (ab == "咒术之躯" && Rand.Chance(0.30f) && attacker.abilities != null)
                 {
@@ -984,9 +1833,14 @@ namespace RimPoke
         }
 
         /// <summary>
-        /// 打击命中后特质追加反馈（毒手/毒锁链/恶臭/毒傀儡/除障/顺手牵羊/魔术师/嘶鸣/魂心/灭亡之躯）。
+        /// 打击命中后特质追加反馈（毒手/毒锁链/恶臭/毒傀儡/除障/顺手牵羊/魔术师/嘶鸣/魂心/牵绊变身）。
         /// </summary>
         public static void OnDealDamagePost(Pawn attacker, CompPokemon atkComp, Pawn target, float totalDealt, bool isMelee)
+        {
+            OnDealDamagePost(attacker, atkComp, target, totalDealt, isMelee, false);
+        }
+
+        public static void OnDealDamagePost(Pawn attacker, CompPokemon atkComp, Pawn target, float totalDealt, bool isMelee, bool wasTargetDownedBefore)
         {
             if (attacker == null || attacker.Dead || target == null || atkComp == null || totalDealt <= 0f) return;
             string atkAb = NormalizeAbilityName(atkComp.GetEffectiveAbilityName(attacker));
@@ -995,15 +1849,15 @@ namespace RimPoke
             {
                 if (((atkAb == "毒手" && isMelee) || atkAb == "毒锁链") && Rand.Chance(0.28f))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_BadlyPoisoned");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_BadlyPoisoned", attacker);
                 }
-                if (atkAb == "恶臭" && Rand.Chance(0.14f) && target.stances != null && target.stances.stagger != null)
+                if (atkAb == "恶臭" && Rand.Chance(0.14f))
                 {
-                    target.stances.stagger.StaggerFor(75);
+                    TryApplyFlinch(target, 75, false);
                 }
                 if (atkAb == "毒傀儡" && HasStatus(target, PokemonDefOf.PKC_BadlyPoisoned))
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_BlindDaze");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_BlindDaze", attacker);
                 }
                 if (atkAb == "除障" && target.health != null && target.health.hediffSet != null)
                 {
@@ -1025,7 +1879,7 @@ namespace RimPoke
                 }
             }
 
-            if (target.Dead || target.Downed)
+            if (!wasTargetDownedBefore && (target.Dead || target.Downed))
             {
                 if (atkAb == "漆黑嘶鸣" || atkAb == "人马一体（黑马）")
                 {
@@ -1039,26 +1893,61 @@ namespace RimPoke
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_SpAtkUp");
                 }
-                else if (atkAb == "灭亡之躯" && isMelee)
+                else if (atkAb == "牵绊变身")
                 {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_PerishCurse");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_SpAtkUp");
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_SpeedUp");
+                    if (attacker.Spawned && attacker.Map != null && attacker.Position.InBounds(attacker.Map))
+                    {
+                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "牵绊变身·羁绊激荡!", new Color(0.45f, 0.85f, 1.0f), 2.1f);
+                    }
                 }
             }
         }
 
-        private static bool HasEnemyGasSuppression(Pawn pawn, Map map)
+        public static bool HasEnemyGasSuppression(Pawn pawn, Map map)
         {
-            if (pawn == null || map == null || !pawn.Spawned) return false;
+            if (InGasLookup || pawn == null || map == null || !pawn.Spawned || !UnityData.IsInMainThread) return false;
+            int now = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
             IReadOnlyList<Pawn> list = map.mapPawns.AllPawnsSpawned;
-            for (int i = 0; i < list.Count; i++)
+            if (list == null || list.Count == 0) return false;
+
+            InGasLookup = true;
+            try
             {
-                Pawn o = list[i];
-                if (o == null || o == pawn || o.Dead || o.Downed || !GenHostility.HostileTo(pawn, o)) continue;
-                if (o.Position.DistanceToSquared(pawn.Position) > 68f) continue;
-                string oa = GetAb(o);
-                if (oa == "化学变化气体" || oa == "紧张感") return true;
+                if (CachedGasMapId != map.uniqueID || now < CachedGasTick || now - CachedGasTick >= 30)
+                {
+                    CachedGasMapId = map.uniqueID;
+                    CachedGasTick = now;
+                    CachedGasPresent = false;
+                    for (int gi = 0; gi < list.Count; gi++)
+                    {
+                        Pawn gp = list[gi];
+                        if (gp == null || gp.Dead || gp.Downed) continue;
+                        CompPokemon gcp = gp.TryGetComp<CompPokemon>();
+                        if (gcp != null && gcp.GetRawEffectiveAbilityName(gp) == "化学变化气体")
+                        {
+                            CachedGasPresent = true;
+                            break;
+                        }
+                    }
+                }
+                if (!CachedGasPresent) return false;
+
+                for (int i = 0; i < list.Count; i++)
+                {
+                    Pawn o = list[i];
+                    if (o == null || o == pawn || o.Dead || o.Downed || !GenHostility.HostileTo(pawn, o)) continue;
+                    if (o.Position.DistanceToSquared(pawn.Position) > 68f) continue;
+                    CompPokemon ocp = o.TryGetComp<CompPokemon>();
+                    if (ocp != null && ocp.GetRawEffectiveAbilityName(o) == "化学变化气体") return true;
+                }
+                return false;
             }
-            return false;
+            finally
+            {
+                InGasLookup = false;
+            }
         }
 
         /// <summary>
@@ -1077,6 +1966,25 @@ namespace RimPoke
             }
 
             bool inCombat = pawn.mindState != null && pawn.mindState.enemyTarget != null;
+            string rawAb = cp.GetRawEffectiveAbilityName(pawn);
+            if (rawAb == "复制" && !gasSuppressed)
+            {
+                if (inCombat || FindNearestHostilePawn(pawn, 14f, false) != null)
+                {
+                    TryTriggerTrace(pawn, cp, now);
+                    ab = NormalizeAbilityName(cp.GetEffectiveAbilityName(pawn));
+                }
+                else if (!string.IsNullOrEmpty(cp.tracedAbilityName))
+                {
+                    cp.tracedAbilityName = "";
+                    cp.tracedAbilityUntilTick = 0;
+                    ab = "复制";
+                }
+            }
+            if (ab == "下载")
+            {
+                TryTriggerDownload(pawn, cp, null, now);
+            }
             if ((ab == "蜕皮" && Rand.Chance(0.32f)) || (ab == "自然回复" && !inCombat))
             {
                 CureSingleNegStatus(pawn);
@@ -1092,7 +2000,7 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_SpeedUp");
             }
 
-            if (ab == "慢启动" && inCombat && PokemonDefOf.PKC_SlowStart != null)
+            if (ab == "慢启动" && inCombat && PokemonDefOf.PKC_SlowStart != null && pawn.health != null)
             {
                 if (!HasStatus(pawn, PokemonDefOf.PKC_SlowStart) && now >= cp.nextSlowStartResetTick)
                 {
@@ -1158,7 +2066,7 @@ namespace RimPoke
                         }
                         if (!HasStatus(foe, PokemonDefOf.PKC_RootSnare))
                         {
-                            Projectile_PokemonMove.ApplyStatusByDefNameStatic(foe, "PKC_RootSnare");
+                            Projectile_PokemonMove.ApplyStatusByDefNameStatic(foe, "PKC_RootSnare", pawn);
                         }
                     }
                 }
@@ -1166,7 +2074,7 @@ namespace RimPoke
 
             if ((ab == "治愈之心" || ab == "粉彩护幕" || ab == "怪药" || ab == "款待") && Rand.Chance(0.32f))
             {
-                IReadOnlyList<Pawn> allies = map.mapPawns.SpawnedPawnsInFaction(pawn.Faction);
+                IReadOnlyList<Pawn> allies = SafeGetFactionPawns(map, pawn.Faction);
                 if (allies != null)
                 {
                     for (int i = 0; i < allies.Count; i++)
@@ -1189,12 +2097,14 @@ namespace RimPoke
                     {
                         Pawn foe = tl[i] as Pawn;
                         if (foe == null || foe.Dead || !GenHostility.HostileTo(pawn, foe)) continue;
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(foe, "PKC_BlindDaze");
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(foe, "PKC_BlindDaze", pawn);
                     }
                 }
             }
 
-            if (!gasSuppressed && (ab == "收获" || ab == "反刍" || ab == "颊囊" || ab == "熟成" || ab == "贪吃鬼" || ab == "采蜜"))
+            bool unnerved = HasEnemyUnnerve(pawn, map);
+            bool isBerryTrait = (ab == "收获" || ab == "反刍" || ab == "颊囊" || ab == "熟成" || ab == "贪吃鬼");
+            if (!gasSuppressed && ((isBerryTrait && !unnerved) || ab == "采蜜"))
             {
                 if (pawn.health != null && pawn.health.summaryHealth != null && pawn.health.summaryHealth.SummaryHealthPercent < 0.78f && Rand.Chance(0.30f))
                 {

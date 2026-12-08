@@ -241,11 +241,11 @@ namespace RimPoke
             {
                 egg.inheritedNature = cb.natureName;
             }
-            else if (ca != null && ca.abilityName == "同步" && !string.IsNullOrEmpty(ca.natureName))
+            else if (ca != null && ca.GetEffectiveAbilityName(pA) == "同步" && !string.IsNullOrEmpty(ca.natureName))
             {
                 egg.inheritedNature = ca.natureName;
             }
-            else if (cb != null && cb.abilityName == "同步" && !string.IsNullOrEmpty(cb.natureName))
+            else if (cb != null && cb.GetEffectiveAbilityName(pB) == "同步" && !string.IsNullOrEmpty(cb.natureName))
             {
                 egg.inheritedNature = cb.natureName;
             }

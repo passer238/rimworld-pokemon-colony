@@ -71,7 +71,7 @@ namespace RimPoke
                     if (comp != null && comp.HasType("电"))
                     {
                         float perPawn = 300f + comp.EffectiveLevel * 8f + comp.Props.baseSpA * 2f;
-                        string ab = PokemonTraitRuntime.NormalizeAbilityName(comp.abilityName);
+                        string ab = PokemonTraitRuntime.NormalizeAbilityName(comp.GetEffectiveAbilityName(p));
                         if (ab == "蓄电" || ab == "避雷针" || ab == "电气引擎" || ab == "蓄电池")
                         {
                             perPawn += 200f;

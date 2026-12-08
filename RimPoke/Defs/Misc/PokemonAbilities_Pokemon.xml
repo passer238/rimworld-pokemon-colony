@@ -46,7 +46,7 @@
     <defName>PKC_Trait_Anticipation</defName>
     <traitId>anticipation</traitId>
     <label>危险预知</label>
-    <description>可以察觉到对手拥有的危险招式。</description>
+    <description>危机预知：生命值≤42% 时立刻获得神速敏捷，迅速脱离集火线。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_ArenaTrap</defName>
@@ -190,7 +190,7 @@
     <defName>PKC_Trait_ColorChange</defName>
     <traitId>colorchange</traitId>
     <label>变色</label>
-    <description>自己的属性会变为从对手处所受招式的属性。</description>
+    <description>灵活变色：随受击调整体表迷惑对手，招式伤害×1.10。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Comatose</defName>
@@ -364,7 +364,7 @@
     <defName>PKC_Trait_EarlyBird</defName>
     <traitId>earlybird</traitId>
     <label>早起</label>
-    <description>即使变为睡眠状态，也能以２倍的速度提早醒来。</description>
+    <description>睡眠中每周期有 55% 概率提前醒来。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_EarthEater</defName>
@@ -460,7 +460,7 @@
     <defName>PKC_Trait_Fluffy</defName>
     <traitId>fluffy</traitId>
     <label>毛茸茸</label>
-    <description>会将对手所给予的接触类招式的伤害减半，但火属性招式的伤害会变为２倍。</description>
+    <description>接触类伤害×0.65，火属性伤害×1.55。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Forecast</defName>
@@ -496,7 +496,7 @@
     <defName>PKC_Trait_FurCoat</defName>
     <traitId>furcoat</traitId>
     <label>毛皮大衣</label>
-    <description>对手给予的物理招式的伤害会减半。</description>
+    <description>物理招式伤害×0.58。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_GaleWings</defName>
@@ -598,7 +598,7 @@
     <defName>PKC_Trait_HeavyMetal</defName>
     <traitId>heavymetal</traitId>
     <label>重金属</label>
-    <description>自身的重量会变为２倍。</description>
+    <description>厚重金属身躯：物理招式伤害×1.12。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_HoneyGather</defName>
@@ -616,7 +616,7 @@
     <defName>PKC_Trait_HugePower</defName>
     <traitId>hugepower</traitId>
     <label>大力士</label>
-    <description>物理攻击的威力会变为２倍。</description>
+    <description>物理招式威力×1.55。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_HungerSwitch</defName>
@@ -658,13 +658,13 @@
     <defName>PKC_Trait_IceScales</defName>
     <traitId>icescales</traitId>
     <label>冰鳞粉</label>
-    <description>由于有冰鳞粉的守护，受到的特殊攻击伤害会减半。</description>
+    <description>特殊招式伤害×0.58。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Illuminate</defName>
     <traitId>illuminate</traitId>
     <label>发光</label>
-    <description>通过让周围变亮来保持命中率不会被降低。</description>
+    <description>照亮战场：自身免疫失准，并为 8 格内友军提供 +8% 命中率。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Illusion</defName>
@@ -682,7 +682,7 @@
     <defName>PKC_Trait_Imposter</defName>
     <traitId>imposter</traitId>
     <label>变身者</label>
-    <description>变身为当前面对的宝可梦。</description>
+    <description>幻象伪装：以逼真假身扰乱对手，招式伤害×1.10。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Infiltrator</defName>
@@ -748,7 +748,7 @@
     <defName>PKC_Trait_Klutz</defName>
     <traitId>klutz</traitId>
     <label>笨拙</label>
-    <description>无法使用持有的道具。</description>
+    <description>笨手笨脚：受到的伤害×0.92。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_LeafGuard</defName>
@@ -772,7 +772,7 @@
     <defName>PKC_Trait_LightMetal</defName>
     <traitId>lightmetal</traitId>
     <label>轻金属</label>
-    <description>自身的重量会减半。</description>
+    <description>轻盈金属身躯：受到的伤害×0.92。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_LightningRod</defName>
@@ -856,7 +856,7 @@
     <defName>PKC_Trait_MegaSol</defName>
     <traitId>megasol</traitId>
     <label>超级日光</label>
-    <description>体内凝聚微型烈阳，所有招式恒定视作处于晴朗烈日天气并增强火/草威力。</description>
+    <description>烈日体质：火/草属性招式伤害×1.25。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Merciless</defName>
@@ -868,7 +868,7 @@
     <defName>PKC_Trait_Mimicry</defName>
     <traitId>mimicry</traitId>
     <label>拟态</label>
-    <description>根据当前场地或地形状态自动同化属性，并获得对应属性招式增伤。</description>
+    <description>随地形调整战斗姿态，招式伤害×1.10。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_MindSEye</defName>
@@ -1156,7 +1156,7 @@
     <defName>PKC_Trait_PurePower</defName>
     <traitId>purepower</traitId>
     <label>瑜伽之力</label>
-    <description>因瑜伽的力量，物理攻击的威力会变为２倍。</description>
+    <description>物理招式威力×1.55。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_PurifyingSalt</defName>
@@ -1240,7 +1240,7 @@
     <defName>PKC_Trait_RKSSystem</defName>
     <traitId>rkssystem</traitId>
     <label>ＡＲ系统</label>
-    <description>根据持有的存储碟，自己的属性会改变。</description>
+    <description>存储碟驱动：随卡带切换战斗形态，强化本系输出。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_RockHead</defName>
@@ -1384,7 +1384,7 @@
     <defName>PKC_Trait_Simple</defName>
     <traitId>simple</traitId>
     <label>单纯</label>
-    <description>能力变化会变为平时的２倍。</description>
+    <description>心思单纯：拥有增益时招式伤害×1.15。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_SkillLink</defName>
@@ -1606,7 +1606,7 @@
     <defName>PKC_Trait_Symbiosis</defName>
     <traitId>symbiosis</traitId>
     <label>共生</label>
-    <description>同伴使用道具时，会把自己持有的道具传递给同伴。</description>
+    <description>伙伴鼓舞：为附近友军提供 +10% 伤害。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Synchronize</defName>
@@ -1720,7 +1720,7 @@
     <defName>PKC_Trait_Trace</defName>
     <traitId>trace</traitId>
     <label>复制</label>
-    <description>极高智商的观察摹仿能力，在战斗与营地行动中迅速临摹对手步调提升实战节奏。</description>
+    <description>进入战斗时复制附近敌方宝可梦的特性（持续40秒）；面对无特性敌人时则临摹其节奏提升特攻。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_Transistor</defName>
