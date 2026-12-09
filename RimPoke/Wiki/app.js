@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   "use strict";
 
   const D = window.PKC_WIKI_DATA;

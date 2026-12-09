@@ -474,12 +474,13 @@ namespace RimPoke
                 return;
             }
             CompPokemon comp = caster.TryGetComp<CompPokemon>();
-            if (comp == null) return;
+            int now = Find.TickManager.TicksGame;
+            if (comp == null || now < comp.nextZMoveTick) return;
             Map map = caster.Map;
             ZMoveSpecInfo spec = GetZMoveSpec(caster, comp);
 
             bool hasZRing = string.Equals(comp.heldItemDefName, "PKC_ZRing", StringComparison.Ordinal);
-            comp.nextZMoveTick = Find.TickManager.TicksGame + (hasZRing ? 18000 : 24000);
+            comp.nextZMoveTick = now + (hasZRing ? 18000 : 24000);
 
             IntVec3 center = target.IsValid && target.Cell.InBounds(map) ? target.Cell : caster.Position;
             Vector3 cVec = center.ToVector3Shifted();
@@ -536,14 +537,14 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(caster, "PKC_SpeedUp");
             }
 
-            bool safeFriend = RimPokeMod.Settings.friendlyFireSafe;
             bool isPhys = string.Equals(spec.moveCategory, "Physical", StringComparison.Ordinal);
             float zRingMult = hasZRing ? 1.18f : 1.0f;
             float dmgSetting = RimPokeMod.Settings.moveDamageMultiplier;
+            float chargeFactor = PokemonTraitRuntime.ConsumeElectricCharge(caster, spec.moveType)
+                ? PokemonTraitRuntime.ElectricChargeMultiplier : 1f;
             int hits = 0;
 
             string zAtkAb = comp.GetEffectiveAbilityName(caster);
-            bool zIgnoreDef = PokemonTraitRuntime.IsMoldBreaker(zAtkAb);
             foreach (IntVec3 c in GenRadial.RadialCellsAround(center, spec.radius, true))
             {
                 if (!c.InBounds(map)) continue;
@@ -551,71 +552,28 @@ namespace RimPoke
                 for (int i = 0; i < tl.Count; i++)
                 {
                     Pawn victim = tl[i] as Pawn;
-                    if (victim == null || victim == caster || victim.Dead) continue;
-                    if (safeFriend)
-                    {
-                        if (!GenHostility.HostileTo(caster, victim)) continue;
-                        if (PokemonTraitRuntime.IsSameValidFaction(caster, victim)) continue;
-                    }
-                    else if (caster.Faction != Faction.OfPlayer && PokemonTraitRuntime.IsSameValidFaction(caster, victim))
-                    {
-                        continue;
-                    }
+                    if (!PokemonTraitRuntime.CanAffectAreaTarget(caster, victim)) continue;
 
                     CompPokemon defComp = victim.TryGetComp<CompPokemon>();
                     string zDefAb = defComp != null ? defComp.GetEffectiveAbilityName(victim) : "";
-                    float rawEff = 1.0f;
-                    if (spec.moveType == "星晶")
+                    float rawEff = Projectile_PokemonMove.GetTypeEffectiveness(victim, defComp, spec.moveType, zAtkAb);
+
+                    PokemonMoveImmunity immunity = PokemonTraitRuntime.EvaluateMoveImmunity(
+                        victim, defComp, zAtkAb, zDefAb, spec.moveType, "", rawEff, isZMove: true);
+                    if (immunity != PokemonMoveImmunity.None)
                     {
-                        rawEff = (defComp != null && defComp.IsTerastallized(victim)) ? 2.0f : 1.15f;
-                    }
-                    else if (defComp != null)
-                    {
-                        string dt1, dt2;
-                        defComp.GetDefenseTypes(victim, out dt1, out dt2);
-                        rawEff = Projectile_PokemonMove.ComputeRawTypeEffectiveness(spec.moveType, dt1, dt2, zAtkAb);
+                        string note = PokemonTraitRuntime.ApplyImmunityReaction(victim, immunity);
+                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, spec.moveName + "·" + note + "!", typeInfo.textColor, 2.2f);
+                        continue;
                     }
 
-                    // 接入属性吸收 / 飘浮 / 气球 / 神奇守护等特性免疫
-                    if (defComp != null)
-                    {
-                        string zImmNote;
-                        if (PokemonTraitRuntime.CheckMoveImmunity(caster, victim, defComp, zAtkAb, zDefAb, spec.moveType, spec.moveName, rawEff, out zImmNote)
-                            || (!zIgnoreDef && zDefAb == "神奇守护" && rawEff < 1.85f))
-                        {
-                            string showImm = !string.IsNullOrEmpty(zImmNote) ? zImmNote : "神奇守护免伤";
-                            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, string.Format("{0}·{1}!", spec.moveName, showImm), typeInfo.textColor, 2.2f);
-                            continue;
-                        }
-                    }
-
-                    float eff = rawEff <= 0.01f ? 0.50f : rawEff;
                     float defTraitMult = defComp != null
                         ? PokemonTraitRuntime.GetDefenseDamageMultiplier(caster, victim, zAtkAb, zDefAb, spec.moveType, spec.moveName, "", isPhys)
                         : 1.0f;
                     float statRatio = comp.GetStatRatioForDamage(isPhys, defComp);
                     float stab = comp.HasType(spec.moveType) ? 1.30f : 1.05f;
                     float dmg = spec.basePower * (0.85f + Mathf.Min(comp.EffectiveLevel, 80) * 0.015f)
-                        * statRatio * stab * eff * defTraitMult * zRingMult * dmgSetting;
-
-                    bool hasProtect = victim.health != null && victim.health.hediffSet != null
-                        && ((PokemonDefOf.PKC_ProtectShield != null && victim.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ProtectShield) != null)
-                        || (PokemonDefOf.PKC_SpikyGuard != null && victim.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpikyGuard) != null));
-                    if (hasProtect)
-                    {
-                        if (PokemonDefOf.PKC_ProtectShield != null)
-                        {
-                            Hediff ph = victim.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ProtectShield);
-                            if (ph != null) victim.health.RemoveHediff(ph);
-                        }
-                        if (PokemonDefOf.PKC_SpikyGuard != null)
-                        {
-                            Hediff sh = victim.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpikyGuard);
-                            if (sh != null) victim.health.RemoveHediff(sh);
-                        }
-                        dmg *= 0.45f;
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "Z强力穿透守住!", new Color(1.0f, 0.85f, 0.35f), 2.1f);
-                    }
+                        * statRatio * stab * rawEff * defTraitMult * zRingMult * dmgSetting * chargeFactor;
 
                     bool wasDownedZ = victim.Downed;
                     DamageInfo dinfo = new DamageInfo(
@@ -623,14 +581,18 @@ namespace RimPoke
                         dmg, 0.70f, -1f, caster, null, null,
                         DamageInfo.SourceCategory.ThingOrUnknown, victim, true, true, QualityCategory.Normal, true, false
                     );
-                    PokemonTraitRuntime.ApplyPokemonMoveDamage(victim, dinfo, isPhys, zAtkAb);
-                    hits++;
-
-                    if (defComp != null && dmg > 0f)
+                    PokemonMoveHitResult hit = PokemonTraitRuntime.ApplyPokemonMoveDamage(
+                        victim, dinfo, isPhys, zAtkAb, null, spec.moveType, rawEff, true, 0);
+                    if (hit.ReachedTarget || hit.Outcome == PokemonHitOutcome.SubstituteAbsorbed) hits++;
+                    if (hit.ProtectionReduced && victim.Spawned)
                     {
-                        PokemonTraitRuntime.OnHitByElementalMove(caster, victim, defComp, spec.moveType, isPhys, dmg);
+                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "Z招式·穿透防护!", new Color(1.0f, 0.85f, 0.35f), 2.1f);
                     }
-                    if (!victim.Dead)
+                    if (defComp != null && hit.HealthDamage > 0f)
+                    {
+                        PokemonTraitRuntime.OnHitByElementalMove(caster, victim, defComp, spec.moveType, isPhys, hit.HealthDamage);
+                    }
+                    if (hit.CanApplyTargetEffects && !victim.Dead)
                     {
                         if (spec.specialTag == "burn") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_ElementBurn", caster);
                         else if (spec.specialTag == "paralyze" || spec.specialTag == "paralyze_high") Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_Paralysis", caster);
@@ -676,6 +638,7 @@ namespace RimPoke
                     if (ally != null && !ally.Dead && (ally == caster || PokemonTraitRuntime.IsSameValidFaction(ally, caster)))
                     {
                         Projectile_PokemonMove.ApplyStatusByDefNameStatic(ally, hediffDefName);
+                        if (hediffDefName == "PKC_TailwindAura") PokemonTraitRuntime.ApplyTailwindTrait(ally);
                     }
                 }
             }

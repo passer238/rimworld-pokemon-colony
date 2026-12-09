@@ -621,11 +621,14 @@ namespace RimPoke
 
         private void TickCaravanPokemonBonuses()
         {
-            if (Find.WorldObjects == null || Find.World == null || Find.World.tileTemperatures == null)
+            World world = Find.World;
+            if (world == null || world.tileTemperatures == null)
             {
                 return;
             }
-            List<Caravan> caravans = Find.WorldObjects.Caravans;
+            WorldObjectsHolder worldObjects = world.worldObjects;
+            if (worldObjects == null) return;
+            List<Caravan> caravans = worldObjects.Caravans;
             for (int ci = 0; ci < caravans.Count; ci++)
             {
                 Caravan car = caravans[ci];
@@ -666,7 +669,7 @@ namespace RimPoke
                 }
 
                 if (!hasTailwindHelper && !hasFire && !hasIce && !hasSupplyHelper) continue;
-                float outTemp = Find.World.tileTemperatures.GetOutdoorTemp(car.Tile);
+                float outTemp = world.tileTemperatures.GetOutdoorTemp(car.Tile);
                 bool needTempComfort = (outTemp < 5f && hasFire) || (outTemp > 32f && hasIce);
 
                 for (int pi = 0; pi < members.Count; pi++)

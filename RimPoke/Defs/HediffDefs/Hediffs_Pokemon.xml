@@ -533,7 +533,7 @@
   <HediffDef>
     <defName>PKC_ProtectShield</defName>
     <label>守住·绝对防护</label>
-    <description>撑起高密度能量防护壁，在极短时间内完全抵挡来自敌人的一切直接攻击伤害！</description>
+    <description>短时间内挡下可被防护阻挡的攻击。攻击型 Z 招式在护甲结算前保留 25% 伤害。</description>
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <initialSeverity>1</initialSeverity>
@@ -544,14 +544,6 @@
         <showRemainingTime>true</showRemainingTime>
       </li>
     </comps>
-    <stages>
-      <li>
-        <statOffsets>
-          <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
-          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
-        </statOffsets>
-      </li>
-    </stages>
   </HediffDef>
 
   <HediffDef>
@@ -845,6 +837,16 @@
   </HediffDef>
 
   <HediffDef>
+    <defName>PKC_ElectricCharge</defName>
+    <label>充电</label>
+    <description>下一次电系攻击的伤害翻倍，出招时消耗。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+
+  <HediffDef>
     <defName>PKC_EntryHazardDebuff</defName>
     <label>场地·钉网压制</label>
     <description>踩中敌方撒布的隐形岩、撒菱或黏黏网，行动步履维艰且闪避困难！</description>
@@ -897,7 +899,7 @@
   <HediffDef>
     <defName>PKC_SpikyGuard</defName>
     <label>防护·尖刺反制</label>
-    <description>展开自带反伤与震慑效果的高级防壁，免疫伤害并惩罚近战袭扰者！</description>
+    <description>短时间内挡下可被防护阻挡的攻击，并反制被挡下的接触攻击。攻击型 Z 招式在护甲结算前保留 25% 伤害。</description>
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <initialSeverity>1</initialSeverity>
@@ -908,14 +910,6 @@
         <showRemainingTime>true</showRemainingTime>
       </li>
     </comps>
-    <stages>
-      <li>
-        <statOffsets>
-          <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
-          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
-        </statOffsets>
-      </li>
-    </stages>
   </HediffDef>
 
   <HediffDef>

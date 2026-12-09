@@ -457,8 +457,10 @@ namespace RimPoke
         public static List<Caravan> GetPlayerCaravans()
         {
             List<Caravan> res = new List<Caravan>();
-            if (Find.WorldObjects == null) return res;
-            List<Caravan> list = Find.WorldObjects.Caravans;
+            World world = Find.World;
+            WorldObjectsHolder worldObjects = world != null ? world.worldObjects : null;
+            if (worldObjects == null) return res;
+            List<Caravan> list = worldObjects.Caravans;
             for (int i = 0; i < list.Count; i++)
             {
                 Caravan c = list[i];

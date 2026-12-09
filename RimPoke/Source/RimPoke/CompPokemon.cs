@@ -993,20 +993,8 @@ namespace RimPoke
             {
                 return false;
             }
-            return (PokemonDefOf.PKC_Paralysis != null && def == PokemonDefOf.PKC_Paralysis)
-                || (PokemonDefOf.PKC_SporeSleep != null && def == PokemonDefOf.PKC_SporeSleep)
-                || (PokemonDefOf.PKC_RestSleep != null && def == PokemonDefOf.PKC_RestSleep)
-                || (PokemonDefOf.PKC_ElementBurn != null && def == PokemonDefOf.PKC_ElementBurn)
-                || (PokemonDefOf.PKC_FrostChill != null && def == PokemonDefOf.PKC_FrostChill)
-                || (PokemonDefOf.PKC_BadlyPoisoned != null && def == PokemonDefOf.PKC_BadlyPoisoned)
-                || (PokemonDefOf.PKC_Taunted != null && def == PokemonDefOf.PKC_Taunted)
-                || (PokemonDefOf.PKC_PerishCurse != null && def == PokemonDefOf.PKC_PerishCurse)
-                || (PokemonDefOf.PKC_Fainted != null && def == PokemonDefOf.PKC_Fainted)
-                || (PokemonDefOf.PKC_Intimidated != null && def == PokemonDefOf.PKC_Intimidated)
-                || (PokemonDefOf.PKC_RootSnare != null && def == PokemonDefOf.PKC_RootSnare)
-                || (PokemonDefOf.PKC_BlindDaze != null && def == PokemonDefOf.PKC_BlindDaze)
-                || def == HediffDefOf.ToxicBuildup
-                || def == HediffDefOf.BloodLoss;
+            return PokemonStatusHelper.Classify(def.defName) != PokemonStatusGroup.Other
+                || def == PokemonDefOf.PKC_Fainted || def == HediffDefOf.BloodLoss;
         }
 
         public static void FullRestorePawn(Pawn p)
@@ -1645,11 +1633,12 @@ namespace RimPoke
             int curLv = this.EffectiveLevel;
             PokemonLearnsetDef officialLs = PokemonLearnsetCatalog.GetFor(this.Props.speciesKey);
 
-            if (officialLs != null && officialLs.levelUpMoves != null && officialLs.levelUpMoves.Count > 0)
+            if (officialLs != null)
             {
-                for (int i = 0; i < officialLs.levelUpMoves.Count; i++)
+                List<PokemonLevelMoveRecord> levelMoves = officialLs.levelUpMoves;
+                for (int i = 0; levelMoves != null && i < levelMoves.Count; i++)
                 {
-                    PokemonLevelMoveRecord rec = officialLs.levelUpMoves[i];
+                    PokemonLevelMoveRecord rec = levelMoves[i];
                     if (rec == null || string.IsNullOrEmpty(rec.abilityDefName))
                     {
                         continue;
@@ -1761,11 +1750,12 @@ namespace RimPoke
         {
             int curLv = this.EffectiveLevel;
             PokemonLearnsetDef officialLs = PokemonLearnsetCatalog.GetFor(this.Props.speciesKey);
-            if (officialLs != null && officialLs.levelUpMoves != null && officialLs.levelUpMoves.Count > 0)
+            if (officialLs != null)
             {
-                for (int i = 0; i < officialLs.levelUpMoves.Count; i++)
+                List<PokemonLevelMoveRecord> levelMoves = officialLs.levelUpMoves;
+                for (int i = 0; levelMoves != null && i < levelMoves.Count; i++)
                 {
-                    PokemonLevelMoveRecord rec = officialLs.levelUpMoves[i];
+                    PokemonLevelMoveRecord rec = levelMoves[i];
                     if (rec != null && rec.reqLevel > curLv)
                     {
                         AbilityDef ad = DefDatabase<AbilityDef>.GetNamed(rec.abilityDefName, false);
@@ -2162,17 +2152,28 @@ namespace RimPoke
                 && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Fainted) != null)
             {
                 absorbed = true;
+                PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.Protected, 0f);
                 return;
             }
 
-            // 守住/看穿/尖刺防守：绝对防护结界完全抵挡当前来袭伤害
+            PokemonMoveHitContext moveHit = PokemonTraitRuntime.InPokemonMoveDamage
+                ? PokemonTraitRuntime.CurrentMoveHitContext : null;
+            if (moveHit != null && (moveHit.Target != pawn || moveHit.Attacker != instPawnPre)) moveHit = null;
+            bool bypassProtect = moveHit != null && (moveHit.IsZMove
+                || PokemonTraitRuntime.BypassesMoveProtection(PokemonTraitRuntime.CurrentMoveAttackerAb, moveHit.MoveTags));
+
+            // 守住只处理当前伤害，防护本身按持续时间结束。
             if (pawn.health != null && pawn.health.hediffSet != null)
             {
-                if (PokemonDefOf.PKC_SpikyGuard != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpikyGuard) != null)
+                if (!bypassProtect && PokemonTraitRuntime.HasStatus(pawn, PokemonDefOf.PKC_SpikyGuard))
                 {
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.Protected, 0f);
                     Pawn meleeAttacker = dinfo.Instigator as Pawn;
-                    if (meleeAttacker != null && !meleeAttacker.Dead && meleeAttacker != pawn && meleeAttacker.Position.DistanceToSquared(pawn.Position) <= 4.5f)
+                    bool isContactAttack = moveHit != null
+                        ? moveHit.ContactMade
+                        : IsVanillaMeleeContact(pawn, dinfo, meleeAttacker);
+                    if (isContactAttack && meleeAttacker != null && !meleeAttacker.Dead && meleeAttacker != pawn)
                     {
                         DamageInfo spikyDmg = new DamageInfo(DamageDefOf.Stab, 6f, 0.2f, -1f, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown, meleeAttacker, false, false, QualityCategory.Normal, false, false);
                         ApplyReactiveDamage(meleeAttacker, spikyDmg);
@@ -2187,16 +2188,18 @@ namespace RimPoke
                     }
                     return;
                 }
-                if (PokemonDefOf.PKC_ProtectShield != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ProtectShield) != null)
+                if (!bypassProtect && PokemonTraitRuntime.HasStatus(pawn, PokemonDefOf.PKC_ProtectShield))
                 {
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.Protected, 0f);
                     if (pawn.Spawned && pawn.Map != null)
                     {
                         MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "守住了攻击!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
                     }
                     return;
                 }
-                if (PokemonDefOf.PKC_SubstituteDecoy != null)
+                if (PokemonDefOf.PKC_SubstituteDecoy != null && (moveHit == null
+                    || !PokemonMoveTags.BypassesSubstitute(moveHit.MoveTags, PokemonTraitRuntime.CurrentMoveAttackerAb)))
                 {
                     Hediff sub = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SubstituteDecoy);
                     if (sub != null)
@@ -2206,7 +2209,13 @@ namespace RimPoke
                         {
                             this.substituteShieldHp = 35f;
                         }
-                        this.substituteShieldHp -= Math.Max(1f, dinfo.Amount);
+                        float substituteShieldBefore = this.substituteShieldHp;
+                        float substituteHitDamage = Math.Max(1f, dinfo.Amount);
+                        this.substituteShieldHp -= substituteHitDamage;
+                        PokemonTraitRuntime.RecordMoveAbsorption(
+                            pawn,
+                            PokemonHitOutcome.SubstituteAbsorbed,
+                            Math.Min(substituteShieldBefore, substituteHitDamage));
                         if (this.substituteShieldHp <= 0f)
                         {
                             this.substituteShieldHp = 0f;
@@ -2236,6 +2245,7 @@ namespace RimPoke
                 if (ppAb == "魔法防守" && dinfo.Amount > 0f && (dinfo.Instigator == pawn || dinfo.Instigator is Fire))
                 {
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.AbilityImmune, 0f);
                     return;
                 }
                 if (ppAb == "画皮" && !PokemonTraitRuntime.IsMoldBreaker(preAtkAbForDisguise)
@@ -2244,6 +2254,7 @@ namespace RimPoke
                 {
                     this.disguiseBrokenUntilTick = Find.TickManager.TicksGame + 15000;
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.DisguiseAbsorbed, 0f);
                     if (pawn.Spawned && pawn.Map != null)
                     {
                         FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
@@ -2255,6 +2266,7 @@ namespace RimPoke
                 if (PokemonFusionAndFormsHelper.TryHandlePreDamageFormEffect(pawn, this, ref dinfo, out formAbsorbed) && formAbsorbed)
                 {
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.ShieldAbsorbed, 0f);
                     return;
                 }
                 if (PokemonDefOf.PKC_Dynamaxed != null && this.dynamaxShieldHp > 0f
@@ -2262,6 +2274,8 @@ namespace RimPoke
                     && dinfo.Amount > 0.5f)
                 {
                     float absorbAmt = dinfo.Amount * 0.65f;
+                    float shieldDamage = Math.Min(this.dynamaxShieldHp, absorbAmt);
+                    PokemonTraitRuntime.RecordMoveShieldDamage(pawn, shieldDamage);
                     if (this.dynamaxShieldHp >= absorbAmt)
                     {
                         this.dynamaxShieldHp -= absorbAmt;
@@ -2277,6 +2291,17 @@ namespace RimPoke
                         }
                     }
                 }
+            }
+
+            if (moveHit != null && moveHit.Effectiveness > 1f
+                && string.Equals(PokemonHeldItemHelper.GetResistBerryElement(this.heldItemDefName), moveHit.MoveType, StringComparison.Ordinal)
+                && !PokemonTraitRuntime.HasEnemyUnnerve(pawn, pawn.Map))
+            {
+                dinfo.SetAmount(dinfo.Amount * 0.50f);
+                this.heldItemDefName = "";
+                this.TriggerUnburdenIfApplicable(pawn);
+                if (pawn.Spawned && pawn.Map != null)
+                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "抗性果发动·伤害减半!", new Color(0.75f, 0.96f, 0.55f), 2.2f);
             }
 
             // 特性防御/减伤与免疫（宝可梦招式伤害已在 ComputeMoveDamage 统一结算，严禁双重叠乘与破格失效）
@@ -2454,6 +2479,7 @@ namespace RimPoke
                 && pawn.health.summaryHealth.SummaryHealthPercent >= 0.85f && dinfo.Amount >= 14f)
             {
                 absorbed = true;
+                PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.ShieldAbsorbed, 0f);
                 this.heldItemDefName = "";
                 this.TriggerUnburdenIfApplicable(pawn);
                 if (pawn.Spawned && pawn.Map != null)
@@ -2473,9 +2499,9 @@ namespace RimPoke
                 if (hpRatio <= 0.26f && dinfo.Amount >= 10f)
                 {
                     absorbed = true;
+                    PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.Protected, 0f);
                     this.TryTriggerDestinyBond(pawn);
                     pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Fainted, pawn, null), null, null, null);
-                    this.HandlePostDamageReactions(pawn, dinfo, dinfo.Amount);
                     Pawn master = pawn.playerSettings != null ? pawn.playerSettings.Master : null;
                     if (master != null && !master.Dead && master.needs != null && master.needs.mood != null
                         && master.needs.mood.thoughts != null && master.needs.mood.thoughts.memories != null
@@ -2520,21 +2546,10 @@ namespace RimPoke
         {
             if (pawn == null || dealt <= 0.1f) return;
             Pawn instigatorPawn = dinfo.Instigator as Pawn;
-            bool isMeleeContact = false;
-            if (instigatorPawn != null && !instigatorPawn.Dead && instigatorPawn != pawn
-                && instigatorPawn.Spawned && pawn.Spawned && instigatorPawn.Map == pawn.Map
-                && instigatorPawn.Position.DistanceToSquared(pawn.Position) <= 4.5f)
-            {
-                if (PokemonTraitRuntime.InPokemonMoveDamage)
-                {
-                    isMeleeContact = PokemonTraitRuntime.CurrentMoveIsPhysical;
-                }
-                else
-                {
-                    isMeleeContact = !(dinfo.Def != null && dinfo.Def.isRanged)
-                        && !(dinfo.Weapon != null && dinfo.Weapon.IsRangedWeapon);
-                }
-            }
+            PokemonMoveHitContext moveHit = PokemonTraitRuntime.InPokemonMoveDamage ? PokemonTraitRuntime.CurrentMoveHitContext : null;
+            bool isMeleeContact = moveHit != null && moveHit.Target == pawn && moveHit.Attacker == instigatorPawn
+                ? moveHit.ContactMade
+                : IsVanillaMeleeContact(pawn, dinfo, instigatorPawn);
             string ab = this.GetEffectiveAbilityName(pawn);
             PokemonTraitRuntime.OnPostDamageTaken(pawn, this, instigatorPawn, dealt, isMeleeContact, dinfo.Def);
             if (isMeleeContact && instigatorPawn != null && !instigatorPawn.Dead)
@@ -2570,6 +2585,13 @@ namespace RimPoke
             }
         }
 
+        private static bool IsVanillaMeleeContact(Pawn pawn, DamageInfo dinfo, Pawn attacker)
+        {
+            return attacker != null && !attacker.Dead && attacker != pawn && attacker.Spawned && pawn.Spawned
+                && attacker.Map == pawn.Map && attacker.Position.DistanceToSquared(pawn.Position) <= 4.5f
+                && !(dinfo.Def != null && dinfo.Def.isRanged) && !(dinfo.Weapon != null && dinfo.Weapon.IsRangedWeapon);
+        }
+
         public override void Notify_UsedVerb(Pawn pawn, Verb verb)
         {
             base.Notify_UsedVerb(pawn, verb);
@@ -2600,9 +2622,11 @@ namespace RimPoke
             bool prevInMove = PokemonTraitRuntime.InPokemonMoveDamage;
             bool prevIsPhys = PokemonTraitRuntime.CurrentMoveIsPhysical;
             string prevAtkAb = PokemonTraitRuntime.CurrentMoveAttackerAb;
+            PokemonMoveHitContext prevHitContext = PokemonTraitRuntime.CurrentMoveHitContext;
             PokemonTraitRuntime.InPokemonMoveDamage = false;
             PokemonTraitRuntime.CurrentMoveIsPhysical = false;
             PokemonTraitRuntime.CurrentMoveAttackerAb = "";
+            PokemonTraitRuntime.CurrentMoveHitContext = null;
             try
             {
                 target.TakeDamage(dinfo);
@@ -2612,6 +2636,7 @@ namespace RimPoke
                 PokemonTraitRuntime.InPokemonMoveDamage = prevInMove;
                 PokemonTraitRuntime.CurrentMoveIsPhysical = prevIsPhys;
                 PokemonTraitRuntime.CurrentMoveAttackerAb = prevAtkAb;
+                PokemonTraitRuntime.CurrentMoveHitContext = prevHitContext;
                 reactiveDamageDepth--;
             }
         }
@@ -3061,17 +3086,6 @@ namespace RimPoke
                 {
                     Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 4.5f);
                 }
-                if (PokemonDefOf.PKC_Terrain_Electric != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Electric) != null
-                    && PokemonDefOf.PKC_SporeSleep != null)
-                {
-                    Hediff sleepH = pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SporeSleep);
-                    if (sleepH != null) pawn.health.RemoveHediff(sleepH);
-                }
-                if (PokemonDefOf.PKC_Terrain_Misty != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Terrain_Misty) != null)
-                {
-                    this.RemoveNegativeStatusHediff(pawn);
-                }
-
                 // 自动吃下携带一次性树果（受敌方紧张感 / 人马一体封锁）
                 if (!string.IsNullOrEmpty(this.heldItemDefName) && !PokemonTraitRuntime.HasEnemyUnnerve(pawn, map))
                 {
@@ -3086,12 +3100,10 @@ namespace RimPoke
                         MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下文柚果·回血!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_LumBerry", StringComparison.Ordinal)
-                        && (this.HasAnyNegativeStatusHediff(pawn) || RimPokeMechanics.HasAnyBattleStrain(pawn)))
+                        && PokemonStatusHelper.CureMajorStatuses(pawn))
                     {
                         this.heldItemDefName = "";
                         this.TriggerUnburdenIfApplicable(pawn);
-                        while (this.RemoveNegativeStatusHediff(pawn)) { }
-                        RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
                         FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
                         MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下木子果·解除异常!", new Color(0.55f, 0.96f, 0.55f), 2.3f);
                     }
@@ -3360,41 +3372,12 @@ namespace RimPoke
 
         private bool HasAnyNegativeStatusHediff(Pawn p)
         {
-            if (p == null || p.Dead || p.health == null || p.health.hediffSet == null) return false;
-            List<Hediff> hs = p.health.hediffSet.hediffs;
-            for (int i = 0; i < hs.Count; i++)
-            {
-                Hediff hh = hs[i];
-                if ((PokemonDefOf.PKC_Paralysis != null && hh.def == PokemonDefOf.PKC_Paralysis)
-                    || (PokemonDefOf.PKC_SporeSleep != null && hh.def == PokemonDefOf.PKC_SporeSleep)
-                    || (PokemonDefOf.PKC_ElementBurn != null && hh.def == PokemonDefOf.PKC_ElementBurn)
-                    || (PokemonDefOf.PKC_FrostChill != null && hh.def == PokemonDefOf.PKC_FrostChill)
-                    || hh.def == HediffDefOf.ToxicBuildup)
-                {
-                    return true;
-                }
-            }
-            return false;
+            return PokemonStatusHelper.HasMajorStatus(p);
         }
 
         public bool RemoveNegativeStatusHediff(Pawn p)
         {
-            if (p == null || p.Dead || p.health == null || p.health.hediffSet == null) return false;
-            List<Hediff> hs = new List<Hediff>(p.health.hediffSet.hediffs);
-            for (int i = 0; i < hs.Count; i++)
-            {
-                Hediff hh = hs[i];
-                if ((PokemonDefOf.PKC_Paralysis != null && hh.def == PokemonDefOf.PKC_Paralysis)
-                    || (PokemonDefOf.PKC_SporeSleep != null && hh.def == PokemonDefOf.PKC_SporeSleep)
-                    || (PokemonDefOf.PKC_ElementBurn != null && hh.def == PokemonDefOf.PKC_ElementBurn)
-                    || (PokemonDefOf.PKC_FrostChill != null && hh.def == PokemonDefOf.PKC_FrostChill)
-                    || hh.def == HediffDefOf.ToxicBuildup)
-                {
-                    p.health.RemoveHediff(hh);
-                    return true;
-                }
-            }
-            return false;
+            return PokemonStatusHelper.CureMajorStatuses(p, onlyOne: true);
         }
 
         private void RunSpecialtyResourceProduction(Pawn pawn)

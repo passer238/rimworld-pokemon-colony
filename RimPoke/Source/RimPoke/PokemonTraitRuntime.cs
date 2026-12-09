@@ -12,6 +12,8 @@ namespace RimPoke
     /// </summary>
     public static class PokemonTraitRuntime
     {
+        internal const float ElectricChargeMultiplier = 2f;
+
         private static readonly Dictionary<string, string> LegacyAliasMap = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             { "漂浮", "飘浮" },
@@ -41,36 +43,6 @@ namespace RimPoke
         private static readonly HashSet<string> StatDropImmuneAbilities = new HashSet<string>(StringComparer.Ordinal)
         {
             "恒净之躯", "白色烟雾", "金属防护", "黄金之躯", "洁净之盐", "怪力钳", "健壮胸肌", "花幕", "看门犬", "镜甲"
-        };
-
-        private static readonly HashSet<string> SoundMoveNames = new HashSet<string>(StringComparer.Ordinal)
-        {
-            "巨声", "爆音波", "虫鸣", "魅惑之声", "大声咆哮", "吵闹", "轮唱", "古老之歌",
-            "回声", "破音", "泡影的咏叹调", "金属音", "刺耳声", "叫声", "吼叫", "灭亡之歌",
-            "唱歌", "超音波", "草笛", "喋喋不休", "鳞片噪音", "异次元猛攻", "闪亮之音",
-            "灵魂烈焰"
-        };
-
-        private static readonly HashSet<string> WindMoveNames = new HashSet<string>(StringComparer.Ordinal)
-        {
-            "暴风", "起风", "空气斩", "空气利刃", "热风", "暴风雪", "冰冻之风", "妖精之风",
-            "银色旋风", "奇异之风", "顺风", "吹飞", "沙尘暴", "花瓣舞", "枯叶风暴"
-        };
-
-        private static readonly HashSet<string> BallOrBombMoveNames = new HashSet<string>(StringComparer.Ordinal)
-        {
-            "暗影球", "能量球", "波导弹", "污泥炸弹", "种子炸弹", "气合弹", "章鱼桶炮",
-            "破坏光线", "加农光炮", "蛋蛋炸弹", "磁铁炸弹", "泥巴炸弹", "焦油射击",
-            "种子机关枪", "岩石炮", "冰锥", "水炮", "精神强念", "气象球", "青草搅拌器",
-            "花粉团", "烈焰弹", "酸性炸弹", "火焰弹"
-        };
-
-        // 排除 PKC_Ab_LunarDance（本 Mod 实现为 selfdestruct 自爆濒死招式，不能强制舞者被动自爆倒地）
-        private static readonly HashSet<string> DanceMoveDefNames = new HashSet<string>(StringComparer.Ordinal)
-        {
-            "PKC_Ab_SwordsDance", "PKC_Ab_DragonDance", "PKC_Ab_QuiverDance", "PKC_Ab_VictoryDance",
-            "PKC_Ab_FieryDance", "PKC_Ab_PetalDance", "PKC_Ab_RevelationDance", "PKC_Ab_AquaStep",
-            "PKC_Ab_FeatherDance", "PKC_Ab_TeeterDance", "PKC_Ab_ClangorousSoul"
         };
 
         private static readonly HashSet<string> SelfOnlyDanceMoveDefNames = new HashSet<string>(StringComparer.Ordinal)
@@ -106,6 +78,8 @@ namespace RimPoke
         [ThreadStatic]
         public static string CurrentMoveAttackerAb;
         [ThreadStatic]
+        internal static PokemonMoveHitContext CurrentMoveHitContext;
+        [ThreadStatic]
         private static bool InGasLookup;
 
         // 化学变化气体地图级轻量缓存（主线程每 30 tick 刷新一次，无双弹瓦斯时 O(1) 返回）
@@ -140,23 +114,134 @@ namespace RimPoke
         /// </summary>
         public static void ApplyPokemonMoveDamage(Thing target, DamageInfo dinfo, bool isPhysical, string attackerAb)
         {
-            if (target == null || target.Destroyed) return;
+            ApplyPokemonMoveDamage(target, dinfo, isPhysical, attackerAb, null, "", 1f, false, 0);
+        }
+
+        public static PokemonMoveHitResult ApplyPokemonMoveDamage(
+            Thing target,
+            DamageInfo dinfo,
+            bool isPhysical,
+            string attackerAb,
+            IList<string> moveTags,
+            string moveType,
+            float effectiveness,
+            bool isZMove,
+            int hitIndex)
+        {
+            if (target == null || target.Destroyed || (target is Pawn && ((Pawn)target).Dead) || dinfo.Amount <= 0f)
+            {
+                return PokemonMoveHitResult.NoHit(dinfo.Amount, PokemonHitOutcome.NoDamage);
+            }
             bool prevIn = InPokemonMoveDamage;
             bool prevPhys = CurrentMoveIsPhysical;
             string prevAb = CurrentMoveAttackerAb;
+            PokemonMoveHitContext prevContext = CurrentMoveHitContext;
+            PokemonMoveHitContext context = new PokemonMoveHitContext();
+            context.Target = target;
+            context.Attacker = dinfo.Instigator as Pawn;
+            context.MoveType = moveType;
+            context.Effectiveness = effectiveness;
+            context.MoveTags = moveTags;
+            context.IsZMove = isZMove;
+            context.HitIndex = hitIndex;
+            context.ContactMade = !isZMove && PokemonMoveTags.MakesContact(moveTags, attackerAb, context.Attacker);
+            context.NominalDamage = Math.Max(0f, dinfo.Amount);
+            Pawn defender = target as Pawn;
+            if (isZMove && HasMoveProtection(defender))
+            {
+                dinfo.SetAmount(dinfo.Amount * 0.25f);
+                context.ProtectionReduced = true;
+            }
+            CompShield wornShield = FindActiveShield(defender, dinfo.Def);
+            float shieldEnergy = wornShield != null ? wornShield.Energy : 0f;
             InPokemonMoveDamage = true;
             CurrentMoveIsPhysical = isPhysical;
             CurrentMoveAttackerAb = attackerAb ?? "";
+            CurrentMoveHitContext = context;
             try
             {
-                target.TakeDamage(dinfo);
+                DamageWorker.DamageResult damageResult = target.TakeDamage(dinfo);
+                float healthDamage = damageResult != null ? damageResult.totalDamageDealt : 0f;
+                if (wornShield != null) context.RecordShieldDamage(Math.Max(0f, shieldEnergy - wornShield.Energy));
+                if (healthDamage <= 0f && context.AbsorptionOutcome == PokemonHitOutcome.None
+                    && (damageResult == null || (wornShield != null
+                        && (wornShield.Energy < shieldEnergy || wornShield.ShieldState != ShieldState.Active))))
+                    context.RecordAbsorption(PokemonHitOutcome.ShieldAbsorbed, 0f);
+                return context.CreateResult(healthDamage);
             }
             finally
             {
                 InPokemonMoveDamage = prevIn;
                 CurrentMoveIsPhysical = prevPhys;
                 CurrentMoveAttackerAb = prevAb;
+                CurrentMoveHitContext = prevContext;
             }
+        }
+
+        private static CompShield FindActiveShield(Pawn pawn, DamageDef damage)
+        {
+            if (pawn == null || damage == null || damage.ignoreShields || damage == DamageDefOf.EMP
+                || (!damage.isRanged && !damage.isExplosive)) return null;
+
+            CompShield builtIn = pawn.TryGetComp<CompShield>();
+            if (builtIn != null && builtIn.ShieldState == ShieldState.Active) return builtIn;
+            if (pawn.apparel == null) return null;
+
+            List<Apparel> apparel = pawn.apparel.WornApparel;
+            for (int i = 0; i < apparel.Count; i++)
+            {
+                CompShield shield = apparel[i].TryGetComp<CompShield>();
+                if (shield != null && shield.ShieldState == ShieldState.Active) return shield;
+            }
+            return null;
+        }
+
+        internal static PokemonMoveHitSummary ApplyMoveHits(
+            Thing target, DamageInfo dinfo, bool isPhysical, string atkAb, IList<string> tags,
+            string moveType, float effectiveness, int hitCount, bool parentalBond)
+        {
+            PokemonMoveHitSummary summary = new PokemonMoveHitSummary();
+            Pawn attacker = dinfo.Instigator as Pawn;
+            Pawn defender = target as Pawn;
+            int count = parentalBond ? hitCount + 1 : hitCount;
+            for (int i = 0; i < count; i++)
+            {
+                if (target.Destroyed || (defender != null && defender.Dead)
+                    || (i > 0 && attacker != null && attacker.Dead)) break;
+                if (i == hitCount)
+                {
+                    dinfo.SetAmount(dinfo.Amount * 0.35f);
+                }
+                PokemonMoveHitResult hit = ApplyPokemonMoveDamage(
+                    target, dinfo, isPhysical, atkAb, tags, moveType, effectiveness, false, i);
+                summary.Add(hit);
+                if (hit.Outcome == PokemonHitOutcome.Protected || hit.Outcome == PokemonHitOutcome.AbilityImmune) break;
+                if (i == hitCount && defender != null && defender.Spawned && hit.AccuracyPassed)
+                {
+                    MoteMaker.ThrowText(defender.Position.ToVector3Shifted(), defender.Map, "亲子爱·二段追击!", new Color(1.0f, 0.80f, 0.45f), 2.0f);
+                }
+            }
+            return summary;
+        }
+
+        internal static void RecordMoveAbsorption(Thing target, PokemonHitOutcome outcome, float shieldDamage)
+        {
+            PokemonMoveHitContext context = CurrentMoveHitContext;
+            if (!InPokemonMoveDamage || context == null || context.Target != target)
+            {
+                return;
+            }
+            context.RecordAbsorption(outcome, shieldDamage);
+        }
+
+        internal static void RecordMoveShieldDamage(Thing target, float shieldDamage)
+        {
+            PokemonMoveHitContext context = CurrentMoveHitContext;
+            if (!InPokemonMoveDamage || context == null || context.Target != target)
+            {
+                return;
+            }
+            context.RecordShieldDamage(shieldDamage);
         }
 
         /// <summary>
@@ -176,18 +261,9 @@ namespace RimPoke
 
             t = PokemonFusionAndFormsHelper.ResolveDynamicMoveType(attacker, atkComp, abilityDefName, t);
             string atkAb = NormalizeAbilityName(atkComp.GetEffectiveAbilityName(attacker));
-            if (atkAb == "湿润之声")
+            if (atkAb == "湿润之声" && IsSoundMove(abilityDefName))
             {
-                string checkName = moveName;
-                if (string.IsNullOrEmpty(checkName) && !string.IsNullOrEmpty(abilityDefName))
-                {
-                    AbilityDef ad = DefDatabase<AbilityDef>.GetNamed(abilityDefName, false);
-                    if (ad != null) checkName = ad.label;
-                }
-                if (IsSoundMove(checkName))
-                {
-                    return "水";
-                }
+                return "水";
             }
             if ((atkAb == "一般皮肤" || atkAb == "般皮肤") && t != "星晶")
             {
@@ -225,7 +301,7 @@ namespace RimPoke
 
         public static bool IsDanceMove(string abilityDefName)
         {
-            return !string.IsNullOrEmpty(abilityDefName) && DanceMoveDefNames.Contains(abilityDefName);
+            return PokemonMoveTags.Has(PokemonMoveTags.ForMove(abilityDefName), PokemonMoveTags.Dance);
         }
 
         public static bool IsElectricSurgeActive(Pawn pawn)
@@ -825,20 +901,21 @@ namespace RimPoke
             return IsFloatingTrait(defAb) || defAb == "食土";
         }
 
-        public static bool IsSoundMove(string moveName)
+        public static bool IsSoundMove(string abilityDefName)
         {
-            if (string.IsNullOrEmpty(moveName)) return false;
-            if (SoundMoveNames.Contains(moveName)) return true;
-            return moveName.IndexOf("音", StringComparison.Ordinal) >= 0
-                || moveName.IndexOf("吼", StringComparison.Ordinal) >= 0
-                || moveName.IndexOf("鸣", StringComparison.Ordinal) >= 0
-                || moveName.IndexOf("歌", StringComparison.Ordinal) >= 0;
+            return PokemonMoveTags.Has(PokemonMoveTags.ForMove(abilityDefName), PokemonMoveTags.Sound);
         }
 
-        public static bool IsWindMove(string moveName)
+        internal static bool HasMoveProtection(Pawn defender)
         {
-            if (string.IsNullOrEmpty(moveName)) return false;
-            return WindMoveNames.Contains(moveName) || moveName.IndexOf("风", StringComparison.Ordinal) >= 0;
+            return HasStatus(defender, PokemonDefOf.PKC_ProtectShield)
+                || HasStatus(defender, PokemonDefOf.PKC_SpikyGuard);
+        }
+
+        internal static bool BypassesMoveProtection(string atkAb, IList<string> tags)
+        {
+            return PokemonMoveTags.Has(tags, PokemonMoveTags.BypassProtect)
+                || (atkAb == "无形拳" && PokemonMoveTags.Has(tags, PokemonMoveTags.Contact));
         }
 
         public static bool HasStatus(Pawn p, HediffDef hd)
@@ -847,15 +924,26 @@ namespace RimPoke
                 && p.health.hediffSet.GetFirstHediffOfDef(hd) != null;
         }
 
+        internal static bool ConsumeElectricCharge(Pawn caster, string moveType)
+        {
+            if (moveType != "电" || caster == null || caster.health == null || PokemonDefOf.PKC_ElectricCharge == null)
+                return false;
+            Hediff charge = caster.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElectricCharge);
+            if (charge == null) return false;
+            caster.health.RemoveHediff(charge);
+            return true;
+        }
+
+        internal static void ApplyTailwindTrait(Pawn pawn)
+        {
+            string ability = GetAb(pawn);
+            if (ability == "风力发电") Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_ElectricCharge");
+            else if (ability == "乘风") Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_SwordsDanceBuff");
+        }
+
         public static bool HasAnyMajorBadStatus(Pawn p)
         {
-            if (p == null || p.health == null || p.health.hediffSet == null) return false;
-            return HasStatus(p, PokemonDefOf.PKC_Paralysis)
-                || HasStatus(p, PokemonDefOf.PKC_SporeSleep)
-                || HasStatus(p, PokemonDefOf.PKC_ElementBurn)
-                || HasStatus(p, PokemonDefOf.PKC_FrostChill)
-                || HasStatus(p, PokemonDefOf.PKC_BadlyPoisoned)
-                || HasStatus(p, HediffDefOf.ToxicBuildup);
+            return PokemonStatusHelper.HasMajorStatus(p);
         }
 
         private static bool HasAnyPositiveBuff(Pawn p)
@@ -870,177 +958,163 @@ namespace RimPoke
                 || HasStatus(p, PokemonDefOf.PKC_SpeedUp);
         }
 
-        /// <summary>
-        /// 拓展属性/特性免疫判断（飘浮/食土/焦香之躯/防弹/隔音/乘风/风力发电/神奇守护等）。
-        /// </summary>
-        public static bool CheckMoveImmunity(
-            Pawn attacker,
-            Pawn defender,
-            CompPokemon defComp,
-            string atkAb,
-            string defAb,
-            string moveType,
-            string moveName,
-            float effectiveness,
-            out string immunityNote)
+        internal static bool CanAffectAreaTarget(Pawn caster, Pawn target)
         {
-            immunityNote = "";
-            if (defender == null || defender.Dead) return false;
-            atkAb = NormalizeAbilityName(atkAb);
-            defAb = NormalizeAbilityName(defAb);
-            bool ignoreDef = IsMoldBreaker(atkAb);
-
-            if (IsGroundedImmune(defender, defComp, defAb, atkAb, moveType))
-            {
-                if (defAb == "食土")
-                {
-                    Projectile_PokemonMove.HealPawnWoundsStatic(defender, 16f);
-                    immunityNote = "食土吸地";
-                }
-                else
-                {
-                    immunityNote = IsFloatingTrait(defAb) ? "飘浮免地" : "浮空免地";
-                }
-                return true;
-            }
-
-            if (!ignoreDef)
-            {
-                if (moveType == "火" && (defAb == "引火" || defAb == "始源之海" || defAb == "焦香之躯"))
-                {
-                    if (defAb == "引火" && PokemonDefOf.PKC_FlashFireBoost != null && defender.health != null && !HasStatus(defender, PokemonDefOf.PKC_FlashFireBoost))
-                    {
-                        defender.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_FlashFireBoost, defender, null), null, null, null);
-                        immunityNote = "引火炽燃";
-                    }
-                    else if (defAb == "焦香之躯")
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_IronDefenseBuff");
-                        immunityNote = "焦香之躯·铁壁";
-                    }
-                    else
-                    {
-                        immunityNote = defAb == "始源之海" ? "始源蒸发" : "引火免伤";
-                    }
-                    return true;
-                }
-
-                if (moveType == "水" && (defAb == "储水" || defAb == "引水" || defAb == "干燥皮肤" || defAb == "终结之地"))
-                {
-                    if (defAb == "引水")
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpAtkUp");
-                        immunityNote = "引水激增";
-                    }
-                    else if (defAb == "储水" || defAb == "干燥皮肤")
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(defender, 15f);
-                        immunityNote = defAb + "回血";
-                    }
-                    else
-                    {
-                        immunityNote = "终结蒸发";
-                    }
-                    return true;
-                }
-
-                if (moveType == "电" && (defAb == "蓄电" || defAb == "避雷针" || defAb == "电气引擎"))
-                {
-                    if (defAb == "避雷针")
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpAtkUp");
-                        immunityNote = "避雷针激增";
-                    }
-                    else if (defAb == "电气引擎")
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpeedUp");
-                        immunityNote = "电驱提速";
-                    }
-                    else
-                    {
-                        Projectile_PokemonMove.HealPawnWoundsStatic(defender, 15f);
-                        immunityNote = "蓄电充能";
-                    }
-                    return true;
-                }
-
-                if (moveType == "草" && defAb == "食草")
-                {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SwordsDanceBuff");
-                    immunityNote = "食草猛进";
-                    return true;
-                }
-
-                if (defAb == "隔音" && IsSoundMove(moveName))
-                {
-                    immunityNote = "隔音免疫";
-                    return true;
-                }
-
-                if (defAb == "防弹" && !string.IsNullOrEmpty(moveName) && BallOrBombMoveNames.Contains(moveName))
-                {
-                    immunityNote = "防弹格挡";
-                    return true;
-                }
-
-                if ((defAb == "乘风" || defAb == "风力发电") && IsWindMove(moveName))
-                {
-                    if (defAb == "乘风")
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SwordsDanceBuff");
-                        immunityNote = "乘风而起";
-                    }
-                    else
-                    {
-                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpAtkUp");
-                        immunityNote = "风电充能";
-                    }
-                    return true;
-                }
-
-                if (defAb == "神奇守护" && effectiveness < 1.85f && effectiveness > 0.0f)
-                {
-                    immunityNote = "神奇守护免伤";
-                    return true;
-                }
-            }
-
-            return false;
+            if (target == null || target == caster || target.Dead) return false;
+            if (RimPokeMod.Settings.friendlyFireSafe)
+                return GenHostility.HostileTo(caster, target) && !IsSameValidFaction(caster, target);
+            return caster.Faction == Faction.OfPlayer || !IsSameValidFaction(caster, target);
         }
 
-        /// <summary>
-        /// 只读免疫判定（供 AI 评分选招使用，绝不触发回血、加 Buff 等副作用）。
-        /// </summary>
-        public static bool IsMoveImmuneReadOnly(
-            Pawn defender,
-            CompPokemon defComp,
-            string atkAb,
-            string defAb,
-            string moveType,
-            string moveName,
-            float effectiveness)
+        internal static PokemonMoveImmunity EvaluateMoveImmunity(
+            Pawn defender, CompPokemon defComp, string atkAb, string defAb, string moveType,
+            string abilityDefName, float effectiveness, bool isStatus = false, bool isZMove = false)
         {
-            if (defender == null || defender.Dead) return false;
+            if (defender == null || defender.Dead) return PokemonMoveImmunity.None;
             atkAb = NormalizeAbilityName(atkAb);
             defAb = NormalizeAbilityName(defAb);
             bool ignoreDef = IsMoldBreaker(atkAb);
+            IList<string> tags = PokemonMoveTags.ForMove(abilityDefName);
+            if (defender.Faction == Faction.OfPlayer && HasStatus(defender, PokemonDefOf.PKC_Fainted))
+                return PokemonMoveImmunity.Fainted;
+            if (!isZMove && HasMoveProtection(defender) && !BypassesMoveProtection(atkAb, tags))
+                return PokemonMoveImmunity.Protection;
 
-            if (IsGroundedImmune(defender, defComp, defAb, atkAb, moveType))
+            bool usesTypeChart = !isStatus || abilityDefName == "PKC_Ab_ThunderWave";
+            if (usesTypeChart && effectiveness <= 0f)
+                return PokemonMoveImmunity.Type;
+
+            if (isStatus && HasStatus(defender, PokemonDefOf.PKC_SubstituteDecoy)
+                && !PokemonMoveTags.BypassesSubstitute(tags, atkAb))
+                return PokemonMoveImmunity.Substitute;
+
+            if (moveType == "地面" && !isStatus)
             {
-                return true;
+                if (defComp != null && defComp.IsAirBalloonActive()) return PokemonMoveImmunity.AirBalloon;
+                if (HasStatus(defender, PokemonDefOf.PKC_LevitateBuff)) return PokemonMoveImmunity.Floating;
+                if (!ignoreDef && defAb == "食土") return PokemonMoveImmunity.EarthEater;
+                if (!ignoreDef && (IsFloatingTrait(defAb)
+                    || (defComp != null && defComp.activeSpecialForm == "giratina_origin")))
+                    return PokemonMoveImmunity.Levitate;
             }
-            if (!ignoreDef)
+
+            if (PokemonMoveTags.Has(tags, PokemonMoveTags.Powder))
             {
-                if (moveType == "火" && (defAb == "引火" || defAb == "始源之海" || defAb == "焦香之躯")) return true;
-                if (moveType == "水" && (defAb == "储水" || defAb == "引水" || defAb == "干燥皮肤" || defAb == "终结之地")) return true;
-                if (moveType == "电" && (defAb == "蓄电" || defAb == "避雷针" || defAb == "电气引擎")) return true;
-                if (moveType == "草" && defAb == "食草") return true;
-                if (defAb == "隔音" && IsSoundMove(moveName)) return true;
-                if (defAb == "防弹" && !string.IsNullOrEmpty(moveName) && BallOrBombMoveNames.Contains(moveName)) return true;
-                if ((defAb == "乘风" || defAb == "风力发电") && IsWindMove(moveName)) return true;
-                if (defAb == "神奇守护" && effectiveness < 1.85f && effectiveness > 0.0f) return true;
+                if (defComp != null)
+                {
+                    string first, second;
+                    defComp.GetDefenseTypes(defender, out first, out second);
+                    if (first == "草" || second == "草" || defComp.heldItemDefName == "PKC_SafetyGoggles")
+                        return PokemonMoveImmunity.Powder;
+                }
+                if (!ignoreDef && defAb == "防尘") return PokemonMoveImmunity.Powder;
             }
-            return false;
+
+            if (!isStatus && ((moveType == "火" && defAb == "始源之海") || (moveType == "水" && defAb == "终结之地")))
+                return PokemonMoveImmunity.Weather;
+            if (ignoreDef) return PokemonMoveImmunity.None;
+            if (isStatus && defAb == "黄金之躯") return PokemonMoveImmunity.GoodAsGold;
+
+            if (moveType == "火")
+            {
+                if (defAb == "引火") return PokemonMoveImmunity.FlashFire;
+                if (defAb == "焦香之躯") return PokemonMoveImmunity.WellBakedBody;
+            }
+            else if (moveType == "水")
+            {
+                if (defAb == "引水") return PokemonMoveImmunity.StormDrain;
+                if (defAb == "储水" || defAb == "干燥皮肤") return PokemonMoveImmunity.WaterAbsorb;
+            }
+            else if (moveType == "电")
+            {
+                if (defAb == "避雷针") return PokemonMoveImmunity.LightningRod;
+                if (defAb == "电气引擎") return PokemonMoveImmunity.MotorDrive;
+                if (defAb == "蓄电") return PokemonMoveImmunity.VoltAbsorb;
+            }
+            else if (moveType == "草" && defAb == "食草") return PokemonMoveImmunity.SapSipper;
+
+            if (defAb == "隔音" && PokemonMoveTags.Has(tags, PokemonMoveTags.Sound))
+                return PokemonMoveImmunity.Soundproof;
+            if (defAb == "防弹" && PokemonMoveTags.Has(tags, PokemonMoveTags.Bullet))
+                return PokemonMoveImmunity.Bulletproof;
+            if (defAb == "乘风" && PokemonMoveTags.Has(tags, PokemonMoveTags.Wind))
+                return PokemonMoveImmunity.WindRider;
+            if (!isStatus && defAb == "神奇守护" && effectiveness <= 1f)
+                return PokemonMoveImmunity.WonderGuard;
+
+            return PokemonMoveImmunity.None;
+        }
+
+        internal static bool ReflectsStatusMove(string attackerAbility, string defenderAbility, string abilityDefName)
+        {
+            return defenderAbility == "魔法镜" && !IsMoldBreaker(attackerAbility)
+                && PokemonMoveTags.Has(PokemonMoveTags.ForMove(abilityDefName), PokemonMoveTags.Reflectable);
+        }
+
+        internal static string ApplyImmunityReaction(Pawn defender, PokemonMoveImmunity immunity)
+        {
+            switch (immunity)
+            {
+                case PokemonMoveImmunity.Type: return "没有效果";
+                case PokemonMoveImmunity.Fainted: return "濒死保护";
+                case PokemonMoveImmunity.Protection: return "守住了攻击";
+                case PokemonMoveImmunity.Substitute: return "替身抵挡";
+                case PokemonMoveImmunity.AirBalloon: return "气球免地";
+                case PokemonMoveImmunity.Floating: return "浮空免地";
+                case PokemonMoveImmunity.Levitate: return "飘浮免地";
+                case PokemonMoveImmunity.Powder: return "免疫粉末";
+                case PokemonMoveImmunity.Weather: return "极端天气·无效";
+                case PokemonMoveImmunity.Soundproof: return "隔音免疫";
+                case PokemonMoveImmunity.Bulletproof: return "防弹格挡";
+                case PokemonMoveImmunity.WonderGuard: return "神奇守护免伤";
+                case PokemonMoveImmunity.GoodAsGold: return "黄金之躯·免疫";
+                case PokemonMoveImmunity.EarthEater:
+                    Projectile_PokemonMove.HealPawnWoundsStatic(defender, 16f);
+                    return "食土吸地";
+                case PokemonMoveImmunity.WaterAbsorb:
+                    Projectile_PokemonMove.HealPawnWoundsStatic(defender, 15f);
+                    return "吸水回复";
+                case PokemonMoveImmunity.VoltAbsorb:
+                    Projectile_PokemonMove.HealPawnWoundsStatic(defender, 15f);
+                    return "蓄电充能";
+                case PokemonMoveImmunity.FlashFire:
+                    if (!HasStatus(defender, PokemonDefOf.PKC_FlashFireBoost))
+                        Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_FlashFireBoost");
+                    return "引火炽燃";
+                case PokemonMoveImmunity.WellBakedBody:
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_IronDefenseBuff");
+                    return "焦香之躯·铁壁";
+                case PokemonMoveImmunity.StormDrain:
+                case PokemonMoveImmunity.LightningRod:
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpAtkUp");
+                    return immunity == PokemonMoveImmunity.StormDrain ? "引水激增" : "避雷针激增";
+                case PokemonMoveImmunity.MotorDrive:
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SpeedUp");
+                    return "电驱提速";
+                case PokemonMoveImmunity.WindRider:
+                case PokemonMoveImmunity.SapSipper:
+                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(defender, "PKC_SwordsDanceBuff");
+                    return immunity == PokemonMoveImmunity.WindRider ? "乘风而起" : "食草猛进";
+                default: return "";
+            }
+        }
+
+        public static bool CheckMoveImmunity(
+            Pawn attacker, Pawn defender, CompPokemon defComp, string atkAb, string defAb,
+            string moveType, string abilityDefName, float effectiveness, out string immunityNote)
+        {
+            PokemonMoveImmunity immunity = EvaluateMoveImmunity(
+                defender, defComp, atkAb, defAb, moveType, abilityDefName, effectiveness);
+            immunityNote = ApplyImmunityReaction(defender, immunity);
+            return immunity != PokemonMoveImmunity.None;
+        }
+
+        public static bool IsMoveImmuneReadOnly(
+            Pawn defender, CompPokemon defComp, string atkAb, string defAb,
+            string moveType, string abilityDefName, float effectiveness)
+        {
+            return EvaluateMoveImmunity(defender, defComp, atkAb, defAb, moveType, abilityDefName, effectiveness)
+                != PokemonMoveImmunity.None;
         }
 
         /// <summary>
@@ -1051,11 +1125,8 @@ namespace RimPoke
             reason = "";
             if (target == null || target.Dead || string.IsNullOrEmpty(statusDefName)) return false;
 
-            bool isStatDown = string.Equals(statusDefName, "PKC_Intimidated", StringComparison.Ordinal)
-                || string.Equals(statusDefName, "PKC_SpAtkDown", StringComparison.Ordinal)
-                || string.Equals(statusDefName, "PKC_DefDown", StringComparison.Ordinal)
-                || string.Equals(statusDefName, "PKC_SpDefDown", StringComparison.Ordinal)
-                || string.Equals(statusDefName, "PKC_EntryHazardDebuff", StringComparison.Ordinal);
+            PokemonStatusGroup group = PokemonStatusHelper.Classify(statusDefName);
+            bool isStatDown = group == PokemonStatusGroup.StatDrop;
 
             bool isSleep = string.Equals(statusDefName, "PKC_SporeSleep", StringComparison.Ordinal);
             bool isBurn = string.Equals(statusDefName, "PKC_ElementBurn", StringComparison.Ordinal);
@@ -1066,25 +1137,10 @@ namespace RimPoke
             bool isDaze = string.Equals(statusDefName, "PKC_BlindDaze", StringComparison.Ordinal);
             bool isTauntOrDaze = string.Equals(statusDefName, "PKC_Taunted", StringComparison.Ordinal) || isDaze;
             bool isSnare = string.Equals(statusDefName, "PKC_RootSnare", StringComparison.Ordinal);
-            bool isLeech = string.Equals(statusDefName, "PKC_LeechSeeded", StringComparison.Ordinal);
-
-            // 神秘守护/幸运咒语：仅拦截明确负面异常状态，严禁拦截正面增益与自我睡觉(PKC_RestSleep)
-            if ((isSleep || isBurn || isPara || isPoison || isFreeze || isTauntOrDaze || isSnare || isLeech)
-                && HasStatus(target, PokemonDefOf.PKC_SafeguardAura))
-            {
-                reason = "神秘结界·免疫异常";
-                return true;
-            }
-
             CompPokemon cp = target.TryGetComp<CompPokemon>();
             if (cp == null) return false;
             string ab = NormalizeAbilityName(cp.GetEffectiveAbilityName(target));
             string atkAb = attacker != null ? GetAb(attacker) : "";
-
-            if (isPoison && atkAb == "腐蚀")
-            {
-                return false;
-            }
 
             // 破格系（含菌丝之力）：施放变化招式与附带异常时不受对手特性妨碍（神秘结界已在上方优先结算，不穿透结界）
             if (IsMoldBreaker(atkAb))
@@ -1092,13 +1148,10 @@ namespace RimPoke
                 return false;
             }
 
-            if (ab == "黄金之躯" || ab == "洁净之盐")
+            if (ab == "洁净之盐" && group == PokemonStatusGroup.Major)
             {
-                if (isStatDown || isSleep || isBurn || isPara || isPoison || isFreeze || isTauntOrDaze || isSnare)
-                {
-                    reason = ab + "·免疫";
-                    return true;
-                }
+                reason = ab + "·免疫";
+                return true;
             }
 
             if (isDaze && (ab == "锐利目光" || ab == "发光"))
@@ -1224,25 +1277,13 @@ namespace RimPoke
                 }
                 return true;
             }
-            if ((ab == "叶子防守" || ab == "防尘" || ab == "湿润之躯" || ab == "花幕")
-                && target.Map != null && (isSleep || isBurn || isPara || isPoison || isFreeze))
+            if (ab == "叶子防守" && target.Map != null && group == PokemonStatusGroup.Major
+                && !IsWeatherSuppressed(target.Map, target, attacker)
+                && target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
+                && target.Map.weatherManager.curWeather.rainRate < 0.05f
+                && GenLocalDate.HourInteger(target.Map) >= 7 && GenLocalDate.HourInteger(target.Map) <= 18)
             {
-                bool wSuppressed = IsWeatherSuppressed(target.Map, target, attacker);
-                bool sunny = !wSuppressed && target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
-                    && target.Map.weatherManager.curWeather.rainRate < 0.05f && GenLocalDate.HourInteger(target.Map) >= 7 && GenLocalDate.HourInteger(target.Map) <= 18;
-                bool rainy = !wSuppressed && target.Map.weatherManager != null && target.Map.weatherManager.curWeather != null
-                    && target.Map.weatherManager.curWeather.rainRate > 0.05f;
-                if ((ab == "叶子防守" && sunny) || (ab == "湿润之躯" && rainy) || ab == "防尘" || (ab == "花幕" && cp.HasType("草")))
-                {
-                    reason = ab + "·护盾";
-                    return true;
-                }
-            }
-            if (ab == "魔法镜" && !isStatDown && (isSleep || isPara || isPoison || isBurn || isTauntOrDaze || isSnare)
-                && attacker != null && !attacker.Dead && attacker != target)
-            {
-                Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, statusDefName);
-                reason = "魔法镜·反射!";
+                reason = ab + "·护盾";
                 return true;
             }
 
@@ -1260,20 +1301,21 @@ namespace RimPoke
             string moveType,
             string moveName,
             bool isPhysical,
-            float recoilRatio)
+            float recoilRatio,
+            IList<string> moveTags = null)
         {
             float mult = 1.0f;
             atkAb = NormalizeAbilityName(atkAb);
             defAb = NormalizeAbilityName(defAb);
-            string mn = moveName ?? "";
+
 
             if (atkAb == "舍身" && recoilRatio > 0f) mult *= 1.22f;
             else if (atkAb == "钢能力者" && moveType == "钢") mult *= 1.32f;
             else if (atkAb == "电晶体" && moveType == "电") mult *= 1.32f;
             else if (atkAb == "龙颚" && moveType == "龙") mult *= 1.32f;
             else if (atkAb == "搬岩" && moveType == "岩石") mult *= 1.30f;
-            else if (atkAb == "庞克摇滚" && IsSoundMove(mn)) mult *= 1.30f;
-            else if (atkAb == "湿润之声" && IsSoundMove(mn)) mult *= 1.22f;
+            else if (atkAb == "庞克摇滚" && PokemonMoveTags.Has(moveTags, PokemonMoveTags.Sound)) mult *= 1.30f;
+            else if (atkAb == "湿润之声" && PokemonMoveTags.Has(moveTags, PokemonMoveTags.Sound)) mult *= 1.22f;
             else if ((atkAb == "一般皮肤" || atkAb == "般皮肤") && moveType == "一般") mult *= 1.22f;
             else if (atkAb == "活力" && isPhysical) mult *= 1.26f;
             else if (atkAb == "水泡" && moveType == "水") mult *= 1.50f;
@@ -1481,7 +1523,7 @@ namespace RimPoke
                 }
                 else if (defAb == "水泡" && moveType == "火") mult *= 0.50f;
                 else if (defAb == "洁净之盐" && moveType == "幽灵") mult *= 0.50f;
-                else if (defAb == "庞克摇滚" && IsSoundMove(moveName)) mult *= 0.50f;
+                else if (defAb == "庞克摇滚" && IsSoundMove(abilityDefName)) mult *= 0.50f;
                 else if (defAb == "草之毛皮" && isPhysical && HasStatus(defender, PokemonDefOf.PKC_Terrain_Grassy)) mult *= 0.68f;
                 else if (defAb == "神奇鳞片" && isPhysical && HasAnyMajorBadStatus(defender)) mult *= 0.68f;
                 else if (defAb == "轻金属" || defAb == "笨拙") mult *= 0.92f;
@@ -1660,13 +1702,19 @@ namespace RimPoke
             string ab = NormalizeAbilityName(defComp.GetEffectiveAbilityName(victim));
             Map map = victim.Map;
 
+            if (!victim.Dead && dmgAmount > 0f && (ab == "电力转换" || (ab == "风力发电" && InPokemonMoveDamage
+                && CurrentMoveHitContext != null && CurrentMoveHitContext.Target == victim
+                && PokemonMoveTags.Has(CurrentMoveHitContext.MoveTags, PokemonMoveTags.Wind))))
+            {
+                Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_ElectricCharge");
+            }
             if (!victim.Dead && dmgAmount >= 2.0f)
             {
                 if (ab == "持久力")
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_IronDefenseBuff");
                 }
-                else if (ab == "碎裂铠甲" && isMeleeContact && (map == null || !HasEnemyGasSuppression(victim, map)))
+                else if (ab == "碎裂铠甲" && (InPokemonMoveDamage ? CurrentMoveIsPhysical : isMeleeContact) && (map == null || !HasEnemyGasSuppression(victim, map)))
                 {
                     int nowWa = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
                     if (nowWa >= defComp.nextWeakArmorTick)
@@ -1699,10 +1747,6 @@ namespace RimPoke
                 else if (ab == "蒸汽机" && !InPokemonMoveDamage && dmgDef == DamageDefOf.Flame)
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
-                }
-                else if (ab == "电力转换")
-                {
-                    Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpAtkUp");
                 }
                 else if (ab == "胆怯")
                 {
@@ -1985,9 +2029,11 @@ namespace RimPoke
             {
                 TryTriggerDownload(pawn, cp, null, now);
             }
-            if ((ab == "蜕皮" && Rand.Chance(0.32f)) || (ab == "自然回复" && !inCombat))
+            if ((ab == "蜕皮" && Rand.Chance(0.32f)) || (ab == "自然回复" && !inCombat)
+                || (ab == "湿润之躯" && map.weatherManager != null && map.weatherManager.curWeather != null
+                    && map.weatherManager.curWeather.rainRate > 0.05f && !IsWeatherSuppressed(map, pawn, null)))
             {
-                CureSingleNegStatus(pawn);
+                PokemonStatusHelper.CureMajorStatuses(pawn);
             }
 
             if (ab == "早起" && Rand.Chance(0.55f) && (HasStatus(pawn, PokemonDefOf.PKC_SporeSleep) || HasStatus(pawn, PokemonDefOf.PKC_RestSleep)))
@@ -2082,7 +2128,7 @@ namespace RimPoke
                         Pawn al = allies[i];
                         if (al == null || al == pawn || al.Dead || al.Position.DistanceToSquared(pawn.Position) > 36f) continue;
                         if (ab == "怪药" || ab == "款待") Projectile_PokemonMove.HealPawnWoundsStatic(al, 4.0f);
-                        CureSingleNegStatus(al);
+                        PokemonStatusHelper.CureMajorStatuses(al, onlyOne: true);
                     }
                 }
             }
@@ -2134,29 +2180,6 @@ namespace RimPoke
                     || (PokemonDefOf.PKC_RestSleep != null && h.def == PokemonDefOf.PKC_RestSleep))
                 {
                     p.health.RemoveHediff(h);
-                }
-            }
-        }
-
-        private static void CureSingleNegStatus(Pawn p)
-        {
-            if (p == null || p.Dead || p.health == null || p.health.hediffSet == null) return;
-            List<Hediff> hl = new List<Hediff>(p.health.hediffSet.hediffs);
-            for (int i = 0; i < hl.Count; i++)
-            {
-                Hediff h = hl[i];
-                if (h == null) continue;
-                if ((PokemonDefOf.PKC_Paralysis != null && h.def == PokemonDefOf.PKC_Paralysis)
-                    || (PokemonDefOf.PKC_SporeSleep != null && h.def == PokemonDefOf.PKC_SporeSleep)
-                    || (PokemonDefOf.PKC_ElementBurn != null && h.def == PokemonDefOf.PKC_ElementBurn)
-                    || (PokemonDefOf.PKC_FrostChill != null && h.def == PokemonDefOf.PKC_FrostChill)
-                    || (PokemonDefOf.PKC_BadlyPoisoned != null && h.def == PokemonDefOf.PKC_BadlyPoisoned)
-                    || (PokemonDefOf.PKC_RootSnare != null && h.def == PokemonDefOf.PKC_RootSnare)
-                    || (PokemonDefOf.PKC_BlindDaze != null && h.def == PokemonDefOf.PKC_BlindDaze)
-                    || h.def == HediffDefOf.ToxicBuildup)
-                {
-                    p.health.RemoveHediff(h);
-                    return;
                 }
             }
         }

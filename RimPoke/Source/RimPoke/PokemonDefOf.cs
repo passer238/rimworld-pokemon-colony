@@ -44,6 +44,7 @@ namespace RimPoke
         public static HediffDef PKC_LightScreenWall;
         public static HediffDef PKC_AuroraVeilWall;
         public static HediffDef PKC_TailwindAura;
+        public static HediffDef PKC_ElectricCharge;
         public static HediffDef PKC_EntryHazardDebuff;
         public static HediffDef PKC_PerishCurse;
         public static HediffDef PKC_SpikyGuard;

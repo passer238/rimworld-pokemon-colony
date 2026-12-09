@@ -169,7 +169,7 @@ namespace RimPoke
 
         static PokemonAnimAtlasCache()
         {
-            Log.Message("[RimPoke] AnimAtlas v6.9.1 active (main-thread GPU upload + MPB tint + thread-safe LRU + 128px/256px dual-spec)");
+            Log.Message("[RimPoke] AnimAtlas v6.10.0 active (main-thread GPU upload + MPB tint + thread-safe LRU + 128px/256px dual-spec)");
         }
 
         public static bool IsAnimMaterial(Material mat)

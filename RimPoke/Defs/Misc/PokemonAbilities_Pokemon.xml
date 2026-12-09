@@ -1852,7 +1852,7 @@
     <defName>PKC_Trait_WindPower</defName>
     <traitId>windpower</traitId>
     <label>风力发电</label>
-    <description>受到风的招式攻击时，会变为充电状态。</description>
+    <description>受到风招式伤害或获得顺风时进入充电状态，下一次电系攻击的伤害翻倍。</description>
   </RimPoke.PokemonTraitDef>
   <RimPoke.PokemonTraitDef>
     <defName>PKC_Trait_WindRider</defName>

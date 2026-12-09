@@ -398,7 +398,7 @@ namespace RimPoke
             if (cp.GetEffectiveAbilityName(caster) == "湿润之声")
             {
                 AbilityDef soundAd = DefDatabase<AbilityDef>.GetNamed(abilityDefName, false);
-                if (soundAd != null && PokemonTraitRuntime.IsSoundMove(soundAd.label))
+                if (soundAd != null && PokemonTraitRuntime.IsSoundMove(soundAd.defName))
                 {
                     return "水";
                 }
