@@ -54,6 +54,13 @@ namespace RimPoke
             return (sid >= 793 && sid <= 799) || (sid >= 803 && sid <= 806);
         }
 
+        public static void OpenEcology(string species, Map origin = null)
+        {
+            Map current = origin ?? Find.CurrentMap;
+            Map home = PokemonEcologyDirector.Home(current) ? current : Find.AnyPlayerHomeMap;
+            Find.WindowStack.Add(new Dialog_PokemonEcologyStation(home, PokemonHabitatCatalog.Find(species)));
+        }
+
         public override Vector2 RequestedTabSize
         {
             get { return new Vector2(1020f, 680f); }
@@ -726,12 +733,19 @@ namespace RimPoke
                     }
                 }
                 float locY = rightArea.yMax - 40f;
+                float footerWidth = rightArea.width - 36f;
+                float ecologyWidth = Math.Min(100f, footerWidth * 0.29f);
+                float locateWidth = Math.Min(146f, footerWidth * 0.39f);
+                float ecologyX = rightArea.xMax - 18f - ecologyWidth;
                 GUI.color = ownedMatches.Count > 0 ? new Color(0.55f, 0.95f, 0.65f) : new Color(0.68f, 0.72f, 0.78f);
-                PKC_UI.Label(new Rect(rightArea.x + 18f, locY + 4f, 220f, 26f),
+                PKC_UI.Label(new Rect(rightArea.x + 18f, locY + 2f, footerWidth - ecologyWidth - locateWidth - 12f, 30f),
                     string.Format("当前地图已拥有：{0} 只", ownedMatches.Count));
                 GUI.color = Color.white;
+                if (Widgets.ButtonText(new Rect(ecologyX, locY, ecologyWidth, 30f),
+                    PokemonEcologyDirector.Text("DexEcology")))
+                    OpenEcology(e.raceDef.defName);
                 if (ownedMatches.Count > 0
-                    && PKC_UI.ButtonText(new Rect(rightArea.x + 245f, locY, 150f, 30f), "定位已有伙伴", true, true, true, null))
+                    && PKC_UI.ButtonText(new Rect(ecologyX - locateWidth - 6f, locY, locateWidth, 30f), "定位已有伙伴", true, true, true, null))
                 {
                     if (!string.Equals(this.lastLocateDefName, e.raceDef.defName, StringComparison.Ordinal))
                     {

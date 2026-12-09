@@ -374,79 +374,8 @@ namespace RimPoke
 
         public static void RunSeasonalMigration(Map map)
         {
-            if (map == null || !map.IsPlayerHome || map.mapPawns == null) return;
-            if (!RimPokeMod.Settings.enableNatureAndSeasonLife) return;
-
-            int wildCount = 0;
-            IReadOnlyList<Pawn> allPawns = map.mapPawns.AllPawnsSpawned;
-            for (int i = 0; i < allPawns.Count; i++)
-            {
-                Pawn p = allPawns[i];
-                if (p != null && !p.Dead && p.Faction == null && p.TryGetComp<CompPokemon>() != null)
-                {
-                    wildCount++;
-                }
-            }
-            if (wildCount >= 18) return;
-
-            IntVec3 entryCell;
-            if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Animal, false, null)) return;
-
-            Season season = GenLocalDate.Season(map);
-            string seasonLabel;
-            string[] pool;
-            if (season == Season.Spring)
-            {
-                seasonLabel = "春暖花开";
-                pool = new string[] { "PKC_Butterfree", "PKC_Florges", "PKC_Kirlia", "PKC_Mareep", "PKC_Eevee" };
-            }
-            else if (season == Season.Summer || season == Season.PermanentSummer)
-            {
-                seasonLabel = "盛夏骄阳";
-                pool = new string[] { "PKC_Growlithe", "PKC_Psyduck", "PKC_Dratini", "PKC_Miltank", "PKC_Pikachu" };
-            }
-            else if (season == Season.Fall)
-            {
-                seasonLabel = "深秋幽林";
-                pool = new string[] { "PKC_Gastly", "PKC_Murkrow", "PKC_Roselia", "PKC_Gible", "PKC_Eevee" };
-            }
-            else
-            {
-                seasonLabel = "寒冬飞雪";
-                pool = new string[] { "PKC_Snorunt", "PKC_Lapras", "PKC_Glaceon", "PKC_Beldum", "PKC_Larvitar" };
-            }
-
-            int spawnNum = Rand.RangeInclusive(2, 3);
-            List<string> labels = new List<string>();
-            Pawn firstSpawned = null;
-            for (int i = 0; i < spawnNum; i++)
-            {
-                string defName = pool[Rand.Range(0, pool.Length)];
-                PawnKindDef kind = DefDatabase<PawnKindDef>.GetNamed(defName, false);
-                if (kind == null) continue;
-                IntVec3 loc = CellFinder.RandomClosewalkCellNear(entryCell, map, 4, null);
-                PawnGenerationRequest req = new PawnGenerationRequest(
-                    kind, null, PawnGenerationContext.NonPlayer, map.Tile,
-                    false, false, false, false, false, 0f, false, true, false, true, false,
-                    false, false, false, false, 0f, 0f, null, 1f, null, null, null, null,
-                    null, null, null, null, null, null, null, null, false, false, false, false,
-                    null, null, null, null, null, 0f, DevelopmentalStage.Adult, null, null, null,
-                    false, false, false, -1, 0, false
-                );
-                Pawn p = PawnGenerator.GeneratePawn(req);
-                if (p != null)
-                {
-                    GenSpawn.Spawn(p, loc, map, WipeMode.Vanish);
-                    if (firstSpawned == null) firstSpawned = p;
-                    labels.Add(p.LabelShortCap);
-                }
-            }
-
-            if (labels.Count > 0 && firstSpawned != null)
-            {
-                PKC_UI.Message(string.Format("季节生态迁徙（{0}）：一群【{1}】乘着季风漫步进入营地边缘栖息。",
-                    seasonLabel, string.Join("、", labels.ToArray())), new LookTargets(firstSpawned), MessageTypeDefOf.PositiveEvent, false);
-            }
+            if (RimPokeMod.Settings.enableNatureAndSeasonLife)
+                PokemonEcologyDirector.SeasonMigration(map);
         }
     }
 

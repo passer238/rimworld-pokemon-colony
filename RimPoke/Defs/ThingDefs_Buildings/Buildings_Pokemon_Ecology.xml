@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_EcologyStation</defName>
+    <label>生态调查站</label>
+    <description>汇总区域线索、追踪报告和未领取的远征成果。</description>
+    <thingClass>RimPoke.Building_PokemonEcologyStation</thingClass>
+    <graphicData>
+      <texPath>Things/Building/RimPoke/PKC_EcologyStation</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>true</rotatable>
+    <tickerType>Never</tickerType>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>331</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>55</WoodLog>
+      <Steel>75</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>PKC_EcologyObservation</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_EcologyRegulator</defName>
+    <label>生态调控器</label>
+    <description>为指定普通物种维持一块野生诱引环境。</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/RimPoke/PKC_EcologyRegulator</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>true</rotatable>
+    <tickerType>Normal</tickerType>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>332</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>1</fuelConsumptionRate>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelCapacity>30</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>PKC_OranBerry</li>
+            <li>PKC_SitrusBerry</li>
+            <li>Hay</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="RimPoke.CompProperties_PokemonHabitatAttractor" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_EcologicalEngineering</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>PKC_LegendaryBeacon</defName>
+    <label>传说信标</label>
+    <description>根据已完成的特殊调查，在基地启动专属遭遇。</description>
+    <thingClass>RimPoke.Building_PokemonLegendaryBeacon</thingClass>
+    <graphicData>
+      <texPath>Things/Building/RimPoke/PKC_LegendaryBeacon</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <rotatable>true</rotatable>
+    <tickerType>Never</tickerType>
+    <designationCategory>PKC_PokemonCamp</designationCategory>
+    <uiOrder>333</uiOrder>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>4200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <costList>
+      <Steel>160</Steel>
+      <Plasteel>40</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>500</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <researchPrerequisites>
+      <li>PKC_LegendarySignalResearch</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

@@ -25,7 +25,7 @@ namespace RimPoke
         }
     }
 
-    public class Building_ExpeditionBoard : Building, IThingHolder
+    public partial class Building_ExpeditionBoard : Building, IThingHolder
     {
         public static readonly ExpeditionRouteInfo[] Routes = new ExpeditionRouteInfo[]
         {
@@ -80,7 +80,7 @@ namespace RimPoke
 
         public bool IsExpeditionActive
         {
-            get { return this.activeRouteIndex >= 0 && this.expeditionPawns != null && this.expeditionPawns.Count > 0; }
+            get { return this.fieldExpedition != null || this.activeRouteIndex >= 0 && this.expeditionPawns != null && this.expeditionPawns.Count > 0; }
         }
 
         public void GetChildHolders(List<IThingHolder> outChildren)
@@ -96,6 +96,7 @@ namespace RimPoke
         public override void ExposeData()
         {
             base.ExposeData();
+            Scribe_Deep.Look(ref this.fieldExpedition, "pkcFieldExpeditionV1");
             Scribe_Deep.Look<ThingOwner<Pawn>>(ref this.expeditionPawns, "pkcExpPawns", new object[] { this });
             Scribe_Values.Look<int>(ref this.activeRouteIndex, "pkcExpRouteIdx", -1, false);
             Scribe_Values.Look<int>(ref this.startTick, "pkcExpStartTick", 0, false);
@@ -116,9 +117,16 @@ namespace RimPoke
             {
                 return;
             }
+            PokemonHabitatDef fieldTarget = this.fieldExpedition == null ? null : this.fieldExpedition.Target;
+            if (fieldTarget != null && fieldTarget.IsFossil)
+            {
+                this.CancelField(this.Map, this.Position);
+                return;
+            }
             if (this.IsExpeditionActive && Find.TickManager.TicksGame >= this.finishTick)
             {
-                this.CompleteExpedition();
+                if (this.fieldExpedition != null) this.CompleteField();
+                else this.CompleteExpedition();
             }
         }
 
@@ -154,7 +162,7 @@ namespace RimPoke
 
         public bool LaunchExpedition(int routeIdx, List<Pawn> chosenPawns, List<Building_PokemonPC> sourcePcs)
         {
-            if (this.IsExpeditionActive || chosenPawns == null || chosenPawns.Count == 0 || this.Map == null)
+            if (this.IsExpeditionActive || this.Map == null || routeIdx < 0 || routeIdx >= Routes.Length || !this.CheckTeam(chosenPawns, sourcePcs))
             {
                 return false;
             }
@@ -164,23 +172,7 @@ namespace RimPoke
             int matched;
             this.ComputePreviewMetrics(routeIdx, chosenPawns, out dur, out jp, out matched);
 
-            this.fromPcFlags.Clear();
-            for (int i = 0; i < chosenPawns.Count; i++)
-            {
-                Pawn p = chosenPawns[i];
-                Building_PokemonPC pc = sourcePcs != null && i < sourcePcs.Count ? sourcePcs[i] : null;
-                bool cameFromPc = pc != null && pc.storedPawns != null && pc.storedPawns.Contains(p);
-                if (cameFromPc)
-                {
-                    pc.storedPawns.Remove(p);
-                }
-                else if (p.Spawned)
-                {
-                    p.DeSpawn(DestroyMode.Vanish);
-                }
-                this.expeditionPawns.TryAdd(p, false);
-                this.fromPcFlags.Add(cameFromPc);
-            }
+            if (!this.TakeTeam(chosenPawns, sourcePcs)) return false;
 
             this.activeRouteIndex = routeIdx;
             this.startTick = Find.TickManager.TicksGame;
@@ -212,40 +204,9 @@ namespace RimPoke
                 DropPodUtility.DropThingsNear(this.Position, map, rewards, 110, false, false, true, false, false, Faction.OfPlayer);
             }
 
-            List<Pawn> members = new List<Pawn>();
-            for (int i = 0; i < this.expeditionPawns.Count; i++) members.Add(this.expeditionPawns[i]);
-
-            Building_PokemonPC availablePc = FindBestPcOnMap(map);
-            int returnedToPc = 0;
-            int returnedToMap = 0;
-
-            for (int i = 0; i < members.Count; i++)
-            {
-                Pawn p = members[i];
-                this.expeditionPawns.Remove(p);
-                CompPokemon cp = p.TryGetComp<CompPokemon>();
-                if (cp != null)
-                {
-                    cp.AddExperience(jackpot ? 95 : 55, false);
-                    cp.AddFriendship(jackpot ? 20 : 12);
-                }
-                bool wantPc = i < this.fromPcFlags.Count && this.fromPcFlags[i];
-                if (wantPc && availablePc != null && availablePc.storedPawns != null
-                    && availablePc.storedPawns.Count < Building_PokemonPC.MaxCapacity)
-                {
-                    availablePc.storedPawns.TryAdd(p, false);
-                    returnedToPc++;
-                }
-                else
-                {
-                    IntVec3 spot = CellFinder.RandomClosewalkCellNear(this.Position, map, 3, null);
-                    GenSpawn.Spawn(p, spot, map, WipeMode.Vanish);
-                    returnedToMap++;
-                }
-            }
-
-            this.activeRouteIndex = -1;
-            this.fromPcFlags.Clear();
+            int members = this.expeditionPawns.Count;
+            int returnedToPc = this.ReturnTeam(map, this.Position, true, jackpot);
+            int returnedToMap = members - returnedToPc;
 
             PokemonAudio.PlaySfx("CaptureSuccess", map, this.Position);
             PokemonVfxHelper.SpawnShinySparkleBurst(map, this.Position.ToVector3Shifted());
@@ -256,7 +217,7 @@ namespace RimPoke
                     route.label,
                     jackpot ? "【触发大成功 · 稀有战利品加倍】" : "",
                     rewards.Count,
-                    members.Count,
+                    members,
                     returnedToPc,
                     returnedToMap)),
                 LetterDefOf.PositiveEvent,
@@ -363,7 +324,7 @@ namespace RimPoke
             list.Add(t);
         }
 
-        private static Building_PokemonPC FindBestPcOnMap(Map map)
+        internal static Building_PokemonPC FindBestPcOnMap(Map map)
         {
             if (map == null) return null;
             foreach (Building_PokemonPC pc in map.listerBuildings.AllBuildingsColonistOfClass<Building_PokemonPC>())
@@ -376,20 +337,17 @@ namespace RimPoke
             return null;
         }
 
+        public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
+        {
+            if (this.expeditionPawns != null && this.expeditionPawns.Count > 0 || this.fieldExpedition != null)
+                this.CancelField(this.MapHeld, this.PositionHeld);
+            base.DeSpawn(mode);
+        }
+
         public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
         {
-            if (this.expeditionPawns != null && this.expeditionPawns.Count > 0 && this.MapHeld != null)
-            {
-                Map m = this.MapHeld;
-                IntVec3 pos = this.PositionHeld;
-                List<Pawn> dump = new List<Pawn>();
-                for (int i = 0; i < this.expeditionPawns.Count; i++) dump.Add(this.expeditionPawns[i]);
-                for (int i = 0; i < dump.Count; i++)
-                {
-                    this.expeditionPawns.Remove(dump[i]);
-                    GenSpawn.Spawn(dump[i], pos, m, WipeMode.Vanish);
-                }
-            }
+            if (this.expeditionPawns != null && this.expeditionPawns.Count > 0 || this.fieldExpedition != null)
+                this.CancelField(this.MapHeld, this.PositionHeld);
             base.Destroy(mode);
         }
 
@@ -404,6 +362,8 @@ namespace RimPoke
                 int elapsed = Find.TickManager.TicksGame - this.startTick;
                 int pct = Mathf.Clamp(Mathf.RoundToInt((elapsed / (float)total) * 100f), 0, 100);
                 float remHrs = Math.Max(0f, (this.finishTick - Find.TickManager.TicksGame) / 2500f);
+                if (this.fieldExpedition != null)
+                    return s + "\n" + PokemonEcologyDirector.Text("ExpProgress", this.fieldExpedition.Label, pct, remHrs);
                 status = string.Format("远征进行中：【{0}】| 队员 {1} 只 | 进度 {2}%（剩余 {3:F1} 小时）",
                     route.label, this.expeditionPawns.Count, pct, remHrs);
             }
@@ -431,6 +391,14 @@ namespace RimPoke
                     Find.WindowStack.Add(new Dialog_PokemonExpedition(this));
                 };
                 yield return cmd;
+                yield return new Command_Action
+                {
+                    defaultLabel = PokemonEcologyDirector.Text("Expeditions"),
+                    icon = ContentFinder<Texture2D>.Get("UI/RimPoke/PKC_Icon_PassiveExpedition", false),
+                    action = () => Find.WindowStack.Add(new Dialog_PokemonEcologyStation(this.Map, null, this))
+                };
+                if (PokemonEcologyDirector.State.pending.Count > 0)
+                    yield return Dialog_PokemonEcologyStation.ClaimCommand(this);
 
                 Command_Action questCmd = new Command_Action();
                 questCmd.defaultLabel = PKC_L10n.Display("联盟委托板");
@@ -488,7 +456,7 @@ namespace RimPoke
         }
     }
 
-    public class Dialog_PokemonExpedition : Window
+    public partial class Dialog_PokemonExpedition : Window
     {
         private class SquadCandidate
         {
@@ -499,12 +467,14 @@ namespace RimPoke
 
         private readonly Building_ExpeditionBoard board;
         private int selectedRoute = 0;
+        private readonly PokemonFieldExpedition fieldMission;
         private Vector2 scroll = Vector2.zero;
         private List<SquadCandidate> candidates = new List<SquadCandidate>();
 
-        public Dialog_PokemonExpedition(Building_ExpeditionBoard board)
+        public Dialog_PokemonExpedition(Building_ExpeditionBoard board, PokemonFieldExpedition fieldMission = null)
         {
             this.board = board;
+            this.fieldMission = fieldMission;
             this.doCloseButton = true;
             this.doCloseX = true;
             this.forcePause = true;
@@ -556,6 +526,11 @@ namespace RimPoke
 
         public override void DoWindowContents(Rect inRect)
         {
+            if (this.fieldMission != null || this.board.fieldExpedition != null)
+            {
+                this.DrawField(inRect);
+                return;
+            }
             Text.Font = GameFont.Medium;
             PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "宝可梦远征派遣所（联动 1200 格电脑箱 & 地图闲置伙伴）");
             Text.Font = GameFont.Small;

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcologyStation.label>Ecology station</PKC_EcologyStation.label>
+  <PKC_EcologyStation.description>Review regional clues, tracking reports and unclaimed expedition rewards.</PKC_EcologyStation.description>
+  <PKC_EcologyRegulator.label>Ecological regulator</PKC_EcologyRegulator.label>
+  <PKC_EcologyRegulator.description>Maintain a habitat to attract a selected ordinary Pokémon.</PKC_EcologyRegulator.description>
+  <PKC_LegendaryBeacon.label>Legendary beacon</PKC_LegendaryBeacon.label>
+  <PKC_LegendaryBeacon.description>Use special survey reports to initiate dedicated encounters at home.</PKC_LegendaryBeacon.description>
+</LanguageData>

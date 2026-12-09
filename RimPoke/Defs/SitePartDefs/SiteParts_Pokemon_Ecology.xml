@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SitePartDef>
+    <defName>PKC_HabitatForest</defName>
+    <label>森林秘境</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_ForestSanctuary</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_ForestSanctuary</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatForest</defName>
+    <linkWithSite>PKC_HabitatForest</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatCave</defName>
+    <label>洞穴深层</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_DeepCave</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_DeepCave</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatCave</defName>
+    <linkWithSite>PKC_HabitatCave</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatWetland</defName>
+    <label>海岸湿地</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_CoastalWetland</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_CoastalWetland</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatWetland</defName>
+    <linkWithSite>PKC_HabitatWetland</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatTropical</defName>
+    <label>热带栖息地</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_TropicalHabitat</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_TropicalHabitat</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatTropical</defName>
+    <linkWithSite>PKC_HabitatTropical</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatSnow</defName>
+    <label>雪山</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_SnowyMountain</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_SnowyMountain</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatSnow</defName>
+    <linkWithSite>PKC_HabitatSnow</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatDesert</defName>
+    <label>荒漠栖息地</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_DesertHabitat</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_DesertHabitat</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatDesert</defName>
+    <linkWithSite>PKC_HabitatDesert</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>PKC_HabitatRuins</defName>
+    <label>古代遗迹</label>
+    <description>调查小队标记的野外栖息地。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>WorldSites/PKC_Site_AncientRuins</siteTexture>
+    <expandingIconTexture>WorldSites/PKC_Site_AncientRuins</expandingIconTexture>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>PKC_GenHabitatRuins</defName>
+    <linkWithSite>PKC_HabitatRuins</linkWithSite>
+    <order>901</order>
+    <genStep Class="RimPoke.GenStep_PokemonHabitat" />
+  </GenStepDef>
+</Defs>

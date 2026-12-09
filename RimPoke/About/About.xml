@@ -3,7 +3,7 @@
   <name>RimPoke 边缘宝可梦</name>
   <author>xyz</author>
   <packageId>rimpoke.rimworld</packageId>
-  <modVersion>6.10.0</modVersion>
+  <modVersion>7.0.0</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -11,6 +11,11 @@
   <description>RimPoke — Pokémon Colony for RimWorld 1.6 / 1.7
 A full National Pokédex colony mod: 1,025 species, 248 forms, 849 moves, 314 abilities, 129 League stages, camp jobs, crafting, exploration, and an in-game wiki.
 English localization is included. Set RimWorld's language to English to play with English names, descriptions, and UI.
+
+v7.0.0 Ecology and the National Pokédex
+- Survey regions and track species. Use targeted lures, seven kinds of temporary caravan sites, capture expeditions, and artificial habitats to find ordinary species.
+- Investigate special species through trials, the Legendary Beacon, and existing encounters. Restore fossils and evolve them to complete the 25 fossil entries. Aerodactyl comes from Old Amber.
+- Ecology entries for all 1,025 species are included in the Pokédex and the offline wiki.
 
 ────────────────────────
 RimPoke 边缘宝可梦
@@ -54,6 +59,15 @@ https://github.com/passer238/rimworld-rimpoke/issues
 本模组为免费、非商业同人作品。宝可梦角色名称、形象及相关设定版权归 Nintendo / Creatures / GAME FREAK / The Pokémon Company 所有。宝可梦像素与动作素材取自 PMDCollab / SpriteCollab（CC BY-NC 4.0）/ Pokemon World，道具图标与基础数据参考 PokéAPI。完整署名见模组 CREDITS.md 与 Wiki。
 
 更新日志
+
+v7.0.0 生态调查与全图鉴获取
+- 为 1,025 种宝可梦加入图鉴生态资料，涵盖 875 种普通种、125 种特殊种和 25 种化石种。普通迁徙按群系、天气、季节和图鉴进度选择目标。
+- 新增生态调查站、生态调控器、传说信标和五项研究。殖民者可搜集地区线索并追踪普通种，定向诱引连续两次未出现目标后第三次保底。
+- 新增七类限时世界栖息地。商队抵达即可找到目标，沿用精灵球和收服判定。基地可用生态调控器在适宜环境中消耗饲料诱引已定位的普通种。
+- 远征派遣所新增区域搜寻、定向追踪和派遣捕捉。捕获成果可存入电脑箱，也可在调查站或派遣所领取。
+- 特殊种可通过专属调查、试炼、传说信标、既有事件、赠礼和进化获取。
+- 12 种化石道具直接复活 15 种，另 10 种通过进化获取。秘密琥珀可复活化石翼龙。化石种退出普通野生刷新和常规获取途径，复活机沿用等级、个体值和闪光判定。
+- 升级时退回旧普通化石任务和未进入地点的材料，归还派遣队员并保留已收服个体与图鉴。更新简体中文、英文和离线百科说明。
 
 v6.10.0 招式与特性判定重构：
 - 伤害结算改为读取真实生命伤害与护盾消耗，多段招式、范围招式、亲子爱、Z 招式和吸血／反冲按每一击的实际结果结算；

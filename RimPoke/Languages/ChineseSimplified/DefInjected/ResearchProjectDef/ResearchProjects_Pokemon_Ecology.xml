@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcologyObservation.label>生态观察</PKC_EcologyObservation.label>
+  <PKC_EcologyObservation.description>建设调查站，进行区域扫查与物种跟踪。</PKC_EcologyObservation.description>
+  <PKC_LongRangeTracking.label>远程追踪</PKC_LongRangeTracking.label>
+  <PKC_LongRangeTracking.description>利用调查报告标记世界栖息地并建立生态百科档案。</PKC_LongRangeTracking.description>
+  <PKC_EcologicalEngineering.label>生态工程</PKC_EcologicalEngineering.label>
+  <PKC_EcologicalEngineering.description>建造生态调控器，用不同基地环境诱引已定位的常规物种。</PKC_EcologicalEngineering.description>
+  <PKC_PokemonFieldCapture.label>远征捕捉</PKC_PokemonFieldCapture.label>
+  <PKC_PokemonFieldCapture.description>让派遣所消耗精灵球和补给，派队捕捉已追踪的常规物种。</PKC_PokemonFieldCapture.description>
+  <PKC_LegendarySignalResearch.label>传说信标研究</PKC_LegendarySignalResearch.label>
+  <PKC_LegendarySignalResearch.description>解读特殊物种信号，开启专属栖息地点和基地挑战。</PKC_LegendarySignalResearch.description>
+</LanguageData>

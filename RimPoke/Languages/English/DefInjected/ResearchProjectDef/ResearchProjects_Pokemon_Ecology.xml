@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcologyObservation.label>Ecological observation</PKC_EcologyObservation.label>
+  <PKC_EcologyObservation.description>Build the ecology station to scout regions and track Pokémon.</PKC_EcologyObservation.description>
+  <PKC_LongRangeTracking.label>Long-range tracking</PKC_LongRangeTracking.label>
+  <PKC_LongRangeTracking.description>Use survey reports to mark world habitats and unlock the ecology encyclopedia.</PKC_LongRangeTracking.description>
+  <PKC_EcologicalEngineering.label>Ecological engineering</PKC_EcologicalEngineering.label>
+  <PKC_EcologicalEngineering.description>Build regulators that attract located ordinary species to matching environments.</PKC_EcologicalEngineering.description>
+  <PKC_PokemonFieldCapture.label>Field capture</PKC_PokemonFieldCapture.label>
+  <PKC_PokemonFieldCapture.description>Send Pokémon on capture expeditions with balls and supplies.</PKC_PokemonFieldCapture.description>
+  <PKC_LegendarySignalResearch.label>Legendary beacon research</PKC_LegendarySignalResearch.label>
+  <PKC_LegendarySignalResearch.description>Decode rare signals and unlock dedicated world and home encounters.</PKC_LegendarySignalResearch.description>
+</LanguageData>

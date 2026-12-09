@@ -53,30 +53,17 @@ namespace RimPoke
                 reason = PKC_L10n.Display("地图边缘没有可用的进入点。");
                 return false;
             }
-            PawnKindDef kind = PawnKindDef.Named(route.kindDefName);
-            if (kind == null)
-            {
-                reason = PKC_L10n.Display("找不到传说宝可梦定义：" + route.kindDefName);
-                return false;
-            }
-            Pawn p = PawnGenerator.GeneratePawn(kind, null);
-            if (p == null) { reason = PKC_L10n.Display("传说宝可梦生成失败。"); return false; }
-            IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 6, null);
-            GenSpawn.Spawn(p, loc, map, WipeMode.Vanish);
-            FleckMaker.ThrowLightningGlow(loc.ToVector3Shifted(), map, 2.8f);
-            if (!string.IsNullOrEmpty(route.weatherDefName) && map.weatherManager != null)
-            {
-                WeatherDef wd = DefDatabase<WeatherDef>.GetNamed(route.weatherDefName, false);
-                if (wd != null) map.weatherManager.TransitionTo(wd);
-            }
-            Find.LetterStack.ReceiveLetter(
-                PKC_L10n.Display("传说远征：" + route.label),
-                PKC_L10n.Display(route.desc + "\n\n目标已在本图边缘出现。击败或收服它，完成这次传说远征。"),
-                LetterDefOf.PositiveEvent,
-                new LookTargets(p)
-            );
-            return true;
+            PokemonHabitatDef habitat = PokemonHabitatCatalog.Find(route.kindDefName);
+            reason = SpecialEncounterRegistry.CheckHome(map, habitat);
+            if (reason != null) return false;
+            return SpecialEncounterRegistry.TryHome(map, habitat, out reason);
         }
+
+        public static bool CanStartRoute(Map map, LegendaryRoute route)
+        {
+            return route != null && SpecialEncounterRegistry.CheckHome(map, PokemonHabitatCatalog.Find(route.kindDefName)) == null;
+        }
+
     }
 
     public class Dialog_PokemonLegendQuests : Window

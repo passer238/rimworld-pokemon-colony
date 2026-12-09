@@ -16,6 +16,7 @@ namespace RimPoke
         public List<string> clearedLeagueStages = new List<string>();
         public bool shinyCharmActive = false;
 
+        public PokemonEcologyState ecology = new PokemonEcologyState();
         public List<string> seenSpecies = new List<string>();
         public List<string> caughtSpecies = new List<string>();
         public List<string> shinyCaughtSpecies = new List<string>();
@@ -219,6 +220,8 @@ namespace RimPoke
         public override void ExposeData()
         {
             base.ExposeData();
+            Scribe_Deep.Look(ref this.ecology, "pkcEcologyStateV1");
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && this.ecology == null) this.ecology = new PokemonEcologyState();
             Scribe_Collections.Look<string>(ref this.clearedLeagueStages, "pkcClearedStages", LookMode.Value);
             Scribe_Values.Look<bool>(ref this.shinyCharmActive, "pkcShinyCharmActive", false, false);
             Scribe_Collections.Look<string>(ref this.seenSpecies, "pkcSeenSpecies", LookMode.Value);
@@ -433,6 +436,16 @@ namespace RimPoke
             if (ticks % 500 == 0 && ticks < this.repelUntilTick)
             {
                 this.TickRepelWildPokemon();
+            }
+            if (ticks % 500 == 0)
+            {
+                PokemonSurveyService.Tick();
+                PokemonWorldHabitatService.Tick();
+                SpecialEncounterRegistry.Tick();
+            }
+            if (ticks % 2500 == 0)
+            {
+                foreach (Map activeMap in Find.Maps) PokemonEcologyDirector.TickVisitors(activeMap);
             }
             if (ticks % 180 == 0)
             {

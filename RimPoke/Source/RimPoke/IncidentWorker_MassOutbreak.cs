@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+using System;
 using RimWorld;
 using Verse;
 
@@ -13,7 +13,7 @@ namespace RimPoke
                 return false;
             }
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) < 5)
             {
                 return false;
             }
@@ -24,7 +24,7 @@ namespace RimPoke
         protected override bool TryExecuteWorker(IncidentParms parms)
         {
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) < 5)
             {
                 return false;
             }
@@ -34,18 +34,11 @@ namespace RimPoke
                 return false;
             }
 
-            List<PawnKindDef> pool = PokemonCatalogHelper.GetKindsByStage(1, 2, false);
-            if (pool.Count == 0)
-            {
-                pool = PokemonCatalogHelper.GetRegularPokemonKinds();
-            }
-            if (pool.Count == 0)
-            {
-                return false;
-            }
-
-            PawnKindDef chosen = pool[Rand.Range(0, pool.Count)];
-            int count = Rand.RangeInclusive(5, 8);
+            bool foreign;
+            PokemonHabitatDef habitat = PokemonEcologyDirector.ChooseMigration(map, false, true, out foreign);
+            if (habitat == null) return false;
+            PawnKindDef chosen = habitat.kind;
+            int count = Math.Min(PokemonEcologyDirector.Slots(map), Rand.RangeInclusive(5, 8));
             GameComponent_RimPoke gc = GameComponent_RimPoke.Instance;
             float outbreakShinyRate = (gc != null && gc.shinyCharmActive) ? (1f / 5f) : (1f / 8f);
 

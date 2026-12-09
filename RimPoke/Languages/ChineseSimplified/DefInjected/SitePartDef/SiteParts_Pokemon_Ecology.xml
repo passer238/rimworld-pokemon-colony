@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_HabitatForest.label>森林秘境</PKC_HabitatForest.label>
+  <PKC_HabitatForest.description>调查小队标记的野外栖息地。</PKC_HabitatForest.description>
+  <PKC_HabitatCave.label>洞穴深层</PKC_HabitatCave.label>
+  <PKC_HabitatCave.description>调查小队标记的野外栖息地。</PKC_HabitatCave.description>
+  <PKC_HabitatWetland.label>海岸湿地</PKC_HabitatWetland.label>
+  <PKC_HabitatWetland.description>调查小队标记的野外栖息地。</PKC_HabitatWetland.description>
+  <PKC_HabitatTropical.label>热带栖息地</PKC_HabitatTropical.label>
+  <PKC_HabitatTropical.description>调查小队标记的野外栖息地。</PKC_HabitatTropical.description>
+  <PKC_HabitatSnow.label>雪山</PKC_HabitatSnow.label>
+  <PKC_HabitatSnow.description>调查小队标记的野外栖息地。</PKC_HabitatSnow.description>
+  <PKC_HabitatDesert.label>荒漠栖息地</PKC_HabitatDesert.label>
+  <PKC_HabitatDesert.description>调查小队标记的野外栖息地。</PKC_HabitatDesert.description>
+  <PKC_HabitatRuins.label>古代遗迹</PKC_HabitatRuins.label>
+  <PKC_HabitatRuins.description>调查小队标记的野外栖息地。</PKC_HabitatRuins.description>
+</LanguageData>

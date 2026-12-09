@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcoAlreadyEncounter>该物种已有活跃遭遇。</PKC_EcoAlreadyEncounter>
+  <PKC_EcoAlreadyPending>该物种还有一枚精灵球待领。</PKC_EcoAlreadyPending>
+  <PKC_EcoAlreadyRunning>已有同类任务进行中。</PKC_EcoAlreadyRunning>
+  <PKC_EcoAnyDex>图鉴状态</PKC_EcoAnyDex>
+  <PKC_EcoAnyRarity>全部稀有度</PKC_EcoAnyRarity>
+  <PKC_EcoBall>精灵球 · {0}</PKC_EcoBall>
+  <PKC_EcoBeaconAction>启动基地试炼</PKC_EcoBeaconAction>
+  <PKC_EcoBeaconDesc>用特殊调查报告和稀有补给启动基地遭遇。</PKC_EcoBeaconDesc>
+  <PKC_EcoBuilding>需要已建成的{0}。</PKC_EcoBuilding>
+  <PKC_EcoCancelRefund>取消并退还材料</PKC_EcoCancelRefund>
+  <PKC_EcoCapacity>地图上的野生宝可梦已达上限。</PKC_EcoCapacity>
+  <PKC_EcoCaravanToSite>组建商队前往此处</PKC_EcoCaravanToSite>
+  <PKC_EcoCaught>已收服</PKC_EcoCaught>
+  <PKC_EcoClaim>领取托管成果（{0}）</PKC_EcoClaim>
+  <PKC_EcoClaimDesc>把托管的精灵球、返还物资或队员领回当前基地。</PKC_EcoClaimDesc>
+  <PKC_EcoClaimFailed>附近没有安全的放置位置，成果仍在托管。</PKC_EcoClaimFailed>
+  <PKC_EcoCooldown>还需等待 {0}。</PKC_EcoCooldown>
+  <PKC_EcoCreateSite>定位世界栖息地</PKC_EcoCreateSite>
+  <PKC_EcoDepart>派遣小队</PKC_EcoDepart>
+  <PKC_EcoDexEcology>生态</PKC_EcoDexEcology>
+  <PKC_EcoDisabled>生态设置已关闭该行动。</PKC_EcoDisabled>
+  <PKC_EcoEncyclopedia>百科模式</PKC_EcoEncyclopedia>
+  <PKC_EcoEnvironment>环境 · {0}</PKC_EcoEnvironment>
+  <PKC_EcoEvolutionOnly>此物种通过进化取得，请查询前置形态。</PKC_EcoEvolutionOnly>
+  <PKC_EcoEvolutionSources>可由这些物种进化：{0}</PKC_EcoEvolutionSources>
+  <PKC_EcoExpCaptureSpecies>派遣捕捉</PKC_EcoExpCaptureSpecies>
+  <PKC_EcoExpeditions>生态远征</PKC_EcoExpeditions>
+  <PKC_EcoExpMiss>小队未能捕捉{0}。累计失败 {1} 次。</PKC_EcoExpMiss>
+  <PKC_EcoExpPreview>队员 {0} · 耗时 {1} · 成功率 {2}</PKC_EcoExpPreview>
+  <PKC_EcoExpProgress>{0} · 进度 {1}% · 约 {2} 小时</PKC_EcoExpProgress>
+  <PKC_EcoExpRefund>生态远征已取消，队员与可退物资已返还或托管。</PKC_EcoExpRefund>
+  <PKC_EcoExpScoutHabitat>派遣区域搜寻</PKC_EcoExpScoutHabitat>
+  <PKC_EcoExpStored>小队捕捉了{0}，已送入宝可梦电脑。</PKC_EcoExpStored>
+  <PKC_EcoExpTrackSpecies>派遣定向追踪</PKC_EcoExpTrackSpecies>
+  <PKC_EcoForeign>异地物种</PKC_EcoForeign>
+  <PKC_EcoFossil>化石种</PKC_EcoFossil>
+  <PKC_EcoFossilEvolution>复活前置形态后进化。</PKC_EcoFossilEvolution>
+  <PKC_EcoFossilOnly>请通过化石复活或进化获取此物种。</PKC_EcoFossilOnly>
+  <PKC_EcoFossilRefund>此物种现通过化石复活或进化获取。原生态任务已取消，材料已返还或托管。</PKC_EcoFossilRefund>
+  <PKC_EcoFossilRevival>使用古生物化石复活机复原{0}。</PKC_EcoFossilRevival>
+  <PKC_EcoGiftDone>调查委托已完成，{0}已入库或等待领取。</PKC_EcoGiftDone>
+  <PKC_EcoHabitat>生态环境 · {0}</PKC_EcoHabitat>
+  <PKC_EcoHiddenSpecies>编号 {0} · 未核实物种</PKC_EcoHiddenSpecies>
+  <PKC_EcoJumpBoard>前往远征派遣所</PKC_EcoJumpBoard>
+  <PKC_EcoLocal>当前基地的原生物种</PKC_EcoLocal>
+  <PKC_EcoLureDone>定向诱引成功，{0}已抵达地图边缘。</PKC_EcoLureDone>
+  <PKC_EcoLureMiss>本次未诱来{0}。连续失败 {1} 次，第三次保证出现。</PKC_EcoLureMiss>
+  <PKC_EcoMissing>缺少{0}，需要 {1}，可用 {2}。</PKC_EcoMissing>
+  <PKC_EcoMissionLureMigration>发起定向诱引</PKC_EcoMissionLureMigration>
+  <PKC_EcoMissionScoutRegion>区域扫查</PKC_EcoMissionScoutRegion>
+  <PKC_EcoMissionSpecialInvestigation>专属调查</PKC_EcoMissionSpecialInvestigation>
+  <PKC_EcoMissionTrackSpecies>调查并追踪目标</PKC_EcoMissionTrackSpecies>
+  <PKC_EcoMode>生态难度 · {0}</PKC_EcoMode>
+  <PKC_EcoModeCollector>收集友好</PKC_EcoModeCollector>
+  <PKC_EcoModeNatural>原生态</PKC_EcoModeNatural>
+  <PKC_EcoModeStandard>标准</PKC_EcoModeStandard>
+  <PKC_EcoNativeBiomes>原生群系 · {0}</PKC_EcoNativeBiomes>
+  <PKC_EcoNeedBoard>当前基地需要一座远征派遣所。</PKC_EcoNeedBoard>
+  <PKC_EcoNeedClue>先扫查对应地区或环境，取得物种线索。</PKC_EcoNeedClue>
+  <PKC_EcoNeedHome>需要一张有效的玩家基地地图。</PKC_EcoNeedHome>
+  <PKC_EcoNeedLevel>队伍至少需要一名等级达到 {0} 的伙伴。</PKC_EcoNeedLevel>
+  <PKC_EcoNeedPermit>先追踪此物种，取得一次可用的追踪成果。</PKC_EcoNeedPermit>
+  <PKC_EcoNeedRareTeam>稀有目标需要至少两名伙伴，其中一名须达到 25 级。</PKC_EcoNeedRareTeam>
+  <PKC_EcoNoClues>此区域暂无当前科技可发现的新线索。</PKC_EcoNoClues>
+  <PKC_EcoNoEntrance>基地暂无安全入口，任务会继续等待。</PKC_EcoNoEntrance>
+  <PKC_EcoNoSpecialEntrance>找不到安全入口，试炼材料尚未扣除。</PKC_EcoNoSpecialEntrance>
+  <PKC_EcoNoSpecialTile>附近没有可达的生态地点。报告仍可用于基地信标。</PKC_EcoNoSpecialTile>
+  <PKC_EcoNoTile>附近没有可达的生态地点。报告仍可用于定向诱引或派遣捕捉。</PKC_EcoNoTile>
+  <PKC_EcoNormalPaths>定向诱引、世界栖息地、派遣捕捉或环境诱引</PKC_EcoNormalPaths>
+  <PKC_EcoNoVisible>没有符合筛选的已知线索。</PKC_EcoNoVisible>
+  <PKC_EcoOdds>成功率 {0}</PKC_EcoOdds>
+  <PKC_EcoOnlyRegion>只看所选环境或群系</PKC_EcoOnlyRegion>
+  <PKC_EcoOpenDex>打开图鉴生态页</PKC_EcoOpenDex>
+  <PKC_EcoOpenStation>生态调查站</PKC_EcoOpenStation>
+  <PKC_EcoOrdinaryOnly>该行动仅适用于普通物种。</PKC_EcoOrdinaryOnly>
+  <PKC_EcoPendingFor>{0}已托管，可在生态调查站或派遣所领取。</PKC_EcoPendingFor>
+  <PKC_EcoPermitFull>该物种的可用追踪成果已达上限。</PKC_EcoPermitFull>
+  <PKC_EcoPermits>可用追踪成果 · {0}</PKC_EcoPermits>
+  <PKC_EcoPickBall>为这次远征选择适合的精灵球。</PKC_EcoPickBall>
+  <PKC_EcoPickTeam>选择 1–6 名可出发的伙伴。</PKC_EcoPickTeam>
+  <PKC_EcoPity>连续失败 · 定向诱引 {0} 次，派遣捕捉 {1} 次</PKC_EcoPity>
+  <PKC_EcoPowerBuilding>需要建成并供电的{0}。</PKC_EcoPowerBuilding>
+  <PKC_EcoQueueCount>进行中的调查 · {0}</PKC_EcoQueueCount>
+  <PKC_EcoQueueFull>本基地的 {0} 个调查名额已满。</PKC_EcoQueueFull>
+  <PKC_EcoRareRegular>稀有普通种</PKC_EcoRareRegular>
+  <PKC_EcoRegActive>启用的调控器 · {0}/{1}</PKC_EcoRegActive>
+  <PKC_EcoReformCaravan>重组商队撤离</PKC_EcoReformCaravan>
+  <PKC_EcoRegArrival>人工栖息地吸引了{0}。</PKC_EcoRegArrival>
+  <PKC_EcoRegDesc>设置环境、选择已定位的普通种，并供应电力和饲料。野生个体从室外进入。</PKC_EcoRegDesc>
+  <PKC_EcoRegEnabled>启用野生诱引</PKC_EcoRegEnabled>
+  <PKC_EcoRegion>区域 · {0}</PKC_EcoRegion>
+  <PKC_EcoRegLimit>此基地最多可启用 {0} 台调控器。</PKC_EcoRegLimit>
+  <PKC_EcoRegManage>管理人工栖息地</PKC_EcoRegManage>
+  <PKC_EcoRegNeedScore>环境评分至少需要达到 {0}。</PKC_EcoRegNeedScore>
+  <PKC_EcoRegNoFuel>单次诱引需要 {0} 份饲料。</PKC_EcoRegNoFuel>
+  <PKC_EcoRegNoPower>调控器未通电。</PKC_EcoRegNoPower>
+  <PKC_EcoRegNoTargets>还没有适应这种环境且已定位的普通物种。</PKC_EcoRegNoTargets>
+  <PKC_EcoRegOff>野生诱引已暂停。</PKC_EcoRegOff>
+  <PKC_EcoRegReady>具备野生诱引条件。</PKC_EcoRegReady>
+  <PKC_EcoRegScore>环境评分 {0}/100 · {1}</PKC_EcoRegScore>
+  <PKC_EcoRegTarget>目标 · {0}</PKC_EcoRegTarget>
+  <PKC_EcoRegular>常见普通种</PKC_EcoRegular>
+  <PKC_EcoResearch>需要完成研究「{0}」。</PKC_EcoResearch>
+  <PKC_EcoResearchWork>研究工作已完成 {0}（工作类型：研究）</PKC_EcoResearchWork>
+  <PKC_EcoEstimatedWork>标准研究工时 {0}</PKC_EcoEstimatedWork>
+  <PKC_EcoRisk>风险 · {0}</PKC_EcoRisk>
+  <PKC_EcoRiskHigh>高</PKC_EcoRiskHigh>
+  <PKC_EcoRiskLow>低</PKC_EcoRiskLow>
+  <PKC_EcoRiskMedium>中</PKC_EcoRiskMedium>
+  <PKC_EcoScoutDone>区域调查完成，新增 {0} 条线索。</PKC_EcoScoutDone>
+  <PKC_EcoSeasonMigration>季节迁徙带来了 {1} 只{0}。</PKC_EcoSeasonMigration>
+  <PKC_EcoSeen>已遇见</PKC_EcoSeen>
+  <PKC_EcoSelectTarget>请选择可用的目标物种。</PKC_EcoSelectTarget>
+  <PKC_EcoSetBeacon>允许开启基地特殊试炼</PKC_EcoSetBeacon>
+  <PKC_EcoSetCapture>允许派遣捕捉</PKC_EcoSetCapture>
+  <PKC_EcoSetDirector>启用生态调度与调查</PKC_EcoSetDirector>
+  <PKC_EcoSetForeign>跨区迁徙权重 · {0}</PKC_EcoSetForeign>
+  <PKC_EcoSetHabitats>允许人工栖息地诱引</PKC_EcoSetHabitats>
+  <PKC_EcoSetRepeat>近期重复物种权重 · {0}</PKC_EcoSetRepeat>
+  <PKC_EcoSetSiteLimit>活跃世界栖息地上限 · {0}</PKC_EcoSetSiteLimit>
+  <PKC_EcoSetSites>允许创建世界栖息地</PKC_EcoSetSites>
+  <PKC_EcoSetSpeed>调查速度倍率 · {0}</PKC_EcoSetSpeed>
+  <PKC_EcoSettings>生态与全图鉴</PKC_EcoSettings>
+  <PKC_EcoSetUncaught>未收服物种权重 · {0}</PKC_EcoSetUncaught>
+  <PKC_EcoSetWildLimit>基地野生宝可梦上限 · {0}</PKC_EcoSetWildLimit>
+  <PKC_EcoSiteCaptured>已在世界栖息地收服{0}。请携带队伍和战利品返程。</PKC_EcoSiteCaptured>
+  <PKC_EcoSiteCreated>已定位{0}。</PKC_EcoSiteCreated>
+  <PKC_EcoSiteDetails>栖息地详情</PKC_EcoSiteDetails>
+  <PKC_EcoSiteExpired>{0}的有效期已结束，可以重新调查。</PKC_EcoSiteExpired>
+  <PKC_EcoSiteInfo>{0} · 约 {1:F0} 格 · 风险 {2}</PKC_EcoSiteInfo>
+  <PKC_EcoSiteLabel>{0} · {1}</PKC_EcoSiteLabel>
+  <PKC_EcoSiteLimit>已有 {0} 处活跃的世界栖息地。</PKC_EcoSiteLimit>
+  <PKC_EcoSiteLost>未能在{0}收服目标，可以重新调查。</PKC_EcoSiteLost>
+  <PKC_EcoSiteReward>世界栖息地捕获完成</PKC_EcoSiteReward>
+  <PKC_EcoSiteStatusActive>等待商队抵达</PKC_EcoSiteStatusActive>
+  <PKC_EcoSiteStatusCompleted>已完成捕获</PKC_EcoSiteStatusCompleted>
+  <PKC_EcoSiteStatusEntered>目标仍在此地</PKC_EcoSiteStatusEntered>
+  <PKC_EcoSiteStatusExpired>地点已过期</PKC_EcoSiteStatusExpired>
+  <PKC_EcoSiteStatusFailed>本次遭遇已结束</PKC_EcoSiteStatusFailed>
+  <PKC_EcoSpawnFailed>未能生成遭遇，已返还对应材料。</PKC_EcoSpawnFailed>
+  <PKC_EcoSpecial>特殊种</PKC_EcoSpecial>
+  <PKC_EcoSpecialArrived>专属试炼开始，{0}已现身。</PKC_EcoSpecialArrived>
+  <PKC_EcoSpecialCaught>图鉴已收服此特殊物种。</PKC_EcoSpecialCaught>
+  <PKC_EcoSpecialPaths>专属调查、试炼、委托或进化</PKC_EcoSpecialPaths>
+  <PKC_EcoSpecialReport>特殊生态报告</PKC_EcoSpecialReport>
+  <PKC_EcoSpeciesNumber>编号 {0} · {1}</PKC_EcoSpeciesNumber>
+  <PKC_EcoStationDesc>扫查区域、追踪目标，并安排诱引和世界栖息地行动。</PKC_EcoStationDesc>
+  <PKC_EcoStationSummary>覆盖 {0} 种 · 普通 {1} 种 · 世界地点 {2} 处 · 调控器 {3}/{4}</PKC_EcoStationSummary>
+  <PKC_EcoStatusLocated>已定位</PKC_EcoStatusLocated>
+  <PKC_EcoStatusRumored>已有线索</PKC_EcoStatusRumored>
+  <PKC_EcoStatusTracked>已追踪</PKC_EcoStatusTracked>
+  <PKC_EcoStatusUnknown>未知</PKC_EcoStatusUnknown>
+  <PKC_EcoSurveyRefund>调查站或基地已失效，调查材料已返还或托管。</PKC_EcoSurveyRefund>
+  <PKC_EcoTagCave>洞穴</PKC_EcoTagCave>
+  <PKC_EcoTagCoast>海岸</PKC_EcoTagCoast>
+  <PKC_EcoTagDesert>荒漠</PKC_EcoTagDesert>
+  <PKC_EcoTagForest>林地</PKC_EcoTagForest>
+  <PKC_EcoTagMagnetic>电磁区</PKC_EcoTagMagnetic>
+  <PKC_EcoTagMountain>山地</PKC_EcoTagMountain>
+  <PKC_EcoTagRuins>古代遗迹</PKC_EcoTagRuins>
+  <PKC_EcoTagSnow>寒带</PKC_EcoTagSnow>
+  <PKC_EcoTagTropical>热带</PKC_EcoTagTropical>
+  <PKC_EcoTagWetland>湿地</PKC_EcoTagWetland>
+  <PKC_EcoTeamChanged>队员状态有变化，请重新选择。</PKC_EcoTeamChanged>
+  <PKC_EcoTeamPawn>{0} · 等级 {1} · {2}</PKC_EcoTeamPawn>
+  <PKC_EcoTimeLeft>剩余 {0}</PKC_EcoTimeLeft>
+  <PKC_EcoTrackDone>{0}的追踪报告已完成，可在生态面板选择获取途径。</PKC_EcoTrackDone>
+  <PKC_EcoTrialCelestial>星象试炼</PKC_EcoTrialCelestial>
+  <PKC_EcoTrialEvolution>进化路线</PKC_EcoTrialEvolution>
+  <PKC_EcoTrialGift>联盟赠礼委托</PKC_EcoTrialGift>
+  <PKC_EcoTrialGuardian>地区守护者</PKC_EcoTrialGuardian>
+  <PKC_EcoTrialMythical>幻兽传闻</PKC_EcoTrialMythical>
+  <PKC_EcoTrialParadox>时空异常</PKC_EcoTrialParadox>
+  <PKC_EcoTrialRuin>遗迹封印</PKC_EcoTrialRuin>
+  <PKC_EcoTrialUltra>异界裂隙</PKC_EcoTrialUltra>
+  <PKC_EcoTrialWeather>极端天象</PKC_EcoTrialWeather>
+  <PKC_EcoUncaught>未收服</PKC_EcoUncaught>
+  <PKC_EcoVisitMap>查看现场</PKC_EcoVisitMap>
+</LanguageData>

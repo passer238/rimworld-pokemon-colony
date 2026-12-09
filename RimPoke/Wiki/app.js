@@ -621,7 +621,7 @@ const SECTION_LINKS = {
         <div class="hero-eyebrow">
           <span class="pill pill-red">RimWorld ${esc(D.meta.supportedVersions.join(" / "))}</span>
           <span class="pill pill-blue">v${esc(D.meta.modVersion)} · 全量音画</span>
-          <span class="pill pill-green">1.6 &amp; 1.7 双版本实机 0 报错</span>
+          <span class="pill pill-green">生态调查与全图鉴</span>
           <span class="pill pill-neutral">零前置 / 零 Harmony</span>
         </div>
         <h1 class="hero-title">
@@ -664,7 +664,6 @@ const SECTION_LINKS = {
   function renderSideInfobox() {
     const side = document.getElementById("sideInfobox");
     const totalStages = D.league.reduce((s, r) => s + r.stages.length, 0);
-    const ver = D.meta.verifiedInfo;
     side.innerHTML = `
       <div class="infobox">
         <div class="infobox-head">
@@ -700,7 +699,8 @@ const SECTION_LINKS = {
           <li><button type="button" data-open-kind="item" data-open-key="PKC_MasterBall">🟣 大师球获取配方与属性</button></li>
           <li><button type="button" data-tab="systems">⚙️ 技能·属性·性格特性·环世界联动</button></li><li><button type="button" data-tab="gear">🎒 携带物·设施·工具·特殊形态</button></li>
           <li><button type="button" data-tab="guide" data-calc-scroll="1">🧮 打开 18 属性克制计算器</button></li>
-          <li><button type="button" data-tab="recipes" data-sub="tech">🔬 交互式 18 项研究科技树</button></li>
+          <li><button type="button" data-tab="recipes" data-sub="tech">🔬 交互式 ${D.research.length} 项研究科技树</button></li>
+          <li><a href="ECOLOGY.md">生态调查指南 / Ecology guide</a></li>
           <li><button type="button" data-tab="gallery">🖼️ 全量图库（${(G.total || 0).toLocaleString()} 张贴图 100% 收录）</button></li>
         </ul>
       </div>
@@ -1946,7 +1946,7 @@ const SECTION_LINKS = {
     ].join("");
 
     return `<section class="panel">
-      <div class="panel-header"><h2 class="panel-title">边缘营地 18 项交互式科技树</h2><span class="muted">点击任意科技节点高亮连线并查看解锁清单</span></div>
+      <div class="panel-header"><h2 class="panel-title">边缘营地 ${D.research.length} 项交互式科技树</h2><span class="muted">点击任意科技节点高亮连线并查看解锁清单</span></div>
       <div class="tech-tree-wrap">
         <div class="tech-tree-stage">
           <svg class="tech-tree-svg" viewBox="0 0 960 540">${lines.join("")}</svg>
@@ -1970,7 +1970,7 @@ const SECTION_LINKS = {
     const subTabs = `
       <div class="filter-pills">
         <button type="button" class="fpill ${f.sub === "recipes" ? "active" : ""}" data-recipes-sub="recipes">可视化合成配方 (${D.recipes.length})</button>
-        <button type="button" class="fpill ${f.sub === "tech" ? "active" : ""}" data-recipes-sub="tech">18 项研究科技树 (${D.research.length})</button>
+        <button type="button" class="fpill ${f.sub === "tech" ? "active" : ""}" data-recipes-sub="tech">研究科技树 (${D.research.length})</button>
       </div>`;
 
     if (f.sub === "tech") {
@@ -2681,15 +2681,12 @@ const SECTION_LINKS = {
         </div>
       </div>`;
     };
-    const fossilSet = new Set(D.mechanics.fossilSpecies || []);
     const obtainTags = [];
     if (s.biomes && s.biomes.length) {
       const biomeNames = s.biomes.slice(0, 3).map((b) => String(b).split(",")[0]).join("、");
       obtainTags.push(`野外：${biomeNames}${s.biomes.length > 3 ? " 等" : ""}`);
     }
-    if (fossilSet.has(s.defName)) obtainTags.push("化石复活：古生物化石复活机");
-    if (s.isLeg) obtainTags.push("传说：传说降临 / 超古代天象 / 时空传说脉冲 / 对战塔 Boss");
-    if (s.isRare) obtainTags.push("异兽 / 悖谬：究极之洞 / 究极球");
+    obtainTags.push(s.ecology.path);
     if (s.stage === 1 && !s.isLeg && !s.isRare) obtainTags.push("培育：同种 / 同属性 / 百变怪配对生蛋");
     if (s.preEvos && s.preEvos.length) obtainTags.push("进化：由前置形态进化获得");
     if ((s.lvEvos && s.lvEvos.length) || (s.stoneEvos && s.stoneEvos.length)) obtainTags.push("可进一步进化为后续形态");
@@ -2816,13 +2813,20 @@ const SECTION_LINKS = {
         </div>
       </div>
 
-      ${s.biomes.length ? `
-      <div class="feature-card">
-        <h4>🌲 野生出没生物群落与权重</h4>
+      <div class="feature-card" data-species-ecology>
+        <h4>生态与获取</h4>
+        <p><strong>${esc(s.ecology.label)}</strong>${s.ecology.category === "Fossil" ? "" : ` · 调查阶级 ${s.ecology.tier}`}</p>
+        <p>${esc(s.ecology.path)}</p>
+        ${s.ecology.fossilItems?.length ? `<p>可用化石 ${s.ecology.fossilItems.map(id => esc(resolveThingMeta(id).label)).join("、")}</p>` : ""}
+        ${s.ecology.template === "Evolution" || (s.ecology.category === "Fossil" && s.preEvos.length) ? `<p>前置物种 ${preHtml}</p>` : ""}
+        ${s.ecology.tags.length ? `<div style="display:flex;flex-wrap:wrap;gap:6px;">
+          ${s.ecology.tags.map(tag => `<span class="pill pill-blue">${esc(tag)}</span>`).join("")}
+        </div>` : ""}
+        ${s.ecology.regions.length ? `<p>自然群系与刷新权重</p>
         <div style="display:flex;flex-wrap:wrap;gap:6px;">
-          ${s.biomes.map(([b, w]) => `<span class="pill pill-neutral">${esc(b)} <span class="mono">(${w})</span></span>`).join("")}
-        </div>
-      </div>` : ""}
+          ${s.ecology.regions.map(([b, w]) => `<span class="pill pill-neutral">${esc(b)} <span class="mono">(${w})</span></span>`).join("")}
+        </div>` : ""}
+      </div>
 
       <div>
         <h4 style="margin:0 0 8px;">⚡ 等级自然领悟招式（共 ${s.lvMoves.length} 项，进化完整继承）</h4>

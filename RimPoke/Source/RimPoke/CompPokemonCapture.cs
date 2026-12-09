@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -307,6 +307,76 @@ namespace RimPoke
                 : Mathf.Clamp(comp.Props.catchRate * ballMultiplier * ruleBonus * hpBonus * downedBonus * statusBonus * setCatchMult, 0.08f, 0.98f);
         }
 
+        internal static void RegisterCapture(Pawn pawn, CompPokemon comp)
+        {
+            var game = GameComponent_RimPoke.Instance;
+            if (game != null) game.RegisterCaught(pawn.def.defName, comp.isShiny);
+            var site = pawn.Map == null ? null : pawn.Map.Parent as PokemonHabitatSite;
+            if (site != null) site.Complete(pawn);
+        }
+
+        internal static void FinalizeCapture(Pawn user, Pawn targetPawn, CompPokemon comp, float ballMultiplier,
+            string rule, string ballDefName)
+        {
+            if (targetPawn.mindState != null && targetPawn.mindState.mentalStateHandler != null)
+            {
+                targetPawn.mindState.mentalStateHandler.Reset();
+            }
+            targetPawn.SetFaction(Faction.OfPlayer, user);
+            comp.caughtBallDefName = ballDefName;
+
+            if (string.Equals(rule, "luxury", StringComparison.Ordinal))
+            {
+                comp.caughtInLuxuryBall = true;
+                comp.AddFriendship(90);
+            }
+            else if (string.Equals(rule, "friend", StringComparison.Ordinal))
+            {
+                comp.friendship = Math.Max(comp.friendship, 160);
+                comp.AddFriendship(0);
+            }
+            else if (string.Equals(rule, "heal", StringComparison.Ordinal) || string.Equals(rule, "premier", StringComparison.Ordinal))
+            {
+                comp.AddFriendship(65);
+            }
+            else
+            {
+                comp.AddFriendship(40);
+            }
+
+            if (string.Equals(rule, "heal", StringComparison.Ordinal) && targetPawn.health != null && targetPawn.health.hediffSet != null)
+            {
+                List<Hediff> injuries = new List<Hediff>(targetPawn.health.hediffSet.hediffs);
+                for (int i = 0; i < injuries.Count; i++)
+                {
+                    Hediff_Injury inj = injuries[i] as Hediff_Injury;
+                    if (inj != null && !inj.IsPermanent())
+                    {
+                        inj.Heal(999f);
+                    }
+                }
+                if (PokemonDefOf.PKC_HerbRecovery != null && targetPawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_HerbRecovery) == null)
+                {
+                    targetPawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_HerbRecovery, targetPawn, null), null, null, null);
+                }
+            }
+            if (targetPawn.training != null
+                && targetPawn.RaceProps.trainability != null
+                && targetPawn.RaceProps.trainability != TrainabilityDefOf.None)
+            {
+                if (targetPawn.training.CanBeTrained(TrainableDefOf.Tameness))
+                {
+                    targetPawn.training.SetWantedRecursive(TrainableDefOf.Tameness, true);
+                    targetPawn.training.Train(TrainableDefOf.Tameness, user, true);
+                }
+                if (ballMultiplier >= 1.5f && targetPawn.training.CanBeTrained(TrainableDefOf.Obedience))
+                {
+                    targetPawn.training.SetWantedRecursive(TrainableDefOf.Obedience, true);
+                    targetPawn.training.Train(TrainableDefOf.Obedience, user, true);
+                }
+            }
+        }
+
         public static void ExecuteCaptureAttempt(Pawn user, Pawn targetPawn, float ballMultiplier, bool guaranteedCapture, string ballRule)
         {
             ExecuteCaptureAttempt(user, targetPawn, ballMultiplier, guaranteedCapture, ballRule, null);
@@ -380,69 +450,8 @@ namespace RimPoke
             string ballDefName = ballDef != null ? ballDef.defName : "PKC_PokeBall";
             if (Rand.Chance(chance))
             {
-                if (targetPawn.mindState != null && targetPawn.mindState.mentalStateHandler != null)
-                {
-                    targetPawn.mindState.mentalStateHandler.Reset();
-                }
-                targetPawn.SetFaction(Faction.OfPlayer, user);
-                comp.caughtBallDefName = ballDefName;
-
-                GameComponent_RimPoke gcCap = GameComponent_RimPoke.Instance;
-                if (gcCap != null)
-                {
-                    gcCap.RegisterCaught(targetPawn.def.defName, comp.isShiny);
-                }
-
-                if (string.Equals(rule, "luxury", StringComparison.Ordinal))
-                {
-                    comp.caughtInLuxuryBall = true;
-                    comp.AddFriendship(90);
-                }
-                else if (string.Equals(rule, "friend", StringComparison.Ordinal))
-                {
-                    comp.friendship = Math.Max(comp.friendship, 160);
-                    comp.AddFriendship(0);
-                }
-                else if (string.Equals(rule, "heal", StringComparison.Ordinal) || string.Equals(rule, "premier", StringComparison.Ordinal))
-                {
-                    comp.AddFriendship(65);
-                }
-                else
-                {
-                    comp.AddFriendship(40);
-                }
-
-                if (string.Equals(rule, "heal", StringComparison.Ordinal) && targetPawn.health != null && targetPawn.health.hediffSet != null)
-                {
-                    List<Hediff> injuries = new List<Hediff>(targetPawn.health.hediffSet.hediffs);
-                    for (int i = 0; i < injuries.Count; i++)
-                    {
-                        Hediff_Injury inj = injuries[i] as Hediff_Injury;
-                        if (inj != null && !inj.IsPermanent())
-                        {
-                            inj.Heal(999f);
-                        }
-                    }
-                    if (PokemonDefOf.PKC_HerbRecovery != null && targetPawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_HerbRecovery) == null)
-                    {
-                        targetPawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_HerbRecovery, targetPawn, null), null, null, null);
-                    }
-                }
-                if (targetPawn.training != null
-                    && targetPawn.RaceProps.trainability != null
-                    && targetPawn.RaceProps.trainability != TrainabilityDefOf.None)
-                {
-                    if (targetPawn.training.CanBeTrained(TrainableDefOf.Tameness))
-                    {
-                        targetPawn.training.SetWantedRecursive(TrainableDefOf.Tameness, true);
-                        targetPawn.training.Train(TrainableDefOf.Tameness, user, true);
-                    }
-                    if (ballMultiplier >= 1.5f && targetPawn.training.CanBeTrained(TrainableDefOf.Obedience))
-                    {
-                        targetPawn.training.SetWantedRecursive(TrainableDefOf.Obedience, true);
-                        targetPawn.training.Train(TrainableDefOf.Obedience, user, true);
-                    }
-                }
+                FinalizeCapture(user, targetPawn, comp, ballMultiplier, rule, ballDefName);
+                RegisterCapture(targetPawn, comp);
                 if (user != null && user.skills != null)
                 {
                     user.skills.Learn(SkillDefOf.Animals, 120f, false, false);

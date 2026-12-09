@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="Site">
+    <defName>PKC_WildHabitatSite</defName>
+    <label>限时栖息地</label>
+    <description>生态报告标记的临时野外地点。</description>
+    <worldObjectClass>RimPoke.PokemonHabitatSite</worldObjectClass>
+    <mapGenerator>PKC_HabitatEncounter</mapGenerator>
+    <overrideMapSize>(110, 1, 110)</overrideMapSize>
+    <canBePlayerHome>false</canBePlayerHome>
+  </WorldObjectDef>
+  <MapGeneratorDef ParentName="MapCommonBase">
+    <defName>PKC_HabitatEncounter</defName>
+    <genSteps Inherit="False">
+      <li>ElevationFertility</li>
+      <li>Terrain</li>
+      <li>Roads</li>
+      <li>RocksFromGrid_NoMinerals</li>
+      <li>RockChunks</li>
+      <li>ScatterRuinsSimple</li>
+      <li>SteamGeysers</li>
+      <li>FindPlayerStartSpot</li>
+      <li>Plants</li>
+      <li>Snow</li>
+      <li>Fog</li>
+    </genSteps>
+  </MapGeneratorDef>
+</Defs>

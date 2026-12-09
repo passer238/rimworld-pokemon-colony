@@ -13,7 +13,7 @@ namespace RimPoke
                 return false;
             }
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) <= 0)
             {
                 return false;
             }
@@ -24,7 +24,7 @@ namespace RimPoke
         protected override bool TryExecuteWorker(IncidentParms parms)
         {
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) <= 0)
             {
                 return false;
             }

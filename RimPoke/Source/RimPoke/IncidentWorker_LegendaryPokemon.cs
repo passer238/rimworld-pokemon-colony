@@ -13,7 +13,7 @@ namespace RimPoke
                 return false;
             }
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) <= 0)
             {
                 return false;
             }
@@ -24,7 +24,7 @@ namespace RimPoke
         protected override bool TryExecuteWorker(IncidentParms parms)
         {
             Map map = (Map)parms.target;
-            if (map == null)
+            if (map == null || PokemonEcologyDirector.Slots(map) <= 0)
             {
                 return false;
             }
@@ -34,12 +34,13 @@ namespace RimPoke
                 return false;
             }
 
-            List<PawnKindDef> pool = PokemonCatalogHelper.GetLegendaryPokemonKinds();
+            List<PokemonHabitatDef> pool = SpecialEncounterRegistry.LegacyPool();
             if (pool.Count == 0)
             {
                 return false;
             }
-            PawnKindDef chosen = pool[Rand.Range(0, pool.Count)];
+            PokemonHabitatDef habitat = pool[Rand.Range(0, pool.Count)];
+            PawnKindDef chosen = habitat.kind;
             IntVec3 loc = CellFinder.RandomClosewalkCellNear(entryCell, map, 5, null);
 
             PawnGenerationRequest req = new PawnGenerationRequest(
@@ -56,6 +57,8 @@ namespace RimPoke
                 return false;
             }
             GenSpawn.Spawn(p, loc, map, WipeMode.Vanish);
+            p.TryGetComp<CompPokemon>().ecologyDepartureTick = PokemonEcologyDirector.Now + PokemonEcologyDirector.Day * 3;
+            SpecialEncounterRegistry.RecordPawn(habitat, p);
             FleckMaker.ThrowLightningGlow(loc.ToVector3Shifted(), map, 2.8f);
 
             string weatherExtra = "";

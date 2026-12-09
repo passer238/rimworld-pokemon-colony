@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>PKC_EcologySurveyWork</defName>
+    <driverClass>RimPoke.JobDriver_EcologySurvey</driverClass>
+    <reportString>在 TargetA 分析生态线索。</reportString>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>PKC_AnalyzeEcology</defName>
+    <label>分析生态线索</label>
+    <giverClass>RimPoke.WorkGiver_EcologySurvey</giverClass>
+    <workType>Research</workType>
+    <priorityInType>110</priorityInType>
+    <verb>分析</verb>
+    <gerund>分析生态线索</gerund>
+    <scanThings>true</scanThings>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  <RimPoke.PokemonEcologyRulesDef>
+    <defName>PKC_EcologyRules</defName>
+    <scoutCost>
+      <Silver>100</Silver>
+      <PKC_OranBerry>3</PKC_OranBerry>
+    </scoutCost>
+    <trackCost>
+      <Silver>150</Silver>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </trackCost>
+    <lureCost>
+      <PKC_OranBerry>10</PKC_OranBerry>
+      <PKC_LureBall>1</PKC_LureBall>
+    </lureCost>
+    <siteCost>
+      <PKC_OranBerry>5</PKC_OranBerry>
+    </siteCost>
+    <specialSurveyCost>
+      <Silver>200</Silver>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </specialSurveyCost>
+    <specialSiteCost>
+      <Silver>100</Silver>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </specialSiteCost>
+    <beaconCost>
+      <Silver>350</Silver>
+      <ComponentSpacer>1</ComponentSpacer>
+      <PKC_UltraBall>2</PKC_UltraBall>
+    </beaconCost>
+  </RimPoke.PokemonEcologyRulesDef>
+</Defs>

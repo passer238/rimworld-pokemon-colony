@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -345,20 +346,14 @@ namespace RimPoke
 
     public class IncidentWorker_UltraWormhole : IncidentWorker
     {
-        private static readonly string[] UltraBeasts = new string[]
-        {
-            "PKC_Nihilego", "PKC_Buzzwole", "PKC_Pheromosa", "PKC_Xurkitree",
-            "PKC_Celesteela", "PKC_Kartana", "PKC_Guzzlord", "PKC_Poipole",
-            "PKC_Naganadel", "PKC_Stakataka", "PKC_Blacephalon"
-        };
-
         protected override bool CanFireNowSub(IncidentParms parms)
         {
             if (!base.CanFireNowSub(parms)) return false;
             Map map = (Map)parms.target;
             if (map == null) return false;
             IntVec3 cell;
-            return RCellFinder.TryFindRandomPawnEntryCell(out cell, map, CellFinder.EdgeRoadChance_Animal, false, null);
+            return PokemonEcologyDirector.Slots(map) > 0 && PokemonEcologyDirector.Entry(map, out cell, true)
+                && SpecialEncounterRegistry.LegacyPool(PokemonSpecialTemplate.Ultra).Count > 0;
         }
 
         protected override bool TryExecuteWorker(IncidentParms parms)
@@ -366,39 +361,23 @@ namespace RimPoke
             Map map = (Map)parms.target;
             if (map == null) return false;
             IntVec3 entry;
-            if (!RCellFinder.TryFindRandomPawnEntryCell(out entry, map, CellFinder.EdgeRoadChance_Animal, false, null))
+            if (!PokemonEcologyDirector.Entry(map, out entry, true))
             {
                 return false;
             }
 
-            int count = Rand.RangeInclusive(1, 2);
+            var candidates = SpecialEncounterRegistry.LegacyPool(PokemonSpecialTemplate.Ultra);
+            int count = Math.Min(PokemonEcologyDirector.Slots(map), Rand.RangeInclusive(1, 2));
             Pawn first = null;
-            for (int i = 0; i < count; i++)
+            for (int i = 0; i < count && candidates.Count > 0; i++)
             {
-                string sp = UltraBeasts[Rand.Range(0, UltraBeasts.Length)];
-                PawnKindDef pk = DefDatabase<PawnKindDef>.GetNamed(sp, false);
-                if (pk == null) continue;
-                IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 4, null);
-                PawnGenerationRequest req = new PawnGenerationRequest(
-                    pk, null, PawnGenerationContext.NonPlayer, map.Tile,
-                    false, false, false, false, false, 0f, false, true, false, true, false,
-                    false, false, false, false, 0f, 0f, null, 1f, null, null, null, null,
-                    null, null, null, null, null, null, null, null, false, false, false, false,
-                    null, null, null, null, null, 0f, DevelopmentalStage.Adult, null, null, null,
-                    false, false, false, -1, 0, false
-                );
-                Pawn ub = PawnGenerator.GeneratePawn(req);
-                if (ub != null)
-                {
-                    CompPokemon cp = ub.TryGetComp<CompPokemon>();
-                    if (cp != null)
-                    {
-                        cp.level = Rand.RangeInclusive(38, 50);
-                        cp.SyncLevelGrowthHediff(ub);
-                    }
-                    GenSpawn.Spawn(ub, loc, map, WipeMode.Vanish);
-                    if (first == null) first = ub;
-                }
+                var target = candidates.RandomElement();
+                candidates.Remove(target);
+                IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 4);
+                Pawn ub = PokemonEcologyDirector.Spawn(target, map, loc, Rand.RangeInclusive(38, 50), 3 * GenDate.TicksPerDay);
+                if (ub == null) continue;
+                SpecialEncounterRegistry.RecordPawn(target, ub);
+                if (first == null) first = ub;
             }
             if (first == null) return false;
 
@@ -424,13 +403,22 @@ namespace RimPoke
 
     public class IncidentWorker_LegendaryWeatherEvent : IncidentWorker
     {
+        private static IEnumerable<PokemonHabitatDef> Candidates()
+        {
+            foreach (string name in new[] { "PKC_Groudon", "PKC_Kyogre", "PKC_Rayquaza" })
+            {
+                var habitat = PokemonHabitatCatalog.Find(name);
+                if (SpecialEncounterRegistry.Eligibility(habitat, false) == null) yield return habitat;
+            }
+        }
+
         protected override bool CanFireNowSub(IncidentParms parms)
         {
             if (!base.CanFireNowSub(parms)) return false;
             Map map = (Map)parms.target;
             if (map == null) return false;
             IntVec3 cell;
-            return RCellFinder.TryFindRandomPawnEntryCell(out cell, map, CellFinder.EdgeRoadChance_Animal, false, null);
+            return PokemonEcologyDirector.Slots(map) > 0 && PokemonEcologyDirector.Entry(map, out cell, true) && Candidates().Any();
         }
 
         protected override bool TryExecuteWorker(IncidentParms parms)
@@ -438,37 +426,19 @@ namespace RimPoke
             Map map = (Map)parms.target;
             if (map == null) return false;
             IntVec3 entry;
-            if (!RCellFinder.TryFindRandomPawnEntryCell(out entry, map, CellFinder.EdgeRoadChance_Animal, false, null))
+            if (PokemonEcologyDirector.Slots(map) == 0 || !PokemonEcologyDirector.Entry(map, out entry, true))
             {
                 return false;
             }
 
-            string[] cands = new string[] { "PKC_Groudon", "PKC_Kyogre", "PKC_Rayquaza" };
-            string chosenDef = cands[Rand.Range(0, cands.Length)];
-            PawnKindDef pk = DefDatabase<PawnKindDef>.GetNamed(chosenDef, false);
-            if (pk == null) return false;
-
-            IReadOnlyList<Pawn> spawned = map.mapPawns.AllPawnsSpawned;
-            for (int i = 0; i < spawned.Count; i++)
-            {
-                if (spawned[i] != null && spawned[i].def == pk.race)
-                {
-                    return false;
-                }
-            }
-
-            IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 5, null);
-            PawnGenerationRequest req = new PawnGenerationRequest(
-                pk, null, PawnGenerationContext.NonPlayer, map.Tile,
-                false, false, false, false, false, 0f, false, true, false, true, false,
-                false, false, false, false, 0f, 0f, null, 1f, null, null, null, null,
-                null, null, null, null, null, null, null, null, false, false, false, false,
-                null, null, null, null, null, 0f, DevelopmentalStage.Adult, null, null, null,
-                false, false, false, -1, 0, false
-            );
-            Pawn legend = PawnGenerator.GeneratePawn(req);
+            PokemonHabitatDef target;
+            if (!Candidates().TryRandomElement(out target)) return false;
+            string chosenDef = target.species.defName;
+            PawnKindDef pk = target.kind;
+            IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 5);
+            Pawn legend = PokemonEcologyDirector.Spawn(target, map, loc, stay: 3 * GenDate.TicksPerDay);
             if (legend == null) return false;
-            GenSpawn.Spawn(legend, loc, map, WipeMode.Vanish);
+            SpecialEncounterRegistry.RecordPawn(target, legend);
 
             string weatherDesc = "";
             if (chosenDef == "PKC_Groudon")

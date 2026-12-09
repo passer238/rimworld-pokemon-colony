@@ -160,7 +160,7 @@ namespace RimPoke
             if (now >= this.nextAutoSpawnTick)
             {
                 this.nextAutoSpawnTick = now + this.Props.autoSpawnIntervalTicks;
-                this.SpawnLuredPokemon(1, false);
+                this.SpawnLuredPokemon(1);
             }
         }
 
@@ -179,7 +179,7 @@ namespace RimPoke
 
             Command_Action cmd = new Command_Action();
             cmd.defaultLabel = PKC_L10n.Display("散发树果诱香");
-            cmd.defaultDesc = PKC_L10n.Display("消耗 5 份树果燃料，立即从全图鉴常规池中吸引 1~2 只野生宝可梦到来。");
+            cmd.defaultDesc = PokemonEcologyDirector.Text("OldLureDesc");
             cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/LureIcon", false);
             if (refuel == null || refuel.Fuel < 5f)
             {
@@ -192,108 +192,45 @@ namespace RimPoke
             }
             cmd.action = delegate
             {
-                if (refuel != null && refuel.Fuel >= 5f)
+                if (refuel != null && refuel.Fuel >= 5f && this.SpawnLuredPokemon(Rand.RangeInclusive(1, 2)))
                 {
                     refuel.ConsumeFuel(5f);
                     this.manualReadyTick = Find.TickManager.TicksGame + this.Props.manualCooldownTicks;
-                    this.SpawnLuredPokemon(Rand.RangeInclusive(1, 2), false);
+
                 }
             };
             yield return cmd;
 
-            Command_Action legCmd = new Command_Action();
-            legCmd.defaultLabel = PKC_L10n.Display("时空传说脉冲");
-            legCmd.defaultDesc = PKC_L10n.Display("消耗 20 份树果燃料，发出超强诱波吸引 1 只稀有的传说/幻兽/异兽降临领地边缘（建议备好高级球或大师球）。");
-            legCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/LureIcon", false);
-            if (refuel == null || refuel.Fuel < 20f)
+            yield return new Command_Action
             {
-                PKC_UI.Disable(legCmd, "树果燃料不足（需要 20 份）。");
-            }
-            else if (now < this.legendaryReadyTick)
-            {
-                float hours = (this.legendaryReadyTick - now) / 2500f;
-                PKC_UI.Disable(legCmd, string.Format("时空脉冲充能中（还需 {0:F1} 小时）。", hours));
-            }
-            legCmd.action = delegate
-            {
-                if (refuel != null && refuel.Fuel >= 20f)
-                {
-                    refuel.ConsumeFuel(20f);
-                    this.legendaryReadyTick = Find.TickManager.TicksGame + this.Props.legendaryCooldownTicks;
-                    this.SpawnLuredPokemon(1, true);
-                }
+                defaultLabel = PokemonEcologyDirector.Text("SpecialReport"),
+                defaultDesc = PokemonEcologyDirector.Text("OldLureSpecial"),
+                icon = ContentFinder<Texture2D>.Get("UI/RimPoke/PKC_Icon_LegendarySignal", false),
+                action = () => Find.WindowStack.Add(new Dialog_PokemonEcologyStation(this.parent.Map))
             };
-            yield return legCmd;
         }
 
-        private void SpawnLuredPokemon(int count, bool legendaryOnly)
+        private bool SpawnLuredPokemon(int count)
         {
             Map map = this.parent.Map;
-            if (map == null)
-            {
-                return;
-            }
-            List<PawnKindDef> pool = legendaryOnly
-                ? PokemonCatalogHelper.GetLegendaryPokemonKinds()
-                : PokemonCatalogHelper.GetRegularPokemonKinds();
-            if (pool.Count == 0)
-            {
-                pool = PokemonCatalogHelper.GetAllPokemonKinds();
-            }
-            if (pool.Count == 0)
-            {
-                return;
-            }
-            IntVec3 entryCell;
-            if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Animal, false, null))
-            {
-                return;
-            }
-            Pawn lastSpawned = null;
+            if (!PokemonEcologyDirector.Home(map) || PokemonEcologyDirector.Slots(map) <= 0) return false;
+            IntVec3 entry;
+            if (!PokemonEcologyDirector.Entry(map, out entry)) return false;
+            bool foreign;
+            PokemonHabitatDef def = PokemonEcologyDirector.ChooseMigration(map, false, false, out foreign);
+            if (def == null) return false;
+
+            count = Math.Min(count, PokemonEcologyDirector.Slots(map));
+            Pawn first = null;
             for (int i = 0; i < count; i++)
             {
-                PawnKindDef kind = pool[Rand.Range(0, pool.Count)];
-                IntVec3 loc = CellFinder.RandomClosewalkCellNear(entryCell, map, 4, null);
-                PawnGenerationRequest req = new PawnGenerationRequest(
-                    kind, null, PawnGenerationContext.NonPlayer, map.Tile,
-                    false, false, false, false, false, 0f, false, true, false, true, false,
-                    false, false, false, false, 0f, 0f, null, 1f, null, null, null, null,
-                    null, null, null, null, null, null, null, null, false, false, false, false,
-                    null, null, null, null, null, 0f, DevelopmentalStage.Adult, null, null, null,
-                    false, false, false, -1, 0, false
-                );
-                Pawn p = PawnGenerator.GeneratePawn(req);
-                if (p != null)
-                {
-                    GenSpawn.Spawn(p, loc, map, WipeMode.Vanish);
-                    lastSpawned = p;
-                }
+                Pawn pawn = PokemonEcologyDirector.Spawn(def, map, entry, stay: foreign ? PokemonEcologyDirector.Day : 0);
+                if (first == null) first = pawn;
             }
-            if (lastSpawned != null)
-            {
-                FleckMaker.ThrowMetaPuff(this.parent.Position.ToVector3Shifted(), map);
-                if (legendaryOnly)
-                {
-                    FleckMaker.ThrowLightningGlow(lastSpawned.Position.ToVector3Shifted(), map, 2.5f);
-                    Find.LetterStack.ReceiveLetter(
-                        PKC_L10n.Display("时空传说脉冲感应！"),
-                        PKC_L10n.Display(string.Format("强烈的时空诱波吸引了稀有的 {0} 现身于孤岛边缘！把握机会使用高级球或大师球收服它。",
-                            lastSpawned.LabelShortCap)),
-                        LetterDefOf.PositiveEvent,
-                        lastSpawned,
-                        null, null, null, null
-                    );
-                }
-                else
-                {
-                    PKC_UI.Message(
-                        string.Format("吸引装置生效：野生的 {0} 等 {1} 只宝可梦被香气吸引来到了附近！", lastSpawned.LabelShortCap, count),
-                        lastSpawned,
-                        MessageTypeDefOf.PositiveEvent,
-                        true
-                    );
-                }
-            }
+            if (first == null) return false;
+            PokemonEcologyDirector.State.RecordMigration(map, def.species.defName);
+            Messages.Message(PokemonEcologyDirector.Text("LureDone", def.species.LabelCap), first, MessageTypeDefOf.PositiveEvent);
+            return true;
         }
     }
 
@@ -886,7 +823,8 @@ namespace RimPoke
                 }
                 else
                 {
-                    cachedRegular.Add(k);
+                    PokemonHabitatDef habitat = PokemonHabitatCatalog.Find(k.race.defName);
+                    if (habitat == null || !habitat.IsFossil) cachedRegular.Add(k);
                 }
             }
         }
@@ -900,32 +838,25 @@ namespace RimPoke
         public static List<PawnKindDef> GetRegularPokemonKinds()
         {
             EnsureCache();
-            return cachedRegular.Count > 0 ? cachedRegular : cachedAll;
+            return cachedRegular;
         }
 
         public static List<PawnKindDef> GetLegendaryPokemonKinds()
         {
             EnsureCache();
-            return cachedLegendary.Count > 0 ? cachedLegendary : cachedAll;
+            return cachedLegendary;
         }
 
         public static List<PawnKindDef> GetKindsByStage(int minStage, int maxStage, bool allowLegendary)
         {
             EnsureCache();
+            List<PawnKindDef> pool = allowLegendary ? cachedAll : cachedRegular;
             List<PawnKindDef> result = new List<PawnKindDef>();
-            for (int i = 0; i < cachedAll.Count; i++)
+            for (int i = 0; i < pool.Count; i++)
             {
-                PawnKindDef k = cachedAll[i];
+                PawnKindDef k = pool[i];
                 CompProperties_Pokemon cp = k.race.GetCompProperties<CompProperties_Pokemon>();
-                if (cp == null)
-                {
-                    continue;
-                }
-                if (!allowLegendary && (cp.isLegendary || cp.isRareSpecial))
-                {
-                    continue;
-                }
-                if (cp.evolutionStage >= minStage && cp.evolutionStage <= maxStage)
+                if (cp != null && cp.evolutionStage >= minStage && cp.evolutionStage <= maxStage)
                 {
                     result.Add(k);
                 }

@@ -569,10 +569,10 @@ namespace RimPoke
                 CompProperties_Pokemon cp = k != null && k.race != null ? k.race.GetCompProperties<CompProperties_Pokemon>() : null;
                 if (cp != null && !cp.isLegendary)
                 {
-                    pool.Add(k);
+                    PokemonHabitatDef habitat = PokemonHabitatCatalog.Find(k.race.defName);
+                    if (habitat == null || !habitat.IsFossil) pool.Add(k);
                 }
             }
-            if (pool.Count == 0) pool = allKinds;
             if (pool.Count == 0) return;
 
             int count = Rand.RangeInclusive(3, 5);

@@ -2,7 +2,7 @@
 
 A full National Pokédex colony mod for **RimWorld 1.6 / 1.7**: **1,025** species, **248** alternate forms, **849** moves, **314** abilities, and a complete in-game wiki.
 
-Current version: **v6.10.0**
+Current version **v7.0.0**
 
 ## Contents
 
@@ -36,6 +36,12 @@ The wiki is included in `RimPoke/Wiki`. No extra installation is required.
 
 - **Options → Mod settings → RimPoke → Open Wiki**
 - Or open `RimPoke/Wiki/index.html` directly.
+
+## Ecology and the National Pokédex
+
+Research Ecology Observation and build an ecology station. Open **Ecology** from the Pokédex, survey a region, and assign a colonist to Research. A tracking report can direct a caravan to a temporary habitat or support a targeted lure or capture expedition at home.
+
+Artificial habitats require suitable terrain, power and feed. Special species have dedicated investigations, events, gifts, and evolution routes. The 25 fossil species are obtained through fossil restoration and evolution. See the [ecology guide and default costs](./RimPoke/Wiki/ECOLOGY.md#ecology-guide).
 
 ## Repository layout
 

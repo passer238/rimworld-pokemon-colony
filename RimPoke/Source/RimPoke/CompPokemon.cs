@@ -121,6 +121,7 @@ namespace RimPoke
         public string heldItemDefName = "";
         public int heldItemCooldownUntilTick = 0;
         public bool caughtInLuxuryBall = false;
+        public int ecologyDepartureTick;
         public string caughtBallDefName = "";
         public string lastUsedMoveDefName = "";
         public int consecutiveMoveCount = 0;
@@ -1846,6 +1847,18 @@ namespace RimPoke
             return result;
         }
 
+        internal void PrepareFieldCapture(Pawn pawn)
+        {
+            if (this.level <= 0) this.level = Math.Max(1, this.Props.baseLevel);
+            this.EnsureSixIvsInitialized(false);
+            if (string.IsNullOrEmpty(this.natureName)) this.natureName = PokemonNatures.RandomElement();
+            if (string.IsNullOrEmpty(this.abilityName)) this.AssignOfficialAbility(true);
+            if (this.rimTraits == null || this.rimTraits.Count == 0)
+                this.rimTraits = PokemonRimTraitHelper.RollInitialTraits(false, this.Props.isLegendary || this.Props.isRareSpecial);
+            this.SyncLevelGrowthHediff(pawn);
+            this.SyncLearnedAbilities(pawn, false);
+        }
+
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
@@ -1943,7 +1956,7 @@ namespace RimPoke
                     PokemonAudio.PlayCry(selfPawn);
                     if (this.isShiny)
                     {
-                        PokemonVfxHelper.SpawnShinySparkleBurst(selfPawn.Map, selfPawn.DrawPos);
+                        PokemonVfxHelper.SpawnShinySparkleBurst(selfPawn.Map, selfPawn.Position.ToVector3Shifted());
                     }
                 }
                 if (selfPawn.health != null && selfPawn.health.hediffSet != null)
@@ -1983,6 +1996,7 @@ namespace RimPoke
         public override void PostExposeData()
         {
             base.PostExposeData();
+            Scribe_Values.Look(ref this.ecologyDepartureTick, "pkcEcologyDepartureTick");
             Scribe_Values.Look<int>(ref this.level, "pkcLevel", 0, false);
             Scribe_Values.Look<int>(ref this.xp, "pkcXp", 0, false);
             Scribe_Values.Look<bool>(ref this.isShiny, "pkcIsShiny", false, false);

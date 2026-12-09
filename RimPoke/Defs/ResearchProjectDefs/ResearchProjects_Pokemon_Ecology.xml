@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>PKC_EcologyObservation</defName>
+    <label>生态观察</label>
+    <description>建设调查站，进行区域扫查与物种跟踪。</description>
+    <tab>PKC_ResearchTab</tab>
+    <baseCost>450</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>2.5</researchViewX>
+    <researchViewY>3.4</researchViewY>
+    <prerequisites>
+      <li>PKC_CampFoundations</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PKC_LongRangeTracking</defName>
+    <label>远程追踪</label>
+    <description>利用调查报告标记世界栖息地并建立生态百科档案。</description>
+    <tab>PKC_ResearchTab</tab>
+    <baseCost>650</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>3.7</researchViewX>
+    <researchViewY>3.4</researchViewY>
+    <prerequisites>
+      <li>PKC_EcologyObservation</li>
+      <li>PKC_LifeSensing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PKC_EcologicalEngineering</defName>
+    <label>生态工程</label>
+    <description>建造生态调控器，用不同基地环境诱引已定位的常规物种。</description>
+    <tab>PKC_ResearchTab</tab>
+    <baseCost>900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>3.7</researchViewX>
+    <researchViewY>4.1</researchViewY>
+    <prerequisites>
+      <li>PKC_EcologyObservation</li>
+      <li>Electricity</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PKC_PokemonFieldCapture</defName>
+    <label>远征捕捉</label>
+    <description>让派遣所消耗精灵球和补给，派队捕捉已追踪的常规物种。</description>
+    <tab>PKC_ResearchTab</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>5</researchViewX>
+    <researchViewY>3.4</researchViewY>
+    <prerequisites>
+      <li>PKC_LongRangeTracking</li>
+      <li>PKC_SpecialtyBalls</li>
+      <li>PKC_PartnerTraining</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PKC_LegendarySignalResearch</defName>
+    <label>传说信标研究</label>
+    <description>解读特殊物种信号，开启专属栖息地点和基地挑战。</description>
+    <tab>PKC_ResearchTab</tab>
+    <baseCost>1800</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>6.3</researchViewX>
+    <researchViewY>3.4</researchViewY>
+    <prerequisites>
+      <li>PKC_LongRangeTracking</li>
+      <li>PKC_PoweredIndustry</li>
+      <li>PKC_IslandGymTech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

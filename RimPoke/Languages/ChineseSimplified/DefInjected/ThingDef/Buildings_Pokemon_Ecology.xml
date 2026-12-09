@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcologyStation.label>生态调查站</PKC_EcologyStation.label>
+  <PKC_EcologyStation.description>汇总区域线索、追踪报告和未领取的远征成果。</PKC_EcologyStation.description>
+  <PKC_EcologyRegulator.label>生态调控器</PKC_EcologyRegulator.label>
+  <PKC_EcologyRegulator.description>为指定普通物种维持一块野生诱引环境。</PKC_EcologyRegulator.description>
+  <PKC_LegendaryBeacon.label>传说信标</PKC_LegendaryBeacon.label>
+  <PKC_LegendaryBeacon.description>根据已完成的特殊调查，在基地启动专属遭遇。</PKC_LegendaryBeacon.description>
+</LanguageData>

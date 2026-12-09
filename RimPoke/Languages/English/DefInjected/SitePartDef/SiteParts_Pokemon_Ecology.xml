@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_HabitatForest.label>Forest sanctuary</PKC_HabitatForest.label>
+  <PKC_HabitatForest.description>A wild habitat marked by a survey team.</PKC_HabitatForest.description>
+  <PKC_HabitatCave.label>Deep cave</PKC_HabitatCave.label>
+  <PKC_HabitatCave.description>A wild habitat marked by a survey team.</PKC_HabitatCave.description>
+  <PKC_HabitatWetland.label>Coastal wetland</PKC_HabitatWetland.label>
+  <PKC_HabitatWetland.description>A wild habitat marked by a survey team.</PKC_HabitatWetland.description>
+  <PKC_HabitatTropical.label>Tropical habitat</PKC_HabitatTropical.label>
+  <PKC_HabitatTropical.description>A wild habitat marked by a survey team.</PKC_HabitatTropical.description>
+  <PKC_HabitatSnow.label>Snowy mountain</PKC_HabitatSnow.label>
+  <PKC_HabitatSnow.description>A wild habitat marked by a survey team.</PKC_HabitatSnow.description>
+  <PKC_HabitatDesert.label>Desert habitat</PKC_HabitatDesert.label>
+  <PKC_HabitatDesert.description>A wild habitat marked by a survey team.</PKC_HabitatDesert.description>
+  <PKC_HabitatRuins.label>Ancient ruins</PKC_HabitatRuins.label>
+  <PKC_HabitatRuins.description>A wild habitat marked by a survey team.</PKC_HabitatRuins.description>
+</LanguageData>

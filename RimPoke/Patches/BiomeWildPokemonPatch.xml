@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- 温带森林 (552 种常规宝可梦) -->
+  <!-- 温带森林 (543 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="TemperateForest"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -84,7 +84,6 @@
         <PKC_Eevee>0.0115</PKC_Eevee>
         <PKC_Jolteon>0.0040</PKC_Jolteon>
         <PKC_Porygon>0.0115</PKC_Porygon>
-        <PKC_Aerodactyl>0.0082</PKC_Aerodactyl>
         <PKC_Snorlax>0.0040</PKC_Snorlax>
         <PKC_Dragonite>0.0020</PKC_Dragonite>
         <PKC_Chikorita>0.0115</PKC_Chikorita>
@@ -215,10 +214,6 @@
         <PKC_Solrock>0.0082</PKC_Solrock>
         <PKC_Baltoy>0.0082</PKC_Baltoy>
         <PKC_Claydol>0.0029</PKC_Claydol>
-        <PKC_Lileep>0.0082</PKC_Lileep>
-        <PKC_Cradily>0.0029</PKC_Cradily>
-        <PKC_Anorith>0.0082</PKC_Anorith>
-        <PKC_Armaldo>0.0029</PKC_Armaldo>
         <PKC_Castform>0.0115</PKC_Castform>
         <PKC_Kecleon>0.0115</PKC_Kecleon>
         <PKC_Tropius>0.0115</PKC_Tropius>
@@ -331,8 +326,6 @@
         <PKC_Scraggy>0.0082</PKC_Scraggy>
         <PKC_Scrafty>0.0029</PKC_Scrafty>
         <PKC_Sigilyph>0.0115</PKC_Sigilyph>
-        <PKC_Archen>0.0082</PKC_Archen>
-        <PKC_Archeops>0.0029</PKC_Archeops>
         <PKC_Minccino>0.0115</PKC_Minccino>
         <PKC_Cinccino>0.0040</PKC_Cinccino>
         <PKC_Gothita>0.0115</PKC_Gothita>
@@ -501,8 +494,6 @@
         <PKC_Frosmoth>0.0029</PKC_Frosmoth>
         <PKC_Indeedee>0.0115</PKC_Indeedee>
         <PKC_Morpeko>0.0082</PKC_Morpeko>
-        <PKC_Dracozolt>0.0082</PKC_Dracozolt>
-        <PKC_Arctozolt>0.0082</PKC_Arctozolt>
         <PKC_Wyrdeer>0.0040</PKC_Wyrdeer>
         <PKC_Kleavor>0.0029</PKC_Kleavor>
         <PKC_Ursaluna>0.0020</PKC_Ursaluna>
@@ -563,7 +554,7 @@
     </match>
   </Operation>
 
-  <!-- 温带沼泽 (463 种常规宝可梦) -->
+  <!-- 温带沼泽 (451 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="TemperateSwamp"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -650,10 +641,6 @@
         <PKC_Gyarados>0.0028</PKC_Gyarados>
         <PKC_Lapras>0.0079</PKC_Lapras>
         <PKC_Vaporeon>0.0039</PKC_Vaporeon>
-        <PKC_Omanyte>0.0079</PKC_Omanyte>
-        <PKC_Omastar>0.0028</PKC_Omastar>
-        <PKC_Kabuto>0.0079</PKC_Kabuto>
-        <PKC_Kabutops>0.0028</PKC_Kabutops>
         <PKC_Chikorita>0.0111</PKC_Chikorita>
         <PKC_Bayleef>0.0039</PKC_Bayleef>
         <PKC_Meganium>0.0020</PKC_Meganium>
@@ -750,10 +737,6 @@
         <PKC_Crawdaunt>0.0028</PKC_Crawdaunt>
         <PKC_Baltoy>0.0079</PKC_Baltoy>
         <PKC_Claydol>0.0028</PKC_Claydol>
-        <PKC_Lileep>0.0079</PKC_Lileep>
-        <PKC_Cradily>0.0028</PKC_Cradily>
-        <PKC_Anorith>0.0079</PKC_Anorith>
-        <PKC_Armaldo>0.0028</PKC_Armaldo>
         <PKC_Feebas>0.0111</PKC_Feebas>
         <PKC_Milotic>0.0039</PKC_Milotic>
         <PKC_Shuppet>0.0111</PKC_Shuppet>
@@ -855,8 +838,6 @@
         <PKC_Crustle>0.0028</PKC_Crustle>
         <PKC_Yamask>0.0111</PKC_Yamask>
         <PKC_Cofagrigus>0.0039</PKC_Cofagrigus>
-        <PKC_Tirtouga>0.0079</PKC_Tirtouga>
-        <PKC_Carracosta>0.0028</PKC_Carracosta>
         <PKC_Trubbish>0.0111</PKC_Trubbish>
         <PKC_Garbodor>0.0039</PKC_Garbodor>
         <PKC_Ducklett>0.0079</PKC_Ducklett>
@@ -976,8 +957,6 @@
         <PKC_Runerigus>0.0039</PKC_Runerigus>
         <PKC_Snom>0.0079</PKC_Snom>
         <PKC_Frosmoth>0.0028</PKC_Frosmoth>
-        <PKC_Dracovish>0.0079</PKC_Dracovish>
-        <PKC_Arctovish>0.0079</PKC_Arctovish>
         <PKC_Dreepy>0.0079</PKC_Dreepy>
         <PKC_Drakloak>0.0028</PKC_Drakloak>
         <PKC_Dragapult>0.0020</PKC_Dragapult>
@@ -1036,7 +1015,7 @@
     </match>
   </Operation>
 
-  <!-- 热带雨林 (522 种常规宝可梦) -->
+  <!-- 热带雨林 (503 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="TropicalRainforest"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -1128,11 +1107,6 @@
         <PKC_Lapras>0.0085</PKC_Lapras>
         <PKC_Vaporeon>0.0042</PKC_Vaporeon>
         <PKC_Jolteon>0.0042</PKC_Jolteon>
-        <PKC_Omanyte>0.0085</PKC_Omanyte>
-        <PKC_Omastar>0.0030</PKC_Omastar>
-        <PKC_Kabuto>0.0085</PKC_Kabuto>
-        <PKC_Kabutops>0.0030</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0085</PKC_Aerodactyl>
         <PKC_Dratini>0.0119</PKC_Dratini>
         <PKC_Dragonair>0.0042</PKC_Dragonair>
         <PKC_Dragonite>0.0020</PKC_Dragonite>
@@ -1239,10 +1213,6 @@
         <PKC_Whiscash>0.0030</PKC_Whiscash>
         <PKC_Corphish>0.0119</PKC_Corphish>
         <PKC_Crawdaunt>0.0030</PKC_Crawdaunt>
-        <PKC_Lileep>0.0085</PKC_Lileep>
-        <PKC_Cradily>0.0030</PKC_Cradily>
-        <PKC_Anorith>0.0085</PKC_Anorith>
-        <PKC_Armaldo>0.0030</PKC_Armaldo>
         <PKC_Feebas>0.0119</PKC_Feebas>
         <PKC_Milotic>0.0042</PKC_Milotic>
         <PKC_Tropius>0.0119</PKC_Tropius>
@@ -1348,10 +1318,6 @@
         <PKC_Dwebble>0.0085</PKC_Dwebble>
         <PKC_Crustle>0.0030</PKC_Crustle>
         <PKC_Sigilyph>0.0085</PKC_Sigilyph>
-        <PKC_Tirtouga>0.0085</PKC_Tirtouga>
-        <PKC_Carracosta>0.0030</PKC_Carracosta>
-        <PKC_Archen>0.0085</PKC_Archen>
-        <PKC_Archeops>0.0030</PKC_Archeops>
         <PKC_Trubbish>0.0119</PKC_Trubbish>
         <PKC_Garbodor>0.0042</PKC_Garbodor>
         <PKC_Ducklett>0.0119</PKC_Ducklett>
@@ -1412,8 +1378,6 @@
         <PKC_Clawitzer>0.0042</PKC_Clawitzer>
         <PKC_Helioptile>0.0085</PKC_Helioptile>
         <PKC_Heliolisk>0.0030</PKC_Heliolisk>
-        <PKC_Tyrunt>0.0085</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0030</PKC_Tyrantrum>
         <PKC_Hawlucha>0.0085</PKC_Hawlucha>
         <PKC_Dedenne>0.0085</PKC_Dedenne>
         <PKC_Goomy>0.0119</PKC_Goomy>
@@ -1498,10 +1462,6 @@
         <PKC_Snom>0.0085</PKC_Snom>
         <PKC_Frosmoth>0.0030</PKC_Frosmoth>
         <PKC_Morpeko>0.0085</PKC_Morpeko>
-        <PKC_Dracozolt>0.0119</PKC_Dracozolt>
-        <PKC_Arctozolt>0.0085</PKC_Arctozolt>
-        <PKC_Dracovish>0.0119</PKC_Dracovish>
-        <PKC_Arctovish>0.0085</PKC_Arctovish>
         <PKC_Duraludon>0.0085</PKC_Duraludon>
         <PKC_Dreepy>0.0085</PKC_Dreepy>
         <PKC_Drakloak>0.0030</PKC_Drakloak>
@@ -1568,7 +1528,7 @@
     </match>
   </Operation>
 
-  <!-- 寒带针叶林 (423 种常规宝可梦) -->
+  <!-- 寒带针叶林 (399 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="BorealForest"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -1616,11 +1576,6 @@
         <PKC_Eevee>0.0123</PKC_Eevee>
         <PKC_Jolteon>0.0043</PKC_Jolteon>
         <PKC_Porygon>0.0123</PKC_Porygon>
-        <PKC_Omanyte>0.0088</PKC_Omanyte>
-        <PKC_Omastar>0.0031</PKC_Omastar>
-        <PKC_Kabuto>0.0088</PKC_Kabuto>
-        <PKC_Kabutops>0.0031</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0088</PKC_Aerodactyl>
         <PKC_Snorlax>0.0043</PKC_Snorlax>
         <PKC_Sentret>0.0123</PKC_Sentret>
         <PKC_Furret>0.0043</PKC_Furret>
@@ -1702,10 +1657,6 @@
         <PKC_Lunatone>0.0088</PKC_Lunatone>
         <PKC_Solrock>0.0088</PKC_Solrock>
         <PKC_Crawdaunt>0.0031</PKC_Crawdaunt>
-        <PKC_Lileep>0.0088</PKC_Lileep>
-        <PKC_Cradily>0.0031</PKC_Cradily>
-        <PKC_Anorith>0.0088</PKC_Anorith>
-        <PKC_Armaldo>0.0031</PKC_Armaldo>
         <PKC_Castform>0.0123</PKC_Castform>
         <PKC_Kecleon>0.0123</PKC_Kecleon>
         <PKC_Shuppet>0.0123</PKC_Shuppet>
@@ -1731,10 +1682,6 @@
         <PKC_Shinx>0.0123</PKC_Shinx>
         <PKC_Luxio>0.0043</PKC_Luxio>
         <PKC_Luxray>0.0020</PKC_Luxray>
-        <PKC_Cranidos>0.0123</PKC_Cranidos>
-        <PKC_Rampardos>0.0043</PKC_Rampardos>
-        <PKC_Shieldon>0.0123</PKC_Shieldon>
-        <PKC_Bastiodon>0.0043</PKC_Bastiodon>
         <PKC_Pachirisu>0.0123</PKC_Pachirisu>
         <PKC_Ambipom>0.0043</PKC_Ambipom>
         <PKC_Drifloon>0.0088</PKC_Drifloon>
@@ -1796,10 +1743,6 @@
         <PKC_Scrafty>0.0031</PKC_Scrafty>
         <PKC_Yamask>0.0123</PKC_Yamask>
         <PKC_Cofagrigus>0.0043</PKC_Cofagrigus>
-        <PKC_Tirtouga>0.0088</PKC_Tirtouga>
-        <PKC_Carracosta>0.0031</PKC_Carracosta>
-        <PKC_Archen>0.0088</PKC_Archen>
-        <PKC_Archeops>0.0031</PKC_Archeops>
         <PKC_Zorua>0.0123</PKC_Zorua>
         <PKC_Zoroark>0.0043</PKC_Zoroark>
         <PKC_Minccino>0.0123</PKC_Minccino>
@@ -1860,10 +1803,6 @@
         <PKC_Barbaracle>0.0031</PKC_Barbaracle>
         <PKC_Helioptile>0.0123</PKC_Helioptile>
         <PKC_Heliolisk>0.0043</PKC_Heliolisk>
-        <PKC_Tyrunt>0.0088</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0031</PKC_Tyrantrum>
-        <PKC_Amaura>0.0123</PKC_Amaura>
-        <PKC_Aurorus>0.0043</PKC_Aurorus>
         <PKC_Dedenne>0.0088</PKC_Dedenne>
         <PKC_Carbink>0.0088</PKC_Carbink>
         <PKC_Klefki>0.0088</PKC_Klefki>
@@ -1930,9 +1869,6 @@
         <PKC_Morpeko>0.0123</PKC_Morpeko>
         <PKC_Cufant>0.0123</PKC_Cufant>
         <PKC_Copperajah>0.0043</PKC_Copperajah>
-        <PKC_Dracozolt>0.0088</PKC_Dracozolt>
-        <PKC_Arctozolt>0.0123</PKC_Arctozolt>
-        <PKC_Arctovish>0.0088</PKC_Arctovish>
         <PKC_Duraludon>0.0088</PKC_Duraludon>
         <PKC_Dreepy>0.0088</PKC_Dreepy>
         <PKC_Drakloak>0.0031</PKC_Drakloak>
@@ -2001,7 +1937,7 @@
     </match>
   </Operation>
 
-  <!-- 极地苔原 (447 种常规宝可梦) -->
+  <!-- 极地苔原 (422 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="Tundra"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -2071,11 +2007,6 @@
         <PKC_Vaporeon>0.0030</PKC_Vaporeon>
         <PKC_Jolteon>0.0030</PKC_Jolteon>
         <PKC_Porygon>0.0087</PKC_Porygon>
-        <PKC_Omanyte>0.0087</PKC_Omanyte>
-        <PKC_Omastar>0.0030</PKC_Omastar>
-        <PKC_Kabuto>0.0087</PKC_Kabuto>
-        <PKC_Kabutops>0.0030</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0062</PKC_Aerodactyl>
         <PKC_Snorlax>0.0030</PKC_Snorlax>
         <PKC_Totodile>0.0087</PKC_Totodile>
         <PKC_Croconaw>0.0030</PKC_Croconaw>
@@ -2173,10 +2104,6 @@
         <PKC_Whiscash>0.0022</PKC_Whiscash>
         <PKC_Corphish>0.0087</PKC_Corphish>
         <PKC_Crawdaunt>0.0022</PKC_Crawdaunt>
-        <PKC_Lileep>0.0062</PKC_Lileep>
-        <PKC_Cradily>0.0022</PKC_Cradily>
-        <PKC_Anorith>0.0062</PKC_Anorith>
-        <PKC_Armaldo>0.0022</PKC_Armaldo>
         <PKC_Feebas>0.0087</PKC_Feebas>
         <PKC_Milotic>0.0030</PKC_Milotic>
         <PKC_Castform>0.0087</PKC_Castform>
@@ -2205,10 +2132,6 @@
         <PKC_Shinx>0.0087</PKC_Shinx>
         <PKC_Luxio>0.0030</PKC_Luxio>
         <PKC_Luxray>0.0020</PKC_Luxray>
-        <PKC_Cranidos>0.0087</PKC_Cranidos>
-        <PKC_Rampardos>0.0030</PKC_Rampardos>
-        <PKC_Shieldon>0.0087</PKC_Shieldon>
-        <PKC_Bastiodon>0.0030</PKC_Bastiodon>
         <PKC_Pachirisu>0.0087</PKC_Pachirisu>
         <PKC_Buizel>0.0087</PKC_Buizel>
         <PKC_Floatzel>0.0030</PKC_Floatzel>
@@ -2268,10 +2191,6 @@
         <PKC_Basculin>0.0087</PKC_Basculin>
         <PKC_Dwebble>0.0062</PKC_Dwebble>
         <PKC_Crustle>0.0022</PKC_Crustle>
-        <PKC_Tirtouga>0.0087</PKC_Tirtouga>
-        <PKC_Carracosta>0.0030</PKC_Carracosta>
-        <PKC_Archen>0.0062</PKC_Archen>
-        <PKC_Archeops>0.0022</PKC_Archeops>
         <PKC_Minccino>0.0087</PKC_Minccino>
         <PKC_Cinccino>0.0030</PKC_Cinccino>
         <PKC_Ducklett>0.0062</PKC_Ducklett>
@@ -2325,10 +2244,6 @@
         <PKC_Clawitzer>0.0030</PKC_Clawitzer>
         <PKC_Helioptile>0.0087</PKC_Helioptile>
         <PKC_Heliolisk>0.0030</PKC_Heliolisk>
-        <PKC_Tyrunt>0.0062</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0022</PKC_Tyrantrum>
-        <PKC_Amaura>0.0087</PKC_Amaura>
-        <PKC_Aurorus>0.0030</PKC_Aurorus>
         <PKC_Dedenne>0.0062</PKC_Dedenne>
         <PKC_Carbink>0.0062</PKC_Carbink>
         <PKC_Klefki>0.0062</PKC_Klefki>
@@ -2395,10 +2310,6 @@
         <PKC_Morpeko>0.0062</PKC_Morpeko>
         <PKC_Cufant>0.0087</PKC_Cufant>
         <PKC_Copperajah>0.0030</PKC_Copperajah>
-        <PKC_Dracozolt>0.0062</PKC_Dracozolt>
-        <PKC_Arctozolt>0.0087</PKC_Arctozolt>
-        <PKC_Dracovish>0.0062</PKC_Dracovish>
-        <PKC_Arctovish>0.0087</PKC_Arctovish>
         <PKC_Duraludon>0.0062</PKC_Duraludon>
         <PKC_Wyrdeer>0.0022</PKC_Wyrdeer>
         <PKC_Kleavor>0.0022</PKC_Kleavor>
@@ -2458,7 +2369,7 @@
     </match>
   </Operation>
 
-  <!-- 冰盖 (151 种常规宝可梦) -->
+  <!-- 冰盖 (128 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="IceSheet"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -2476,11 +2387,6 @@
         <PKC_Rhydon>0.0050</PKC_Rhydon>
         <PKC_Jynx>0.0050</PKC_Jynx>
         <PKC_Lapras>0.0143</PKC_Lapras>
-        <PKC_Omanyte>0.0143</PKC_Omanyte>
-        <PKC_Omastar>0.0050</PKC_Omastar>
-        <PKC_Kabuto>0.0143</PKC_Kabuto>
-        <PKC_Kabutops>0.0050</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0143</PKC_Aerodactyl>
         <PKC_Sudowoodo>0.0070</PKC_Sudowoodo>
         <PKC_Forretress>0.0050</PKC_Forretress>
         <PKC_Steelix>0.0050</PKC_Steelix>
@@ -2504,10 +2410,6 @@
         <PKC_Aggron>0.0024</PKC_Aggron>
         <PKC_Lunatone>0.0143</PKC_Lunatone>
         <PKC_Solrock>0.0143</PKC_Solrock>
-        <PKC_Lileep>0.0143</PKC_Lileep>
-        <PKC_Cradily>0.0050</PKC_Cradily>
-        <PKC_Anorith>0.0143</PKC_Anorith>
-        <PKC_Armaldo>0.0050</PKC_Armaldo>
         <PKC_Snorunt>0.0201</PKC_Snorunt>
         <PKC_Glalie>0.0070</PKC_Glalie>
         <PKC_Spheal>0.0143</PKC_Spheal>
@@ -2518,10 +2420,6 @@
         <PKC_Metang>0.0050</PKC_Metang>
         <PKC_Metagross>0.0020</PKC_Metagross>
         <PKC_Empoleon>0.0020</PKC_Empoleon>
-        <PKC_Cranidos>0.0201</PKC_Cranidos>
-        <PKC_Rampardos>0.0070</PKC_Rampardos>
-        <PKC_Shieldon>0.0201</PKC_Shieldon>
-        <PKC_Bastiodon>0.0070</PKC_Bastiodon>
         <PKC_Bronzor>0.0143</PKC_Bronzor>
         <PKC_Bronzong>0.0050</PKC_Bronzong>
         <PKC_Bonsly>0.0201</PKC_Bonsly>
@@ -2541,10 +2439,6 @@
         <PKC_Excadrill>0.0050</PKC_Excadrill>
         <PKC_Dwebble>0.0143</PKC_Dwebble>
         <PKC_Crustle>0.0050</PKC_Crustle>
-        <PKC_Tirtouga>0.0143</PKC_Tirtouga>
-        <PKC_Carracosta>0.0050</PKC_Carracosta>
-        <PKC_Archen>0.0143</PKC_Archen>
-        <PKC_Archeops>0.0050</PKC_Archeops>
         <PKC_Vanillite>0.0201</PKC_Vanillite>
         <PKC_Vanillish>0.0070</PKC_Vanillish>
         <PKC_Vanilluxe>0.0024</PKC_Vanilluxe>
@@ -2565,10 +2459,6 @@
         <PKC_Aegislash>0.0020</PKC_Aegislash>
         <PKC_Binacle>0.0143</PKC_Binacle>
         <PKC_Barbaracle>0.0050</PKC_Barbaracle>
-        <PKC_Tyrunt>0.0143</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0050</PKC_Tyrantrum>
-        <PKC_Amaura>0.0201</PKC_Amaura>
-        <PKC_Aurorus>0.0070</PKC_Aurorus>
         <PKC_Carbink>0.0143</PKC_Carbink>
         <PKC_Klefki>0.0143</PKC_Klefki>
         <PKC_Bergmite>0.0201</PKC_Bergmite>
@@ -2591,8 +2481,6 @@
         <PKC_Eiscue>0.0201</PKC_Eiscue>
         <PKC_Cufant>0.0201</PKC_Cufant>
         <PKC_Copperajah>0.0070</PKC_Copperajah>
-        <PKC_Arctozolt>0.0143</PKC_Arctozolt>
-        <PKC_Arctovish>0.0143</PKC_Arctovish>
         <PKC_Duraludon>0.0143</PKC_Duraludon>
         <PKC_Kleavor>0.0050</PKC_Kleavor>
         <PKC_Nacli>0.0201</PKC_Nacli>
@@ -2619,7 +2507,7 @@
     </match>
   </Operation>
 
-  <!-- 干旱灌木林 (457 种常规宝可梦) -->
+  <!-- 干旱灌木林 (434 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="AridShrubland"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -2687,11 +2575,6 @@
         <PKC_Jolteon>0.0042</PKC_Jolteon>
         <PKC_Flareon>0.0042</PKC_Flareon>
         <PKC_Porygon>0.0120</PKC_Porygon>
-        <PKC_Omanyte>0.0086</PKC_Omanyte>
-        <PKC_Omastar>0.0030</PKC_Omastar>
-        <PKC_Kabuto>0.0086</PKC_Kabuto>
-        <PKC_Kabutops>0.0030</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0086</PKC_Aerodactyl>
         <PKC_Snorlax>0.0042</PKC_Snorlax>
         <PKC_Cyndaquil>0.0120</PKC_Cyndaquil>
         <PKC_Quilava>0.0042</PKC_Quilava>
@@ -2799,10 +2682,6 @@
         <PKC_Crawdaunt>0.0030</PKC_Crawdaunt>
         <PKC_Baltoy>0.0086</PKC_Baltoy>
         <PKC_Claydol>0.0030</PKC_Claydol>
-        <PKC_Lileep>0.0086</PKC_Lileep>
-        <PKC_Cradily>0.0030</PKC_Cradily>
-        <PKC_Anorith>0.0086</PKC_Anorith>
-        <PKC_Armaldo>0.0030</PKC_Armaldo>
         <PKC_Castform>0.0120</PKC_Castform>
         <PKC_Kecleon>0.0120</PKC_Kecleon>
         <PKC_Absol>0.0120</PKC_Absol>
@@ -2819,10 +2698,6 @@
         <PKC_Shinx>0.0120</PKC_Shinx>
         <PKC_Luxio>0.0042</PKC_Luxio>
         <PKC_Luxray>0.0020</PKC_Luxray>
-        <PKC_Cranidos>0.0120</PKC_Cranidos>
-        <PKC_Rampardos>0.0042</PKC_Rampardos>
-        <PKC_Shieldon>0.0086</PKC_Shieldon>
-        <PKC_Bastiodon>0.0030</PKC_Bastiodon>
         <PKC_Pachirisu>0.0120</PKC_Pachirisu>
         <PKC_Gastrodon>0.0030</PKC_Gastrodon>
         <PKC_Ambipom>0.0042</PKC_Ambipom>
@@ -2899,10 +2774,6 @@
         <PKC_Crustle>0.0030</PKC_Crustle>
         <PKC_Scraggy>0.0120</PKC_Scraggy>
         <PKC_Scrafty>0.0042</PKC_Scrafty>
-        <PKC_Tirtouga>0.0086</PKC_Tirtouga>
-        <PKC_Carracosta>0.0030</PKC_Carracosta>
-        <PKC_Archen>0.0086</PKC_Archen>
-        <PKC_Archeops>0.0030</PKC_Archeops>
         <PKC_Zorua>0.0120</PKC_Zorua>
         <PKC_Zoroark>0.0042</PKC_Zoroark>
         <PKC_Minccino>0.0120</PKC_Minccino>
@@ -2957,10 +2828,6 @@
         <PKC_Barbaracle>0.0030</PKC_Barbaracle>
         <PKC_Helioptile>0.0120</PKC_Helioptile>
         <PKC_Heliolisk>0.0042</PKC_Heliolisk>
-        <PKC_Tyrunt>0.0086</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0030</PKC_Tyrantrum>
-        <PKC_Amaura>0.0086</PKC_Amaura>
-        <PKC_Aurorus>0.0030</PKC_Aurorus>
         <PKC_Hawlucha>0.0086</PKC_Hawlucha>
         <PKC_Dedenne>0.0086</PKC_Dedenne>
         <PKC_Carbink>0.0086</PKC_Carbink>
@@ -3030,8 +2897,6 @@
         <PKC_Stonjourner>0.0120</PKC_Stonjourner>
         <PKC_Indeedee>0.0086</PKC_Indeedee>
         <PKC_Morpeko>0.0120</PKC_Morpeko>
-        <PKC_Dracozolt>0.0086</PKC_Dracozolt>
-        <PKC_Arctozolt>0.0086</PKC_Arctozolt>
         <PKC_Wyrdeer>0.0030</PKC_Wyrdeer>
         <PKC_Kleavor>0.0030</PKC_Kleavor>
         <PKC_Ursaluna>0.0020</PKC_Ursaluna>
@@ -3086,7 +2951,7 @@
     </match>
   </Operation>
 
-  <!-- 沙漠 (341 种常规宝可梦) -->
+  <!-- 沙漠 (320 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="Desert"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -3150,11 +3015,6 @@
         <PKC_Rhydon>0.0049</PKC_Rhydon>
         <PKC_Magmar>0.0049</PKC_Magmar>
         <PKC_Flareon>0.0049</PKC_Flareon>
-        <PKC_Omanyte>0.0100</PKC_Omanyte>
-        <PKC_Omastar>0.0035</PKC_Omastar>
-        <PKC_Kabuto>0.0100</PKC_Kabuto>
-        <PKC_Kabutops>0.0035</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0100</PKC_Aerodactyl>
         <PKC_Cyndaquil>0.0141</PKC_Cyndaquil>
         <PKC_Quilava>0.0049</PKC_Quilava>
         <PKC_Typhlosion>0.0020</PKC_Typhlosion>
@@ -3224,10 +3084,6 @@
         <PKC_Crawdaunt>0.0035</PKC_Crawdaunt>
         <PKC_Baltoy>0.0100</PKC_Baltoy>
         <PKC_Claydol>0.0035</PKC_Claydol>
-        <PKC_Lileep>0.0100</PKC_Lileep>
-        <PKC_Cradily>0.0035</PKC_Cradily>
-        <PKC_Anorith>0.0100</PKC_Anorith>
-        <PKC_Armaldo>0.0035</PKC_Armaldo>
         <PKC_Absol>0.0141</PKC_Absol>
         <PKC_Relicanth>0.0100</PKC_Relicanth>
         <PKC_Beldum>0.0100</PKC_Beldum>
@@ -3240,10 +3096,6 @@
         <PKC_Empoleon>0.0020</PKC_Empoleon>
         <PKC_Budew>0.0100</PKC_Budew>
         <PKC_Roserade>0.0020</PKC_Roserade>
-        <PKC_Cranidos>0.0141</PKC_Cranidos>
-        <PKC_Rampardos>0.0049</PKC_Rampardos>
-        <PKC_Shieldon>0.0141</PKC_Shieldon>
-        <PKC_Bastiodon>0.0049</PKC_Bastiodon>
         <PKC_Gastrodon>0.0035</PKC_Gastrodon>
         <PKC_Honchkrow>0.0035</PKC_Honchkrow>
         <PKC_Stunky>0.0141</PKC_Stunky>
@@ -3295,10 +3147,6 @@
         <PKC_Crustle>0.0035</PKC_Crustle>
         <PKC_Scraggy>0.0100</PKC_Scraggy>
         <PKC_Scrafty>0.0035</PKC_Scrafty>
-        <PKC_Tirtouga>0.0100</PKC_Tirtouga>
-        <PKC_Carracosta>0.0035</PKC_Carracosta>
-        <PKC_Archen>0.0100</PKC_Archen>
-        <PKC_Archeops>0.0035</PKC_Archeops>
         <PKC_Trubbish>0.0141</PKC_Trubbish>
         <PKC_Garbodor>0.0049</PKC_Garbodor>
         <PKC_Zorua>0.0141</PKC_Zorua>
@@ -3347,10 +3195,6 @@
         <PKC_Barbaracle>0.0035</PKC_Barbaracle>
         <PKC_Skrelp>0.0100</PKC_Skrelp>
         <PKC_Dragalge>0.0035</PKC_Dragalge>
-        <PKC_Tyrunt>0.0100</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0035</PKC_Tyrantrum>
-        <PKC_Amaura>0.0100</PKC_Amaura>
-        <PKC_Aurorus>0.0035</PKC_Aurorus>
         <PKC_Carbink>0.0100</PKC_Carbink>
         <PKC_Klefki>0.0100</PKC_Klefki>
         <PKC_Litten>0.0141</PKC_Litten>
@@ -3437,7 +3281,7 @@
     </match>
   </Operation>
 
-  <!-- 寒冷沼泽 (429 种常规宝可梦) -->
+  <!-- 寒冷沼泽 (416 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="ColdBog"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -3520,10 +3364,6 @@
         <PKC_Gyarados>0.0026</PKC_Gyarados>
         <PKC_Lapras>0.0104</PKC_Lapras>
         <PKC_Vaporeon>0.0036</PKC_Vaporeon>
-        <PKC_Omanyte>0.0074</PKC_Omanyte>
-        <PKC_Omastar>0.0026</PKC_Omastar>
-        <PKC_Kabuto>0.0074</PKC_Kabuto>
-        <PKC_Kabutops>0.0026</PKC_Kabutops>
         <PKC_Chikorita>0.0104</PKC_Chikorita>
         <PKC_Bayleef>0.0036</PKC_Bayleef>
         <PKC_Meganium>0.0020</PKC_Meganium>
@@ -3607,8 +3447,6 @@
         <PKC_Crawdaunt>0.0026</PKC_Crawdaunt>
         <PKC_Baltoy>0.0074</PKC_Baltoy>
         <PKC_Claydol>0.0026</PKC_Claydol>
-        <PKC_Lileep>0.0074</PKC_Lileep>
-        <PKC_Cradily>0.0026</PKC_Cradily>
         <PKC_Feebas>0.0104</PKC_Feebas>
         <PKC_Milotic>0.0036</PKC_Milotic>
         <PKC_Shuppet>0.0104</PKC_Shuppet>
@@ -3705,8 +3543,6 @@
         <PKC_Maractus>0.0104</PKC_Maractus>
         <PKC_Yamask>0.0104</PKC_Yamask>
         <PKC_Cofagrigus>0.0036</PKC_Cofagrigus>
-        <PKC_Tirtouga>0.0074</PKC_Tirtouga>
-        <PKC_Carracosta>0.0026</PKC_Carracosta>
         <PKC_Trubbish>0.0104</PKC_Trubbish>
         <PKC_Garbodor>0.0036</PKC_Garbodor>
         <PKC_Ducklett>0.0074</PKC_Ducklett>
@@ -3750,8 +3586,6 @@
         <PKC_Dragalge>0.0026</PKC_Dragalge>
         <PKC_Clauncher>0.0104</PKC_Clauncher>
         <PKC_Clawitzer>0.0036</PKC_Clawitzer>
-        <PKC_Amaura>0.0074</PKC_Amaura>
-        <PKC_Aurorus>0.0026</PKC_Aurorus>
         <PKC_Phantump>0.0104</PKC_Phantump>
         <PKC_Trevenant>0.0036</PKC_Trevenant>
         <PKC_Pumpkaboo>0.0104</PKC_Pumpkaboo>
@@ -3817,9 +3651,6 @@
         <PKC_Snom>0.0074</PKC_Snom>
         <PKC_Frosmoth>0.0026</PKC_Frosmoth>
         <PKC_Eiscue>0.0104</PKC_Eiscue>
-        <PKC_Arctozolt>0.0074</PKC_Arctozolt>
-        <PKC_Dracovish>0.0074</PKC_Dracovish>
-        <PKC_Arctovish>0.0104</PKC_Arctovish>
         <PKC_Dreepy>0.0074</PKC_Dreepy>
         <PKC_Drakloak>0.0026</PKC_Drakloak>
         <PKC_Dragapult>0.0020</PKC_Dragapult>
@@ -3876,7 +3707,7 @@
     </match>
   </Operation>
 
-  <!-- 热带沼泽 (454 种常规宝可梦) -->
+  <!-- 热带沼泽 (439 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="TropicalSwamp"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -3951,10 +3782,6 @@
         <PKC_Gyarados>0.0031</PKC_Gyarados>
         <PKC_Lapras>0.0087</PKC_Lapras>
         <PKC_Vaporeon>0.0043</PKC_Vaporeon>
-        <PKC_Omanyte>0.0087</PKC_Omanyte>
-        <PKC_Omastar>0.0031</PKC_Omastar>
-        <PKC_Kabuto>0.0087</PKC_Kabuto>
-        <PKC_Kabutops>0.0031</PKC_Kabutops>
         <PKC_Dratini>0.0122</PKC_Dratini>
         <PKC_Dragonair>0.0043</PKC_Dragonair>
         <PKC_Dragonite>0.0020</PKC_Dragonite>
@@ -4042,10 +3869,6 @@
         <PKC_Whiscash>0.0031</PKC_Whiscash>
         <PKC_Corphish>0.0122</PKC_Corphish>
         <PKC_Crawdaunt>0.0031</PKC_Crawdaunt>
-        <PKC_Lileep>0.0087</PKC_Lileep>
-        <PKC_Cradily>0.0031</PKC_Cradily>
-        <PKC_Anorith>0.0087</PKC_Anorith>
-        <PKC_Armaldo>0.0031</PKC_Armaldo>
         <PKC_Feebas>0.0122</PKC_Feebas>
         <PKC_Milotic>0.0043</PKC_Milotic>
         <PKC_Shuppet>0.0122</PKC_Shuppet>
@@ -4140,8 +3963,6 @@
         <PKC_Crustle>0.0031</PKC_Crustle>
         <PKC_Yamask>0.0122</PKC_Yamask>
         <PKC_Cofagrigus>0.0043</PKC_Cofagrigus>
-        <PKC_Tirtouga>0.0087</PKC_Tirtouga>
-        <PKC_Carracosta>0.0031</PKC_Carracosta>
         <PKC_Trubbish>0.0122</PKC_Trubbish>
         <PKC_Garbodor>0.0043</PKC_Garbodor>
         <PKC_Ducklett>0.0087</PKC_Ducklett>
@@ -4196,8 +4017,6 @@
         <PKC_Dragalge>0.0043</PKC_Dragalge>
         <PKC_Clauncher>0.0122</PKC_Clauncher>
         <PKC_Clawitzer>0.0043</PKC_Clawitzer>
-        <PKC_Tyrunt>0.0087</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0031</PKC_Tyrantrum>
         <PKC_Goomy>0.0122</PKC_Goomy>
         <PKC_Sliggoo>0.0043</PKC_Sliggoo>
         <PKC_Goodra>0.0020</PKC_Goodra>
@@ -4274,9 +4093,6 @@
         <PKC_Runerigus>0.0031</PKC_Runerigus>
         <PKC_Snom>0.0087</PKC_Snom>
         <PKC_Frosmoth>0.0031</PKC_Frosmoth>
-        <PKC_Dracozolt>0.0087</PKC_Dracozolt>
-        <PKC_Dracovish>0.0122</PKC_Dracovish>
-        <PKC_Arctovish>0.0087</PKC_Arctovish>
         <PKC_Duraludon>0.0087</PKC_Duraludon>
         <PKC_Dreepy>0.0122</PKC_Dreepy>
         <PKC_Drakloak>0.0043</PKC_Drakloak>
@@ -4340,7 +4156,7 @@
     </match>
   </Operation>
 
-  <!-- 极端沙漠 (280 种常规宝可梦) -->
+  <!-- 极端沙漠 (259 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="ExtremeDesert"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -4373,11 +4189,6 @@
         <PKC_Rhydon>0.0045</PKC_Rhydon>
         <PKC_Magmar>0.0045</PKC_Magmar>
         <PKC_Flareon>0.0045</PKC_Flareon>
-        <PKC_Omanyte>0.0092</PKC_Omanyte>
-        <PKC_Omastar>0.0032</PKC_Omastar>
-        <PKC_Kabuto>0.0092</PKC_Kabuto>
-        <PKC_Kabutops>0.0032</PKC_Kabutops>
-        <PKC_Aerodactyl>0.0092</PKC_Aerodactyl>
         <PKC_Cyndaquil>0.0129</PKC_Cyndaquil>
         <PKC_Quilava>0.0045</PKC_Quilava>
         <PKC_Typhlosion>0.0020</PKC_Typhlosion>
@@ -4438,10 +4249,6 @@
         <PKC_Crawdaunt>0.0032</PKC_Crawdaunt>
         <PKC_Baltoy>0.0092</PKC_Baltoy>
         <PKC_Claydol>0.0032</PKC_Claydol>
-        <PKC_Lileep>0.0092</PKC_Lileep>
-        <PKC_Cradily>0.0032</PKC_Cradily>
-        <PKC_Anorith>0.0092</PKC_Anorith>
-        <PKC_Armaldo>0.0032</PKC_Armaldo>
         <PKC_Absol>0.0129</PKC_Absol>
         <PKC_Relicanth>0.0092</PKC_Relicanth>
         <PKC_Beldum>0.0092</PKC_Beldum>
@@ -4452,10 +4259,6 @@
         <PKC_Monferno>0.0032</PKC_Monferno>
         <PKC_Infernape>0.0020</PKC_Infernape>
         <PKC_Empoleon>0.0020</PKC_Empoleon>
-        <PKC_Cranidos>0.0129</PKC_Cranidos>
-        <PKC_Rampardos>0.0045</PKC_Rampardos>
-        <PKC_Shieldon>0.0129</PKC_Shieldon>
-        <PKC_Bastiodon>0.0045</PKC_Bastiodon>
         <PKC_Gastrodon>0.0032</PKC_Gastrodon>
         <PKC_Honchkrow>0.0032</PKC_Honchkrow>
         <PKC_Stunky>0.0092</PKC_Stunky>
@@ -4501,10 +4304,6 @@
         <PKC_Crustle>0.0032</PKC_Crustle>
         <PKC_Scraggy>0.0092</PKC_Scraggy>
         <PKC_Scrafty>0.0032</PKC_Scrafty>
-        <PKC_Tirtouga>0.0092</PKC_Tirtouga>
-        <PKC_Carracosta>0.0032</PKC_Carracosta>
-        <PKC_Archen>0.0092</PKC_Archen>
-        <PKC_Archeops>0.0032</PKC_Archeops>
         <PKC_Zorua>0.0129</PKC_Zorua>
         <PKC_Zoroark>0.0045</PKC_Zoroark>
         <PKC_Escavalier>0.0032</PKC_Escavalier>
@@ -4547,10 +4346,6 @@
         <PKC_Malamar>0.0032</PKC_Malamar>
         <PKC_Binacle>0.0092</PKC_Binacle>
         <PKC_Barbaracle>0.0032</PKC_Barbaracle>
-        <PKC_Tyrunt>0.0092</PKC_Tyrunt>
-        <PKC_Tyrantrum>0.0032</PKC_Tyrantrum>
-        <PKC_Amaura>0.0092</PKC_Amaura>
-        <PKC_Aurorus>0.0032</PKC_Aurorus>
         <PKC_Carbink>0.0092</PKC_Carbink>
         <PKC_Klefki>0.0092</PKC_Klefki>
         <PKC_Litten>0.0129</PKC_Litten>
@@ -4630,7 +4425,7 @@
     </match>
   </Operation>
 
-  <!-- 海冰 (228 种常规宝可梦) -->
+  <!-- 海冰 (215 种常规宝可梦) -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[defName="SeaIce"]/wildAnimals</xpath>
     <match Class="PatchOperationAdd">
@@ -4667,10 +4462,6 @@
         <PKC_Gyarados>0.0025</PKC_Gyarados>
         <PKC_Lapras>0.0100</PKC_Lapras>
         <PKC_Vaporeon>0.0035</PKC_Vaporeon>
-        <PKC_Omanyte>0.0071</PKC_Omanyte>
-        <PKC_Omastar>0.0025</PKC_Omastar>
-        <PKC_Kabuto>0.0071</PKC_Kabuto>
-        <PKC_Kabutops>0.0025</PKC_Kabutops>
         <PKC_Totodile>0.0100</PKC_Totodile>
         <PKC_Croconaw>0.0035</PKC_Croconaw>
         <PKC_Feraligatr>0.0020</PKC_Feraligatr>
@@ -4737,8 +4528,6 @@
         <PKC_Prinplup>0.0035</PKC_Prinplup>
         <PKC_Empoleon>0.0020</PKC_Empoleon>
         <PKC_Bibarel>0.0025</PKC_Bibarel>
-        <PKC_Shieldon>0.0071</PKC_Shieldon>
-        <PKC_Bastiodon>0.0025</PKC_Bastiodon>
         <PKC_Buizel>0.0100</PKC_Buizel>
         <PKC_Floatzel>0.0035</PKC_Floatzel>
         <PKC_Shellos>0.0100</PKC_Shellos>
@@ -4767,8 +4556,6 @@
         <PKC_Palpitoad>0.0025</PKC_Palpitoad>
         <PKC_Seismitoad>0.0020</PKC_Seismitoad>
         <PKC_Basculin>0.0100</PKC_Basculin>
-        <PKC_Tirtouga>0.0071</PKC_Tirtouga>
-        <PKC_Carracosta>0.0025</PKC_Carracosta>
         <PKC_Ducklett>0.0071</PKC_Ducklett>
         <PKC_Swanna>0.0025</PKC_Swanna>
         <PKC_Vanillite>0.0100</PKC_Vanillite>
@@ -4800,8 +4587,6 @@
         <PKC_Skrelp>0.0071</PKC_Skrelp>
         <PKC_Clauncher>0.0100</PKC_Clauncher>
         <PKC_Clawitzer>0.0035</PKC_Clawitzer>
-        <PKC_Amaura>0.0071</PKC_Amaura>
-        <PKC_Aurorus>0.0025</PKC_Aurorus>
         <PKC_Klefki>0.0071</PKC_Klefki>
         <PKC_Bergmite>0.0100</PKC_Bergmite>
         <PKC_Avalugg>0.0035</PKC_Avalugg>
@@ -4835,9 +4620,6 @@
         <PKC_Eiscue>0.0100</PKC_Eiscue>
         <PKC_Cufant>0.0100</PKC_Cufant>
         <PKC_Copperajah>0.0035</PKC_Copperajah>
-        <PKC_Arctozolt>0.0071</PKC_Arctozolt>
-        <PKC_Dracovish>0.0071</PKC_Dracovish>
-        <PKC_Arctovish>0.0100</PKC_Arctovish>
         <PKC_Duraludon>0.0071</PKC_Duraludon>
         <PKC_Basculegion>0.0025</PKC_Basculegion>
         <PKC_Quaxly>0.0100</PKC_Quaxly>

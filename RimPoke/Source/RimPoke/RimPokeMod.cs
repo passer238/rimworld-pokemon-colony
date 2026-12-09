@@ -36,6 +36,19 @@ namespace RimPoke
         public bool enableIdleLookAround = true;
         public bool usePixelPointFilter = false;
 
+        public bool enableEcologyDirector = true;
+        public bool enableWorldHabitatSites = true;
+        public bool enablePassiveCapture = true;
+        public bool enableArtificialHabitats = true;
+        public bool enableSpecialSpeciesHomePath = true;
+        public float uncaughtSpeciesWeight = 2f;
+        public float foreignMigrationWeight = 0.30f;
+        public float surveySpeedMultiplier = 1f;
+        public float ecologyRepeatWeight = 0.35f;
+        public int maxActiveHabitatSites = 3;
+        public int maxWildPokemonOnHomeMap = 18;
+        public EcologyDifficulty ecologyDifficulty = EcologyDifficulty.Standard;
+
         public void ResetDefaults()
         {
             this.moveDamageMultiplier = 1.0f;
@@ -64,11 +77,35 @@ namespace RimPoke
             this.enableAnimatedSprites = true;
             this.enableIdleLookAround = true;
             this.usePixelPointFilter = false;
+            this.enableEcologyDirector = true;
+            this.enableWorldHabitatSites = true;
+            this.enablePassiveCapture = true;
+            this.enableArtificialHabitats = true;
+            this.enableSpecialSpeciesHomePath = true;
+            this.uncaughtSpeciesWeight = 2f;
+            this.foreignMigrationWeight = 0.30f;
+            this.surveySpeedMultiplier = 1f;
+            this.ecologyRepeatWeight = 0.35f;
+            this.maxActiveHabitatSites = 3;
+            this.maxWildPokemonOnHomeMap = 18;
+            this.ecologyDifficulty = EcologyDifficulty.Standard;
         }
 
         public override void ExposeData()
         {
             base.ExposeData();
+            Scribe_Values.Look(ref this.enableEcologyDirector, "pkcEcoSet_enableEcologyDirector", true);
+            Scribe_Values.Look(ref this.enableWorldHabitatSites, "pkcEcoSet_enableWorldHabitatSites", true);
+            Scribe_Values.Look(ref this.enablePassiveCapture, "pkcEcoSet_enablePassiveCapture", true);
+            Scribe_Values.Look(ref this.enableArtificialHabitats, "pkcEcoSet_enableArtificialHabitats", true);
+            Scribe_Values.Look(ref this.enableSpecialSpeciesHomePath, "pkcEcoSet_enableSpecialSpeciesHomePath", true);
+            Scribe_Values.Look(ref this.uncaughtSpeciesWeight, "pkcEcoSet_uncaughtSpeciesWeight", 2f);
+            Scribe_Values.Look(ref this.foreignMigrationWeight, "pkcEcoSet_foreignMigrationWeight", 0.30f);
+            Scribe_Values.Look(ref this.surveySpeedMultiplier, "pkcEcoSet_surveySpeedMultiplier", 1f);
+            Scribe_Values.Look(ref this.ecologyRepeatWeight, "pkcEcoSet_ecologyRepeatWeight", 0.35f);
+            Scribe_Values.Look(ref this.maxActiveHabitatSites, "pkcEcoSet_maxActiveHabitatSites", 3);
+            Scribe_Values.Look(ref this.maxWildPokemonOnHomeMap, "pkcEcoSet_maxWildPokemonOnHomeMap", 18);
+            Scribe_Values.Look(ref this.ecologyDifficulty, "pkcEcoSet_ecologyDifficulty", EcologyDifficulty.Standard);
             Scribe_Values.Look<float>(ref this.moveDamageMultiplier, "pkcSetMoveDmgMult", 1.0f, false);
             Scribe_Values.Look<float>(ref this.expMultiplier, "pkcSetExpMult", 1.0f, false);
             Scribe_Values.Look<float>(ref this.workSpeedMultiplier, "pkcSetWorkMult", 1.0f, false);
@@ -179,7 +216,7 @@ namespace RimPoke
         {
             RimPokeSettings s = Settings;
             Rect outRect = new Rect(inRect.x, inRect.y, inRect.width, inRect.height - 40f);
-            Rect viewRect = new Rect(0f, 0f, outRect.width - 20f, 1180f);
+            Rect viewRect = new Rect(0f, 0f, outRect.width - 20f, 1560f);
             Widgets.BeginScrollView(outRect, ref this.scrollPos, viewRect, true);
 
             Listing_Standard list = new Listing_Standard();
@@ -253,6 +290,32 @@ namespace RimPoke
             {
                 PokemonAnimAtlasCache.ClearCache();
             }
+
+            list.GapLine(10f);
+            Text.Font = GameFont.Medium;
+            list.Label(PokemonEcologyDirector.Text("Settings"));
+            Text.Font = GameFont.Small;
+            list.CheckboxLabeled(PokemonEcologyDirector.Text("SetDirector"), ref s.enableEcologyDirector);
+            list.CheckboxLabeled(PokemonEcologyDirector.Text("SetSites"), ref s.enableWorldHabitatSites);
+            list.CheckboxLabeled(PokemonEcologyDirector.Text("SetCapture"), ref s.enablePassiveCapture);
+            list.CheckboxLabeled(PokemonEcologyDirector.Text("SetHabitats"), ref s.enableArtificialHabitats);
+            list.CheckboxLabeled(PokemonEcologyDirector.Text("SetBeacon"), ref s.enableSpecialSpeciesHomePath);
+            if (list.ButtonText(PokemonEcologyDirector.Text("Mode", PokemonEcologyDirector.Text("Mode" + s.ecologyDifficulty))))
+            {
+                var modes = new System.Collections.Generic.List<FloatMenuOption>();
+                foreach (EcologyDifficulty mode in Enum.GetValues(typeof(EcologyDifficulty)))
+                {
+                    EcologyDifficulty value = mode;
+                    modes.Add(new FloatMenuOption(PokemonEcologyDirector.Text("Mode" + value), () => s.ecologyDifficulty = value));
+                }
+                Find.WindowStack.Add(new FloatMenu(modes));
+            }
+            s.uncaughtSpeciesWeight = list.SliderLabeled(PokemonEcologyDirector.Text("SetUncaught", s.uncaughtSpeciesWeight), s.uncaughtSpeciesWeight, 1f, 4f, 0.55f, null);
+            s.foreignMigrationWeight = list.SliderLabeled(PokemonEcologyDirector.Text("SetForeign", s.foreignMigrationWeight.ToStringPercent()), s.foreignMigrationWeight, 0f, 0.6f, 0.55f, null);
+            s.surveySpeedMultiplier = list.SliderLabeled(PokemonEcologyDirector.Text("SetSpeed", s.surveySpeedMultiplier), s.surveySpeedMultiplier, 0.5f, 3f, 0.55f, null);
+            s.ecologyRepeatWeight = list.SliderLabeled(PokemonEcologyDirector.Text("SetRepeat", s.ecologyRepeatWeight.ToStringPercent()), s.ecologyRepeatWeight, 0.15f, 1f, 0.55f, null);
+            s.maxActiveHabitatSites = Mathf.RoundToInt(list.SliderLabeled(PokemonEcologyDirector.Text("SetSiteLimit", s.maxActiveHabitatSites), s.maxActiveHabitatSites, 1f, 6f, 0.55f, null));
+            s.maxWildPokemonOnHomeMap = Mathf.RoundToInt(list.SliderLabeled(PokemonEcologyDirector.Text("SetWildLimit", s.maxWildPokemonOnHomeMap), s.maxWildPokemonOnHomeMap, 4f, 40f, 0.55f, null));
 
             list.End();
             Widgets.EndScrollView();

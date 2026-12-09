@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_EcoAlreadyEncounter>An encounter is already active for this species.</PKC_EcoAlreadyEncounter>
+  <PKC_EcoAlreadyPending>A filled ball for this species is awaiting collection.</PKC_EcoAlreadyPending>
+  <PKC_EcoAlreadyRunning>A matching mission is already in progress.</PKC_EcoAlreadyRunning>
+  <PKC_EcoAnyDex>Any Pokédex status</PKC_EcoAnyDex>
+  <PKC_EcoAnyRarity>Any rarity</PKC_EcoAnyRarity>
+  <PKC_EcoBall>Ball · {0}</PKC_EcoBall>
+  <PKC_EcoBeaconAction>Start home trial</PKC_EcoBeaconAction>
+  <PKC_EcoBeaconDesc>Use a special report and rare supplies to start an encounter at home.</PKC_EcoBeaconDesc>
+  <PKC_EcoBuilding>Build a {0} first.</PKC_EcoBuilding>
+  <PKC_EcoCancelRefund>Cancel and refund supplies</PKC_EcoCancelRefund>
+  <PKC_EcoCapacity>This map is at its wild Pokémon limit.</PKC_EcoCapacity>
+  <PKC_EcoCaravanToSite>Form caravan to this site</PKC_EcoCaravanToSite>
+  <PKC_EcoCaught>Caught</PKC_EcoCaught>
+  <PKC_EcoClaim>Collect held rewards ({0})</PKC_EcoClaim>
+  <PKC_EcoClaimDesc>Collect held balls, refunded supplies or expedition members at this settlement.</PKC_EcoClaimDesc>
+  <PKC_EcoClaimFailed>No safe placement nearby. The reward remains in storage.</PKC_EcoClaimFailed>
+  <PKC_EcoCooldown>Available in {0}.</PKC_EcoCooldown>
+  <PKC_EcoCreateSite>Locate world habitat</PKC_EcoCreateSite>
+  <PKC_EcoDepart>Dispatch team</PKC_EcoDepart>
+  <PKC_EcoDexEcology>Ecology</PKC_EcoDexEcology>
+  <PKC_EcoDisabled>This action is disabled in ecology settings.</PKC_EcoDisabled>
+  <PKC_EcoEncyclopedia>Encyclopedia mode</PKC_EcoEncyclopedia>
+  <PKC_EcoEnvironment>Environment · {0}</PKC_EcoEnvironment>
+  <PKC_EcoEvolutionOnly>This species is obtained by evolving an earlier form.</PKC_EcoEvolutionOnly>
+  <PKC_EcoEvolutionSources>Evolves from {0}</PKC_EcoEvolutionSources>
+  <PKC_EcoExpCaptureSpecies>Dispatch capture team</PKC_EcoExpCaptureSpecies>
+  <PKC_EcoExpeditions>Field expeditions</PKC_EcoExpeditions>
+  <PKC_EcoExpMiss>The team failed to catch {0}. Failed attempts: {1}.</PKC_EcoExpMiss>
+  <PKC_EcoExpPreview>Team {0} · Time {1} · Success {2}</PKC_EcoExpPreview>
+  <PKC_EcoExpProgress>{0} · {1}% complete · About {2} hours</PKC_EcoExpProgress>
+  <PKC_EcoExpRefund>Field expedition cancelled. Team and refundable supplies returned or held for collection.</PKC_EcoExpRefund>
+  <PKC_EcoExpScoutHabitat>Dispatch a regional survey</PKC_EcoExpScoutHabitat>
+  <PKC_EcoExpStored>The team caught {0} and delivered it to the Pokémon PC.</PKC_EcoExpStored>
+  <PKC_EcoExpTrackSpecies>Dispatch a tracking team</PKC_EcoExpTrackSpecies>
+  <PKC_EcoForeign>Visiting species</PKC_EcoForeign>
+  <PKC_EcoFossil>Fossil Pokémon</PKC_EcoFossil>
+  <PKC_EcoFossilEvolution>Restore the earlier form from a fossil, then evolve it.</PKC_EcoFossilEvolution>
+  <PKC_EcoFossilOnly>This species is obtained by fossil restoration or evolution.</PKC_EcoFossilOnly>
+  <PKC_EcoFossilRefund>This species now comes from fossil restoration or evolution. Its previous ecology mission was cancelled and supplies were returned or held for collection.</PKC_EcoFossilRefund>
+  <PKC_EcoFossilRevival>Restore using {0} at the Fossil Reviver.</PKC_EcoFossilRevival>
+  <PKC_EcoGiftDone>The request is complete. {0} is in the PC or ready for collection.</PKC_EcoGiftDone>
+  <PKC_EcoHabitat>Habitat · {0}</PKC_EcoHabitat>
+  <PKC_EcoHiddenSpecies>No. {0} · Unverified species</PKC_EcoHiddenSpecies>
+  <PKC_EcoJumpBoard>Jump to expedition board</PKC_EcoJumpBoard>
+  <PKC_EcoLocal>Native to this settlement</PKC_EcoLocal>
+  <PKC_EcoLureDone>The lure worked. {0} arrived at the map edge.</PKC_EcoLureDone>
+  <PKC_EcoLureMiss>The lure missed {0}. Misses in a row: {1}. The third attempt guarantees an arrival.</PKC_EcoLureMiss>
+  <PKC_EcoMissing>Need {1} × {0}. Available: {2}.</PKC_EcoMissing>
+  <PKC_EcoMissionLureMigration>Start targeted lure</PKC_EcoMissionLureMigration>
+  <PKC_EcoMissionScoutRegion>Survey region</PKC_EcoMissionScoutRegion>
+  <PKC_EcoMissionSpecialInvestigation>Special investigation</PKC_EcoMissionSpecialInvestigation>
+  <PKC_EcoMissionTrackSpecies>Investigate and track target</PKC_EcoMissionTrackSpecies>
+  <PKC_EcoMode>Ecology difficulty · {0}</PKC_EcoMode>
+  <PKC_EcoModeCollector>Collector</PKC_EcoModeCollector>
+  <PKC_EcoModeNatural>Natural</PKC_EcoModeNatural>
+  <PKC_EcoModeStandard>Standard</PKC_EcoModeStandard>
+  <PKC_EcoNativeBiomes>Native biomes · {0}</PKC_EcoNativeBiomes>
+  <PKC_EcoNeedBoard>This settlement needs an expedition board.</PKC_EcoNeedBoard>
+  <PKC_EcoNeedClue>Survey the region or environment to find a lead first.</PKC_EcoNeedClue>
+  <PKC_EcoNeedHome>Select a player settlement.</PKC_EcoNeedHome>
+  <PKC_EcoNeedLevel>At least one partner must reach level {0}.</PKC_EcoNeedLevel>
+  <PKC_EcoNeedPermit>Track this species to obtain an available report use first.</PKC_EcoNeedPermit>
+  <PKC_EcoNeedRareTeam>Rare targets require at least two partners, one at level 25 or higher.</PKC_EcoNeedRareTeam>
+  <PKC_EcoNoClues>No new leads in this region at the current research level.</PKC_EcoNoClues>
+  <PKC_EcoNoEntrance>The settlement has no safe entry point. The mission will wait.</PKC_EcoNoEntrance>
+  <PKC_EcoNoSpecialEntrance>No safe entry point. Trial supplies are available for another attempt.</PKC_EcoNoSpecialEntrance>
+  <PKC_EcoNoSpecialTile>No reachable habitat nearby. The report can be used at the home beacon.</PKC_EcoNoSpecialTile>
+  <PKC_EcoNoTile>No reachable habitat nearby. Use the report for a targeted lure or capture expedition.</PKC_EcoNoTile>
+  <PKC_EcoNormalPaths>Targeted lure, world habitat, capture expedition or artificial habitat</PKC_EcoNormalPaths>
+  <PKC_EcoNoVisible>No known leads match these filters.</PKC_EcoNoVisible>
+  <PKC_EcoOdds>Chance {0}</PKC_EcoOdds>
+  <PKC_EcoOnlyRegion>Show selected habitat or biome</PKC_EcoOnlyRegion>
+  <PKC_EcoOpenDex>Open Pokédex ecology</PKC_EcoOpenDex>
+  <PKC_EcoOpenStation>Ecology station</PKC_EcoOpenStation>
+  <PKC_EcoOrdinaryOnly>This action is for ordinary species.</PKC_EcoOrdinaryOnly>
+  <PKC_EcoPendingFor>{0} is held for collection at an ecology station or expedition board.</PKC_EcoPendingFor>
+  <PKC_EcoPermitFull>This species is at its report-use limit.</PKC_EcoPermitFull>
+  <PKC_EcoPermits>Available report uses · {0}</PKC_EcoPermits>
+  <PKC_EcoPickBall>Choose a ball suitable for this expedition.</PKC_EcoPickBall>
+  <PKC_EcoPickTeam>Choose 1–6 available partners.</PKC_EcoPickTeam>
+  <PKC_EcoPity>Consecutive misses · Lures {0}, expeditions {1}</PKC_EcoPity>
+  <PKC_EcoPowerBuilding>Build and power a {0} first.</PKC_EcoPowerBuilding>
+  <PKC_EcoQueueCount>Active surveys · {0}</PKC_EcoQueueCount>
+  <PKC_EcoQueueFull>All {0} survey slots at this settlement are occupied.</PKC_EcoQueueFull>
+  <PKC_EcoRareRegular>Rare ordinary</PKC_EcoRareRegular>
+  <PKC_EcoRegActive>Active regulators · {0}/{1}</PKC_EcoRegActive>
+  <PKC_EcoReformCaravan>Reform caravan and leave</PKC_EcoReformCaravan>
+  <PKC_EcoRegArrival>The artificial habitat attracted {0}.</PKC_EcoRegArrival>
+  <PKC_EcoRegDesc>Set an environment and a located ordinary species. Maintain power and feed. Visitors arrive outdoors.</PKC_EcoRegDesc>
+  <PKC_EcoRegEnabled>Enable wild attraction</PKC_EcoRegEnabled>
+  <PKC_EcoRegion>Region · {0}</PKC_EcoRegion>
+  <PKC_EcoRegLimit>This settlement can activate up to {0} regulators.</PKC_EcoRegLimit>
+  <PKC_EcoRegManage>Manage artificial habitat</PKC_EcoRegManage>
+  <PKC_EcoRegNeedScore>Requires a habitat score of at least {0}.</PKC_EcoRegNeedScore>
+  <PKC_EcoRegNoFuel>Each attempt requires {0} feed.</PKC_EcoRegNoFuel>
+  <PKC_EcoRegNoPower>The regulator has no power.</PKC_EcoRegNoPower>
+  <PKC_EcoRegNoTargets>No located ordinary species match this environment.</PKC_EcoRegNoTargets>
+  <PKC_EcoRegOff>Wild attraction is paused.</PKC_EcoRegOff>
+  <PKC_EcoRegReady>Ready to attract wildlife.</PKC_EcoRegReady>
+  <PKC_EcoRegScore>Habitat score {0}/100 · {1}</PKC_EcoRegScore>
+  <PKC_EcoRegTarget>Target · {0}</PKC_EcoRegTarget>
+  <PKC_EcoRegular>Common ordinary</PKC_EcoRegular>
+  <PKC_EcoResearch>Finish researching {0} first.</PKC_EcoResearch>
+  <PKC_EcoResearchWork>Research work {0} complete (Research work type)</PKC_EcoResearchWork>
+  <PKC_EcoEstimatedWork>Standard research work {0}</PKC_EcoEstimatedWork>
+  <PKC_EcoRisk>Risk · {0}</PKC_EcoRisk>
+  <PKC_EcoRiskHigh>High</PKC_EcoRiskHigh>
+  <PKC_EcoRiskLow>Low</PKC_EcoRiskLow>
+  <PKC_EcoRiskMedium>Moderate</PKC_EcoRiskMedium>
+  <PKC_EcoScoutDone>Regional survey complete. Discovered {0} leads.</PKC_EcoScoutDone>
+  <PKC_EcoSeasonMigration>The seasonal migration brought {1} × {0}.</PKC_EcoSeasonMigration>
+  <PKC_EcoSeen>Seen</PKC_EcoSeen>
+  <PKC_EcoSelectTarget>Select an available target species.</PKC_EcoSelectTarget>
+  <PKC_EcoSetBeacon>Allow special trials at home</PKC_EcoSetBeacon>
+  <PKC_EcoSetCapture>Allow capture expeditions</PKC_EcoSetCapture>
+  <PKC_EcoSetDirector>Enable ecology and surveys</PKC_EcoSetDirector>
+  <PKC_EcoSetForeign>Visiting migration weight · {0}</PKC_EcoSetForeign>
+  <PKC_EcoSetHabitats>Allow artificial habitat attraction</PKC_EcoSetHabitats>
+  <PKC_EcoSetRepeat>Recent repeat weight · {0}</PKC_EcoSetRepeat>
+  <PKC_EcoSetSiteLimit>Active world habitat limit · {0}</PKC_EcoSetSiteLimit>
+  <PKC_EcoSetSites>Allow world habitats</PKC_EcoSetSites>
+  <PKC_EcoSetSpeed>Survey speed multiplier · {0}</PKC_EcoSetSpeed>
+  <PKC_EcoSettings>Ecology and Pokédex</PKC_EcoSettings>
+  <PKC_EcoSetUncaught>Uncaught species weight · {0}</PKC_EcoSetUncaught>
+  <PKC_EcoSetWildLimit>Settlement wild Pokémon limit · {0}</PKC_EcoSetWildLimit>
+  <PKC_EcoSiteCaptured>You caught {0} at a world habitat. Reform the caravan with the team and supplies.</PKC_EcoSiteCaptured>
+  <PKC_EcoSiteCreated>Located {0}.</PKC_EcoSiteCreated>
+  <PKC_EcoSiteDetails>Habitat details</PKC_EcoSiteDetails>
+  <PKC_EcoSiteExpired>{0} has expired. You can investigate it again.</PKC_EcoSiteExpired>
+  <PKC_EcoSiteInfo>{0} · About {1:F0} tiles · {2} risk</PKC_EcoSiteInfo>
+  <PKC_EcoSiteLabel>{0} · {1}</PKC_EcoSiteLabel>
+  <PKC_EcoSiteLimit>The limit of {0} active world habitats has been reached.</PKC_EcoSiteLimit>
+  <PKC_EcoSiteLost>The target at {0} was lost. You can investigate it again.</PKC_EcoSiteLost>
+  <PKC_EcoSiteReward>World habitat capture complete</PKC_EcoSiteReward>
+  <PKC_EcoSiteStatusActive>Awaiting a caravan</PKC_EcoSiteStatusActive>
+  <PKC_EcoSiteStatusCompleted>Target captured</PKC_EcoSiteStatusCompleted>
+  <PKC_EcoSiteStatusEntered>Target present</PKC_EcoSiteStatusEntered>
+  <PKC_EcoSiteStatusExpired>Habitat expired</PKC_EcoSiteStatusExpired>
+  <PKC_EcoSiteStatusFailed>Encounter ended</PKC_EcoSiteStatusFailed>
+  <PKC_EcoSpawnFailed>The encounter could not start. Its supplies were refunded.</PKC_EcoSpawnFailed>
+  <PKC_EcoSpecial>Special</PKC_EcoSpecial>
+  <PKC_EcoSpecialArrived>The special trial has begun. {0} has appeared.</PKC_EcoSpecialArrived>
+  <PKC_EcoSpecialCaught>The Pokédex already records this special species as caught.</PKC_EcoSpecialCaught>
+  <PKC_EcoSpecialPaths>Special investigation, trial, request or evolution</PKC_EcoSpecialPaths>
+  <PKC_EcoSpecialReport>Special ecology report</PKC_EcoSpecialReport>
+  <PKC_EcoSpeciesNumber>No. {0} · {1}</PKC_EcoSpeciesNumber>
+  <PKC_EcoStationDesc>Survey regions, track targets, and arrange lures and world habitat visits.</PKC_EcoStationDesc>
+  <PKC_EcoStationSummary>Species {0} · Ordinary {1} · World habitats {2} · Regulators {3}/{4}</PKC_EcoStationSummary>
+  <PKC_EcoStatusLocated>Located</PKC_EcoStatusLocated>
+  <PKC_EcoStatusRumored>Rumored</PKC_EcoStatusRumored>
+  <PKC_EcoStatusTracked>Tracked</PKC_EcoStatusTracked>
+  <PKC_EcoStatusUnknown>Unknown</PKC_EcoStatusUnknown>
+  <PKC_EcoSurveyRefund>The station or settlement became unavailable. Survey supplies were returned or held for collection.</PKC_EcoSurveyRefund>
+  <PKC_EcoTagCave>Cave</PKC_EcoTagCave>
+  <PKC_EcoTagCoast>Coast</PKC_EcoTagCoast>
+  <PKC_EcoTagDesert>Desert</PKC_EcoTagDesert>
+  <PKC_EcoTagForest>Woodland</PKC_EcoTagForest>
+  <PKC_EcoTagMagnetic>Magnetic field</PKC_EcoTagMagnetic>
+  <PKC_EcoTagMountain>Mountain</PKC_EcoTagMountain>
+  <PKC_EcoTagRuins>Ancient ruins</PKC_EcoTagRuins>
+  <PKC_EcoTagSnow>Snow and ice</PKC_EcoTagSnow>
+  <PKC_EcoTagTropical>Tropical</PKC_EcoTagTropical>
+  <PKC_EcoTagWetland>Wetland</PKC_EcoTagWetland>
+  <PKC_EcoTeamChanged>The team's availability changed. Select the team again.</PKC_EcoTeamChanged>
+  <PKC_EcoTeamPawn>{0} · Level {1} · {2}</PKC_EcoTeamPawn>
+  <PKC_EcoTimeLeft>{0} remaining</PKC_EcoTimeLeft>
+  <PKC_EcoTrackDone>Tracking report finished for {0}. Open the ecology panel to choose an acquisition route.</PKC_EcoTrackDone>
+  <PKC_EcoTrialCelestial>Celestial trial</PKC_EcoTrialCelestial>
+  <PKC_EcoTrialEvolution>Evolution route</PKC_EcoTrialEvolution>
+  <PKC_EcoTrialGift>League gift request</PKC_EcoTrialGift>
+  <PKC_EcoTrialGuardian>Regional guardian</PKC_EcoTrialGuardian>
+  <PKC_EcoTrialMythical>Mythical rumors</PKC_EcoTrialMythical>
+  <PKC_EcoTrialParadox>Time anomaly</PKC_EcoTrialParadox>
+  <PKC_EcoTrialRuin>Ruin seal</PKC_EcoTrialRuin>
+  <PKC_EcoTrialUltra>Ultra rift</PKC_EcoTrialUltra>
+  <PKC_EcoTrialWeather>Weather disturbance</PKC_EcoTrialWeather>
+  <PKC_EcoUncaught>Uncaught</PKC_EcoUncaught>
+  <PKC_EcoVisitMap>View site map</PKC_EcoVisitMap>
+</LanguageData>
