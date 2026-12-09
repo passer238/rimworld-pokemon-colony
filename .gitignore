@@ -1,6 +1,7 @@
 /dist/
 __pycache__/
 *.pyc
+/AGENTS.md
 
 # 本地开发资料：保留在工作区，不进入公开仓库
 /tools/
