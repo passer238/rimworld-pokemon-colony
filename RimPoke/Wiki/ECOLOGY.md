@@ -37,6 +37,14 @@
 
 殖民者直接使用化石的简易复原也可用，按营地设施采用对应的等级和个体值规则。
 
+## 旧存档升级
+
+升级到 v7.0.0 时，未完成的旧普通化石任务和尚未进入地点的材料会退回；已派遣的队员会归还；已收服的个体与图鉴记录全部保留。
+
+## Save migration
+
+When upgrading to v7.0.0, unfinished ordinary fossil jobs and unused site materials are refunded, dispatched partners return home, and captured individuals and Pokédex records are preserved.
+
 ## Ecology guide
 
 Research Ecology Observation, build a station and keep supplies in storage. Start a regional survey on the ecology panel. A colonist assigned to Research processes leads. Investigate a reported target to obtain a report use. The Pokédex records sightings and catches separately from lead status.

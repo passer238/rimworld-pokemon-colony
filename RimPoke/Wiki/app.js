@@ -789,6 +789,10 @@ const SECTION_LINKS = {
             <p>收录 <strong>${D.moves.length}</strong> 个原生招式、<strong>${D.traits.length}</strong> 项特性与 <strong>${D.species.length}</strong> 份官方习得表，支持射程环、AOE 预览与冷却扇形；全部特性与招式由实时运行时结算，进化后完整继承全部已习得技能与成长积淀。</p>
           </div>
           <div class="feature-card">
+            <h4>🔎 生态调查与全图鉴获取（v7.0）</h4>
+            <p>生态调查站、区域扫查与定向追踪生成报告；七类限时世界栖息地、基地生态调控器和传说信标提供普通种与特殊种的定向获取。12 种化石道具直接复活 15 种，另 10 种通过进化获得；化石种退出普通野生刷新与常规获取途径。</p>
+          </div>
+          <div class="feature-card">
             <h4>🌪️ 9 大元素连携 + 7 大流派光环</h4>
             <p>水电高压感电、火冰融冰爆汽、碎甲重击、食梦吸血等连携触发；晴天/雨天/沙暴/雪原/电气未来/圣光龙骑阵协同作战，配合 4 套 AI 战术与 35% 铁壁分伤。</p>
           </div>
@@ -891,7 +895,7 @@ const SECTION_LINKS = {
 
     return `
       <section class="panel">
-        <div class="panel-header"><h2 class="panel-title">宝可梦获取七路线（捕获 / 培育 / 化石 / 诱饵 / 事件 / 委托 / 剧本）</h2><span class="pill pill-red">全量补齐</span></div>
+        <div class="panel-header"><h2 class="panel-title">宝可梦获取八路线（生态调查 / 捕获 / 培育 / 化石 / 诱饵 / 事件 / 委托 / 剧本）</h2><span class="pill pill-red">v7.0 全量补齐</span></div>
         <p style="margin-top:0;">${esc(ac.summary)}</p>
         <div class="feature-grid" style="grid-template-columns:repeat(auto-fill, minmax(330px, 1fr));">${methodsHtml}</div>
       </section>
@@ -1204,6 +1208,12 @@ const SECTION_LINKS = {
     const ex = D.mechanics.expeditionGuide;
     const expeditionRows = ex.routes.map((x) => `
       <tr><td><strong>${esc(x.name)}</strong></td><td>${esc(x.types)}</td><td class="mono">${esc(x.time)}</td><td>${linkify(x.rewards)}</td></tr>`).join("");
+    const ecoExpeditionCards = (ex.ecology || []).map((x) => `
+      <div class="feature-card" style="background:#FFF;">
+        <h4>${esc(x.name)}</h4>
+        <p class="mono" style="margin:6px 0;font-size:12.5px;">${esc(x.cost)}</p>
+        <p>${linkify(x.effect)}</p>
+      </div>`).join("");
 
     const toolCards = gg.tools.map((x) => `
       <div class="feature-card" style="background:#FFF;">
@@ -1428,12 +1438,16 @@ const SECTION_LINKS = {
       </section>
 
       <section class="panel" id="expeditionSection">
-        <div class="panel-header"><h2 class="panel-title">远征派遣路线（5 条）</h2></div>
+        <div class="panel-header"><h2 class="panel-title">远征派遣与生态远征（v7.0）</h2></div>
         <p style="margin-top:0;">${linkify(ex.intro)}</p>
         <div class="feature-card" style="background:#FFF8F6;border-color:#F6C8C9;margin-bottom:12px;">
           <h4>耗时与大成功公式</h4>
           <div class="mono" style="font-size:12.5px;line-height:1.6;">${esc(ex.formula)}</div>
         </div>
+        <div class="panel-header" style="margin-top:18px;"><h3 class="panel-title" style="font-size:16px;">生态远征动作</h3><span class="pill pill-green">区域搜寻 / 定向追踪 / 派遣捕捉</span></div>
+        <p style="margin-top:0;">${linkify(ex.ecologyIntro || "")}</p>
+        <div class="feature-grid" style="grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));margin-bottom:14px;">${ecoExpeditionCards}</div>
+        <div class="panel-header" style="margin-top:18px;"><h3 class="panel-title" style="font-size:16px;">五条物资远征路线</h3></div>
         <div class="wiki-table-wrap">
           <table class="wiki-table">
             <thead><tr><th>路线</th><th>推荐属性</th><th>基础耗时</th><th>主要奖励</th></tr></thead>
