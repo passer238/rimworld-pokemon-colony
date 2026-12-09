@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_PokeBall.label>Poké Ball</PKC_PokeBall.label>
+  <PKC_PokeBall.description>A basic capsule device for capturing wild Pokémon. After selecting and clicking to use, you can command the colonist to throw and capture the target wild Pokémon (the success rate is significantly increased when the target is injured or falls to the ground).</PKC_PokeBall.description>
+  <PKC_GreatBall.label>Great Ball</PKC_GreatBall.label>
+  <PKC_GreatBall.description>An advanced capture ball with better performance than ordinary Poké Balls (capture rate 1.6 times), and can also establish basic obedience after successful capture.</PKC_GreatBall.description>
+  <PKC_UltraBall.label>Ultra Ball</PKC_UltraBall.label>
+  <PKC_UltraBall.description>A high-performance catching ball (capture rate 2.4 times) specially developed for high-level powerful wild Pokémon, which can easily deal with gym-level rare species.</PKC_UltraBall.description>
+  <PKC_MasterBall.label>Master Ball</PKC_MasterBall.label>
+  <PKC_MasterBall.description>The legendary Poké Ball made with the highest craftsmanship has a 100% guaranteed capture performance and can definitely capture any wild or incoming Pokémon.</PKC_MasterBall.description>
+  <PKC_Potion.label>Potion</PKC_Potion.label>
+  <PKC_Potion.description>&quot;Edge Camp&quot; basic spray Potion. It can be used for regular medical bandaging, and it can also be applied externally by right-clicking on your own colonists or Pokémon to immediately stop bleeding, heal some wounds and speed up recovery.</PKC_Potion.description>
+  <PKC_SuperPotion.label>Good medicine</PKC_SuperPotion.label>
+  <PKC_SuperPotion.description>The high-efficiency external Potion refined by the herbal mixing station can significantly improve the effect of hemostasis and wound repair, and is suitable for serious injury rescue.</PKC_SuperPotion.description>
+  <PKC_HyperPotion.label>Powerful medicine</PKC_HyperPotion.label>
+  <PKC_HyperPotion.description>It is formulated with Sitrus Berries essence and highly effective medicine, which can quickly heal large areas of severe trauma.</PKC_HyperPotion.description>
+  <PKC_FullRestore.label>Full Restore</PKC_FullRestore.label>
+  <PKC_FullRestore.description>The highest grade camp first-aid potion. Used externally, it can heal all non-permanent injuries at once, and completely remove electromagnetic paralysis, hypnotic spores and poisoning.</PKC_FullRestore.description>
+  <PKC_OranBerry.label>Oran Berry</PKC_OranBerry.label>
+  <PKC_OranBerry.description>The sweet and juicy blue Berry can be eaten raw to satisfy hunger. It is also the basic material for extracting juice, dispensing medicine, and filling wild Pokémon attracting devices.</PKC_OranBerry.description>
+  <PKC_SitrusBerry.label>Sitrus Berry</PKC_SitrusBerry.label>
+  <PKC_SitrusBerry.description>The large golden Berry has far more nutrients than ordinary berries. It tastes great when eaten raw. It is also a key fruit for the efficient preparation of advanced Potion and fruit drinks.</PKC_SitrusBerry.description>
+  <PKC_BerryJuice.label>Berry Juice</PKC_BerryJuice.label>
+  <PKC_BerryJuice.description>The refreshing fruit drink freshly squeezed from the Berry juicer is sweet and moist, easy to carry, and makes people feel happy after drinking it.</PKC_BerryJuice.description>
+  <PKC_DriedRation.label>Camp Berry dry food</PKC_DriedRation.label>
+  <PKC_DriedRation.description>Dry Berry food that is naturally dried on fruit racks can be prepared in large quantities without the need for fuel and will not perish easily after being stored for a long time. It is suitable for daily satiety of friends across the island.</PKC_DriedRation.description>
+  <PKC_MoomooMilk.label>Moo fresh milk</PKC_MoomooMilk.label>
+  <PKC_MoomooMilk.description>The large milk tank regularly produces mellow and fragrant fresh milk, which is rich in nutrients and can be drunk raw or used as high-quality cooking ingredients.</PKC_MoomooMilk.description>
+  <PKC_LuckyEggFood.label>Geely nutritional eggs</PKC_LuckyEggFood.label>
+  <PKC_LuckyEggFood.description>The nutritious Pokémon Eggs gently laid by Gilly Eggs taste extremely sweet, provide considerable nutrition and soothe the body and mind.</PKC_LuckyEggFood.description>
+  <PKC_RareCandy.label>Rare Candy</PKC_RareCandy.label>
+  <PKC_RareCandy.description>Magic candy that condenses energy. Use it directly on your own Pokémon to immediately level it up by 5, quickly unlocking level evolution!</PKC_RareCandy.description>
+  <PKC_FireStone.label>Fire Stone</PKC_FireStone.label>
+  <PKC_FireStone.description>A crystal that contains fiery energy. Use it on Eevee, Vulpix, and Kati Dog to instantly evolve into Fire Eevee, Nine-Tails, or Wind Speed ​​Dog.</PKC_FireStone.description>
+  <PKC_WaterStone.label>Water Stone</PKC_WaterStone.label>
+  <PKC_WaterStone.description>Crystal stones with clear blue luster. Use it on Eevee to instantly evolve into Water Eevee.</PKC_WaterStone.description>
+  <PKC_ThunderStone.label>Thunder Stone</PKC_ThunderStone.label>
+  <PKC_ThunderStone.description>A strange ore with bright yellow arcs dancing around it. Use it on Pikachu and Eevee to instantly evolve into Raichu or Raievee.</PKC_ThunderStone.description>
+  <PKC_LeafStone.label>Leaf Stone</PKC_LeafStone.label>
+  <PKC_LeafStone.description>The crystal stone reveals the luster of the emerald green veins. It can catalyze the evolution of grass-type Pokémon such as Eevee, Stinky Flower, Silly Flower, Dandan, Proboscis Leaf, and Coconut Monkey.</PKC_LeafStone.description>
+  <PKC_MoonStone.label>Moon Stone</PKC_MoonStone.label>
+  <PKC_MoonStone.description>A strange dark stone that absorbs the light of the stars and moon in the night sky. It can evolve Pokémon such as Pippi, Jigglypuff, Nidonna, Nidorino, Meowth, and Dream Eater.</PKC_MoonStone.description>
+  <PKC_SunStone.label>Sun Stone</PKC_SunStone.label>
+  <PKC_SunStone.description>A red mineral that is as warm as the sun. It can evolve Pokémon such as Stinky Flower (beautiful flower), Sunseed, Kapok Ball, Lily Root Doll, and Umbrella.</PKC_SunStone.description>
+  <PKC_IceStone.label>Ice Stone</PKC_IceStone.label>
+  <PKC_IceStone.description>Ice blue ore that is crystal clear but never melts. It can catalyze the evolution of Pokémon such as Eevee (Ice Eevee), Boar, Boar, and other cold-type branches, as well as Great Whale.</PKC_IceStone.description>
+  <PKC_ShinyStone.label>Shiny Stone</PKC_ShinyStone.label>
+  <PKC_ShinyStone.description>A rare evolutionary stone that exudes a soft and holy light. It can catalyze the evolution of Pokémon such as Pokkigu, Poison Rose, Foam Chinchilla, and Mosaic.</PKC_ShinyStone.description>
+  <PKC_DuskStone.label>Dusk Stone</PKC_DuskStone.label>
+  <PKC_DuskStone.description>A shadow crystal as deep as night. It can catalyze the evolution of ghost or Dark Pokémon such as Dark Crow, Incubus, Light Ghost, and Dual Scabbard.</PKC_DuskStone.description>
+  <PKC_DawnStone.label>Awakening Stone</PKC_DawnStone.label>
+  <PKC_DawnStone.description>The crystal of awakening is like the pupils of the morning sun. It can catalyze the special branch evolution of Kirulian (Aluredor) and Yukidouji (Snow Demon Girl).</PKC_DawnStone.description>
+  <PKC_LinkingCord.label>Link Cable</PKC_LinkingCord.label>
+  <PKC_LinkingCord.description>A connection device that simulates energy fluctuations in ancient communications. Use it directly on all 29 communication evolution Pokémon such as Yongjila, Haoli, Rumblestone, Ghoststone, Flying Mantis, and Rock Snake. You can complete the ultimate evolution without being online!</PKC_LinkingCord.description>
+  <PKC_GymBadge.label>Island Gym Badge</PKC_GymBadge.label>
+  <PKC_GymBadge.description>The pure gold badge of honor obtained after defeating the Island Gym Trial Team symbolizes that the camp has the hard-core ability to challenge the alliance and is valuable.</PKC_GymBadge.description>
+  <PKC_PremierBall.label>Premier Ball</PKC_PremierBall.label>
+  <PKC_PremierBall.description>A pure white rare Poké Ball created to commemorate a special event (catch rate 1.25 times), which can greatly increase the Pokémon's initial affection after being successfully captured.</PKC_PremierBall.description>
+  <PKC_NestBall.label>Nest Ball</PKC_NestBall.label>
+  <PKC_NestBall.description>Special capture ball for low-level baby Pokémon: when the target level does not exceed Lv.15, the capture efficiency increases to 2.2 times!</PKC_NestBall.description>
+  <PKC_NetBall.label>Net Ball</PKC_NetBall.label>
+  <PKC_NetBall.description>A capture ball wrapped with a special energy-gathering mesh: It has a specialized capture bonus of up to 2.2 times for &quot;Water&quot; or &quot;Bug&quot; type Pokémon!</PKC_NetBall.description>
+  <PKC_DuskBall.label>Dusk Ball</PKC_DuskBall.label>
+  <PKC_DuskBall.description>Nocturnal sex capture artifact! When thrown at night (19:00 ~ 6:00 the next day) or in an indoor shadow environment, a super capture bonus of up to 2.2 times will be exerted.</PKC_DuskBall.description>
+  <PKC_QuickBall.label>Initiative ball</PKC_QuickBall.label>
+  <PKC_QuickBall.description>First encounter with a surprise weapon! Throw it directly at a wild Pokémon that is full of health or not seriously injured (health value ≥ 90%), and you will get an astonishing 2.4x capture rate!</PKC_QuickBall.description>
+  <PKC_HealBall.label>Healing ball</PKC_HealBall.label>
+  <PKC_HealBall.description>A pink Poké Ball containing soft healing energy (capture multiplier 1.4 times): After successful capture, the target's injuries will be completely healed immediately and a large initial affection level will be granted!</PKC_HealBall.description>
+  <PKC_CheriBerry.label>Sakura fruit</PKC_CheriBerry.label>
+  <PKC_CheriBerry.description>The fiery red and spicy Jiema Lingguo! It can immediately dispel the &quot;Electromagnetic Paralysis&quot; state on partners or colonists and increase affection.</PKC_CheriBerry.description>
+  <PKC_ChestoBerry.label>Leftover fruit</PKC_ChestoBerry.label>
+  <PKC_ChestoBerry.description>Dry and refreshing dark blue fruit! It can quickly wake up allies who have fallen into the coma state of &quot;Hypnosis Spores&quot; and increase affection.</PKC_ChestoBerry.description>
+  <PKC_PechaBerry.label>Pecha Berry</PKC_PechaBerry.label>
+  <PKC_PechaBerry.description>A sweet and peach-pink detoxifying fruit! Use on poisoned allies to directly remove toxin accumulation (ToxicBuildup) and slightly restore health.</PKC_PechaBerry.description>
+  <PKC_LumBerry.label>Lum Berry</PKC_LumBerry.label>
+  <PKC_LumBerry.description>The universal miracle Berry! It can completely purify all abnormal conditions such as paralysis, lethargy, burns, extreme cold frostbite and toxin deposition at one time, taking into account both healing and greatly improving affection.</PKC_LumBerry.description>
+  <PKC_LeppaBerry.label>Apple wild fruit</PKC_LeppaBerry.label>
+  <PKC_LeppaBerry.description>A red divine fruit that can quickly replenish the spiritual power of moves! Feeding your own Pokémon can instantly reset the cooldown of its elemental moves and mythical beast secrets, and give you a lot of practical experience!</PKC_LeppaBerry.description>
+  <PKC_FreshWater.label>Delicious water</PKC_FreshWater.label>
+  <PKC_FreshWater.description>The mineral drink taken from the deep crevices of pure volcanoes is sweet and refreshing. It can be drank directly or fed to partners to restore minor injuries and affection.</PKC_FreshWater.description>
+  <PKC_SodaPop.label>Cool soda</PKC_SodaPop.label>
+  <PKC_SodaPop.description>The bubbling Berry carbonated soda drink is refreshing and refreshing. It can also heal serious injuries and add enthusiasm to friends.</PKC_SodaPop.description>
+  <PKC_Lemonade.label>Lemonade</PKC_Lemonade.label>
+  <PKC_Lemonade.description>This nutritious sweet drink is specially blended with Sitrus Berries, fresh milk and Berry essence. It nourishes and strengthens the body and has a great flavor. It can effectively heal wounds and enhance affection.</PKC_Lemonade.description>
+  <PKC_LeagueBento.label>Champions League Bento</PKC_LeagueBento.label>
+  <PKC_LeagueBento.description>A luxurious double lunch box made by imitating the kitchen recipes of nine regional champions! Highly nutritious and pleasurable, feeding a partner can heal wounds, expel abnormalities, grant special training excitement, and increase affection!</PKC_LeagueBento.description>
+  <PKC_Revive.label>Revive</PKC_Revive.label>
+  <PKC_Revive.description>First aid crystallized medicine! Used to provide first aid to Pokémon or colonists who are unconscious on the ground. It can instantly treat all bleeding wounds, purify abnormalities, and recover about half of the injuries.</PKC_Revive.description>
+  <PKC_MaxRevive.label>Vitality block</PKC_MaxRevive.label>
+  <PKC_MaxRevive.description>The highest standard battlefield resuscitation elixir! It can immediately repair all injuries and abnormalities of seriously injured allies or Pokémon to full health at once!</PKC_MaxRevive.description>
+  <PKC_Leftovers.label>Leftovers</PKC_Leftovers.label>
+  <PKC_Leftovers.description>Pokémon carries secret treasures! After using it on a partner, it will permanently grant the &quot;carrying and leftovers&quot; ecological buff, and it will continuously heal minor injuries in daily life and battles.</PKC_Leftovers.description>
+  <PKC_LuckyEggCharm.label>Lucky egg</PKC_LuckyEggCharm.label>
+  <PKC_LuckyEggCharm.description>A rare protective egg full of blessing energy! After using it on a Pokémon, it will be given the &quot;Carry Lucky Egg&quot; status, and the natural growth experience will be doubled every moment, greatly accelerating the pace of evolution.</PKC_LuckyEggCharm.description>
+  <PKC_Charcoal.label>Top quality charcoal</PKC_Charcoal.label>
+  <PKC_Charcoal.description>Specially made carrying fuel containing the breath of fire! After using it on a Pokémon, &quot;Attribute Resonance Strengthening&quot; will be activated, permanently increasing the power of long-range elemental moves by 20%.</PKC_Charcoal.description>
+  <PKC_MysticWater.label>Mystic Water</PKC_MysticWater.label>
+  <PKC_MysticWater.description>A dripping jade that condenses the aura of the ocean’s tides! After being used on Pokémon, it will be given &quot;Attribute Resonance Enhancement&quot;, and the final power of long-range elemental moves will be increased by 20%.</PKC_MysticWater.description>
+  <PKC_Magnet.label>Strong magnet</PKC_Magnet.label>
+  <PKC_Magnet.description>A rare magnet surging with strong electromagnetic induction ripples! After using it on a Pokémon, &quot;Attribute Resonance Enhancement&quot; is activated, and the power of elemental moves is increased by 20%.</PKC_Magnet.description>
+  <PKC_MiracleSeed.label>Miracle Seed</PKC_MiracleSeed.label>
+  <PKC_MiracleSeed.description>The emerald green ancient species contains all kinds of vitality! After using it on a Pokémon, it will be given &quot;Attribute Resonance Enhancement&quot;, and the damage of elemental moves will be permanently increased by 20%.</PKC_MiracleSeed.description>
+  <PKC_AmuletCoin.label>Amulet Gold Coin</PKC_AmuletCoin.label>
+  <PKC_AmuletCoin.description>Pure gold amulets that bring wealth and morale can be sold at a high price or used directly to motivate partners or colonists to gain focused encouragement and increase affection.</PKC_AmuletCoin.description>
+  <PKC_ShinyCharm.label>Shining Talisman</PKC_ShinyCharm.label>
+  <PKC_ShinyCharm.description>A legendary amulet created by gathering the illustrated souls of nine regions! After clicking to activate any colonist, the birth probability of [★ Shiny Pokémon] in the entire camp will be greatly increased according to the current settings permanently (default 1/256 → about 1/64; if the setting slider is adjusted to 1/50, it will be increased to 1/12)!</PKC_ShinyCharm.description>
+  <PKC_Nugget.label>Big Nugget</PKC_Nugget.label>
+  <PKC_Nugget.description>Shiny gold pellets of extremely high purity are favored by Pokémon caravans and ore merchants, and can be exchanged for large amounts of silver and scarce supplies at the treasure appraisal station.</PKC_Nugget.description>
+  <PKC_StarPiece.label>Star Piece</PKC_StarPiece.label>
+  <PKC_StarPiece.description>The ruby ​​crystals left behind by fallen stars sparkle with a dreamy halo and are expensive. They are also the core treasure material of treasure appraisal tables and shining talismans.</PKC_StarPiece.description>
+  <PKC_HeartScale.label>Scales of heart</PKC_HeartScale.label>
+  <PKC_HeartScale.description>Iridescent ancient scales in an elegant heart shape! Gifting it to your own Pokémon can open the &quot;Move Memories&quot; window, where you can catch up on the form recall skills and the pre-evolved form official upgrade moves you missed by using Evolution Stone to evolve in advance; you can also reset all skill cooldowns with one click and greatly increase affection and experience.</PKC_HeartScale.description>
+  <PKC_MoveTM.label>TM</PKC_MoveTM.label>
+  <PKC_MoveTM.description>A data disc recording the official Pokémon move rules! When used on your own Pokémon, you can directly learn additional skills native to the corresponding ring world according to the official learnable TM compatibility table of the species (there is no limit to the number of skill slots, and it can also be used to temper the power of all moves to +1 level).</PKC_MoveTM.description>
+  <PKC_FilledPokeBall.label>Poké Ball containing Pokémon</PKC_FilledPokeBall.label>
+  <PKC_FilledPokeBall.description>A portable Poké Ball containing a complete Pokémon is stored inside. You can choose an open space at any time and click &quot;Release&quot; to wake it up to join the battle. You can also use the Pokémon Center recovery machine to directly heal the partners in the ball.</PKC_FilledPokeBall.description>
+  <PKC_PokemonEgg.label>Pokémon Egg</PKC_PokemonEgg.label>
+  <PKC_PokemonEgg.description>Precious Pokémon eggs that exude a weak pulse of life can automatically hatch into Level 1 starter hatchlings if left for a moment! The hatching speed is ×2.2 when there is a partner with the &quot;Fire Body&quot; attribute, a fire Pokémon, a brazier or a greenhouse.</PKC_PokemonEgg.description>
+  <PKC_Everstone.label>Everstone</PKC_Everstone.label>
+  <PKC_Everstone.description>A small gray stone that emits a strange, stable magnetic field. Use the &quot;Everstone&quot; status on your own Pokémon to wear or remove it. During the period of wearing it, the partner will maintain its cute and current form and will not level up.</PKC_Everstone.description>
+  <PKC_MegaStone.label>Mega Evolution Keystone</PKC_MegaStone.label>
+  <PKC_MegaStone.description>A mysterious evolution key stone containing colorful resonance ripples! Use it on a Pokémon that can Mega Evolve to detonate &quot;★ Mega Evolution&quot; on the spot (it is not subject to cooldown restrictions, and other Pokémon can also get special training excitement when used).</PKC_MegaStone.description>
+  <PKC_RepeatBall.label>Repeat ball</PKC_RepeatBall.label>
+  <PKC_RepeatBall.description>A special Poké Ball with an embedded Pokédex resonance search chip! When the target wild Pokémon’s illustrated species has been captured by the camp and logged in, the capture rate increases to 2.5 times!</PKC_RepeatBall.description>
+  <PKC_TimerBall.label>Timing ball</PKC_TimerBall.label>
+  <PKC_TimerBall.description>The more you fight, the more stable the Poké Ball is for long-term battles! The weaker the target's health, being in an abnormal state, or falling to the ground, the capture bonus increases dramatically, up to 2.8 times!</PKC_TimerBall.description>
+  <PKC_LevelBall.label>Level ball</PKC_LevelBall.label>
+  <PKC_LevelBall.description>A veteran trainer who bullies the weak! When the highest level of your own Pokémon in the territory suppresses the target, the capture rate is greatly increased (when the level reaches 2 times the target or above, you will enjoy a 2.5x bonus).</PKC_LevelBall.description>
+  <PKC_FriendBall.label>Friend Ball</PKC_FriendBall.label>
+  <PKC_FriendBall.description>The extremely comfortable emerald green friendly Poké Ball (catch rate 1.4 times): After successful capture, the initial affection of the wild Pokémon will be directly raised to 160, helping the evolution of affection and the blessing of bonds!</PKC_FriendBall.description>
+  <PKC_LifeOrb.label>Life orb</PKC_LifeOrb.label>
+  <PKC_LifeOrb.description>Classic battle single box carrying props! The final damage of all attack moves during the period of carrying is ×1.30. Each time an attack move is actively used, a small amount of life will be slightly consumed (protected by one's own near-death protection). It can also be removed or replaced at any time in Pokémon [Move Management → Ability Panel].</PKC_LifeOrb.description>
+  <PKC_ChoiceBand.label>Pay attention to headbands</PKC_ChoiceBand.label>
+  <PKC_ChoiceBand.description>The Attack hand artifact is a single-cell carrying prop! During the period of carrying it, the Pokémon's Attack power is greatly increased by ×1.35, making close attacks or powerful Attack more powerful.</PKC_ChoiceBand.description>
+  <PKC_ChoiceSpecs.label>Pay attention to glasses</PKC_ChoiceSpecs.label>
+  <PKC_ChoiceSpecs.description>The special attacker's core single-cell carrying props! While being carried, the Pokémon's Sp. Atk power is greatly increased by ×1.35, allowing long-range special moves to unleash devastating bombardments.</PKC_ChoiceSpecs.description>
+  <PKC_ChoiceScarf.label>Pay attention to scarves</PKC_ChoiceScarf.label>
+  <PKC_ChoiceScarf.description>Quick guerrilla carry props in a single cell! While being carried, the Pokémon's movement speed is +0.95, melee dodge rate is +10%, and the cooldown of all active moves is reduced by approximately 28%!</PKC_ChoiceScarf.description>
+  <PKC_FocusSash.label>Momentum Belt</PKC_FocusSash.label>
+  <PKC_FocusSash.description>Avoid death and save your life by carrying one-time props! When the Pokémon is at full health (HP ≥ 85%) and suffers a critical hit (damage ≥ 14), it will instantly burst out of its will to become completely immune to the fatal blow and consume the shatter!</PKC_FocusSash.description>
+  <PKC_AssaultVest.label>Assault vest</PKC_AssaultVest.label>
+  <PKC_AssaultVest.description>Heavy-duty Sp. Def single-cell carrying props! During the period of carrying it, the Sp. Def power is greatly increased by ×1.40, and it can withstand powerful elemental long-range bombardment; however, as a price, you cannot use changing moves while carrying it.</PKC_AssaultVest.description>
+  <PKC_DestinyKnot.label>Destiny Knot</PKC_DestinyKnot.label>
+  <PKC_DestinyKnot.description>Egg hatching genetic core props! When pairing and breeding in the breeding house, as long as any parent carries the Destiny Knot, the Pokémon eggs produced will definitely inherit the five individual individual values ​​(IV) of both parents accurately, quickly creating the best 5 perfect IVs/6 perfect IVs offspring!</PKC_DestinyKnot.description>
+  <PKC_PowerTrainingBand.label>Strength exerciser</PKC_PowerTrainingBand.label>
+  <PKC_PowerTrainingBand.description>High-intensity EV special training bracelet! During the period of carrying, the output of all 6 effort points (EV) obtained by the Pokémon every time it knocks down an enemy is directly increased to 3 times, and it can reach 510 full EVs very quickly!</PKC_PowerTrainingBand.description>
+  <PKC_NatureMint.label>Nature Mint</PKC_NatureMint.label>
+  <PKC_NatureMint.description>Specially cultivated mint with a refreshing aroma! After using it for your own Pokémon, you can open the character reshaping window and switch between 25 classic characters at will, completely changing the five-dimensional ability modification!</PKC_NatureMint.description>
+  <PKC_BottleCap.label>Silver Bottle Cap</PKC_BottleCap.label>
+  <PKC_BottleCap.description>The precious silver bottle cap shining with the glorious emblem of the alliance! When used on your own Pokémon, you can select any 1 individual value (IV) that is not yet full to directly increase the extreme training to the full score of 31 (V)!</PKC_BottleCap.description>
+  <PKC_GoldBottleCap.label>Gold Bottle Cap</PKC_GoldBottleCap.label>
+  <PKC_GoldBottleCap.description>An extremely rare solid gold extreme crown! After using it on your own Pokémon, all 6 individual values ​​(HP/Attack/Defense/Sp. Atk/Sp. Def/Speed) will be trained to perfect 6 perfect IVs (31) in one go!</PKC_GoldBottleCap.description>
+  <PKC_AbilityPatch.label>Ability plaster</PKC_AbilityPatch.label>
+  <PKC_AbilityPatch.description>High-purity biogenetic preparation plaster! After using it on your own Pokémon, open the Ability switching panel and you can freely change the official first Ability, second Ability or dream [hidden Ability] of this species!</PKC_AbilityPatch.description>
+  <PKC_ResetEvBerry.label>Count the secret fruits</PKC_ResetEvBerry.label>
+  <PKC_ResetEvBerry.description>A cultivated secret fruit with both fruity aroma and soothing effect! You can feed your own Pokémon to accurately clear the designated single or all 6 EV ​​(EV) to re-plan the development direction, and greatly increase the affection level by +25!</PKC_ResetEvBerry.description>
+  <PKC_PokeCurry.label>Camp Berry curry</PKC_PokeCurry.label>
+  <PKC_PokeCurry.description>Galar-style heart-warming curry slow-cooked with fresh Oran Berries, fresh milk and secret spices! Colonists can enjoy abundant delicious food and enjoy it. Feeding Pokémon companions can heal, gain, and greatly increase affection and experience at the same time!</PKC_PokeCurry.description>
+  <PKC_PokeBlock.label>High energy energy cube</PKC_PokeBlock.label>
+  <PKC_PokeBlock.description>A mellow and crunchy snack made from a highly compressed blend of various Berries! Save it for a long time and feed it to your Pokémon partners to quickly increase +40 affection and gain considerable practical experience!</PKC_PokeBlock.description>
+  <PKC_TeraOrb.label>Tai Jing blending beads</PKC_TeraOrb.label>
+  <PKC_TeraOrb.description>A brilliant harmonious gem that reflects the light of Padian crystals! After feeding or using it on your own Pokémon, you can freely switch its &quot;Crystal Attribute&quot; among 18 attributes.</PKC_TeraOrb.description>
+  <PKC_ZRing.label>Z Power Bracelet</PKC_ZRing.label>
+  <PKC_ZRing.description>The resonance wristband and Z pure crystal set spread in the Alola region! Carrying equipment for Pokémon can increase the power of the Z-kill move by an additional 18% and reduce the cooldown by 25% (which is a necessary certificate for launching the Z-move when the hard-core rules are turned on).</PKC_ZRing.description>
+</LanguageData>

@@ -96,7 +96,7 @@ namespace RimPoke
         {
             string baseStr = base.GetInspectString();
             string info = string.Format("{0}（剩余触发次数：{1}｜仅敌方生效）", this.LabelNoCount, this.remainingTriggers);
-            return string.IsNullOrEmpty(baseStr) ? info : baseStr + "\n" + info;
+            return PKC_L10n.Display(string.IsNullOrEmpty(baseStr) ? info : baseStr + "\n" + info);
         }
 
         protected override void Tick()
@@ -161,7 +161,7 @@ namespace RimPoke
                 if (isFlyingOrLevitate) return false;
                 if (cp != null && cp.HasType("毒"))
                 {
-                    MoteMaker.ThrowText(vpos, map, "毒系吸收·毒菱清除!", new Color(0.75f, 0.55f, 0.95f), 2.1f);
+                    PKC_UI.ThrowText(vpos, map, "毒系吸收·毒菱清除!", new Color(0.75f, 0.55f, 0.95f), 2.1f);
                     this.remainingTriggers = 1;
                     return true;
                 }
@@ -182,7 +182,7 @@ namespace RimPoke
                         h.Severity = Mathf.Min(1.0f, h.Severity + 0.25f);
                     }
                 }
-                MoteMaker.ThrowText(vpos, map, "踩中·毒菱剧毒!", new Color(0.80f, 0.45f, 0.95f), 2.1f);
+                PKC_UI.ThrowText(vpos, map, "踩中·毒菱剧毒!", new Color(0.80f, 0.45f, 0.95f), 2.1f);
                 FleckMaker.ThrowDustPuff(p.Position, map, 1.3f);
                 PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
@@ -195,7 +195,7 @@ namespace RimPoke
                 {
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(p, PokemonDefOf.PKC_EntryHazardDebuff.defName);
                 }
-                MoteMaker.ThrowText(vpos, map, "踩中·黏黏网减速!", new Color(0.82f, 0.95f, 0.55f), 2.1f);
+                PKC_UI.ThrowText(vpos, map, "踩中·黏黏网减速!", new Color(0.82f, 0.95f, 0.55f), 2.1f);
                 PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
             }
@@ -205,7 +205,7 @@ namespace RimPoke
                 if (isFlyingOrLevitate) return false;
                 DamageInfo dinfo = new DamageInfo(DamageDefOf.Cut, 13f, 0.25f, -1f, this, null, null, DamageInfo.SourceCategory.ThingOrUnknown, p, true, false, QualityCategory.Normal, false, false);
                 p.TakeDamage(dinfo);
-                MoteMaker.ThrowText(vpos, map, "踩中·尖刺撒菱!", new Color(0.88f, 0.78f, 0.58f), 2.0f);
+                PKC_UI.ThrowText(vpos, map, "踩中·尖刺撒菱!", new Color(0.88f, 0.78f, 0.58f), 2.0f);
                 FleckMaker.ThrowDustPuff(p.Position, map, 1.2f);
                 PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
                 return true;
@@ -222,7 +222,7 @@ namespace RimPoke
             float dmg = Mathf.Clamp(14f * eff, 7f, 34f);
             DamageInfo rinfo = new DamageInfo(DamageDefOf.Cut, dmg, 0.35f, -1f, this, null, null, DamageInfo.SourceCategory.ThingOrUnknown, p, true, false, QualityCategory.Normal, false, false);
             p.TakeDamage(rinfo);
-            MoteMaker.ThrowText(vpos, map, eff >= 1.9f ? "隐形岩·重创效果绝佳!" : "踩中·隐形尖岩!", new Color(0.86f, 0.72f, 0.50f), 2.1f);
+            PKC_UI.ThrowText(vpos, map, eff >= 1.9f ? "隐形岩·重创效果绝佳!" : "踩中·隐形尖岩!", new Color(0.86f, 0.72f, 0.50f), 2.1f);
             FleckMaker.ThrowDustPuff(p.Position, map, 1.4f);
             PokemonVfxFrames.SpawnHazardTriggerVfx(map, vpos, this.hazardKind);
             return true;

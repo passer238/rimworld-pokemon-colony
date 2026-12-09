@@ -44,7 +44,7 @@ namespace RimPoke
             Rect rect = new Rect(0f, 0f, this.size.x, this.size.y).ContractedBy(10f);
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(rect.x, rect.y, rect.width, 30f), "携带道具");
+            PKC_UI.Label(new Rect(rect.x, rect.y, rect.width, 30f), "携带道具");
             Text.Font = GameFont.Small;
 
             float y = rect.y + 32f;
@@ -64,14 +64,14 @@ namespace RimPoke
                 }
                 Rect iconRect = new Rect(slot.x + 8f, slot.y + 8f, SlotSize - 16f, SlotSize - 16f);
                 Widgets.ThingIcon(iconRect, this.heldIcon, 1f, null, false, 1f, false);
-                TooltipHandler.TipRegion(slot, heldDef.LabelCap + "\n" + PokemonHeldItemHelper.GetHeldItemEffectSummary(heldDefName));
+                PKC_UI.TipRegion(slot, heldDef.LabelCap + "\n" + PokemonHeldItemHelper.GetHeldItemEffectSummary(heldDefName));
             }
             else
             {
                 this.heldIcon = null;
                 this.heldIconKey = "";
                 Text.Anchor = TextAnchor.MiddleCenter;
-                Widgets.Label(slot, "空");
+                PKC_UI.Label(slot, "空");
                 Text.Anchor = TextAnchor.UpperLeft;
             }
 
@@ -79,47 +79,47 @@ namespace RimPoke
             float infoW = rect.xMax - infoX;
             Text.Font = GameFont.Medium;
             string heldLabel = heldDef != null ? heldDef.LabelCap.ToString() : "未携带道具";
-            Widgets.Label(new Rect(infoX, y, infoW, 26f), heldLabel);
+            PKC_UI.Label(new Rect(infoX, y, infoW, 26f), heldLabel);
             Text.Font = GameFont.Small;
-            Widgets.Label(new Rect(infoX, y + 28f, infoW, 46f), PokemonHeldItemHelper.GetHeldItemEffectSummary(heldDefName));
+            PKC_UI.Label(new Rect(infoX, y + 28f, infoW, 46f), PokemonHeldItemHelper.GetHeldItemEffectSummary(heldDefName));
 
             float btnY = y + SlotSize + 10f;
             float btnW = 126f;
             bool hasHeld = heldDef != null;
             bool canAct = pawn.Spawned && pawn.Map != null;
 
-            if (Widgets.ButtonText(new Rect(rect.x, btnY, btnW, 32f), "丢下当前道具", true, true, canAct && hasHeld, null))
+            if (PKC_UI.ButtonText(new Rect(rect.x, btnY, btnW, 32f), "丢下当前道具", true, true, canAct && hasHeld, null))
             {
                 string oldLabel = PokemonHeldItemHelper.GetHeldItemLabel(heldDefName);
                 if (PokemonHeldItemHelper.UnequipHeldItem(pawn, comp))
                 {
-                    Messages.Message(string.Format("已丢下 {0} 携带的【{1}】。", pawn.LabelShortCap, oldLabel), pawn, MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.Message(string.Format("已丢下 {0} 携带的【{1}】。", pawn.LabelShortCap, oldLabel), pawn, MessageTypeDefOf.NeutralEvent, false);
                 }
             }
 
             bool locked = !string.IsNullOrEmpty(comp.preferredHeldItemDefName);
             string lockLabel = locked ? "取消自动补货锁定" : (hasHeld ? "锁定自动补货" : "无自动补货");
-            if (Widgets.ButtonText(new Rect(rect.x + btnW + 10f, btnY, btnW + 26f, 32f), lockLabel, true, true, hasHeld || locked, null))
+            if (PKC_UI.ButtonText(new Rect(rect.x + btnW + 10f, btnY, btnW + 26f, 32f), lockLabel, true, true, hasHeld || locked, null))
             {
                 if (locked)
                 {
                     comp.preferredHeldItemDefName = "";
-                    Messages.Message(string.Format("已取消 {0} 的携带道具自动补货。", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.Message(string.Format("已取消 {0} 的携带道具自动补货。", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
                 }
                 else if (hasHeld)
                 {
                     comp.preferredHeldItemDefName = heldDefName;
-                    Messages.Message(string.Format("已锁定 {0} 自动补货【{1}】。", pawn.LabelShortCap, heldDef.LabelCap), pawn, MessageTypeDefOf.PositiveEvent, false);
+                    PKC_UI.Message(string.Format("已锁定 {0} 自动补货【{1}】。", pawn.LabelShortCap, heldDef.LabelCap), pawn, MessageTypeDefOf.PositiveEvent, false);
                 }
             }
 
             float listY = btnY + 42f;
-            Widgets.Label(new Rect(rect.x, listY, rect.width, 24f), "营地可用携带道具（点击装备）：");
+            PKC_UI.Label(new Rect(rect.x, listY, rect.width, 24f), "营地可用携带道具（点击装备）：");
             listY += 26f;
 
             if (!canAct)
             {
-                Widgets.Label(new Rect(rect.x, listY, rect.width, 24f), "宝可梦不在当前地图上，无法装备或丢下道具。");
+                PKC_UI.Label(new Rect(rect.x, listY, rect.width, 24f), "宝可梦不在当前地图上，无法装备或丢下道具。");
                 return;
             }
 
@@ -158,7 +158,7 @@ namespace RimPoke
 
             if (order.Count == 0)
             {
-                Widgets.Label(new Rect(rect.x, listY, rect.width, 24f), "地图上没有可装备的携带道具。");
+                PKC_UI.Label(new Rect(rect.x, listY, rect.width, 24f), "地图上没有可装备的携带道具。");
                 return;
             }
 
@@ -186,23 +186,23 @@ namespace RimPoke
 
                 Text.Anchor = TextAnchor.LowerRight;
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(cell.x, cell.y, cell.width - 3f, cell.height - 1f), "x" + counts[dn]);
+                PKC_UI.Label(new Rect(cell.x, cell.y, cell.width - 3f, cell.height - 1f), "x" + counts[dn]);
                 Text.Font = GameFont.Small;
                 Text.Anchor = TextAnchor.UpperLeft;
 
-                TooltipHandler.TipRegion(cell, td.LabelCap + "\n" + PokemonHeldItemHelper.GetHeldItemEffectSummary(dn)
+                PKC_UI.TipRegion(cell, td.LabelCap + "\n" + PokemonHeldItemHelper.GetHeldItemEffectSummary(dn)
                     + "\n营地库存：" + counts[dn] + "\n点击装备");
                 if (Widgets.ButtonInvisible(cell, true))
                 {
                     if (sample == null || sample.Destroyed || !sample.Spawned || sample.stackCount <= 0)
                     {
-                        Messages.Message(string.Format("【{0}】已被取走或消耗。", td.LabelCap), MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message(string.Format("【{0}】已被取走或消耗。", td.LabelCap), MessageTypeDefOf.RejectInput, false);
                     }
                     else
                     {
                         sample.SplitOff(1).Destroy(DestroyMode.Vanish);
                         PokemonHeldItemHelper.EquipHeldItem(pawn, comp, dn, true);
-                        Messages.Message(string.Format("已为 {0} 装备【{1}】！", pawn.LabelShortCap, td.LabelCap), pawn, MessageTypeDefOf.PositiveEvent, false);
+                        PKC_UI.Message(string.Format("已为 {0} 装备【{1}】！", pawn.LabelShortCap, td.LabelCap), pawn, MessageTypeDefOf.PositiveEvent, false);
                     }
                 }
             }

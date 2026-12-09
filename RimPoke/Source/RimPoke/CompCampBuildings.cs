@@ -96,7 +96,7 @@ namespace RimPoke
             string baseStr = base.CompInspectStringExtra();
             string extra = string.Format("附近电系充能伙伴：{0}/3（动态供电 +{1:F0} W，按等级、特攻与电系特性缩放）",
                 this.nearbyElectricCount, this.electricBonusWatts);
-            return string.IsNullOrEmpty(baseStr) ? extra : baseStr + "\n" + extra;
+            return PKC_L10n.Display(string.IsNullOrEmpty(baseStr) ? extra : baseStr + "\n" + extra);
         }
     }
 
@@ -178,17 +178,17 @@ namespace RimPoke
             int now = Find.TickManager.TicksGame;
 
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = "散发树果诱香";
-            cmd.defaultDesc = "消耗 5 份树果燃料，立即从全图鉴常规池中吸引 1~2 只野生宝可梦到来。";
+            cmd.defaultLabel = PKC_L10n.Display("散发树果诱香");
+            cmd.defaultDesc = PKC_L10n.Display("消耗 5 份树果燃料，立即从全图鉴常规池中吸引 1~2 只野生宝可梦到来。");
             cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/LureIcon", false);
             if (refuel == null || refuel.Fuel < 5f)
             {
-                cmd.Disable("树果燃料不足（需要 5 份）。");
+                PKC_UI.Disable(cmd, "树果燃料不足（需要 5 份）。");
             }
             else if (now < this.manualReadyTick)
             {
                 float hours = (this.manualReadyTick - now) / 2500f;
-                cmd.Disable(string.Format("诱香冷却中（还需 {0:F1} 小时）。", hours));
+                PKC_UI.Disable(cmd, string.Format("诱香冷却中（还需 {0:F1} 小时）。", hours));
             }
             cmd.action = delegate
             {
@@ -202,17 +202,17 @@ namespace RimPoke
             yield return cmd;
 
             Command_Action legCmd = new Command_Action();
-            legCmd.defaultLabel = "时空传说脉冲";
-            legCmd.defaultDesc = "消耗 20 份树果燃料，发出超强诱波吸引 1 只稀有的传说/幻兽/异兽降临领地边缘（建议备好高级球或大师球）。";
+            legCmd.defaultLabel = PKC_L10n.Display("时空传说脉冲");
+            legCmd.defaultDesc = PKC_L10n.Display("消耗 20 份树果燃料，发出超强诱波吸引 1 只稀有的传说/幻兽/异兽降临领地边缘（建议备好高级球或大师球）。");
             legCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/LureIcon", false);
             if (refuel == null || refuel.Fuel < 20f)
             {
-                legCmd.Disable("树果燃料不足（需要 20 份）。");
+                PKC_UI.Disable(legCmd, "树果燃料不足（需要 20 份）。");
             }
             else if (now < this.legendaryReadyTick)
             {
                 float hours = (this.legendaryReadyTick - now) / 2500f;
-                legCmd.Disable(string.Format("时空脉冲充能中（还需 {0:F1} 小时）。", hours));
+                PKC_UI.Disable(legCmd, string.Format("时空脉冲充能中（还需 {0:F1} 小时）。", hours));
             }
             legCmd.action = delegate
             {
@@ -276,9 +276,9 @@ namespace RimPoke
                 {
                     FleckMaker.ThrowLightningGlow(lastSpawned.Position.ToVector3Shifted(), map, 2.5f);
                     Find.LetterStack.ReceiveLetter(
-                        "时空传说脉冲感应！",
-                        string.Format("强烈的时空诱波吸引了稀有的 {0} 现身于孤岛边缘！把握机会使用高级球或大师球收服它。",
-                            lastSpawned.LabelShortCap),
+                        PKC_L10n.Display("时空传说脉冲感应！"),
+                        PKC_L10n.Display(string.Format("强烈的时空诱波吸引了稀有的 {0} 现身于孤岛边缘！把握机会使用高级球或大师球收服它。",
+                            lastSpawned.LabelShortCap)),
                         LetterDefOf.PositiveEvent,
                         lastSpawned,
                         null, null, null, null
@@ -286,7 +286,7 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message(
+                    PKC_UI.Message(
                         string.Format("吸引装置生效：野生的 {0} 等 {1} 只宝可梦被香气吸引来到了附近！", lastSpawned.LabelShortCap, count),
                         lastSpawned,
                         MessageTypeDefOf.PositiveEvent,
@@ -336,13 +336,13 @@ namespace RimPoke
             }
             int now = Find.TickManager.TicksGame;
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = "开展营地特训（努力值）";
-            cmd.defaultDesc = "为训练场周围 6.5 格内的所有己方宝可梦伙伴增加 +45 经验、+4 指定努力值，并赋予特训亢奋状态。";
+            cmd.defaultLabel = PKC_L10n.Display("开展营地特训（努力值）");
+            cmd.defaultDesc = PKC_L10n.Display("为训练场周围 6.5 格内的所有己方宝可梦伙伴增加 +45 经验、+4 指定努力值，并赋予特训亢奋状态。");
             cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/TrainIcon", false);
             if (now < this.readyTick)
             {
                 float hours = (this.readyTick - now) / 2500f;
-                cmd.Disable(string.Format("训练器材整理中（还需 {0:F1} 小时）。", hours));
+                PKC_UI.Disable(cmd, string.Format("训练器材整理中（还需 {0:F1} 小时）。", hours));
             }
             cmd.action = delegate
             {
@@ -356,7 +356,7 @@ namespace RimPoke
                         this.RunTrainingSession(idx);
                     }, MenuOptionPriority.Default, null, null, 0f, null, null));
                 }
-                Find.WindowStack.Add(new FloatMenu(opts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
             };
             yield return cmd;
         }
@@ -408,7 +408,7 @@ namespace RimPoke
             if (trained > 0)
             {
                 this.readyTick = Find.TickManager.TicksGame + this.Props.cooldownTicks;
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("特训结束：共有 {0} 只宝可梦伙伴获得了 +{1} 经验、+{2} 指定努力值与战斗状态提升！", trained, this.Props.xpReward, this.Props.evReward),
                     this.parent,
                     MessageTypeDefOf.PositiveEvent,
@@ -417,7 +417,7 @@ namespace RimPoke
             }
             else
             {
-                Messages.Message("训练场周围 6.5 格内没有己方清醒的宝可梦伙伴。", this.parent, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("训练场周围 6.5 格内没有己方清醒的宝可梦伙伴。", this.parent, MessageTypeDefOf.RejectInput, false);
             }
         }
     }
@@ -564,9 +564,9 @@ namespace RimPoke
             }
 
             Find.LetterStack.ReceiveLetter(
-                "道馆试炼获胜！",
-                string.Format("你的边缘营地成功击退了第 {0} 阶道馆试炼战队！\n\n营地累计已获胜 {1} 场，联盟已通过空投向道馆附近送出道馆徽章、神奇糖果、随机进化道具与高级精灵球奖励。",
-                    tier, this.badgesWon),
+                PKC_L10n.Display("道馆试炼获胜！"),
+                PKC_L10n.Display(string.Format("你的边缘营地成功击退了第 {0} 阶道馆试炼战队！\n\n营地累计已获胜 {1} 场，联盟已通过空投向道馆附近送出道馆徽章、神奇糖果、随机进化道具与高级精灵球奖励。",
+                    tier, this.badgesWon)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(this.parent.Position, map, false),
                 null, null, null, null
@@ -597,17 +597,17 @@ namespace RimPoke
             {
                 int tier = t;
                 Command_Action cmd = new Command_Action();
-                cmd.defaultLabel = labels[tier - 1];
-                cmd.defaultDesc = descs[tier - 1];
+                cmd.defaultLabel = PKC_L10n.Display(labels[tier - 1]);
+                cmd.defaultDesc = PKC_L10n.Display(descs[tier - 1]);
                 cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GymIcon", false);
                 if (this.activeTier > 0)
                 {
-                    cmd.Disable("当前道馆试炼尚未结束。");
+                    PKC_UI.Disable(cmd, "当前道馆试炼尚未结束。");
                 }
                 else if (now < this.cooldownTick)
                 {
                     float hours = (this.cooldownTick - now) / 2500f;
-                    cmd.Disable(string.Format("道馆休整中（还需 {0:F1} 小时）。", hours));
+                    PKC_UI.Disable(cmd, string.Format("道馆休整中（还需 {0:F1} 小时）。", hours));
                 }
                 cmd.action = delegate
                 {
@@ -617,8 +617,8 @@ namespace RimPoke
             }
 
             Command_Action leagueCmd = new Command_Action();
-            leagueCmd.defaultLabel = "九大地区道馆与联盟";
-            leagueCmd.defaultDesc = "打开九大地区 129 关道馆与冠军联盟征战界面，派遣挑战或查看全图鉴通关进度。";
+            leagueCmd.defaultLabel = PKC_L10n.Display("九大地区道馆与联盟");
+            leagueCmd.defaultDesc = PKC_L10n.Display("打开九大地区 129 关道馆与冠军联盟征战界面，派遣挑战或查看全图鉴通关进度。");
             leagueCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GymIcon", false);
             leagueCmd.action = delegate
             {
@@ -627,8 +627,8 @@ namespace RimPoke
             yield return leagueCmd;
 
             Command_Action questCmd = new Command_Action();
-            questCmd.defaultLabel = "联盟委托板";
-            questCmd.defaultDesc = "查看并接取来自宝可梦联盟护林员的营救、清剿与生态采样委托，赢取奖励并提升联盟派系好感度。";
+            questCmd.defaultLabel = PKC_L10n.Display("联盟委托板");
+            questCmd.defaultDesc = PKC_L10n.Display("查看并接取来自宝可梦联盟护林员的营救、清剿与生态采样委托，赢取奖励并提升联盟派系好感度。");
             questCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/QuestIcon", false);
             questCmd.action = delegate
             {
@@ -643,12 +643,12 @@ namespace RimPoke
             int curFloor = towerGc != null ? Math.Max(1, towerGc.battleTowerFloor) : 1;
             int bestFloor = towerGc != null ? towerGc.battleTowerBestCleared : 0;
             Command_Action towerCmd = new Command_Action();
-            towerCmd.defaultLabel = string.Format("无限对战塔（第 {0} 层）", curFloor);
-            towerCmd.defaultDesc = string.Format("挑战层数无限攀升的孤岛进阶对战塔（当前：第 {0} 层｜历史最高突破：{1} 层）。每逢 5 的倍数层必遇★霸主准神/传说头目，获胜必奖金色王冠与大师球！", curFloor, bestFloor);
+            towerCmd.defaultLabel = PKC_L10n.Display(string.Format("无限对战塔（第 {0} 层）", curFloor));
+            towerCmd.defaultDesc = PKC_L10n.Display(string.Format("挑战层数无限攀升的孤岛进阶对战塔（当前：第 {0} 层｜历史最高突破：{1} 层）。每逢 5 的倍数层必遇★霸主准神/传说头目，获胜必奖金色王冠与大师球！", curFloor, bestFloor));
             towerCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GymIcon", false);
             if (towerGc != null && !string.IsNullOrEmpty(towerGc.activeStageId))
             {
-                towerCmd.Disable("当前已有正在进行的地区道馆或对战塔挑战。");
+                PKC_UI.Disable(towerCmd, "当前已有正在进行的地区道馆或对战塔挑战。");
             }
             towerCmd.action = delegate
             {
@@ -660,8 +660,8 @@ namespace RimPoke
             yield return towerCmd;
 
             Command_Action reinfCmd = new Command_Action();
-            reinfCmd.defaultLabel = "呼叫联盟空降增援";
-            reinfCmd.defaultDesc = "当孤岛遭遇危机且联盟友好度 ≥40（或通关 ≥2 场地区道馆）时，召唤 3 名联盟护林员与高阶王牌宝可梦空降基地协防！";
+            reinfCmd.defaultLabel = PKC_L10n.Display("呼叫联盟空降增援");
+            reinfCmd.defaultDesc = PKC_L10n.Display("当孤岛遭遇危机且联盟友好度 ≥40（或通关 ≥2 场地区道馆）时，召唤 3 名联盟护林员与高阶王牌宝可梦空降基地协防！");
             reinfCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/SquadIcon", false);
             reinfCmd.action = delegate
             {
@@ -683,7 +683,7 @@ namespace RimPoke
             IntVec3 entryCell;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Hostile, false, null))
             {
-                Messages.Message("找不到安全的地图边缘入口以开启试炼。", this.parent, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("找不到安全的地图边缘入口以开启试炼。", this.parent, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -766,9 +766,9 @@ namespace RimPoke
 
             this.activeTier = tier;
             Find.LetterStack.ReceiveLetter(
-                "道馆试炼开启！",
-                string.Format("第 {0} 阶道馆试炼挑战队伍（共 {1} 只宝可梦）已从地图边缘进发！\n\n击败或倒地全部试炼对手即可获得丰厚奖励。",
-                    tier, spawned.Count),
+                PKC_L10n.Display("道馆试炼开启！"),
+                PKC_L10n.Display(string.Format("第 {0} 阶道馆试炼挑战队伍（共 {1} 只宝可梦）已从地图边缘进发！\n\n击败或倒地全部试炼对手即可获得丰厚奖励。",
+                    tier, spawned.Count)),
                 LetterDefOf.ThreatSmall,
                 new TargetInfo(entryCell, map, false),
                 null, null, null, null
@@ -780,7 +780,7 @@ namespace RimPoke
             string status = this.activeTier > 0
                 ? string.Format("试炼进行中（第 {0} 阶）", this.activeTier)
                 : "准备就绪";
-            return string.Format("累计赢得徽章：{0} 枚 | 道馆状态：{1}", this.badgesWon, status);
+            return PKC_L10n.Display(string.Format("累计赢得徽章：{0} 枚 | 道馆状态：{1}", this.badgesWon, status));
         }
     }
 
@@ -993,7 +993,7 @@ namespace RimPoke
                     proj.Destroy(DestroyMode.Vanish);
                     FleckMaker.ThrowLightningGlow(hitCell.ToVector3Shifted(), map, 2.2f);
                     FleckMaker.ThrowDustPuffThick(hitCell.ToVector3Shifted(), map, 1.8f, new Color(0.55f, 0.92f, 1.0f));
-                    MoteMaker.ThrowText(hitCell.ToVector3Shifted(), map,
+                    PKC_UI.ThrowText(hitCell.ToVector3Shifted(), map,
                         cp.HasType("超能力") ? "念力拦截·摧毁炮弹!" : "暴风拦截·击落炮弹!",
                         new Color(0.55f, 0.95f, 1.0f), 2.4f);
                     this.nextInterceptTick = now + (airMastery ? 180 : 360);
@@ -1035,8 +1035,8 @@ namespace RimPoke
 
                     this.warnedDropPodIds.Add(pod.thingIDNumber);
                     FleckMaker.ThrowLightningGlow(pod.Position.ToVector3Shifted(), map, 2.8f);
-                    MoteMaker.ThrowText(pod.Position.ToVector3Shifted(), map, "⚠ 敌军空投落点预警!", new Color(1.0f, 0.35f, 0.30f), 2.8f);
-                    Messages.Message(string.Format("空域防线雷达预警！驻守瞭望桩的【{0}】提前锁定了敌方空投仓精准落点！", guard.LabelShortCap),
+                    PKC_UI.ThrowText(pod.Position.ToVector3Shifted(), map, "⚠ 敌军空投落点预警!", new Color(1.0f, 0.35f, 0.30f), 2.8f);
+                    PKC_UI.Message(string.Format("空域防线雷达预警！驻守瞭望桩的【{0}】提前锁定了敌方空投仓精准落点！", guard.LabelShortCap),
                         new LookTargets(pod.Position, map), MessageTypeDefOf.ThreatBig, false);
                 }
             }
@@ -1099,7 +1099,7 @@ namespace RimPoke
             Pawn p = this.FindAssignedPawn();
             if (p == null)
             {
-                return "哨位警戒状态：空闲（指派飞行/龙/超能力系还可解锁迫击炮弹凌空拦截与空投预警）";
+                return PKC_L10n.Display("哨位警戒状态：空闲（指派飞行/龙/超能力系还可解锁迫击炮弹凌空拦截与空投预警）");
             }
             CompPokemon cp = p.TryGetComp<CompPokemon>();
             bool canAirDef = cp != null && (cp.HasType("飞行") || cp.HasType("超能力") || cp.HasType("龙"));
@@ -1107,7 +1107,7 @@ namespace RimPoke
             string airTag = canAirDef
                 ? (airMastery ? "｜★制空防线·全图空投预警 & 3秒拦截" : "｜已激活：迫击炮拦截与空投落点预警")
                 : "";
-            return string.Format("哨位警戒伙伴：{0}（驻防中：精准/闪避/索敌提升{1}）", p.LabelShortCap, airTag);
+            return PKC_L10n.Display(string.Format("哨位警戒伙伴：{0}（驻防中：精准/闪避/索敌提升{1}）", p.LabelShortCap, airTag));
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -1122,8 +1122,8 @@ namespace RimPoke
             }
 
             Command_Action assignCmd = new Command_Action();
-            assignCmd.defaultLabel = "指派宝可梦驻守";
-            assignCmd.defaultDesc = "指派一只己方宝可梦长期驻守在这座警戒瞭望桩上担任元素防卫炮台（射程+20%、精准与威力提升）。";
+            assignCmd.defaultLabel = PKC_L10n.Display("指派宝可梦驻守");
+            assignCmd.defaultDesc = PKC_L10n.Display("指派一只己方宝可梦长期驻守在这座警戒瞭望桩上担任元素防卫炮台（射程+20%、精准与威力提升）。");
             assignCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GuardPostIcon", false);
             assignCmd.action = delegate
             {
@@ -1145,7 +1145,7 @@ namespace RimPoke
                         targetCp.assignedWatchPostId = this.parent.thingIDNumber;
                         targetCp.combatStance = 2;
                         targetCp.holdPosition = this.parent.Position;
-                        Messages.Message(string.Format("{0} 已接管瞭望桩哨位，担任营地固定防卫炮台！", targetP.LabelShortCap),
+                        PKC_UI.Message(string.Format("{0} 已接管瞭望桩哨位，担任营地固定防卫炮台！", targetP.LabelShortCap),
                             targetP, MessageTypeDefOf.PositiveEvent, false);
                     }));
                 }
@@ -1153,20 +1153,20 @@ namespace RimPoke
                 {
                     opts.Add(new FloatMenuOption("当前地图没有可指派的己方宝可梦", null));
                 }
-                Find.WindowStack.Add(new FloatMenu(opts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
             };
             yield return assignCmd;
 
             if (this.FindAssignedPawn() != null)
             {
                 Command_Action unassignCmd = new Command_Action();
-                unassignCmd.defaultLabel = "解除哨位驻守";
-                unassignCmd.defaultDesc = "解除当前宝可梦的哨位驻守任务，令其恢复主动迎敌与营地自由活动。";
+                unassignCmd.defaultLabel = PKC_L10n.Display("解除哨位驻守");
+                unassignCmd.defaultDesc = PKC_L10n.Display("解除当前宝可梦的哨位驻守任务，令其恢复主动迎敌与营地自由活动。");
                 unassignCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GuardPostIcon", false);
                 unassignCmd.action = delegate
                 {
                     this.ReleaseGuardOnMap(this.parent.Map);
-                    Messages.Message("已解除该瞭望桩的宝可梦驻守绑定。", this.parent, MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.Message("已解除该瞭望桩的宝可梦驻守绑定。", this.parent, MessageTypeDefOf.NeutralEvent, false);
                 };
                 yield return unassignCmd;
             }

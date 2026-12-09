@@ -88,9 +88,9 @@ namespace RimPoke
             }
 
             base.SendStandardLetter(
-                "传说宝可梦降临",
-                string.Format("一道奇异光芒划过天际，野生的稀有传说伙伴 {0} 降临在领地边缘！若你有高级球或大师球，切勿错过收服良机。{1}",
-                    chosen.LabelCap, weatherExtra),
+                PKC_L10n.Display("传说宝可梦降临"),
+                PKC_L10n.Display(string.Format("一道奇异光芒划过天际，野生的稀有传说伙伴 {0} 降临在领地边缘！若你有高级球或大师球，切勿错过收服良机。{1}",
+                    chosen.LabelCap, weatherExtra)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 p

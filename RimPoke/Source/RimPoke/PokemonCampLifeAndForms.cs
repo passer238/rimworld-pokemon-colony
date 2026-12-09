@@ -56,7 +56,7 @@ namespace RimPoke
             int caught = gc.caughtSpecies != null ? gc.caughtSpecies.Count : 0;
             int shiny = gc.shinyCaughtSpecies != null ? gc.shinyCaughtSpecies.Count : 0;
             int gyms = gc.clearedLeagueStages != null ? gc.clearedLeagueStages.Count : 0;
-            return string.Format("荣誉记录：图鉴 {0}/1025（★闪光 {1}）｜已征服联盟关卡 {2} 关", caught, shiny, gyms);
+            return PKC_L10n.Display(string.Format("荣誉记录：图鉴 {0}/1025（★闪光 {1}）｜已征服联盟关卡 {2} 关", caught, shiny, gyms));
         }
     }
 
@@ -92,8 +92,8 @@ namespace RimPoke
             int now = Find.TickManager.TicksGame;
             bool ready = now >= this.nextPlayTick;
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = ready ? "伴侣嬉戏时光（+亲密/+心情）" : string.Format("嬉戏休息({0:0.0}h)", (this.nextPlayTick - now) / 2500f);
-            cmd.defaultDesc = "呼唤周围 8 格内的伙伴与殖民者一同在秋千架嬉戏！使周边己方宝可梦亲密度 +6，并回复殖民者 25% 娱乐值与触发正向互动心情！";
+            cmd.defaultLabel = PKC_L10n.Display(ready ? "伴侣嬉戏时光（+亲密/+心情）" : string.Format("嬉戏休息({0:0.0}h)", (this.nextPlayTick - now) / 2500f));
+            cmd.defaultDesc = PKC_L10n.Display("呼唤周围 8 格内的伙伴与殖民者一同在秋千架嬉戏！使周边己方宝可梦亲密度 +6，并回复殖民者 25% 娱乐值与触发正向互动心情！");
             cmd.icon = ContentFinder<Texture2D>.Get("Things/Building/RimPoke/PokemonPlayground", false);
             cmd.Disabled = !ready;
             cmd.action = delegate
@@ -126,7 +126,7 @@ namespace RimPoke
                         cp.AddFriendship(6);
                         cp.TriggerJoyAnim(0.60f);
                         PokemonVfxHelper.SpawnHealHeartVisual(map, p.DrawPos);
-                        MoteMaker.ThrowText(p.Position.ToVector3Shifted(), map, "好感度 +6!", new Color(1.0f, 0.72f, 0.85f), 2.1f);
+                        PKC_UI.ThrowText(p.Position.ToVector3Shifted(), map, "好感度 +6!", new Color(1.0f, 0.72f, 0.85f), 2.1f);
                         pokeCount++;
                     }
                     else if (p.RaceProps != null && p.RaceProps.Humanlike)
@@ -148,7 +148,7 @@ namespace RimPoke
             FleckMaker.ThrowLightningGlow(pos.ToVector3Shifted(), map, 2.2f);
             PokemonVfxHelper.SpawnShockwaveRing(map, pos.ToVector3Shifted(), new Color(1.0f, 0.78f, 0.88f), 2.4f, 24);
             PokemonAudio.PlaySfx("HealJingle", map, pos);
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("欢乐嬉戏时光！附近 {0} 只宝可梦伙伴亲密度提升、{1} 名殖民者心旷神怡。", pokeCount, humanCount),
                 new TargetInfo(pos, map, false), MessageTypeDefOf.PositiveEvent, false
             );
@@ -331,9 +331,9 @@ namespace RimPoke
                 PokemonVfxHelper.SpawnAwakeningBurst(pawn.Map, vp, new Color(0.55f, 0.92f, 1.0f), 1.25f);
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 2.5f);
                 FleckMaker.ThrowMetaPuff(vp, pawn.Map);
-                MoteMaker.ThrowText(vp, pawn.Map, string.Format("形态转换·{0}!", GetFormLabel(cp.activeSpecialForm)), new Color(0.55f, 0.92f, 1.0f), 2.6f);
+                PKC_UI.ThrowText(vp, pawn.Map, string.Format("形态转换·{0}!", GetFormLabel(cp.activeSpecialForm)), new Color(0.55f, 0.92f, 1.0f), 2.6f);
             }
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("{0} 已切换为【{1}】{2}！", pawn.LabelShortCap, GetFormLabel(cp.activeSpecialForm), learnedMsg),
                 pawn, MessageTypeDefOf.PositiveEvent, true
             );
@@ -370,10 +370,10 @@ namespace RimPoke
 
             bool isRotom = string.Equals(this.Props.changerKind, "rotom", StringComparison.Ordinal);
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = isRotom ? "切换洛托姆家电形态" : "全形态调谐 / 传说合体";
-            cmd.defaultDesc = isRotom
+            cmd.defaultLabel = PKC_L10n.Display(isRotom ? "切换洛托姆家电形态" : "全形态调谐 / 传说合体");
+            cmd.defaultDesc = PKC_L10n.Display(isRotom
                 ? "扫描地图中已收服的洛托姆，自由附身至微波炉/洗衣机/电冰箱/电风扇/割草机或还原通常形态。"
-                : "扫描地图中已收服的传说神兽、幻兽及可换装伙伴，自由调谐全部专属形态（含阿尔宙斯18石板、银伴战兽18记忆、四云神、基格尔德、武道熊师、花舞鸟、多丽米亚、换装皮卡丘等），并支持酋雷姆/奈克洛兹玛/蕾冠王无损合体与分离！";
+                : "扫描地图中已收服的传说神兽、幻兽及可换装伙伴，自由调谐全部专属形态（含阿尔宙斯18石板、银伴战兽18记忆、四云神、基格尔德、武道熊师、花舞鸟、多丽米亚、换装皮卡丘等），并支持酋雷姆/奈克洛兹玛/蕾冠王无损合体与分离！");
             cmd.icon = ContentFinder<Texture2D>.Get(
                 isRotom ? "Things/Building/RimPoke/RotomApplianceRack" : "Things/Building/RimPoke/MythicFormAltar",
                 false
@@ -387,8 +387,8 @@ namespace RimPoke
             if (!isRotom)
             {
                 Command_Action fuseCmd = new Command_Action();
-                fuseCmd.defaultLabel = "传说无损合体 / 分离";
-                fuseCmd.defaultDesc = "执行或解除 6 种正式双宝可梦合体（焰白/暗黑酋雷姆、黄昏之鬃/拂晓之翼奈克洛兹玛、骑白马/黑马蕾冠王），副体完好无损随时归队。";
+                fuseCmd.defaultLabel = PKC_L10n.Display("传说无损合体 / 分离");
+                fuseCmd.defaultDesc = PKC_L10n.Display("执行或解除 6 种正式双宝可梦合体（焰白/暗黑酋雷姆、黄昏之鬃/拂晓之翼奈克洛兹玛、骑白马/黑马蕾冠王），副体完好无损随时归队。");
                 fuseCmd.icon = ContentFinder<Texture2D>.Get("Things/Item/RimPoke/DNASplicers", false);
                 fuseCmd.action = delegate
                 {
@@ -439,13 +439,13 @@ namespace RimPoke
 
             if (opts.Count == 0)
             {
-                Messages.Message(
+                PKC_UI.Message(
                     isRotom ? "当前地图没有已释放的己方【洛托姆】。" : "当前地图没有已释放的可调谐专属形态己方宝可梦。",
                     MessageTypeDefOf.RejectInput, false
                 );
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         private void OpenFormSelectMenu(Pawn pawn, CompPokemon cp)
@@ -464,7 +464,7 @@ namespace RimPoke
             }
             if (opts.Count > 0)
             {
-                Find.WindowStack.Add(new FloatMenu(opts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
             }
         }
     }

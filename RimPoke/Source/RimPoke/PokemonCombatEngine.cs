@@ -91,7 +91,7 @@ namespace RimPoke
             }
             if (placed > 0 && caster.Spawned)
             {
-                MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, "构筑元素结晶掩体!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
+                PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, "构筑元素结晶掩体!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
             }
         }
     }
@@ -275,7 +275,7 @@ namespace RimPoke
 
             if (!string.IsNullOrEmpty(comboTag))
             {
-                MoteMaker.ThrowText(pos.ToVector3Shifted(), map, comboTag, new Color(1.0f, 0.85f, 0.38f), 2.5f);
+                PKC_UI.ThrowText(pos.ToVector3Shifted(), map, comboTag, new Color(1.0f, 0.85f, 0.38f), 2.5f);
             }
 
             if (comboTag == "高压感电!" && attacker != null && dealtDamage > 0f)

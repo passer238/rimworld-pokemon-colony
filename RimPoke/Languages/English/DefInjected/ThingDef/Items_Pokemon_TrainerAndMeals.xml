@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_TrainerCap.label>Pokémon trainer cap</PKC_TrainerCap.label>
+  <PKC_TrainerCap.description>Classic red and white emblem trainer peaked cap! After wearing it, it gives the colonist the temperament of a professional trainer, greatly increasing the success rate of animal taming and training (+20%), social influence (+12%), and gaining an additional ×1.15 capture bonus when throwing any Poké Ball!</PKC_TrainerCap.description>
+  <PKC_RangerCoat.label>Ranger adventure windbreaker</PKC_RangerCoat.label>
+  <PKC_RangerCoat.description>Pokémon League ranger-style field windbreaker! It has excellent cold and heat insulation performance and basic protection in the wild, and provides an additional +0.35 movement speed and +18% mining efficiency.</PKC_RangerCoat.description>
+  <PKC_ResearcherCoat.label>Oak Research Institute Lab Coat</PKC_ResearcherCoat.label>
+  <PKC_ResearcherCoat.description>Exclusive white lab coat for Pokémon Research Scientists! After wearing it, the research speed is +28%, and the drug synthesis speed is +25%; when standing within 12 squares of the &quot;Paleontological Fossil Resurrection Machine&quot; to host the restoration ceremony, the restored fossil Pokémon can be upgraded to a perfect 5 perfect IVs individual!</PKC_ResearcherCoat.description>
+  <PKC_SynergyBracelet.label>Trainer Resonance Wristband</PKC_SynergyBracelet.label>
+  <PKC_SynergyBracelet.description>A special waveguide resonance bracelet worn in the functional slot of the belt! All friendly Pokémon within 10 blocks around the wearer will continuously receive the resonance of the owner's mind: the damage of all moves will be increased by 10%, and the affection will be increased regularly!</PKC_SynergyBracelet.description>
+  <PKC_PokeBallLauncher.label>Remote Poké Ball Launcher</PKC_PokeBallLauncher.label>
+  <PKC_PokeBallLauncher.description>Wear it on a functional slotted high-pressure pneumatic ball thrower! After the colonist is equipped, the &quot;Remote Launch Poké Ball (24 grids)&quot; skill button is immediately unlocked on the interface. You can select any type of Poké Ball in the camp from a safe distance and shoot directly at the target wild Pokémon at high speed to complete the capture (it does not occupy the main hand weapon slot)!</PKC_PokeBallLauncher.description>
+  <PKC_AuraCommandWhistle.label>Waveguide Trainer Command Post</PKC_AuraCommandWhistle.label>
+  <PKC_AuraCommandWhistle.description>A golden tactical command whistle containing waveguide affinity music! When worn on the functional belt slot, you can blow it at any time: ① &quot;Waveguide Rally&quot; instantly causes all your friends to switch to follow and run towards the guardian beside you; ② &quot;Waveguide Energization&quot; heals 25 points of injuries to all your own Pokémon throughout the map and gives special training incentives (cooling down 6 hours)!</PKC_AuraCommandWhistle.description>
+  <PKC_Sandwich_Sparkling.label>Secrets of Padya Glitter Sandwich</PKC_Sandwich_Sparkling.label>
+  <PKC_Sandwich_Sparkling.description>A golden sandwich grilled with sparkling seasonings! After eating, you will be full and the whole map will be open for 12 hours [Flash Encounter Power]: the shiny rate of all wild Pokémon generated during this period will be increased to 2.5 times!</PKC_Sandwich_Sparkling.description>
+  <PKC_Sandwich_Catching.label>Padilla Catch Sandwich</PKC_Sandwich_Catching.label>
+  <PKC_Sandwich_Catching.description>A double sandwich with a smooth, fruity aroma! After eating, you will be full and the whole map will be open for 12 hours [Capture Power Lv.3]: The capture rate of all Poké Ball throws will be increased by an additional ×1.35!</PKC_Sandwich_Catching.description>
+  <PKC_Sandwich_Exp.label>Padiya High Energy·Experience Sandwich</PKC_Sandwich_Exp.label>
+  <PKC_Sandwich_Exp.description>A high-energy sandwich that combines Geely Nutritious Eggs and fresh sweet milk! After eating, you will be full and the whole map will be open for 12 hours [Experience Power Lv.3]: The whole team’s Pokémon battle and labor experience will be gained ×1.50!</PKC_Sandwich_Exp.description>
+  <PKC_Sandwich_ItemDrop.label>Padya Quest·Treasure Drop Sandwich</PKC_Sandwich_ItemDrop.label>
+  <PKC_Sandwich_ItemDrop.description>An adventurous picnic sandwich full of flavor! After eating, you will be full and the whole map will be open for 12 hours [Pokémon Drop Level 3]: The trigger probability of Pokémon mining for fossils, hunting for treasures in the pasture, and picking up is greatly increased!</PKC_Sandwich_ItemDrop.description>
+  <PKC_Sandwich_Encounter.label>Padiya Encounter Sandwich</PKC_Sandwich_Encounter.label>
+  <PKC_Sandwich_Encounter.description>A large picnic sandwich filled with rich floral and fruity aroma! After activation, it immediately emits an alluring fragrance to the surroundings, attracting 3~5 native wild Pokémon (with a 15% chance of shiny) to gently come to the camp map!</PKC_Sandwich_Encounter.description>
+  <PKC_PokemonSilk.label>Pokémon Rose</PKC_PokemonSilk.label>
+  <PKC_PokemonSilk.description>High-tenacity, lustrous silver threads secreted by Bug-type Pokémon every day. It is lightweight and has low-element insulation properties, and can be used in camp workshops to weave high-performance silk protective windbreakers.</PKC_PokemonSilk.description>
+  <PKC_SilkTrainerCoat.label>Pokémon Silk Protective Coat</PKC_SilkTrainerCoat.label>
+  <PKC_SilkTrainerCoat.description>A high-level trainer's outer garment woven with precision from Pokémon soft silk and gold thread! It combines excellent thermal insulation, toxin resistance, and bludgeoning damage reduction with sharp weapons, and slightly increases movement speed and animal taming success rate.</PKC_SilkTrainerCoat.description>
+  <PKC_BerryVitalityDrink.label>Berry energy drink</PKC_BerryVitalityDrink.label>
+  <PKC_BerryVitalityDrink.description>A non-addictive glycolic energy drink brewed from fresh milk from a large milk jug and fresh Berries! It has excellent trade value. After drinking or activating it, it can restore a large amount of entertainment value, boost your mood and slightly heal minor injuries.</PKC_BerryVitalityDrink.description>
+  <PKC_AntidoteSerum.label>Antitoxic serotonin</PKC_AntidoteSerum.label>
+  <PKC_AntidoteSerum.description>A non-killing special biological anti-venom serum purified from poison-type Pokémon and the camp pharmaceutical station. After injection, it can immediately clear away toxic accumulation in the body, and greatly accelerate the immune production of diseases such as plague, malaria and infection (+35%)!</PKC_AntidoteSerum.description>
+  <PKC_CalmingPollen.label>Soothing Pollen</PKC_CalmingPollen.label>
+  <PKC_CalmingPollen.description>A gentle aromatherapy powder collected from grass-type and fairy-type Pokémon. After use, it can not only soothe the fatigue and anxiety of the colonists, but also soothe and heal the mild battle strain of all Pokémon companions within 6 blocks!</PKC_CalmingPollen.description>
+</LanguageData>

@@ -154,7 +154,7 @@ namespace RimPoke
                 {
                     Vector3 vp = p.Position.ToVector3Shifted();
                     FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
-                    MoteMaker.ThrowText(vp, map, "圣灰降临·完全复苏!", new Color(1.0f, 0.88f, 0.35f), 2.5f);
+                    PKC_UI.ThrowText(vp, map, "圣灰降临·完全复苏!", new Color(1.0f, 0.88f, 0.35f), 2.5f);
                 }
                 revivedCount++;
             }
@@ -164,7 +164,7 @@ namespace RimPoke
             {
                 sd.PlayOneShot(SoundInfo.InMap(new TargetInfo(usedBy.Position, map, false), MaintenanceType.None));
             }
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("凤王的【圣灰】化作七彩虹光挥洒营地！全场 {0} 名己方宝可梦已完全复苏、伤势全清且异常净化！", revivedCount),
                 usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid,
                 MessageTypeDefOf.PositiveEvent,
@@ -196,9 +196,9 @@ namespace RimPoke
             if (usedBy != null && usedBy.Spawned && usedBy.Map != null)
             {
                 FleckMaker.ThrowMetaPuff(usedBy.Position.ToVector3Shifted(), usedBy.Map);
-                MoteMaker.ThrowText(usedBy.Position.ToVector3Shifted(), usedBy.Map, "黄金喷雾·12h防扰生效!", new Color(0.95f, 0.88f, 0.42f), 2.3f);
+                PKC_UI.ThrowText(usedBy.Position.ToVector3Shifted(), usedBy.Map, "黄金喷雾·12h防扰生效!", new Color(0.95f, 0.88f, 0.42f), 2.3f);
             }
-            Messages.Message("已喷洒【黄金喷雾】！未来 12 小时内，靠近营地的 Lv.25 以下普通野生宝可梦将被柔和驱离。",
+            PKC_UI.Message("已喷洒【黄金喷雾】！未来 12 小时内，靠近营地的 Lv.25 以下普通野生宝可梦将被柔和驱离。",
                 usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, false);
         }
     }
@@ -311,12 +311,12 @@ namespace RimPoke
             Vector3 vp = spawned.Position.ToVector3Shifted();
             FleckMaker.ThrowLightningGlow(vp, map, 2.6f);
             FleckMaker.ThrowMetaPuff(vp, map);
-            MoteMaker.ThrowText(vp, map, "化石复原·" + spawned.LabelShortCap + "!", new Color(0.55f, 0.92f, 1.0f), 2.8f);
+            PKC_UI.ThrowText(vp, map, "化石复原·" + spawned.LabelShortCap + "!", new Color(0.55f, 0.92f, 1.0f), 2.8f);
             Find.LetterStack.ReceiveLetter(
-                "远古化石复原成功：" + spawned.LabelShortCap,
-                string.Format("经过基因序列重建，沉睡亿万年的【{0}】从化石中苏醒并加入了你的营地！{1}",
+                PKC_L10n.Display("远古化石复原成功：" + spawned.LabelShortCap),
+                PKC_L10n.Display(string.Format("经过基因序列重建，沉睡亿万年的【{0}】从化石中苏醒并加入了你的营地！{1}",
                     spawned.LabelShortCap,
-                    hasFacility ? "\n\n（检测到营地宝可梦设施，已为其完美校准 3 项 31 满个体值且初始 Lv.15！）" : "\n\n（营地暂未建造宝可梦回复机/工坊，本次以应急序列唤醒 Lv.12 幼体。）"),
+                    hasFacility ? "\n\n（检测到营地宝可梦设施，已为其完美校准 3 项 31 满个体值且初始 Lv.15！）" : "\n\n（营地暂未建造宝可梦回复机/工坊，本次以应急序列唤醒 Lv.12 幼体。）")),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(spawned),
                 null, null, null, null

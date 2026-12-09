@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Paralysis.label>Paralysis</PKC_Paralysis.label>
+  <PKC_Paralysis.description>After being hit by a strong electric current, the muscles all over the body spasm, and the movement speed and operating ability are significantly reduced.</PKC_Paralysis.description>
+  <PKC_SporeSleep.label>Spore Sleep</PKC_SporeSleep.label>
+  <PKC_SporeSleep.description>After inhaling the rich grass-type hypnotic spores, his consciousness quickly fell into sleep.</PKC_SporeSleep.description>
+  <PKC_HerbRecovery.label>Herbal Recovery</PKC_HerbRecovery.label>
+  <PKC_HerbRecovery.description>Applying or taking camp Potion and Berry essence greatly speed up natural healing and immune recovery.</PKC_HerbRecovery.description>
+  <PKC_TrainedBoost.label>Training Rush</PKC_TrainedBoost.label>
+  <PKC_TrainedBoost.description>I have just completed the actual combat training in the camp, my movements are more agile and my offensive is more fierce.</PKC_TrainedBoost.description>
+  <PKC_GymGlory.label>Gym Glory</PKC_GymGlory.label>
+  <PKC_GymGlory.description>Enshrouded in the glory of the Island Gym, the camp members are more focused on their work and more determined.</PKC_GymGlory.description>
+  <PKC_ElementBurn.label>Elemental Burn</PKC_ElementBurn.label>
+  <PKC_ElementBurn.description>Continuous burning pain caused by being bombarded by powerful fire-type moves, the pain increases and the melee output is frustrated.</PKC_ElementBurn.description>
+  <PKC_FrostChill.label>Frostbite</PKC_FrostChill.label>
+  <PKC_FrostChill.description>Ice-type cold air invades the body, causing stiff joints and reduced cold resistance.</PKC_FrostChill.description>
+  <PKC_ShinyAura.label>★ Shiny Aura</PKC_ShinyAura.label>
+  <PKC_ShinyAura.description>A unique and rare physique that is one in a million! The Shining Aura makes the Pokémon stronger, faster in movement, and more intimidating in its attacks.</PKC_ShinyAura.description>
+  <PKC_BondBlessing.label>Best Friend's Blessing</PKC_BondBlessing.label>
+  <PKC_BondBlessing.description>The pure bond that awakens after the affection reaches 180! Partners become more courageous and tenacious in battle, and their recovery ability is significantly enhanced.</PKC_BondBlessing.description>
+  <PKC_LeftoversBuff.label>Carrying leftovers</PKC_LeftoversBuff.label>
+  <PKC_LeftoversBuff.description>Continuously emitting a nourishing and restorative shimmer, it gently heals minor skin injuries with every passing moment.</PKC_LeftoversBuff.description>
+  <PKC_LuckyEggBuff.label>Carry Lucky Egg</PKC_LuckyEggBuff.label>
+  <PKC_LuckyEggBuff.description>An egg-shaped talisman full of happy energy! Greatly increase the experience gained from daily natural practice.</PKC_LuckyEggBuff.description>
+  <PKC_TypeBoost.label>Type Resonance</PKC_TypeBoost.label>
+  <PKC_TypeBoost.description>After absorbing the energy of secret treasures such as charcoal, mysterious water droplets, magnets or miracle seeds, the final power of all long-range elemental moves is increased by 20%!</PKC_TypeBoost.description>
+  <PKC_Fainted.label>Fainted (Near-Death Protection)</PKC_Fainted.label>
+  <PKC_Fainted.description>The Pokémon automatically enters a state of near-death coma protection in a fatal crisis and is immune to subsequent accidental injuries. It can be awakened immediately using the Pokémon Center Recovery Machine or Vitality Fragments/Vitality Blocks!</PKC_Fainted.description>
+  <PKC_LevelGrowth.label>Level Combat Growth</PKC_LevelGrowth.label>
+  <PKC_LevelGrowth.description>The actual combat physical accumulation brought by the improvement of Pokémon level: the higher the level (maximum Lv.100), the movement speed, melee hit and dodge, armor defense and camp efficiency continue to increase!</PKC_LevelGrowth.description>
+  <PKC_Intimidated.label>Ability: Intimidate</PKC_Intimidated.label>
+  <PKC_Intimidated.description>Being frightened by the aura of a Pokémon with the &quot;Intimidation&quot; attribute, the accuracy of hits and movement speed will be temporarily reduced.</PKC_Intimidated.description>
+  <PKC_FlashFireBoost.label>Ability: Flash Fire</PKC_FlashFireBoost.label>
+  <PKC_FlashFireBoost.description>The &quot;Fire&quot; state activated after successfully absorbing fire damage will increase the final power of all fire elemental moves by 30%!</PKC_FlashFireBoost.description>
+  <PKC_MegaAwakening.label>★ Mega Evolution</PKC_MegaAwakening.label>
+  <PKC_MegaAwakening.description>The bond resonance breaks through the limit and awakens the super evolved form! The whole body is bathed in colorful light, and the damage of various combat functions and elemental moves increases dramatically!</PKC_MegaAwakening.description>
+  <PKC_SwordsDanceBuff.label>War Dance: Attack Surge</PKC_SwordsDanceBuff.label>
+  <PKC_SwordsDanceBuff.description>Attack enhancements such as Sword Dance greatly increase Attack power (the power of physical moves is significantly increased by +35%, and the melee hit rate is increased).</PKC_SwordsDanceBuff.description>
+  <PKC_DragonDanceBuff.label>Dragon Dance</PKC_DragonDanceBuff.label>
+  <PKC_DragonDanceBuff.description>Awakening the resonance of the ancient dragon veins in the body, the attack power of physical moves is significantly increased by +30%, and movement and dodge are greatly accelerated.</PKC_DragonDanceBuff.description>
+  <PKC_IronDefenseBuff.label>Defense Barrier</PKC_IronDefenseBuff.label>
+  <PKC_IronDefenseBuff.description>A defensive barrier as hard as iron is condensed on the surface of the torso, and physical damage is reduced and the armor is greatly enhanced.</PKC_IronDefenseBuff.description>
+  <PKC_CalmMindBuff.label>Focus: Psywave</PKC_CalmMindBuff.label>
+  <PKC_CalmMindBuff.description>Shinruo Shisui focuses on telekinesis, increasing the power of special moves and Sp. Def (+30% special burst), while also improving consciousness and concentration.</PKC_CalmMindBuff.description>
+  <PKC_ProtectShield.label>Protect: Absolute Guard</PKC_ProtectShield.label>
+  <PKC_ProtectShield.description>Blocks attacks that can be blocked by guard for a short time. Offensive Z-Moves retain 25% damage before armor resolves.</PKC_ProtectShield.description>
+  <PKC_SpAtkUp.label>Sp. Atk Awakening</PKC_SpAtkUp.label>
+  <PKC_SpAtkUp.description>Special energy increases sharply (trick/firefly and other effects), and the final damage of all special moves is greatly increased by +35%!</PKC_SpAtkUp.description>
+  <PKC_SpDefUp.label>Sp. Def Barrier</PKC_SpDefUp.label>
+  <PKC_SpDefUp.description>Build an invisible anti-magic spiritual barrier to significantly reduce damage when withstanding the enemy's special attribute moves!</PKC_SpDefUp.description>
+  <PKC_SpeedUp.label>Agility Surge</PKC_SpeedUp.label>
+  <PKC_SpeedUp.description>The explosive speed is astonishing, and the movement agility and melee dodge rate in the map are significantly improved.</PKC_SpeedUp.description>
+  <PKC_DefDown.label>Defense Down</PKC_DefDown.label>
+  <PKC_DefDown.description>There are wide gaps in defense, and you will receive additional damage when hit by physical moves and melee weapons.</PKC_DefDown.description>
+  <PKC_SpAtkDown.label>Sp. Atk Down</PKC_SpAtkDown.label>
+  <PKC_SpAtkDown.description>Mental concentration is disturbed, and the power of special attribute moves drops significantly.</PKC_SpAtkDown.description>
+  <PKC_SpDefDown.label>Sp. Def Down</PKC_SpDefDown.label>
+  <PKC_SpDefDown.description>The elemental resistance is greatly shaken, and it is more likely to be severely damaged when faced with special attribute moves.</PKC_SpDefDown.description>
+  <PKC_SubstituteDecoy.label>Substitute</PKC_SubstituteDecoy.label>
+  <PKC_SubstituteDecoy.description>The Substitute doll transformed by HP is guarding you, and it can completely withstand the next enemy attack for the main body and then dissipate!</PKC_SubstituteDecoy.description>
+  <PKC_Taunted.label>Taunt</PKC_Taunted.label>
+  <PKC_Taunted.description>Falling into a state of Taunt or mental blockade, unable to calmly release any strengthening, healing or abnormal changes!</PKC_Taunted.description>
+  <PKC_LeechSeeded.label>Leech Seed</PKC_LeechSeeded.label>
+  <PKC_LeechSeeded.description>Parasitic vines are planted on the surface of the body, sucking out the life force every moment and feeding it back to heal nearby Pokémon!</PKC_LeechSeeded.description>
+  <PKC_ReflectWall.label>Reflect</PKC_ReflectWall.label>
+  <PKC_ReflectWall.description>Blessed by the reflective wall protective light curtain, all physical moves and melee sharp and blunt damage are greatly reduced!</PKC_ReflectWall.description>
+  <PKC_LightScreenWall.label>Light Screen</PKC_LightScreenWall.label>
+  <PKC_LightScreenWall.description>Blessed by the mysterious light wall, the damage taken from the enemy's special moves and fiery elements is greatly reduced!</PKC_LightScreenWall.description>
+  <PKC_AuroraVeilWall.label>Aurora Veil</PKC_AuroraVeilWall.label>
+  <PKC_AuroraVeilWall.description>The ice and snow aurora condenses into a perfect omnidirectional light curtain, which simultaneously reduces the enemy's physical and special double-line damage!</PKC_AuroraVeilWall.description>
+  <PKC_TailwindAura.label>Tailwind</PKC_TailwindAura.label>
+  <PKC_TailwindAura.description>Taking advantage of the strong downwind, the team's movement speed and melee dodge ability increase dramatically!</PKC_TailwindAura.description>
+  <PKC_ElectricCharge.label>Charge</PKC_ElectricCharge.label>
+  <PKC_ElectricCharge.description>The damage of the next electric attack is doubled and is consumed when making the move.</PKC_ElectricCharge.description>
+  <PKC_EntryHazardDebuff.label>Sticky Web</PKC_EntryHazardDebuff.label>
+  <PKC_EntryHazardDebuff.description>If you step on the invisible rocks, rock crystals or sticky nets spread by the enemy, you will have difficulty moving and dodging!</PKC_EntryHazardDebuff.description>
+  <PKC_PerishCurse.label>Perish Curse</PKC_PerishCurse.label>
+  <PKC_PerishCurse.description>Being cursed by the spirit world or haunted by the song of death, vitality passes over time and consciousness continues to decline!</PKC_PerishCurse.description>
+  <PKC_SpikyGuard.label>Spiky Shield</PKC_SpikyGuard.label>
+  <PKC_SpikyGuard.description>Blocks attacks that can be blocked by guard for a short time, and counters blocked contact attacks. Offensive Z-Moves retain 25% damage before armor resolves.</PKC_SpikyGuard.description>
+  <PKC_Terrain_Electric.label>Electric Terrain</PKC_Terrain_Electric.label>
+  <PKC_Terrain_Electric.description>Being in an electrical field filled with high-voltage electrostatic fields, you are completely immune to hypnotic sleep and the power of electric moves is increased by 30%!</PKC_Terrain_Electric.description>
+  <PKC_Terrain_Grassy.label>Grassy Terrain</PKC_Terrain_Grassy.label>
+  <PKC_Terrain_Grassy.description>Being in a lush green grass field, minor injuries will continue to be healed every moment and the power of grass-based moves will be increased by 30%!</PKC_Terrain_Grassy.description>
+  <PKC_Terrain_Misty.label>Misty Terrain</PKC_Terrain_Misty.label>
+  <PKC_Terrain_Misty.description>Protected by the mysterious powder mist barrier, you are immune to paralysis, sleep, burns, freezing and poisoning, and the dragon damage you take is greatly reduced by 40%!</PKC_Terrain_Misty.description>
+  <PKC_Terrain_Psychic.label>Psychic Terrain</PKC_Terrain_Psychic.label>
+  <PKC_Terrain_Psychic.description>Covered by strong Psychic thought waves, the dodge ability is greatly improved and the power of Psychic moves is increased by 30%!</PKC_Terrain_Psychic.description>
+  <PKC_TransformedForm.label>Mimicry·Transformation Synchronization</PKC_TransformedForm.label>
+  <PKC_TransformedForm.description>Accurately scan and copy the opponent's offensive and defensive power and main attributes through transformation moves!</PKC_TransformedForm.description>
+  <PKC_ChoiceScarfSpeed.label>Carry and pay attention to scarves</PKC_ChoiceScarfSpeed.label>
+  <PKC_ChoiceScarfSpeed.description>Wear a careful scarf with you, and your movement speed, melee dodge, and move rotation efficiency will be greatly improved!</PKC_ChoiceScarfSpeed.description>
+  <PKC_AlphaDominance.label>◆Alpha pressure</PKC_AlphaDominance.label>
+  <PKC_AlphaDominance.description>The huge and extremely talented wild overlord Pokémon has an exclusive coercive aura that significantly increases movement speed and omnidirectional defense and damage reduction!</PKC_AlphaDominance.description>
+  <PKC_Trait_Jogger.label>Entry · Walking as fast as flying</PKC_Trait_Jogger.label>
+  <PKC_Trait_Jogger.description>Born to be as light as a swallow, he is extremely fast when running, carrying and supporting the battlefield (movement speed +0.75).</PKC_Trait_Jogger.description>
+  <PKC_Trait_Slowpoke.label>Entry · Slow action</PKC_Trait_Slowpoke.label>
+  <PKC_Trait_Slowpoke.description>Naturally slow and leisurely (movement speed -0.45).</PKC_Trait_Slowpoke.description>
+  <PKC_Trait_Nimble.label>Entry·Agility</PKC_Trait_Nimble.label>
+  <PKC_Trait_Nimble.description>His reflexes are extremely dexterous and he is good at avoiding melee attacks in chaotic battles (melee dodge +15%).</PKC_Trait_Nimble.description>
+  <PKC_NatureSpeedUp.label>Character·speed improvement</PKC_NatureSpeedUp.label>
+  <PKC_NatureSpeedUp.description>The speed-type personality allows Pokémon to move faster (movement speed × 1.10).</PKC_NatureSpeedUp.description>
+  <PKC_NatureSpeedDown.label>Character and speed decreased</PKC_NatureSpeedDown.label>
+  <PKC_NatureSpeedDown.description>The price of a speedy personality: Movement speed ×0.90.</PKC_NatureSpeedDown.description>
+  <PKC_Terastallized.label>◆Tai Jing bursts into resonance</PKC_Terastallized.label>
+  <PKC_Terastallized.description>The Tai Jing gem shines above your head! All attributes are converted into Tera attributes, and moves corresponding to Tera attributes receive a power boost (lasting for about half a day).</PKC_Terastallized.description>
+  <PKC_RestSleep.label>Deep sleep (sleep)</PKC_RestSleep.label>
+  <PKC_RestSleep.description>Release &quot;Sleep&quot; to instantly restore HP and the resting period after being completely abnormal. You will be temporarily unable to move before waking up.</PKC_RestSleep.description>
+  <PKC_BadlyPoisoned.label>Toxic Corrosion</PKC_BadlyPoisoned.label>
+  <PKC_BadlyPoisoned.description>Suffering from progressive poisonous damage, the intensity of the poison increases over time, causing weakness, pain and continuous loss of life.</PKC_BadlyPoisoned.description>
+  <PKC_DestinyBond.label>◆Bond of the same fate</PKC_DestinyBond.label>
+  <PKC_DestinyBond.description>Form a death-match spiritual contract with nearby enemies: If you are knocked down or defeated during the duration, the attacker will also suffer a tragic backlash!</PKC_DestinyBond.description>
+  <PKC_CaravanTailwind.label>Caravan convoy escort</PKC_CaravanTailwind.label>
+  <PKC_CaravanTailwind.description>High-speed or flying mounted Pokémon bring stable downwind airflow during long journeys on the large map, making the march as fast as flying.</PKC_CaravanTailwind.description>
+  <PKC_CaravanComfort.label>Attributes: Travel and Asylum</PKC_CaravanComfort.label>
+  <PKC_CaravanComfort.description>Fire or ice Pokémon continue to adjust the body temperature environment during the caravan journey, greatly enhancing the team's resistance to cold and heat.</PKC_CaravanComfort.description>
+  <PKC_WatchPostBuff.label>Sentry alert increase</PKC_WatchPostBuff.label>
+  <PKC_WatchPostBuff.description>Stand firmly on the island's lookout posts and alert enemy attacks from a high position (the range of long-range hit, dodge, and enemy tracking is significantly increased).</PKC_WatchPostBuff.description>
+  <PKC_HabitatComfort.label>Ecological Habitat and Pleasure</PKC_HabitatComfort.label>
+  <PKC_HabitatComfort.description>In a clean and beautiful indoor habitat or with attribute resonance facilities, you feel comfortable and active (work efficiency +20%, movement speed +0.25).</PKC_HabitatComfort.description>
+  <PKC_Dynamaxed.label>◆Gigantamax/Gigantamax</PKC_Dynamaxed.label>
+  <PKC_Dynamaxed.description>Absorbing Galar's giant energy makes the body grow to a giant size! The whole body armor and life protection shield are greatly improved, the power of all attack moves is greatly increased, and they automatically come with the special effects of Max Field or Super Max!</PKC_Dynamaxed.description>
+  <PKC_PrimalAwakening.label>Ω primitive regression</PKC_PrimalAwakening.label>
+  <PKC_PrimalAwakening.description>The ancient natural energy has fully awakened to its original return form! Status the world's weather (the Land of the End/The Sea of ​​Origin) and greatly increase movement speed, defense and combat power!</PKC_PrimalAwakening.description>
+  <PKC_UltraBurst.label>✦ Ultimate Explosion (God of Glory)</PKC_UltraBurst.label>
+  <PKC_UltraBurst.description>Ultimate Necrozma releases all the energy of light and awakens in the glorious god form! Acquire the Psychic/dragon attribute &quot;Brain Core Power&quot;, and the power of movement, dodge and effects will soar!</PKC_UltraBurst.description>
+  <PKC_BattleBond.label>★ Tie transformation (Ash version)</PKC_BattleBond.label>
+  <PKC_BattleBond.description>The trainer and the Koga Ninja completely synchronize their minds to trigger the bonding transformation form! Movement speed, melee hit and dodge, double attack and water-based flying shuriken explosive power are all increased!</PKC_BattleBond.description>
+  <PKC_Pokerus.label>★Pokérus</PKC_Pokerus.label>
+  <PKC_Pokerus.description>An extremely rare benign microbial symbiont! Not only does it have no negative effects, it also directly doubles the EV (EV) gained from winning the battle, and can be passed on to other Pokémon partners at close range in the camp!</PKC_Pokerus.description>
+  <PKC_Mark_Wet.label>Damp Mark</PKC_Mark_Wet.label>
+  <PKC_Mark_Wet.description>The body has been wetted by the water wave and conducts Electric. At this time, being attacked by Electric or ice will trigger [high voltage induction] or [deep freeze] elemental physical connection!</PKC_Mark_Wet.description>
+  <PKC_Mark_Chilled.label>Frost Mark</PKC_Mark_Chilled.label>
+  <PKC_Mark_Chilled.description>Ice-based frost has condensed on the body surface, impeding movement. If it is immediately bombarded by high-temperature fire-based fire, it will instantly detonate [Ice-melting Explosive Steam], armor-piercing explosion!</PKC_Mark_Chilled.description>
+  <PKC_Mark_Shattered.label>Shock armor piercing mark</PKC_Mark_Shattered.label>
+  <PKC_Mark_Shattered.description>If the armor and body structure are cracked by rocks or ground shock waves, and then hit by steel or fighting types, the high-magnification [Armor-shattering blow] will be triggered!</PKC_Mark_Shattered.description>
+  <PKC_GuardianSurge.label>★ Protector breaks out</PKC_GuardianSurge.label>
+  <PKC_GuardianSurge.description>Seeing its master in danger of serious injury, this Pokémon unleashes its protective bond potential! Movement speed, melee accuracy, and move bursts all skyrocketed!</PKC_GuardianSurge.description>
+  <PKC_TankCoverAura.label>Iron wall support gesture</PKC_TankCoverAura.label>
+  <PKC_TankCoverAura.description>Actively Substitute front of teammates and trainers to absorb enemy firepower within 6 blocks and share 35% of incoming damage. Your own double protective armor is greatly improved!</PKC_TankCoverAura.description>
+  <PKC_Strain_Wing.label>Mild strain and wing strain</PKC_Strain_Wing.label>
+  <PKC_Strain_Wing.description>Mild muscle and bone strains caused by high-intensity battles. After being brought into the &quot;Recovery Machine&quot; or fed with Berries/soothing pollen for healing, the affection with the owner and the trainer's medical experience can be greatly increased.</PKC_Strain_Wing.description>
+  <PKC_Strain_Overload.label>Mild strain·Elemental overload</PKC_Strain_Overload.label>
+  <PKC_Strain_Overload.description>Mild physical overdraft caused by frequent activation of high-power attributes. After recovering through the &quot;Recovery Machine&quot;, medical care, or soothing pollen care, the bond between the trainer and his companions will be deepened.</PKC_Strain_Overload.description>
+  <PKC_Strain_Shell.label>Mild strain, slightly cracked shell</PKC_Strain_Shell.label>
+  <PKC_Strain_Shell.description>The tiny cracks in the body shell left after a fierce confrontation. After being taken to the &quot;recovery machine&quot; or treated for healing, the affection of the animal tamer will be significantly deepened and the medical skills will be honed.</PKC_Strain_Shell.description>
+  <PKC_WorkshopSynergyBuff.label>◆Double resonance in the camp</PKC_WorkshopSynergyBuff.label>
+  <PKC_WorkshopSynergyBuff.description>Working in tacit cooperation with partners with complementary attributes in the same room or close neighbors, the team's division of labor efficiency, mobility and professional capabilities have significantly improved!</PKC_WorkshopSynergyBuff.description>
+  <PKC_PrisonDeterrence.label>Prison guard deterrence</PKC_PrisonDeterrence.label>
+  <PKC_PrisonDeterrence.description>The oppressive aura of the dark night released by the patrol of ghost or Dark Pokémon will frighten the mind and frustrate the will to move, making it extremely difficult to have Dark thoughts of escaping from prison.</PKC_PrisonDeterrence.description>
+  <PKC_TatsugiriCommand.label>★Giving orders·Longwei resonance</PKC_TatsugiriCommand.label>
+  <PKC_TatsugiriCommand.description>Milililong enters Chihouba's mouth to coordinate the battle! All of Chihouba's attributes and armor have greatly increased, and his combat power is close to that of the giant beast overlord.</PKC_TatsugiriCommand.description>
+  <PKC_RideMode.label>Galloping riding form</PKC_RideMode.label>
+  <PKC_RideMode.description>Therefore, Milton/Millerton switches to high-speed galloping riding mode! The movement speed in the camp is greatly increased, and when traveling with the caravan, the whole team can share the blessing of smooth wind and comfort.</PKC_RideMode.description>
+  <PKC_FlowerGiftBuff.label>The Gift of Flowers Blooms on a Sunny Day</PKC_FlowerGiftBuff.label>
+  <PKC_FlowerGiftBuff.description>The cherry blossoms in full bloom on sunny days will spread the warm fragrance of flowers, invigorating the attack and defense spirits of nearby allies!</PKC_FlowerGiftBuff.description>
+  <PKC_RootSnare.label>Bondage·Fall of site</PKC_RootSnare.label>
+  <PKC_RootSnare.description>Caught in whirlpools, gravel or gravitational pull, the movement speed is greatly limited and it is difficult to avoid attacks.</PKC_RootSnare.description>
+  <PKC_BlindDaze.label>Interference·Dazzling Inaccuracy</PKC_BlindDaze.label>
+  <PKC_BlindDaze.description>Vision and balance are disturbed by bright lights, strange sounds or scents, and accuracy of hits and mobility are reduced.</PKC_BlindDaze.description>
+  <PKC_RegenAura.label>Vitality·Rhythm of Life</PKC_RegenAura.label>
+  <PKC_RegenAura.description>The soft life water mist and plant energy lingering all over the body, continue to gently repair injuries and stabilize the body and mind.</PKC_RegenAura.description>
+  <PKC_LevitateBuff.label>Floating·Electromagnetic floating</PKC_LevitateBuff.label>
+  <PKC_LevitateBuff.description>Using electromagnetic buoyancy or telekinesis to levitate off the ground, it completely ignores ground attribute attacks and increases agility.</PKC_LevitateBuff.description>
+  <PKC_EndureStance.label>Posture·grit your teeth and hold on</PKC_EndureStance.label>
+  <PKC_EndureStance.description>Tighten your core concentration and alertness, greatly reduce damage when suffering fatal blows, and use perseverance to hold on to the last glimmer of hope.</PKC_EndureStance.description>
+  <PKC_EvasionUp.label>Afterimage·Extreme Dodge</PKC_EvasionUp.label>
+  <PKC_EvasionUp.description>The body shape transforms into multiple agile afterimages, significantly increasing the probability of melee combat and ballistic evasion.</PKC_EvasionUp.description>
+  <PKC_CritFocus.label>Concentrate·Key points locked</PKC_CritFocus.label>
+  <PKC_CritFocus.description>Highly concentrated concentration can lock the target's weak points, and the hit accuracy of the moves and the probability of critical hits will be significantly improved.</PKC_CritFocus.description>
+  <PKC_SafeguardAura.label>Protection·Mysterious Barrier</PKC_SafeguardAura.label>
+  <PKC_SafeguardAura.description>The whole body is covered with a clear and sacred protective light curtain. During this period, it is completely immune to abnormal intrusions such as burns, paralysis, poisoning and hypnosis.</PKC_SafeguardAura.description>
+  <PKC_SlowStart.label>Preheating·slow start</PKC_SlowStart.label>
+  <PKC_SlowStart.description>The giant body with the &quot;slow start&quot; Ability has not yet completed the pre-battle warm-up. Its attack speed and maneuverability are limited in the first ten seconds after contacting the enemy. After the warm-up is completed, it explodes with full force!</PKC_SlowStart.description>
+</LanguageData>

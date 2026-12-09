@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Victini.label>Victini</PKC_Victini.label>
+  <PKC_Victini.lifeStages.0.label>Baby Victini</PKC_Victini.lifeStages.0.label>
+  <PKC_Snivy.label>Snivy</PKC_Snivy.label>
+  <PKC_Snivy.lifeStages.0.label>Baby Snivy</PKC_Snivy.lifeStages.0.label>
+  <PKC_Servine.label>Servine</PKC_Servine.label>
+  <PKC_Servine.lifeStages.0.label>Baby Servine</PKC_Servine.lifeStages.0.label>
+  <PKC_Serperior.label>Serperior</PKC_Serperior.label>
+  <PKC_Serperior.lifeStages.0.label>Baby Serperior</PKC_Serperior.lifeStages.0.label>
+  <PKC_Tepig.label>Tepig</PKC_Tepig.label>
+  <PKC_Tepig.lifeStages.0.label>Baby Tepig</PKC_Tepig.lifeStages.0.label>
+  <PKC_Pignite.label>Pignite</PKC_Pignite.label>
+  <PKC_Pignite.lifeStages.0.label>Baby Pignite</PKC_Pignite.lifeStages.0.label>
+  <PKC_Emboar.label>Emboar</PKC_Emboar.label>
+  <PKC_Emboar.lifeStages.0.label>Baby Emboar</PKC_Emboar.lifeStages.0.label>
+  <PKC_Oshawott.label>Oshawott</PKC_Oshawott.label>
+  <PKC_Oshawott.lifeStages.0.label>Baby Oshawott</PKC_Oshawott.lifeStages.0.label>
+  <PKC_Dewott.label>Dewott</PKC_Dewott.label>
+  <PKC_Dewott.lifeStages.0.label>Baby Dewott</PKC_Dewott.lifeStages.0.label>
+  <PKC_Samurott.label>Samurott</PKC_Samurott.label>
+  <PKC_Samurott.lifeStages.0.label>Baby Samurott</PKC_Samurott.lifeStages.0.label>
+  <PKC_Patrat.label>Patrat</PKC_Patrat.label>
+  <PKC_Patrat.lifeStages.0.label>Baby Patrat</PKC_Patrat.lifeStages.0.label>
+  <PKC_Watchog.label>Watchog</PKC_Watchog.label>
+  <PKC_Watchog.lifeStages.0.label>Baby Watchog</PKC_Watchog.lifeStages.0.label>
+  <PKC_Lillipup.label>Lillipup</PKC_Lillipup.label>
+  <PKC_Lillipup.lifeStages.0.label>Baby Lillipup</PKC_Lillipup.lifeStages.0.label>
+  <PKC_Herdier.label>Herdier</PKC_Herdier.label>
+  <PKC_Herdier.lifeStages.0.label>Baby Herdier</PKC_Herdier.lifeStages.0.label>
+  <PKC_Stoutland.label>Stoutland</PKC_Stoutland.label>
+  <PKC_Stoutland.lifeStages.0.label>Baby Stoutland</PKC_Stoutland.lifeStages.0.label>
+  <PKC_Purrloin.label>Purrloin</PKC_Purrloin.label>
+  <PKC_Purrloin.lifeStages.0.label>Baby Purrloin</PKC_Purrloin.lifeStages.0.label>
+  <PKC_Liepard.label>Liepard</PKC_Liepard.label>
+  <PKC_Liepard.lifeStages.0.label>Baby Liepard</PKC_Liepard.lifeStages.0.label>
+  <PKC_Pansage.label>Pansage</PKC_Pansage.label>
+  <PKC_Pansage.lifeStages.0.label>Baby Pansage</PKC_Pansage.lifeStages.0.label>
+  <PKC_Simisage.label>Simisage</PKC_Simisage.label>
+  <PKC_Simisage.lifeStages.0.label>Baby Simisage</PKC_Simisage.lifeStages.0.label>
+  <PKC_Pansear.label>Pansear</PKC_Pansear.label>
+  <PKC_Pansear.lifeStages.0.label>Baby Pansear</PKC_Pansear.lifeStages.0.label>
+  <PKC_Simisear.label>Simisear</PKC_Simisear.label>
+  <PKC_Simisear.lifeStages.0.label>Baby Simisear</PKC_Simisear.lifeStages.0.label>
+  <PKC_Panpour.label>Panpour</PKC_Panpour.label>
+  <PKC_Panpour.lifeStages.0.label>Baby Panpour</PKC_Panpour.lifeStages.0.label>
+  <PKC_Simipour.label>Simipour</PKC_Simipour.label>
+  <PKC_Simipour.lifeStages.0.label>Baby Simipour</PKC_Simipour.lifeStages.0.label>
+  <PKC_Munna.label>Munna</PKC_Munna.label>
+  <PKC_Munna.lifeStages.0.label>Baby Munna</PKC_Munna.lifeStages.0.label>
+  <PKC_Musharna.label>Musharna</PKC_Musharna.label>
+  <PKC_Musharna.lifeStages.0.label>Baby Musharna</PKC_Musharna.lifeStages.0.label>
+  <PKC_Pidove.label>Pidove</PKC_Pidove.label>
+  <PKC_Pidove.lifeStages.0.label>Baby Pidove</PKC_Pidove.lifeStages.0.label>
+  <PKC_Tranquill.label>Tranquill</PKC_Tranquill.label>
+  <PKC_Tranquill.lifeStages.0.label>Baby Tranquill</PKC_Tranquill.lifeStages.0.label>
+  <PKC_Unfezant.label>Unfezant</PKC_Unfezant.label>
+  <PKC_Unfezant.lifeStages.0.label>Baby Unfezant</PKC_Unfezant.lifeStages.0.label>
+  <PKC_Blitzle.label>Blitzle</PKC_Blitzle.label>
+  <PKC_Blitzle.lifeStages.0.label>Baby Blitzle</PKC_Blitzle.lifeStages.0.label>
+  <PKC_Zebstrika.label>Zebstrika</PKC_Zebstrika.label>
+  <PKC_Zebstrika.lifeStages.0.label>Baby Zebstrika</PKC_Zebstrika.lifeStages.0.label>
+  <PKC_Roggenrola.label>Roggenrola</PKC_Roggenrola.label>
+  <PKC_Roggenrola.lifeStages.0.label>Baby Roggenrola</PKC_Roggenrola.lifeStages.0.label>
+  <PKC_Boldore.label>Boldore</PKC_Boldore.label>
+  <PKC_Boldore.lifeStages.0.label>Baby Boldore</PKC_Boldore.lifeStages.0.label>
+  <PKC_Gigalith.label>Gigalith</PKC_Gigalith.label>
+  <PKC_Gigalith.lifeStages.0.label>Baby Gigalith</PKC_Gigalith.lifeStages.0.label>
+  <PKC_Woobat.label>Woobat</PKC_Woobat.label>
+  <PKC_Woobat.lifeStages.0.label>Baby Woobat</PKC_Woobat.lifeStages.0.label>
+  <PKC_Swoobat.label>Swoobat</PKC_Swoobat.label>
+  <PKC_Swoobat.lifeStages.0.label>Baby Swoobat</PKC_Swoobat.lifeStages.0.label>
+  <PKC_Drilbur.label>Drilbur</PKC_Drilbur.label>
+  <PKC_Drilbur.lifeStages.0.label>Baby Drilbur</PKC_Drilbur.lifeStages.0.label>
+  <PKC_Excadrill.label>Excadrill</PKC_Excadrill.label>
+  <PKC_Excadrill.lifeStages.0.label>Baby Excadrill</PKC_Excadrill.lifeStages.0.label>
+  <PKC_Audino.label>Audino</PKC_Audino.label>
+  <PKC_Audino.lifeStages.0.label>Baby Audino</PKC_Audino.lifeStages.0.label>
+  <PKC_Timburr.label>Timburr</PKC_Timburr.label>
+  <PKC_Timburr.lifeStages.0.label>Baby Timburr</PKC_Timburr.lifeStages.0.label>
+  <PKC_Gurdurr.label>Gurdurr</PKC_Gurdurr.label>
+  <PKC_Gurdurr.lifeStages.0.label>Baby Gurdurr</PKC_Gurdurr.lifeStages.0.label>
+  <PKC_Conkeldurr.label>Conkeldurr</PKC_Conkeldurr.label>
+  <PKC_Conkeldurr.lifeStages.0.label>Baby Conkeldurr</PKC_Conkeldurr.lifeStages.0.label>
+  <PKC_Tympole.label>Tympole</PKC_Tympole.label>
+  <PKC_Tympole.lifeStages.0.label>Baby Tympole</PKC_Tympole.lifeStages.0.label>
+  <PKC_Palpitoad.label>Palpitoad</PKC_Palpitoad.label>
+  <PKC_Palpitoad.lifeStages.0.label>Baby Palpitoad</PKC_Palpitoad.lifeStages.0.label>
+  <PKC_Seismitoad.label>Seismitoad</PKC_Seismitoad.label>
+  <PKC_Seismitoad.lifeStages.0.label>Baby Seismitoad</PKC_Seismitoad.lifeStages.0.label>
+  <PKC_Throh.label>Throh</PKC_Throh.label>
+  <PKC_Throh.lifeStages.0.label>Baby Throh</PKC_Throh.lifeStages.0.label>
+  <PKC_Sawk.label>Sawk</PKC_Sawk.label>
+  <PKC_Sawk.lifeStages.0.label>Baby Sawk</PKC_Sawk.lifeStages.0.label>
+  <PKC_Sewaddle.label>Sewaddle</PKC_Sewaddle.label>
+  <PKC_Sewaddle.lifeStages.0.label>Baby Sewaddle</PKC_Sewaddle.lifeStages.0.label>
+  <PKC_Swadloon.label>Swadloon</PKC_Swadloon.label>
+  <PKC_Swadloon.lifeStages.0.label>Baby Swadloon</PKC_Swadloon.lifeStages.0.label>
+  <PKC_Leavanny.label>Leavanny</PKC_Leavanny.label>
+  <PKC_Leavanny.lifeStages.0.label>Baby Leavanny</PKC_Leavanny.lifeStages.0.label>
+  <PKC_Venipede.label>Venipede</PKC_Venipede.label>
+  <PKC_Venipede.lifeStages.0.label>Baby Venipede</PKC_Venipede.lifeStages.0.label>
+  <PKC_Whirlipede.label>Whirlipede</PKC_Whirlipede.label>
+  <PKC_Whirlipede.lifeStages.0.label>Baby Whirlipede</PKC_Whirlipede.lifeStages.0.label>
+  <PKC_Scolipede.label>Scolipede</PKC_Scolipede.label>
+  <PKC_Scolipede.lifeStages.0.label>Baby Scolipede</PKC_Scolipede.lifeStages.0.label>
+  <PKC_Cottonee.label>Cottonee</PKC_Cottonee.label>
+  <PKC_Cottonee.lifeStages.0.label>Baby Cottonee</PKC_Cottonee.lifeStages.0.label>
+  <PKC_Whimsicott.label>Whimsicott</PKC_Whimsicott.label>
+  <PKC_Whimsicott.lifeStages.0.label>Baby Whimsicott</PKC_Whimsicott.lifeStages.0.label>
+  <PKC_Petilil.label>Petilil</PKC_Petilil.label>
+  <PKC_Petilil.lifeStages.0.label>Baby Petilil</PKC_Petilil.lifeStages.0.label>
+  <PKC_Lilligant.label>Lilligant</PKC_Lilligant.label>
+  <PKC_Lilligant.lifeStages.0.label>Baby Lilligant</PKC_Lilligant.lifeStages.0.label>
+  <PKC_Basculin.label>Basculin</PKC_Basculin.label>
+  <PKC_Basculin.lifeStages.0.label>Baby Basculin</PKC_Basculin.lifeStages.0.label>
+  <PKC_Sandile.label>Sandile</PKC_Sandile.label>
+  <PKC_Sandile.lifeStages.0.label>Baby Sandile</PKC_Sandile.lifeStages.0.label>
+  <PKC_Krokorok.label>Krokorok</PKC_Krokorok.label>
+  <PKC_Krokorok.lifeStages.0.label>Baby Krokorok</PKC_Krokorok.lifeStages.0.label>
+  <PKC_Krookodile.label>Krookodile</PKC_Krookodile.label>
+  <PKC_Krookodile.lifeStages.0.label>Baby Krookodile</PKC_Krookodile.lifeStages.0.label>
+  <PKC_Darumaka.label>Darumaka</PKC_Darumaka.label>
+  <PKC_Darumaka.lifeStages.0.label>Baby Darumaka</PKC_Darumaka.lifeStages.0.label>
+  <PKC_Darmanitan.label>Darmanitan</PKC_Darmanitan.label>
+  <PKC_Darmanitan.lifeStages.0.label>Baby Darmanitan</PKC_Darmanitan.lifeStages.0.label>
+  <PKC_Maractus.label>Maractus</PKC_Maractus.label>
+  <PKC_Maractus.lifeStages.0.label>Baby Maractus</PKC_Maractus.lifeStages.0.label>
+  <PKC_Dwebble.label>Dwebble</PKC_Dwebble.label>
+  <PKC_Dwebble.lifeStages.0.label>Baby Dwebble</PKC_Dwebble.lifeStages.0.label>
+  <PKC_Crustle.label>Crustle</PKC_Crustle.label>
+  <PKC_Crustle.lifeStages.0.label>Baby Crustle</PKC_Crustle.lifeStages.0.label>
+  <PKC_Scraggy.label>Scraggy</PKC_Scraggy.label>
+  <PKC_Scraggy.lifeStages.0.label>Baby Scraggy</PKC_Scraggy.lifeStages.0.label>
+  <PKC_Scrafty.label>Scrafty</PKC_Scrafty.label>
+  <PKC_Scrafty.lifeStages.0.label>Baby Scrafty</PKC_Scrafty.lifeStages.0.label>
+  <PKC_Sigilyph.label>Sigilyph</PKC_Sigilyph.label>
+  <PKC_Sigilyph.lifeStages.0.label>Baby Sigilyph</PKC_Sigilyph.lifeStages.0.label>
+  <PKC_Yamask.label>Yamask</PKC_Yamask.label>
+  <PKC_Yamask.lifeStages.0.label>Baby Yamask</PKC_Yamask.lifeStages.0.label>
+  <PKC_Cofagrigus.label>Cofagrigus</PKC_Cofagrigus.label>
+  <PKC_Cofagrigus.lifeStages.0.label>Baby Cofagrigus</PKC_Cofagrigus.lifeStages.0.label>
+  <PKC_Tirtouga.label>Tirtouga</PKC_Tirtouga.label>
+  <PKC_Tirtouga.lifeStages.0.label>Baby Tirtouga</PKC_Tirtouga.lifeStages.0.label>
+  <PKC_Carracosta.label>Carracosta</PKC_Carracosta.label>
+  <PKC_Carracosta.lifeStages.0.label>Baby Carracosta</PKC_Carracosta.lifeStages.0.label>
+  <PKC_Archen.label>Archen</PKC_Archen.label>
+  <PKC_Archen.lifeStages.0.label>Baby Archen</PKC_Archen.lifeStages.0.label>
+  <PKC_Archeops.label>Archeops</PKC_Archeops.label>
+  <PKC_Archeops.lifeStages.0.label>Baby Archeops</PKC_Archeops.lifeStages.0.label>
+  <PKC_Trubbish.label>Trubbish</PKC_Trubbish.label>
+  <PKC_Trubbish.lifeStages.0.label>Baby Trubbish</PKC_Trubbish.lifeStages.0.label>
+  <PKC_Garbodor.label>Garbodor</PKC_Garbodor.label>
+  <PKC_Garbodor.lifeStages.0.label>Baby Garbodor</PKC_Garbodor.lifeStages.0.label>
+  <PKC_Zorua.label>Zorua</PKC_Zorua.label>
+  <PKC_Zorua.lifeStages.0.label>Baby Zorua</PKC_Zorua.lifeStages.0.label>
+  <PKC_Zoroark.label>Zoroark</PKC_Zoroark.label>
+  <PKC_Zoroark.lifeStages.0.label>Baby Zoroark</PKC_Zoroark.lifeStages.0.label>
+  <PKC_Minccino.label>Minccino</PKC_Minccino.label>
+  <PKC_Minccino.lifeStages.0.label>Baby Minccino</PKC_Minccino.lifeStages.0.label>
+  <PKC_Cinccino.label>Cinccino</PKC_Cinccino.label>
+  <PKC_Cinccino.lifeStages.0.label>Baby Cinccino</PKC_Cinccino.lifeStages.0.label>
+  <PKC_Gothita.label>Gothita</PKC_Gothita.label>
+  <PKC_Gothita.lifeStages.0.label>Baby Gothita</PKC_Gothita.lifeStages.0.label>
+  <PKC_Gothorita.label>Gothorita</PKC_Gothorita.label>
+  <PKC_Gothorita.lifeStages.0.label>Baby Gothorita</PKC_Gothorita.lifeStages.0.label>
+  <PKC_Gothitelle.label>Gothitelle</PKC_Gothitelle.label>
+  <PKC_Gothitelle.lifeStages.0.label>Baby Gothitelle</PKC_Gothitelle.lifeStages.0.label>
+  <PKC_Solosis.label>Solosis</PKC_Solosis.label>
+  <PKC_Solosis.lifeStages.0.label>Baby Solosis</PKC_Solosis.lifeStages.0.label>
+  <PKC_Duosion.label>Duosion</PKC_Duosion.label>
+  <PKC_Duosion.lifeStages.0.label>Baby Duosion</PKC_Duosion.lifeStages.0.label>
+  <PKC_Reuniclus.label>Reuniclus</PKC_Reuniclus.label>
+  <PKC_Reuniclus.lifeStages.0.label>Baby Reuniclus</PKC_Reuniclus.lifeStages.0.label>
+  <PKC_Ducklett.label>Ducklett</PKC_Ducklett.label>
+  <PKC_Ducklett.lifeStages.0.label>Baby Ducklett</PKC_Ducklett.lifeStages.0.label>
+  <PKC_Swanna.label>Swanna</PKC_Swanna.label>
+  <PKC_Swanna.lifeStages.0.label>Baby Swanna</PKC_Swanna.lifeStages.0.label>
+  <PKC_Vanillite.label>Vanillite</PKC_Vanillite.label>
+  <PKC_Vanillite.lifeStages.0.label>Baby Vanillite</PKC_Vanillite.lifeStages.0.label>
+  <PKC_Vanillish.label>Vanillish</PKC_Vanillish.label>
+  <PKC_Vanillish.lifeStages.0.label>Baby Vanillish</PKC_Vanillish.lifeStages.0.label>
+  <PKC_Vanilluxe.label>Vanilluxe</PKC_Vanilluxe.label>
+  <PKC_Vanilluxe.lifeStages.0.label>Baby Vanilluxe</PKC_Vanilluxe.lifeStages.0.label>
+  <PKC_Deerling.label>Deerling</PKC_Deerling.label>
+  <PKC_Deerling.lifeStages.0.label>Baby Deerling</PKC_Deerling.lifeStages.0.label>
+  <PKC_Sawsbuck.label>Sawsbuck</PKC_Sawsbuck.label>
+  <PKC_Sawsbuck.lifeStages.0.label>Baby Sawsbuck</PKC_Sawsbuck.lifeStages.0.label>
+  <PKC_Emolga.label>Emolga</PKC_Emolga.label>
+  <PKC_Emolga.lifeStages.0.label>Baby Emolga</PKC_Emolga.lifeStages.0.label>
+  <PKC_Karrablast.label>Karrablast</PKC_Karrablast.label>
+  <PKC_Karrablast.lifeStages.0.label>Baby Karrablast</PKC_Karrablast.lifeStages.0.label>
+  <PKC_Escavalier.label>Escavalier</PKC_Escavalier.label>
+  <PKC_Escavalier.lifeStages.0.label>Baby Escavalier</PKC_Escavalier.lifeStages.0.label>
+  <PKC_Foongus.label>Foongus</PKC_Foongus.label>
+  <PKC_Foongus.lifeStages.0.label>Baby Foongus</PKC_Foongus.lifeStages.0.label>
+  <PKC_Amoonguss.label>Amoonguss</PKC_Amoonguss.label>
+  <PKC_Amoonguss.lifeStages.0.label>Baby Amoonguss</PKC_Amoonguss.lifeStages.0.label>
+  <PKC_Frillish.label>Frillish</PKC_Frillish.label>
+  <PKC_Frillish.lifeStages.0.label>Baby Frillish</PKC_Frillish.lifeStages.0.label>
+  <PKC_Jellicent.label>Jellicent</PKC_Jellicent.label>
+  <PKC_Jellicent.lifeStages.0.label>Baby Jellicent</PKC_Jellicent.lifeStages.0.label>
+  <PKC_Alomomola.label>Alomomola</PKC_Alomomola.label>
+  <PKC_Alomomola.lifeStages.0.label>Baby Alomomola</PKC_Alomomola.lifeStages.0.label>
+  <PKC_Joltik.label>Joltik</PKC_Joltik.label>
+  <PKC_Joltik.lifeStages.0.label>Baby Joltik</PKC_Joltik.lifeStages.0.label>
+  <PKC_Galvantula.label>Galvantula</PKC_Galvantula.label>
+  <PKC_Galvantula.lifeStages.0.label>Baby Galvantula</PKC_Galvantula.lifeStages.0.label>
+  <PKC_Ferroseed.label>Ferroseed</PKC_Ferroseed.label>
+  <PKC_Ferroseed.lifeStages.0.label>Baby Ferroseed</PKC_Ferroseed.lifeStages.0.label>
+  <PKC_Ferrothorn.label>Ferrothorn</PKC_Ferrothorn.label>
+  <PKC_Ferrothorn.lifeStages.0.label>Baby Ferrothorn</PKC_Ferrothorn.lifeStages.0.label>
+  <PKC_Klink.label>Klink</PKC_Klink.label>
+  <PKC_Klink.lifeStages.0.label>Baby Klink</PKC_Klink.lifeStages.0.label>
+  <PKC_Klang.label>Klang</PKC_Klang.label>
+  <PKC_Klang.lifeStages.0.label>Baby Klang</PKC_Klang.lifeStages.0.label>
+  <PKC_Klinklang.label>Klinklang</PKC_Klinklang.label>
+  <PKC_Klinklang.lifeStages.0.label>Baby Klinklang</PKC_Klinklang.lifeStages.0.label>
+  <PKC_Tynamo.label>Tynamo</PKC_Tynamo.label>
+  <PKC_Tynamo.lifeStages.0.label>Baby Tynamo</PKC_Tynamo.lifeStages.0.label>
+  <PKC_Eelektrik.label>Eelektrik</PKC_Eelektrik.label>
+  <PKC_Eelektrik.lifeStages.0.label>Baby Eelektrik</PKC_Eelektrik.lifeStages.0.label>
+  <PKC_Eelektross.label>Eelektross</PKC_Eelektross.label>
+  <PKC_Eelektross.lifeStages.0.label>Baby Eelektross</PKC_Eelektross.lifeStages.0.label>
+  <PKC_Elgyem.label>Elgyem</PKC_Elgyem.label>
+  <PKC_Elgyem.lifeStages.0.label>Baby Elgyem</PKC_Elgyem.lifeStages.0.label>
+  <PKC_Beheeyem.label>Beheeyem</PKC_Beheeyem.label>
+  <PKC_Beheeyem.lifeStages.0.label>Baby Beheeyem</PKC_Beheeyem.lifeStages.0.label>
+  <PKC_Litwick.label>Litwick</PKC_Litwick.label>
+  <PKC_Litwick.lifeStages.0.label>Baby Litwick</PKC_Litwick.lifeStages.0.label>
+  <PKC_Lampent.label>Lampent</PKC_Lampent.label>
+  <PKC_Lampent.lifeStages.0.label>Baby Lampent</PKC_Lampent.lifeStages.0.label>
+  <PKC_Chandelure.label>Chandelure</PKC_Chandelure.label>
+  <PKC_Chandelure.lifeStages.0.label>Baby Chandelure</PKC_Chandelure.lifeStages.0.label>
+  <PKC_Axew.label>Axew</PKC_Axew.label>
+  <PKC_Axew.lifeStages.0.label>Baby Axew</PKC_Axew.lifeStages.0.label>
+  <PKC_Fraxure.label>Fraxure</PKC_Fraxure.label>
+  <PKC_Fraxure.lifeStages.0.label>Baby Fraxure</PKC_Fraxure.lifeStages.0.label>
+  <PKC_Haxorus.label>Haxorus</PKC_Haxorus.label>
+  <PKC_Haxorus.lifeStages.0.label>Baby Haxorus</PKC_Haxorus.lifeStages.0.label>
+  <PKC_Cubchoo.label>Cubchoo</PKC_Cubchoo.label>
+  <PKC_Cubchoo.lifeStages.0.label>Baby Cubchoo</PKC_Cubchoo.lifeStages.0.label>
+  <PKC_Beartic.label>Beartic</PKC_Beartic.label>
+  <PKC_Beartic.lifeStages.0.label>Baby Beartic</PKC_Beartic.lifeStages.0.label>
+  <PKC_Cryogonal.label>Cryogonal</PKC_Cryogonal.label>
+  <PKC_Cryogonal.lifeStages.0.label>Baby Cryogonal</PKC_Cryogonal.lifeStages.0.label>
+  <PKC_Shelmet.label>Shelmet</PKC_Shelmet.label>
+  <PKC_Shelmet.lifeStages.0.label>Baby Shelmet</PKC_Shelmet.lifeStages.0.label>
+  <PKC_Accelgor.label>Accelgor</PKC_Accelgor.label>
+  <PKC_Accelgor.lifeStages.0.label>Baby Accelgor</PKC_Accelgor.lifeStages.0.label>
+  <PKC_Stunfisk.label>Stunfisk</PKC_Stunfisk.label>
+  <PKC_Stunfisk.lifeStages.0.label>Baby Stunfisk</PKC_Stunfisk.lifeStages.0.label>
+  <PKC_Mienfoo.label>Mienfoo</PKC_Mienfoo.label>
+  <PKC_Mienfoo.lifeStages.0.label>Baby Mienfoo</PKC_Mienfoo.lifeStages.0.label>
+  <PKC_Mienshao.label>Mienshao</PKC_Mienshao.label>
+  <PKC_Mienshao.lifeStages.0.label>Baby Mienshao</PKC_Mienshao.lifeStages.0.label>
+  <PKC_Druddigon.label>Druddigon</PKC_Druddigon.label>
+  <PKC_Druddigon.lifeStages.0.label>Baby Druddigon</PKC_Druddigon.lifeStages.0.label>
+  <PKC_Golett.label>Golett</PKC_Golett.label>
+  <PKC_Golett.lifeStages.0.label>Baby Golett</PKC_Golett.lifeStages.0.label>
+  <PKC_Golurk.label>Golurk</PKC_Golurk.label>
+  <PKC_Golurk.lifeStages.0.label>Baby Golurk</PKC_Golurk.lifeStages.0.label>
+  <PKC_Pawniard.label>Pawniard</PKC_Pawniard.label>
+  <PKC_Pawniard.lifeStages.0.label>Baby Pawniard</PKC_Pawniard.lifeStages.0.label>
+  <PKC_Bisharp.label>Bisharp</PKC_Bisharp.label>
+  <PKC_Bisharp.lifeStages.0.label>Baby Bisharp</PKC_Bisharp.lifeStages.0.label>
+  <PKC_Bouffalant.label>Bouffalant</PKC_Bouffalant.label>
+  <PKC_Bouffalant.lifeStages.0.label>Baby Bouffalant</PKC_Bouffalant.lifeStages.0.label>
+  <PKC_Rufflet.label>Rufflet</PKC_Rufflet.label>
+  <PKC_Rufflet.lifeStages.0.label>Baby Rufflet</PKC_Rufflet.lifeStages.0.label>
+  <PKC_Braviary.label>Braviary</PKC_Braviary.label>
+  <PKC_Braviary.lifeStages.0.label>Baby Braviary</PKC_Braviary.lifeStages.0.label>
+  <PKC_Vullaby.label>Vullaby</PKC_Vullaby.label>
+  <PKC_Vullaby.lifeStages.0.label>Baby Vullaby</PKC_Vullaby.lifeStages.0.label>
+  <PKC_Mandibuzz.label>Mandibuzz</PKC_Mandibuzz.label>
+  <PKC_Mandibuzz.lifeStages.0.label>Baby Mandibuzz</PKC_Mandibuzz.lifeStages.0.label>
+  <PKC_Heatmor.label>Heatmor</PKC_Heatmor.label>
+  <PKC_Heatmor.lifeStages.0.label>Baby Heatmor</PKC_Heatmor.lifeStages.0.label>
+  <PKC_Durant.label>Durant</PKC_Durant.label>
+  <PKC_Durant.lifeStages.0.label>Baby Durant</PKC_Durant.lifeStages.0.label>
+  <PKC_Deino.label>Deino</PKC_Deino.label>
+  <PKC_Deino.lifeStages.0.label>Baby Deino</PKC_Deino.lifeStages.0.label>
+  <PKC_Zweilous.label>Zweilous</PKC_Zweilous.label>
+  <PKC_Zweilous.lifeStages.0.label>Baby Zweilous</PKC_Zweilous.lifeStages.0.label>
+  <PKC_Hydreigon.label>Hydreigon</PKC_Hydreigon.label>
+  <PKC_Hydreigon.lifeStages.0.label>Baby Hydreigon</PKC_Hydreigon.lifeStages.0.label>
+  <PKC_Larvesta.label>Larvesta</PKC_Larvesta.label>
+  <PKC_Larvesta.lifeStages.0.label>Baby Larvesta</PKC_Larvesta.lifeStages.0.label>
+  <PKC_Volcarona.label>Volcarona</PKC_Volcarona.label>
+  <PKC_Volcarona.lifeStages.0.label>Baby Volcarona</PKC_Volcarona.lifeStages.0.label>
+  <PKC_Cobalion.label>Cobalion</PKC_Cobalion.label>
+  <PKC_Cobalion.lifeStages.0.label>Baby Cobalion</PKC_Cobalion.lifeStages.0.label>
+  <PKC_Terrakion.label>Terrakion</PKC_Terrakion.label>
+  <PKC_Terrakion.lifeStages.0.label>Baby Terrakion</PKC_Terrakion.lifeStages.0.label>
+  <PKC_Virizion.label>Virizion</PKC_Virizion.label>
+  <PKC_Virizion.lifeStages.0.label>Baby Virizion</PKC_Virizion.lifeStages.0.label>
+  <PKC_Tornadus.label>Tornadus</PKC_Tornadus.label>
+  <PKC_Tornadus.lifeStages.0.label>Baby Tornadus</PKC_Tornadus.lifeStages.0.label>
+  <PKC_Thundurus.label>Thundurus</PKC_Thundurus.label>
+  <PKC_Thundurus.lifeStages.0.label>Baby Thundurus</PKC_Thundurus.lifeStages.0.label>
+  <PKC_Reshiram.label>Reshiram</PKC_Reshiram.label>
+  <PKC_Reshiram.lifeStages.0.label>Baby Reshiram</PKC_Reshiram.lifeStages.0.label>
+  <PKC_Zekrom.label>Zekrom</PKC_Zekrom.label>
+  <PKC_Zekrom.lifeStages.0.label>Baby Zekrom</PKC_Zekrom.lifeStages.0.label>
+  <PKC_Landorus.label>Landorus</PKC_Landorus.label>
+  <PKC_Landorus.lifeStages.0.label>Baby Landorus</PKC_Landorus.lifeStages.0.label>
+  <PKC_Kyurem.label>Kyurem</PKC_Kyurem.label>
+  <PKC_Kyurem.lifeStages.0.label>Baby Kyurem</PKC_Kyurem.lifeStages.0.label>
+  <PKC_Keldeo.label>Keldeo</PKC_Keldeo.label>
+  <PKC_Keldeo.lifeStages.0.label>Baby Keldeo</PKC_Keldeo.lifeStages.0.label>
+  <PKC_Meloetta.label>Meloetta</PKC_Meloetta.label>
+  <PKC_Meloetta.lifeStages.0.label>Baby Meloetta</PKC_Meloetta.lifeStages.0.label>
+  <PKC_Genesect.label>Genesect</PKC_Genesect.label>
+  <PKC_Genesect.lifeStages.0.label>Baby Genesect</PKC_Genesect.lifeStages.0.label>
+  <PKC_Chespin.label>Chespin</PKC_Chespin.label>
+  <PKC_Chespin.lifeStages.0.label>Baby Chespin</PKC_Chespin.lifeStages.0.label>
+  <PKC_Quilladin.label>Quilladin</PKC_Quilladin.label>
+  <PKC_Quilladin.lifeStages.0.label>Baby Quilladin</PKC_Quilladin.lifeStages.0.label>
+  <PKC_Chesnaught.label>Chesnaught</PKC_Chesnaught.label>
+  <PKC_Chesnaught.lifeStages.0.label>Baby Chesnaught</PKC_Chesnaught.lifeStages.0.label>
+  <PKC_Fennekin.label>Fennekin</PKC_Fennekin.label>
+  <PKC_Fennekin.lifeStages.0.label>Baby Fennekin</PKC_Fennekin.lifeStages.0.label>
+  <PKC_Braixen.label>Braixen</PKC_Braixen.label>
+  <PKC_Braixen.lifeStages.0.label>Baby Braixen</PKC_Braixen.lifeStages.0.label>
+  <PKC_Delphox.label>Delphox</PKC_Delphox.label>
+  <PKC_Delphox.lifeStages.0.label>Baby Delphox</PKC_Delphox.lifeStages.0.label>
+  <PKC_Froakie.label>Froakie</PKC_Froakie.label>
+  <PKC_Froakie.lifeStages.0.label>Baby Froakie</PKC_Froakie.lifeStages.0.label>
+  <PKC_Frogadier.label>Frogadier</PKC_Frogadier.label>
+  <PKC_Frogadier.lifeStages.0.label>Baby Frogadier</PKC_Frogadier.lifeStages.0.label>
+  <PKC_Greninja.label>Greninja</PKC_Greninja.label>
+  <PKC_Greninja.lifeStages.0.label>Baby Greninja</PKC_Greninja.lifeStages.0.label>
+  <PKC_Bunnelby.label>Bunnelby</PKC_Bunnelby.label>
+  <PKC_Bunnelby.lifeStages.0.label>Baby Bunnelby</PKC_Bunnelby.lifeStages.0.label>
+  <PKC_Diggersby.label>Diggersby</PKC_Diggersby.label>
+  <PKC_Diggersby.lifeStages.0.label>Baby Diggersby</PKC_Diggersby.lifeStages.0.label>
+  <PKC_Fletchling.label>Fletchling</PKC_Fletchling.label>
+  <PKC_Fletchling.lifeStages.0.label>Baby Fletchling</PKC_Fletchling.lifeStages.0.label>
+  <PKC_Fletchinder.label>Fletchinder</PKC_Fletchinder.label>
+  <PKC_Fletchinder.lifeStages.0.label>Baby Fletchinder</PKC_Fletchinder.lifeStages.0.label>
+  <PKC_Talonflame.label>Talonflame</PKC_Talonflame.label>
+  <PKC_Talonflame.lifeStages.0.label>Baby Talonflame</PKC_Talonflame.lifeStages.0.label>
+  <PKC_Scatterbug.label>Scatterbug</PKC_Scatterbug.label>
+  <PKC_Scatterbug.lifeStages.0.label>Baby Scatterbug</PKC_Scatterbug.lifeStages.0.label>
+  <PKC_Spewpa.label>Spewpa</PKC_Spewpa.label>
+  <PKC_Spewpa.lifeStages.0.label>Baby Spewpa</PKC_Spewpa.lifeStages.0.label>
+  <PKC_Vivillon.label>Vivillon</PKC_Vivillon.label>
+  <PKC_Vivillon.lifeStages.0.label>Baby Vivillon</PKC_Vivillon.lifeStages.0.label>
+  <PKC_Litleo.label>Litleo</PKC_Litleo.label>
+  <PKC_Litleo.lifeStages.0.label>Baby Litleo</PKC_Litleo.lifeStages.0.label>
+  <PKC_Pyroar.label>Pyroar</PKC_Pyroar.label>
+  <PKC_Pyroar.lifeStages.0.label>Baby Pyroar</PKC_Pyroar.lifeStages.0.label>
+  <PKC_Flabebe.label>Flabébé</PKC_Flabebe.label>
+  <PKC_Flabebe.lifeStages.0.label>Baby Flabébé</PKC_Flabebe.lifeStages.0.label>
+  <PKC_Floette.label>Floette</PKC_Floette.label>
+  <PKC_Floette.lifeStages.0.label>Baby Floette</PKC_Floette.lifeStages.0.label>
+  <PKC_Florges.label>Florges</PKC_Florges.label>
+  <PKC_Florges.lifeStages.0.label>Baby Florges</PKC_Florges.lifeStages.0.label>
+  <PKC_Skiddo.label>Skiddo</PKC_Skiddo.label>
+  <PKC_Skiddo.lifeStages.0.label>Baby Skiddo</PKC_Skiddo.lifeStages.0.label>
+  <PKC_Gogoat.label>Gogoat</PKC_Gogoat.label>
+  <PKC_Gogoat.lifeStages.0.label>Baby Gogoat</PKC_Gogoat.lifeStages.0.label>
+  <PKC_Pancham.label>Pancham</PKC_Pancham.label>
+  <PKC_Pancham.lifeStages.0.label>Baby Pancham</PKC_Pancham.lifeStages.0.label>
+  <PKC_Pangoro.label>Pangoro</PKC_Pangoro.label>
+  <PKC_Pangoro.lifeStages.0.label>Baby Pangoro</PKC_Pangoro.lifeStages.0.label>
+  <PKC_Furfrou.label>Furfrou</PKC_Furfrou.label>
+  <PKC_Furfrou.lifeStages.0.label>Baby Furfrou</PKC_Furfrou.lifeStages.0.label>
+  <PKC_Espurr.label>Espurr</PKC_Espurr.label>
+  <PKC_Espurr.lifeStages.0.label>Baby Espurr</PKC_Espurr.lifeStages.0.label>
+  <PKC_Meowstic.label>Meowstic</PKC_Meowstic.label>
+  <PKC_Meowstic.lifeStages.0.label>Baby Meowstic</PKC_Meowstic.lifeStages.0.label>
+  <PKC_Honedge.label>Honedge</PKC_Honedge.label>
+  <PKC_Honedge.lifeStages.0.label>Baby Honedge</PKC_Honedge.lifeStages.0.label>
+  <PKC_Doublade.label>Doublade</PKC_Doublade.label>
+  <PKC_Doublade.lifeStages.0.label>Baby Doublade</PKC_Doublade.lifeStages.0.label>
+  <PKC_Aegislash.label>Aegislash</PKC_Aegislash.label>
+  <PKC_Aegislash.lifeStages.0.label>Baby Aegislash</PKC_Aegislash.lifeStages.0.label>
+  <PKC_Spritzee.label>Spritzee</PKC_Spritzee.label>
+  <PKC_Spritzee.lifeStages.0.label>Baby Spritzee</PKC_Spritzee.lifeStages.0.label>
+  <PKC_Aromatisse.label>Aromatisse</PKC_Aromatisse.label>
+  <PKC_Aromatisse.lifeStages.0.label>Baby Aromatisse</PKC_Aromatisse.lifeStages.0.label>
+  <PKC_Swirlix.label>Swirlix</PKC_Swirlix.label>
+  <PKC_Swirlix.lifeStages.0.label>Baby Swirlix</PKC_Swirlix.lifeStages.0.label>
+  <PKC_Slurpuff.label>Slurpuff</PKC_Slurpuff.label>
+  <PKC_Slurpuff.lifeStages.0.label>Baby Slurpuff</PKC_Slurpuff.lifeStages.0.label>
+  <PKC_Inkay.label>Inkay</PKC_Inkay.label>
+  <PKC_Inkay.lifeStages.0.label>Baby Inkay</PKC_Inkay.lifeStages.0.label>
+  <PKC_Malamar.label>Malamar</PKC_Malamar.label>
+  <PKC_Malamar.lifeStages.0.label>Baby Malamar</PKC_Malamar.lifeStages.0.label>
+  <PKC_Binacle.label>Binacle</PKC_Binacle.label>
+  <PKC_Binacle.lifeStages.0.label>Baby Binacle</PKC_Binacle.lifeStages.0.label>
+  <PKC_Barbaracle.label>Barbaracle</PKC_Barbaracle.label>
+  <PKC_Barbaracle.lifeStages.0.label>Baby Barbaracle</PKC_Barbaracle.lifeStages.0.label>
+  <PKC_Skrelp.label>Skrelp</PKC_Skrelp.label>
+  <PKC_Skrelp.lifeStages.0.label>Baby Skrelp</PKC_Skrelp.lifeStages.0.label>
+  <PKC_Dragalge.label>Dragalge</PKC_Dragalge.label>
+  <PKC_Dragalge.lifeStages.0.label>Baby Dragalge</PKC_Dragalge.lifeStages.0.label>
+  <PKC_Clauncher.label>Clauncher</PKC_Clauncher.label>
+  <PKC_Clauncher.lifeStages.0.label>Baby Clauncher</PKC_Clauncher.lifeStages.0.label>
+  <PKC_Clawitzer.label>Clawitzer</PKC_Clawitzer.label>
+  <PKC_Clawitzer.lifeStages.0.label>Baby Clawitzer</PKC_Clawitzer.lifeStages.0.label>
+  <PKC_Helioptile.label>Helioptile</PKC_Helioptile.label>
+  <PKC_Helioptile.lifeStages.0.label>Baby Helioptile</PKC_Helioptile.lifeStages.0.label>
+  <PKC_Heliolisk.label>Heliolisk</PKC_Heliolisk.label>
+  <PKC_Heliolisk.lifeStages.0.label>Baby Heliolisk</PKC_Heliolisk.lifeStages.0.label>
+  <PKC_Tyrunt.label>Tyrunt</PKC_Tyrunt.label>
+  <PKC_Tyrunt.lifeStages.0.label>Baby Tyrunt</PKC_Tyrunt.lifeStages.0.label>
+  <PKC_Tyrantrum.label>Tyrantrum</PKC_Tyrantrum.label>
+  <PKC_Tyrantrum.lifeStages.0.label>Baby Tyrantrum</PKC_Tyrantrum.lifeStages.0.label>
+  <PKC_Amaura.label>Amaura</PKC_Amaura.label>
+  <PKC_Amaura.lifeStages.0.label>Baby Amaura</PKC_Amaura.lifeStages.0.label>
+  <PKC_Aurorus.label>Aurorus</PKC_Aurorus.label>
+  <PKC_Aurorus.lifeStages.0.label>Baby Aurorus</PKC_Aurorus.lifeStages.0.label>
+  <PKC_Sylveon.label>Sylveon</PKC_Sylveon.label>
+  <PKC_Sylveon.lifeStages.0.label>Baby Sylveon</PKC_Sylveon.lifeStages.0.label>
+  <PKC_Hawlucha.label>Hawlucha</PKC_Hawlucha.label>
+  <PKC_Hawlucha.lifeStages.0.label>Baby Hawlucha</PKC_Hawlucha.lifeStages.0.label>
+  <PKC_Dedenne.label>Dedenne</PKC_Dedenne.label>
+  <PKC_Dedenne.lifeStages.0.label>Baby Dedenne</PKC_Dedenne.lifeStages.0.label>
+  <PKC_Carbink.label>Carbink</PKC_Carbink.label>
+  <PKC_Carbink.lifeStages.0.label>Baby Carbink</PKC_Carbink.lifeStages.0.label>
+  <PKC_Goomy.label>Goomy</PKC_Goomy.label>
+  <PKC_Goomy.lifeStages.0.label>Baby Goomy</PKC_Goomy.lifeStages.0.label>
+  <PKC_Sliggoo.label>Sliggoo</PKC_Sliggoo.label>
+  <PKC_Sliggoo.lifeStages.0.label>Baby Sliggoo</PKC_Sliggoo.lifeStages.0.label>
+  <PKC_Goodra.label>Goodra</PKC_Goodra.label>
+  <PKC_Goodra.lifeStages.0.label>Baby Goodra</PKC_Goodra.lifeStages.0.label>
+  <PKC_Klefki.label>Klefki</PKC_Klefki.label>
+  <PKC_Klefki.lifeStages.0.label>Baby Klefki</PKC_Klefki.lifeStages.0.label>
+  <PKC_Phantump.label>Phantump</PKC_Phantump.label>
+  <PKC_Phantump.lifeStages.0.label>Baby Phantump</PKC_Phantump.lifeStages.0.label>
+  <PKC_Trevenant.label>Trevenant</PKC_Trevenant.label>
+  <PKC_Trevenant.lifeStages.0.label>Baby Trevenant</PKC_Trevenant.lifeStages.0.label>
+  <PKC_Pumpkaboo.label>Pumpkaboo</PKC_Pumpkaboo.label>
+  <PKC_Pumpkaboo.lifeStages.0.label>Baby Pumpkaboo</PKC_Pumpkaboo.lifeStages.0.label>
+  <PKC_Gourgeist.label>Gourgeist</PKC_Gourgeist.label>
+  <PKC_Gourgeist.lifeStages.0.label>Baby Gourgeist</PKC_Gourgeist.lifeStages.0.label>
+  <PKC_Bergmite.label>Bergmite</PKC_Bergmite.label>
+  <PKC_Bergmite.lifeStages.0.label>Baby Bergmite</PKC_Bergmite.lifeStages.0.label>
+  <PKC_Avalugg.label>Avalugg</PKC_Avalugg.label>
+  <PKC_Avalugg.lifeStages.0.label>Baby Avalugg</PKC_Avalugg.lifeStages.0.label>
+  <PKC_Noibat.label>Noibat</PKC_Noibat.label>
+  <PKC_Noibat.lifeStages.0.label>Baby Noibat</PKC_Noibat.lifeStages.0.label>
+  <PKC_Noivern.label>Noivern</PKC_Noivern.label>
+  <PKC_Noivern.lifeStages.0.label>Baby Noivern</PKC_Noivern.lifeStages.0.label>
+  <PKC_Xerneas.label>Xerneas</PKC_Xerneas.label>
+  <PKC_Xerneas.lifeStages.0.label>Baby Xerneas</PKC_Xerneas.lifeStages.0.label>
+  <PKC_Yveltal.label>Yveltal</PKC_Yveltal.label>
+  <PKC_Yveltal.lifeStages.0.label>Baby Yveltal</PKC_Yveltal.lifeStages.0.label>
+  <PKC_Zygarde.label>Zygarde</PKC_Zygarde.label>
+  <PKC_Zygarde.lifeStages.0.label>Baby Zygarde</PKC_Zygarde.lifeStages.0.label>
+  <PKC_Diancie.label>Diancie</PKC_Diancie.label>
+  <PKC_Diancie.lifeStages.0.label>Baby Diancie</PKC_Diancie.lifeStages.0.label>
+  <PKC_Hoopa.label>Hoopa</PKC_Hoopa.label>
+  <PKC_Hoopa.lifeStages.0.label>Baby Hoopa</PKC_Hoopa.lifeStages.0.label>
+  <PKC_Volcanion.label>Volcanion</PKC_Volcanion.label>
+  <PKC_Volcanion.lifeStages.0.label>Baby Volcanion</PKC_Volcanion.lifeStages.0.label>
+</LanguageData>

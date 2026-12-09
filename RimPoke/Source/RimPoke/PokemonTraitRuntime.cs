@@ -218,7 +218,7 @@ namespace RimPoke
                 if (hit.Outcome == PokemonHitOutcome.Protected || hit.Outcome == PokemonHitOutcome.AbilityImmune) break;
                 if (i == hitCount && defender != null && defender.Spawned && hit.AccuracyPassed)
                 {
-                    MoteMaker.ThrowText(defender.Position.ToVector3Shifted(), defender.Map, "亲子爱·二段追击!", new Color(1.0f, 0.80f, 0.45f), 2.0f);
+                    PKC_UI.ThrowText(defender.Position.ToVector3Shifted(), defender.Map, "亲子爱·二段追击!", new Color(1.0f, 0.80f, 0.45f), 2.0f);
                 }
             }
             return summary;
@@ -329,14 +329,14 @@ namespace RimPoke
             {
                 if (showFlinchText && target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
                 {
-                    MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "精神力·免疫畏缩!", new Color(0.72f, 0.90f, 1.0f), 1.9f);
+                    PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, "精神力·免疫畏缩!", new Color(0.72f, 0.90f, 1.0f), 1.9f);
                 }
                 return false;
             }
             target.stances.stagger.StaggerFor(ticks);
             if (showFlinchText && target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
             {
-                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "畏缩硬直!", new Color(1.0f, 0.85f, 0.45f), 2.0f);
+                PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, "畏缩硬直!", new Color(1.0f, 0.85f, 0.45f), 2.0f);
             }
             if (ab == "不屈之心" && cp != null && Find.TickManager != null)
             {
@@ -347,7 +347,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(target, "PKC_SpeedUp");
                     if (target.Spawned && target.Map != null && target.Position.InBounds(target.Map))
                     {
-                        MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "不屈之心·速度跃升!", new Color(0.55f, 0.95f, 1.0f), 2.1f);
+                        PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, "不屈之心·速度跃升!", new Color(0.55f, 0.95f, 1.0f), 2.1f);
                     }
                 }
             }
@@ -367,7 +367,7 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SwordsDanceBuff");
                 if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
                 {
-                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "正义之心·攻击提升!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "正义之心·攻击提升!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
                 }
             }
             else if (defAb == "遇水凝固" && moveType == "水")
@@ -375,7 +375,7 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_IronDefenseBuff");
                 if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
                 {
-                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "遇水凝固·防御强化!", new Color(0.85f, 0.72f, 0.45f), 2.0f);
+                    PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "遇水凝固·防御强化!", new Color(0.85f, 0.72f, 0.45f), 2.0f);
                 }
             }
             else if (defAb == "蒸汽机" && (moveType == "火" || moveType == "水"))
@@ -383,7 +383,7 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
                 if (victim.Spawned && victim.Map != null && victim.Position.InBounds(victim.Map))
                 {
-                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "蒸汽机·极速增压!", new Color(1.0f, 0.72f, 0.42f), 2.0f);
+                    PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "蒸汽机·极速增压!", new Color(1.0f, 0.72f, 0.42f), 2.0f);
                 }
             }
             else if (defAb == "碎裂铠甲" && isPhysical && Find.TickManager != null)
@@ -435,7 +435,7 @@ namespace RimPoke
                 }
                 if (tookEffect && victim.Position.InBounds(victim.Map))
                 {
-                    MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "同步·异常传染!", new Color(0.88f, 0.62f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), victim.Map, "同步·异常传染!", new Color(0.88f, 0.62f, 1.0f), 2.1f);
                 }
             }
             finally
@@ -525,7 +525,7 @@ namespace RimPoke
             Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, boostPhysical ? "PKC_SwordsDanceBuff" : "PKC_SpAtkUp");
             if (pawn.Position.InBounds(map))
             {
-                MoteMaker.ThrowText(
+                PKC_UI.ThrowText(
                     pawn.Position.ToVector3Shifted(),
                     map,
                     boostPhysical ? "下载分析·物攻强化!" : "下载分析·特攻强化!",
@@ -592,7 +592,7 @@ namespace RimPoke
                 cp.tracedAbilityUntilTick = now + 2400;
                 if (pawn.Position.InBounds(map))
                 {
-                    MoteMaker.ThrowText(
+                    PKC_UI.ThrowText(
                         pawn.Position.ToVector3Shifted(),
                         map,
                         string.Format("复制·习得「{0}」!", bestAb),
@@ -611,7 +611,7 @@ namespace RimPoke
                 Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_SpAtkUp");
                 if (pawn.Position.InBounds(map))
                 {
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "复制·节奏临摹(特攻↑)!", new Color(0.78f, 0.65f, 1.0f), 2.0f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "复制·节奏临摹(特攻↑)!", new Color(0.78f, 0.65f, 1.0f), 2.0f);
                 }
             }
         }
@@ -792,7 +792,7 @@ namespace RimPoke
                         dcp.TriggerJoyAnim(0.45f);
                         if (dancer.Position.InBounds(map))
                         {
-                            MoteMaker.ThrowText(dancer.Position.ToVector3Shifted(), map, "舞者连锁·" + moveDef.label + "!", new Color(1.0f, 0.72f, 0.88f), 2.1f);
+                            PKC_UI.ThrowText(dancer.Position.ToVector3Shifted(), map, "舞者连锁·" + moveDef.label + "!", new Color(1.0f, 0.72f, 0.88f), 2.1f);
                         }
                         eff.Apply(echoTarget, echoTarget);
                     }
@@ -1739,7 +1739,7 @@ namespace RimPoke
                             defComp.nextSpicySprayTick = nowSp + 120;
                             if (attacker.Position.InBounds(map))
                             {
-                                MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, "辣椒喷发·灼辣反噬!", new Color(1.0f, 0.42f, 0.22f), 2.1f);
+                                PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), map, "辣椒喷发·灼辣反噬!", new Color(1.0f, 0.42f, 0.22f), 2.1f);
                             }
                         }
                     }
@@ -1757,7 +1757,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SwordsDanceBuff");
                     if (map != null && victim.Position.InBounds(map))
                     {
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "愤怒穴位·狂怒爆发!", new Color(1.0f, 0.35f, 0.30f), 2.1f);
+                        PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, "愤怒穴位·狂怒爆发!", new Color(1.0f, 0.35f, 0.30f), 2.1f);
                     }
                 }
                 else if (ab == "怒火冲天" && victim.health != null && victim.health.summaryHealth != null
@@ -1781,7 +1781,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_SpeedUp");
                     if (map != null && victim.Position.InBounds(map))
                     {
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, ab + "·疾撤脱身!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
+                        PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, ab + "·疾撤脱身!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
                     }
                 }
             }
@@ -1808,7 +1808,7 @@ namespace RimPoke
                         attacker.TakeDamage(burstDmg);
                         if (map != null && attacker.Spawned && attacker.Map == map && attacker.Position.InBounds(map))
                         {
-                            MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, ab + "·反爆重创!", new Color(1.0f, 0.50f, 0.32f), 2.1f);
+                            PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), map, ab + "·反爆重创!", new Color(1.0f, 0.50f, 0.32f), 2.1f);
                         }
                     }
                     finally
@@ -1827,7 +1827,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(victim, "PKC_PerishCurse", attacker);
                     if (map != null && victim.Spawned && victim.Position.InBounds(map))
                     {
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "灭亡之躯·共鸣诅咒!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
+                        PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, "灭亡之躯·共鸣诅咒!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
                     }
                 }
                 else if (ab == "毒满地" && Rand.Chance(0.35f))
@@ -1869,7 +1869,7 @@ namespace RimPoke
                         if (pick != null) pick.StartCooldown(360);
                         if (map != null && attacker.Position.InBounds(map))
                         {
-                            MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, "咒术之躯·封锁冷却!", new Color(0.80f, 0.52f, 0.95f), 2.0f);
+                            PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), map, "咒术之躯·封锁冷却!", new Color(0.80f, 0.52f, 0.95f), 2.0f);
                         }
                     }
                 }
@@ -1943,7 +1943,7 @@ namespace RimPoke
                     Projectile_PokemonMove.ApplyStatusByDefNameStatic(attacker, "PKC_SpeedUp");
                     if (attacker.Spawned && attacker.Map != null && attacker.Position.InBounds(attacker.Map))
                     {
-                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "牵绊变身·羁绊激荡!", new Color(0.45f, 0.85f, 1.0f), 2.1f);
+                        PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "牵绊变身·羁绊激荡!", new Color(0.45f, 0.85f, 1.0f), 2.1f);
                     }
                 }
             }
@@ -2054,7 +2054,7 @@ namespace RimPoke
                     cp.nextSlowStartResetTick = now + 2400;
                     if (pawn.Position.InBounds(map))
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "慢启动·战前预热...", new Color(0.85f, 0.85f, 0.60f), 1.8f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "慢启动·战前预热...", new Color(0.85f, 0.85f, 0.60f), 1.8f);
                     }
                 }
             }

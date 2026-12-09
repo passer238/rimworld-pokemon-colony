@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_FloorSlate.label>Frontier Bluestone Tile</PKC_FloorSlate.label>
+  <PKC_FloorSlate.description>The thick bluestone square tiles laid in the camp block on the edge of RimPoke are clean and durable, and walking on them is light and steady.</PKC_FloorSlate.description>
+  <PKC_FloorTerracotta.label>Camp Terracotta Tile</PKC_FloorTerracotta.label>
+  <PKC_FloorTerracotta.description>The warm-toned ceramic tiles imitated in the square in front of the Pokémon Center and Gym are warm and elegant, greatly improving the beauty of the camp.</PKC_FloorTerracotta.description>
+  <PKC_FloorSage.label>Forest Moss Stone Tile</PKC_FloorSage.label>
+  <PKC_FloorSage.description>The stone tiles of the island courtyard, dotted with fine moss, blend in seamlessly with the greenhouse and fruit orchard, making guests feel more comfortable.</PKC_FloorSage.description>
+  <PKC_FloorCampRoad.label>Camp Gravel Path</PKC_FloorCampRoad.label>
+  <PKC_FloorCampRoad.description>The compacted gravel gravel walkway at the port is extremely cheap to build and can speed up the passage of colonists and Pokémon to and from the camp.</PKC_FloorCampRoad.description>
+  <PKC_FloorPokeCenterTile.label>Pokémon Center Sterile Tile</PKC_FloorPokeCenterTile.label>
+  <PKC_FloorPokeCenterTile.description>The Pokémon Center's iconic bright white and light blue-edged clean floor tiles have excellent cleanliness bonus and high appearance. They are most suitable for laying in medical rooms, recovery chambers and research rooms.</PKC_FloorPokeCenterTile.description>
+  <PKC_FloorPokeCarpetRed.label>Poké Ball red velvet carpet</PKC_FloorPokeCarpetRed.label>
+  <PKC_FloorPokeCarpetRed.description>The high-end red velvet carpet is woven with gold trim and dark patterns of Poké Ball. It feels soft and warm when stepped on. When laid in bedrooms, living rooms and memorial exhibition halls, it can significantly enhance the luxury of the room.</PKC_FloorPokeCarpetRed.description>
+  <PKC_FloorArenaSand.label>Gym versus battlefield fine sand</PKC_FloorArenaSand.label>
+  <PKC_FloorArenaSand.description>The compacted golden gravel playing surface is painted with the white line markings of the regular Elf Battle Battlegrounds. It is wear-resistant and resistant to impact. It is very suitable for placement in training grounds, island gyms and outdoor arenas.</PKC_FloorArenaSand.description>
+  <PKC_FloorGalarStone.label>Galar carved ancient stone tiles</PKC_FloorGalarStone.label>
+  <PKC_FloorGalarStone.description>The dark charcoal bronze inlaid stone tiles inspired by the Galar Gate City and the Palace Gate Arena are solemn, elegant and absolutely fireproof, making the entire palace look like a champion.</PKC_FloorGalarStone.description>
+</LanguageData>

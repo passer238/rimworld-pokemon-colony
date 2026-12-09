@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Ab_Absorb.label>Absorb</PKC_Ab_Absorb.label>
+  <PKC_Ab_Absorb.description>[Grass-type | Special | Base Power 20 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_Absorb.description>
+  <PKC_Ab_Accelerock.label>Accelerock</PKC_Ab_Accelerock.label>
+  <PKC_Ab_Accelerock.description>[Rock-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_Accelerock.description>
+  <PKC_Ab_Acid.label>Acid</PKC_Ab_Acid.label>
+  <PKC_Ab_Acid.description>[Poison-type | Special | Base Power 40 | Accuracy 100%] Hits all enemies in the area. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_Acid.description>
+  <PKC_Ab_AcidArmor.label>Acid Armor</PKC_Ab_AcidArmor.label>
+  <PKC_Ab_AcidArmor.description>[Poison-type | Status] Targets the user. Raises Defense by 2 stages.</PKC_Ab_AcidArmor.description>
+  <PKC_Ab_AcidSpray.label>Acid Spray</PKC_Ab_AcidSpray.label>
+  <PKC_Ab_AcidSpray.description>[Poison-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. Lowers Sp. Def by 2 stages.</PKC_Ab_AcidSpray.description>
+  <PKC_Ab_Acrobatics.label>Acrobatics</PKC_Ab_Acrobatics.label>
+  <PKC_Ab_Acrobatics.description>[Flying-type | Physical | Base Power 55 | Accuracy 100%] Strikes a single target.</PKC_Ab_Acrobatics.description>
+  <PKC_Ab_Acupressure.label>Acupressure</PKC_Ab_Acupressure.label>
+  <PKC_Ab_Acupressure.description>[Normal-type | Status] Affects the target.</PKC_Ab_Acupressure.description>
+  <PKC_Ab_AerialAce.label>Aerial Ace</PKC_Ab_AerialAce.label>
+  <PKC_Ab_AerialAce.description>[Flying-type | Physical | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_AerialAce.description>
+  <PKC_Ab_Aeroblast.label>Aeroblast</PKC_Ab_Aeroblast.label>
+  <PKC_Ab_Aeroblast.description>[Flying-type | Special | Base Power 100 | Accuracy 95%] Strikes a single target.</PKC_Ab_Aeroblast.description>
+  <PKC_Ab_AfterYou.label>After You</PKC_Ab_AfterYou.label>
+  <PKC_Ab_AfterYou.description>[Normal-type | Status] Affects the target.</PKC_Ab_AfterYou.description>
+  <PKC_Ab_Agility.label>Agility</PKC_Ab_Agility.label>
+  <PKC_Ab_Agility.description>[Psychic-type | Status] Targets the user. Raises Speed by 2 stages.</PKC_Ab_Agility.description>
+  <PKC_Ab_AirCutter.label>Air Cutter</PKC_Ab_AirCutter.label>
+  <PKC_Ab_AirCutter.description>[Flying-type | Special | Base Power 60 | Accuracy 95%] Hits all enemies in the area.</PKC_Ab_AirCutter.description>
+  <PKC_Ab_AirSlash.label>Air Slash</PKC_Ab_AirSlash.label>
+  <PKC_Ab_AirSlash.description>[Flying-type | Special | Base Power 75 | Accuracy 95%] Strikes a single target.</PKC_Ab_AirSlash.description>
+  <PKC_Ab_AlluringVoice.label>Alluring Voice</PKC_Ab_AlluringVoice.label>
+  <PKC_Ab_AlluringVoice.description>[Fairy-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_AlluringVoice.description>
+  <PKC_Ab_AllySwitch.label>Ally Switch</PKC_Ab_AllySwitch.label>
+  <PKC_Ab_AllySwitch.description>[Psychic-type | Status] Targets the user. Priority +2.</PKC_Ab_AllySwitch.description>
+  <PKC_Ab_Amnesia.label>Amnesia</PKC_Ab_Amnesia.label>
+  <PKC_Ab_Amnesia.description>[Psychic-type | Status] Targets the user. Raises Sp. Def by 2 stages.</PKC_Ab_Amnesia.description>
+  <PKC_Ab_AnchorShot.label>Anchor Shot</PKC_Ab_AnchorShot.label>
+  <PKC_Ab_AnchorShot.description>[Steel-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_AnchorShot.description>
+  <PKC_Ab_AncientPower.label>Ancient Power</PKC_Ab_AncientPower.label>
+  <PKC_Ab_AncientPower.description>[Rock-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. Raises Attack by 1 stage and Defense by 1 stage and Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_AncientPower.description>
+  <PKC_Ab_AppleAcid.label>Apple Acid</PKC_Ab_AppleAcid.label>
+  <PKC_Ab_AppleAcid.description>[Grass-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Sp. Def by 1 stage.</PKC_Ab_AppleAcid.description>
+  <PKC_Ab_AquaCutter.label>Aqua Cutter</PKC_Ab_AquaCutter.label>
+  <PKC_Ab_AquaCutter.description>[Water-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_AquaCutter.description>
+  <PKC_Ab_AquaJet.label>Aqua Jet</PKC_Ab_AquaJet.label>
+  <PKC_Ab_AquaJet.description>[Water-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_AquaJet.description>
+  <PKC_Ab_AquaRing.label>Aqua Ring</PKC_Ab_AquaRing.label>
+  <PKC_Ab_AquaRing.description>[Water-type | Status] Targets the user.</PKC_Ab_AquaRing.description>
+  <PKC_Ab_AquaStep.label>Aqua Step</PKC_Ab_AquaStep.label>
+  <PKC_Ab_AquaStep.description>[Water-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_AquaStep.description>
+  <PKC_Ab_AquaTail.label>Aqua Tail</PKC_Ab_AquaTail.label>
+  <PKC_Ab_AquaTail.description>[Water-type | Physical | Base Power 90 | Accuracy 90%] Strikes a single target.</PKC_Ab_AquaTail.description>
+  <PKC_Ab_ArmorCannon.label>Armor Cannon</PKC_Ab_ArmorCannon.label>
+  <PKC_Ab_ArmorCannon.description>[Fire-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_ArmorCannon.description>
+  <PKC_Ab_ArmThrust.label>Arm Thrust</PKC_Ab_ArmThrust.label>
+  <PKC_Ab_ArmThrust.description>[Fighting-type | Physical | Base Power 15 | Accuracy 100%] Strikes a single target. Hits 2-5 times.</PKC_Ab_ArmThrust.description>
+  <PKC_Ab_Aromatherapy.label>Aromatherapy</PKC_Ab_Aromatherapy.label>
+  <PKC_Ab_Aromatherapy.description>[Grass-type | Status] Affects the whole battlefield.</PKC_Ab_Aromatherapy.description>
+  <PKC_Ab_AromaticMist.label>Aromatic Mist</PKC_Ab_AromaticMist.label>
+  <PKC_Ab_AromaticMist.description>[Fairy-type | Status] Affects the target. Raises Sp. Def by 1 stage.</PKC_Ab_AromaticMist.description>
+  <PKC_Ab_Assist.label>Assist</PKC_Ab_Assist.label>
+  <PKC_Ab_Assist.description>[Normal-type | Status] Targets the user.</PKC_Ab_Assist.description>
+  <PKC_Ab_Assurance.label>Assurance</PKC_Ab_Assurance.label>
+  <PKC_Ab_Assurance.description>[Dark-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Assurance.description>
+  <PKC_Ab_Astonish.label>Astonish</PKC_Ab_Astonish.label>
+  <PKC_Ab_Astonish.description>[Ghost-type | Physical | Base Power 30 | Accuracy 100%] Strikes a single target.</PKC_Ab_Astonish.description>
+  <PKC_Ab_AstralBarrage.label>Astral Barrage</PKC_Ab_AstralBarrage.label>
+  <PKC_Ab_AstralBarrage.description>[Ghost-type | Special | Base Power 120 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_AstralBarrage.description>
+  <PKC_Ab_AttackOrder.label>Attack Order</PKC_Ab_AttackOrder.label>
+  <PKC_Ab_AttackOrder.description>[Bug-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_AttackOrder.description>
+  <PKC_Ab_Attract.label>Attract</PKC_Ab_Attract.label>
+  <PKC_Ab_Attract.description>[Normal-type | Status] Affects the target.</PKC_Ab_Attract.description>
+  <PKC_Ab_AuraSphere.label>Aura Sphere</PKC_Ab_AuraSphere.label>
+  <PKC_Ab_AuraSphere.description>[Fighting-type | Special | Base Power 80 | Accuracy —] Strikes a single target.</PKC_Ab_AuraSphere.description>
+  <PKC_Ab_AuraWheel.label>Aura Wheel</PKC_Ab_AuraWheel.label>
+  <PKC_Ab_AuraWheel.description>[Electric-type | Physical | Base Power 110 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_AuraWheel.description>
+  <PKC_Ab_AuroraBeam.label>Aurora Beam</PKC_Ab_AuroraBeam.label>
+  <PKC_Ab_AuroraBeam.description>[Ice-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target. 10% chance to lower Attack by 1 stage.</PKC_Ab_AuroraBeam.description>
+  <PKC_Ab_AuroraVeil.label>Aurora Veil</PKC_Ab_AuroraVeil.label>
+  <PKC_Ab_AuroraVeil.description>[Ice-type | Status] Affects the whole battlefield.</PKC_Ab_AuroraVeil.description>
+  <PKC_Ab_Autotomize.label>Autotomize</PKC_Ab_Autotomize.label>
+  <PKC_Ab_Autotomize.description>[Steel-type | Status] Targets the user. Raises Speed by 2 stages.</PKC_Ab_Autotomize.description>
+  <PKC_Ab_Avalanche.label>Avalanche</PKC_Ab_Avalanche.label>
+  <PKC_Ab_Avalanche.description>[Ice-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. Priority -4.</PKC_Ab_Avalanche.description>
+  <PKC_Ab_AxeKick.label>Axe Kick</PKC_Ab_AxeKick.label>
+  <PKC_Ab_AxeKick.description>[Fighting-type | Physical | Base Power 120 | Accuracy 90%] Strikes a single target.</PKC_Ab_AxeKick.description>
+  <PKC_Ab_BabyDollEyes.label>Baby-Doll Eyes</PKC_Ab_BabyDollEyes.label>
+  <PKC_Ab_BabyDollEyes.description>[Fairy-type | Status] Affects the target. Lowers Attack by 1 stage. Priority +1.</PKC_Ab_BabyDollEyes.description>
+  <PKC_Ab_BaddyBad.label>Baddy Bad</PKC_Ab_BaddyBad.label>
+  <PKC_Ab_BaddyBad.description>[Dark-type | Special | Base Power 80 | Accuracy 95%] Strikes a single target. Raises Defense by 1 stage.</PKC_Ab_BaddyBad.description>
+  <PKC_Ab_BanefulBunker.label>Baneful Bunker</PKC_Ab_BanefulBunker.label>
+  <PKC_Ab_BanefulBunker.description>[Poison-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_BanefulBunker.description>
+  <PKC_Ab_BarbBarrage.label>Barb Barrage</PKC_Ab_BarbBarrage.label>
+  <PKC_Ab_BarbBarrage.description>[Poison-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. 50% chance to inflict poison.</PKC_Ab_BarbBarrage.description>
+  <PKC_Ab_Barrage.label>Barrage</PKC_Ab_Barrage.label>
+  <PKC_Ab_Barrage.description>[Normal-type | Physical | Base Power 20 | Accuracy 85%] Strikes a single target. Hits 2-5 times.</PKC_Ab_Barrage.description>
+  <PKC_Ab_Barrier.label>Barrier</PKC_Ab_Barrier.label>
+  <PKC_Ab_Barrier.description>[Psychic-type | Status] Targets the user. Raises Defense by 2 stages.</PKC_Ab_Barrier.description>
+  <PKC_Ab_BatonPass.label>Baton Pass</PKC_Ab_BatonPass.label>
+  <PKC_Ab_BatonPass.description>[Normal-type | Status] Targets the user.</PKC_Ab_BatonPass.description>
+  <PKC_Ab_BeakBlast.label>Beak Blast</PKC_Ab_BeakBlast.label>
+  <PKC_Ab_BeakBlast.description>[Flying-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target. Priority -3.</PKC_Ab_BeakBlast.description>
+  <PKC_Ab_BeatUp.label>Beat Up</PKC_Ab_BeatUp.label>
+  <PKC_Ab_BeatUp.description>[Dark-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_BeatUp.description>
+  <PKC_Ab_BehemothBash.label>Behemoth Bash</PKC_Ab_BehemothBash.label>
+  <PKC_Ab_BehemothBash.description>[Steel-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_BehemothBash.description>
+  <PKC_Ab_BehemothBlade.label>Behemoth Blade</PKC_Ab_BehemothBlade.label>
+  <PKC_Ab_BehemothBlade.description>[Steel-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_BehemothBlade.description>
+  <PKC_Ab_Belch.label>Belch</PKC_Ab_Belch.label>
+  <PKC_Ab_Belch.description>[Poison-type | Special | Base Power 120 | Accuracy 90%] Strikes a single target.</PKC_Ab_Belch.description>
+  <PKC_Ab_BellyDrum.label>Belly Drum</PKC_Ab_BellyDrum.label>
+  <PKC_Ab_BellyDrum.description>[Normal-type | Status] Targets the user.</PKC_Ab_BellyDrum.description>
+  <PKC_Ab_Bestow.label>Bestow</PKC_Ab_Bestow.label>
+  <PKC_Ab_Bestow.description>[Normal-type | Status] Affects the target.</PKC_Ab_Bestow.description>
+  <PKC_Ab_Bide.label>Bide</PKC_Ab_Bide.label>
+  <PKC_Ab_Bide.description>[Normal-type | Physical | Base Power — | Accuracy —] Targets the user. Priority +1.</PKC_Ab_Bide.description>
+  <PKC_Ab_Bind.label>Bind</PKC_Ab_Bind.label>
+  <PKC_Ab_Bind.description>[Normal-type | Physical | Base Power 15 | Accuracy 85%] Strikes a single target.</PKC_Ab_Bind.description>
+  <PKC_Ab_Bite.label>Bite</PKC_Ab_Bite.label>
+  <PKC_Ab_Bite.description>[Dark-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Bite.description>
+  <PKC_Ab_BitterBlade.label>Bitter Blade</PKC_Ab_BitterBlade.label>
+  <PKC_Ab_BitterBlade.description>[Fire-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_BitterBlade.description>
+  <PKC_Ab_BitterMalice.label>Bitter Malice</PKC_Ab_BitterMalice.label>
+  <PKC_Ab_BitterMalice.description>[Ghost-type | Special | Base Power 75 | Accuracy 100%] Strikes a single target. Lowers Attack by 1 stage.</PKC_Ab_BitterMalice.description>
+  <PKC_Ab_BlastBurn.label>Blast Burn</PKC_Ab_BlastBurn.label>
+  <PKC_Ab_BlastBurn.description>[Fire-type | Special | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_BlastBurn.description>
+  <PKC_Ab_BlazeKick.label>Blaze Kick</PKC_Ab_BlazeKick.label>
+  <PKC_Ab_BlazeKick.description>[Fire-type | Physical | Base Power 85 | Accuracy 90%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_BlazeKick.description>
+  <PKC_Ab_BlazingTorque.label>Blazing Torque</PKC_Ab_BlazingTorque.label>
+  <PKC_Ab_BlazingTorque.description>[Fire-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_BlazingTorque.description>
+  <PKC_Ab_BleakwindStorm.label>Bleakwind Storm</PKC_Ab_BleakwindStorm.label>
+  <PKC_Ab_BleakwindStorm.description>[Flying-type | Special | Base Power 100 | Accuracy 80%] Hits all enemies in the area. 30% chance to lower Speed by 1 stage.</PKC_Ab_BleakwindStorm.description>
+  <PKC_Ab_Blizzard.label>Blizzard</PKC_Ab_Blizzard.label>
+  <PKC_Ab_Blizzard.description>[Ice-type | Special | Base Power 110 | Accuracy 70%] Hits all enemies in the area. 10% chance to inflict freeze.</PKC_Ab_Blizzard.description>
+  <PKC_Ab_Block.label>Block</PKC_Ab_Block.label>
+  <PKC_Ab_Block.description>[Normal-type | Status] Affects the target.</PKC_Ab_Block.description>
+  <PKC_Ab_BloodMoon.label>Blood Moon</PKC_Ab_BloodMoon.label>
+  <PKC_Ab_BloodMoon.description>[Normal-type | Special | Base Power 140 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_BloodMoon.description>
+  <PKC_Ab_BlueFlare.label>Blue Flare</PKC_Ab_BlueFlare.label>
+  <PKC_Ab_BlueFlare.description>[Fire-type | Special | Base Power 130 | Accuracy 85%] Strikes a single target. 20% chance to inflict burn.</PKC_Ab_BlueFlare.description>
+  <PKC_Ab_BodyPress.label>Body Press</PKC_Ab_BodyPress.label>
+  <PKC_Ab_BodyPress.description>[Fighting-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_BodyPress.description>
+  <PKC_Ab_BodySlam.label>Body Slam</PKC_Ab_BodySlam.label>
+  <PKC_Ab_BodySlam.description>[Normal-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_BodySlam.description>
+  <PKC_Ab_BoltBeak.label>Bolt Beak</PKC_Ab_BoltBeak.label>
+  <PKC_Ab_BoltBeak.description>[Electric-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_BoltBeak.description>
+  <PKC_Ab_BoltStrike.label>Bolt Strike</PKC_Ab_BoltStrike.label>
+  <PKC_Ab_BoltStrike.description>[Electric-type | Physical | Base Power 130 | Accuracy 85%] Strikes a single target. 20% chance to inflict paralysis.</PKC_Ab_BoltStrike.description>
+  <PKC_Ab_BoneClub.label>Bone Club</PKC_Ab_BoneClub.label>
+  <PKC_Ab_BoneClub.description>[Ground-type | Physical | Base Power 65 | Accuracy 85%] Strikes a single target.</PKC_Ab_BoneClub.description>
+  <PKC_Ab_Bonemerang.label>Bonemerang</PKC_Ab_Bonemerang.label>
+  <PKC_Ab_Bonemerang.description>[Ground-type | Physical | Base Power 50 | Accuracy 90%] Strikes a single target. Hits 2 times.</PKC_Ab_Bonemerang.description>
+  <PKC_Ab_BoneRush.label>Bone Rush</PKC_Ab_BoneRush.label>
+  <PKC_Ab_BoneRush.description>[Ground-type | Physical | Base Power 25 | Accuracy 90%] Strikes a single target. Hits 2-5 times.</PKC_Ab_BoneRush.description>
+  <PKC_Ab_Boomburst.label>Boomburst</PKC_Ab_Boomburst.label>
+  <PKC_Ab_Boomburst.description>[Normal-type | Special | Base Power 140 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Boomburst.description>
+  <PKC_Ab_Bounce.label>Bounce</PKC_Ab_Bounce.label>
+  <PKC_Ab_Bounce.description>[Flying-type | Physical | Base Power 85 | Accuracy 85%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_Bounce.description>
+  <PKC_Ab_BouncyBubble.label>Bouncy Bubble</PKC_Ab_BouncyBubble.label>
+  <PKC_Ab_BouncyBubble.description>[Water-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_BouncyBubble.description>
+  <PKC_Ab_BranchPoke.label>Branch Poke</PKC_Ab_BranchPoke.label>
+  <PKC_Ab_BranchPoke.description>[Grass-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_BranchPoke.description>
+  <PKC_Ab_BraveBird.label>Brave Bird</PKC_Ab_BraveBird.label>
+  <PKC_Ab_BraveBird.description>[Flying-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage.</PKC_Ab_BraveBird.description>
+  <PKC_Ab_BreakingSwipe.label>Breaking Swipe</PKC_Ab_BreakingSwipe.label>
+  <PKC_Ab_BreakingSwipe.description>[Dragon-type | Physical | Base Power 60 | Accuracy 100%] Hits all enemies in the area. Lowers Attack by 1 stage.</PKC_Ab_BreakingSwipe.description>
+  <PKC_Ab_BrickBreak.label>Brick Break</PKC_Ab_BrickBreak.label>
+  <PKC_Ab_BrickBreak.description>[Fighting-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_BrickBreak.description>
+  <PKC_Ab_Brine.label>Brine</PKC_Ab_Brine.label>
+  <PKC_Ab_Brine.description>[Water-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Brine.description>
+  <PKC_Ab_BrutalSwing.label>Brutal Swing</PKC_Ab_BrutalSwing.label>
+  <PKC_Ab_BrutalSwing.description>[Dark-type | Physical | Base Power 60 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_BrutalSwing.description>
+  <PKC_Ab_Bubble.label>Bubble</PKC_Ab_Bubble.label>
+  <PKC_Ab_Bubble.description>[Water-type | Special | Base Power 40 | Accuracy 100%] Hits all enemies in the area. Lowers Speed by 1 stage.</PKC_Ab_Bubble.description>
+  <PKC_Ab_BubbleBeam.label>Bubble Beam</PKC_Ab_BubbleBeam.label>
+  <PKC_Ab_BubbleBeam.description>[Water-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target. 10% chance to lower Speed by 1 stage.</PKC_Ab_BubbleBeam.description>
+  <PKC_Ab_BugBite.label>Bug Bite</PKC_Ab_BugBite.label>
+  <PKC_Ab_BugBite.description>[Bug-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_BugBite.description>
+  <PKC_Ab_BugBuzz.label>Bug Buzz</PKC_Ab_BugBuzz.label>
+  <PKC_Ab_BugBuzz.description>[Bug-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_BugBuzz.description>
+  <PKC_Ab_BulkUp.label>Bulk Up</PKC_Ab_BulkUp.label>
+  <PKC_Ab_BulkUp.description>[Fighting-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage.</PKC_Ab_BulkUp.description>
+  <PKC_Ab_Bulldoze.label>Bulldoze</PKC_Ab_Bulldoze.label>
+  <PKC_Ab_Bulldoze.description>[Ground-type | Physical | Base Power 60 | Accuracy 100%] Hits all enemies in the area. Lowers Speed by 1 stage.</PKC_Ab_Bulldoze.description>
+  <PKC_Ab_BulletPunch.label>Bullet Punch</PKC_Ab_BulletPunch.label>
+  <PKC_Ab_BulletPunch.description>[Steel-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_BulletPunch.description>
+  <PKC_Ab_BulletSeed.label>Bullet Seed</PKC_Ab_BulletSeed.label>
+  <PKC_Ab_BulletSeed.description>[Grass-type | Physical | Base Power 25 | Accuracy 100%] Strikes a single target. Hits 2-5 times.</PKC_Ab_BulletSeed.description>
+  <PKC_Ab_BurningBulwark.label>Burning Bulwark</PKC_Ab_BurningBulwark.label>
+  <PKC_Ab_BurningBulwark.description>[Fire-type | Status] Targets the user. Priority +4.</PKC_Ab_BurningBulwark.description>
+  <PKC_Ab_BurningJealousy.label>Burning Jealousy</PKC_Ab_BurningJealousy.label>
+  <PKC_Ab_BurningJealousy.description>[Fire-type | Special | Base Power 70 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_BurningJealousy.description>
+  <PKC_Ab_BurnUp.label>Burn Up</PKC_Ab_BurnUp.label>
+  <PKC_Ab_BurnUp.description>[Fire-type | Special | Base Power 130 | Accuracy 100%] Strikes a single target.</PKC_Ab_BurnUp.description>
+  <PKC_Ab_BuzzyBuzz.label>Buzzy Buzz</PKC_Ab_BuzzyBuzz.label>
+  <PKC_Ab_BuzzyBuzz.description>[Electric-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. 100% chance to inflict paralysis.</PKC_Ab_BuzzyBuzz.description>
+  <PKC_Ab_CalmMind.label>Calm Mind</PKC_Ab_CalmMind.label>
+  <PKC_Ab_CalmMind.description>[Psychic-type | Status] Targets the user. Raises Sp. Atk by 1 stage and Sp. Def by 1 stage.</PKC_Ab_CalmMind.description>
+  <PKC_Ab_Camouflage.label>Camouflage</PKC_Ab_Camouflage.label>
+  <PKC_Ab_Camouflage.description>[Normal-type | Status] Targets the user.</PKC_Ab_Camouflage.description>
+  <PKC_Ab_Captivate.label>Captivate</PKC_Ab_Captivate.label>
+  <PKC_Ab_Captivate.description>[Normal-type | Status] Hits all enemies in the area. Lowers Sp. Atk by 2 stages.</PKC_Ab_Captivate.description>
+  <PKC_Ab_CeaselessEdge.label>Ceaseless Edge</PKC_Ab_CeaselessEdge.label>
+  <PKC_Ab_CeaselessEdge.description>[Dark-type | Physical | Base Power 65 | Accuracy 90%] Strikes a single target.</PKC_Ab_CeaselessEdge.description>
+  <PKC_Ab_Celebrate.label>Celebrate</PKC_Ab_Celebrate.label>
+  <PKC_Ab_Celebrate.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_Celebrate.description>
+  <PKC_Ab_Charge.label>Charge</PKC_Ab_Charge.label>
+  <PKC_Ab_Charge.description>[Electric-type | Status] Targets the user. Raises Sp. Def by 1 stage.</PKC_Ab_Charge.description>
+  <PKC_Ab_ChargeBeam.label>Charge Beam</PKC_Ab_ChargeBeam.label>
+  <PKC_Ab_ChargeBeam.description>[Electric-type | Special | Base Power 50 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 1 stage.</PKC_Ab_ChargeBeam.description>
+  <PKC_Ab_Charm.label>Charm</PKC_Ab_Charm.label>
+  <PKC_Ab_Charm.description>[Fairy-type | Status] Affects the target. Lowers Attack by 2 stages.</PKC_Ab_Charm.description>
+  <PKC_Ab_Chatter.label>Chatter</PKC_Ab_Chatter.label>
+  <PKC_Ab_Chatter.description>[Flying-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Chatter.description>
+  <PKC_Ab_ChillingWater.label>Chilling Water</PKC_Ab_ChillingWater.label>
+  <PKC_Ab_ChillingWater.description>[Water-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target. Lowers Attack by 1 stage.</PKC_Ab_ChillingWater.description>
+  <PKC_Ab_ChillyReception.label>Chilly Reception</PKC_Ab_ChillyReception.label>
+  <PKC_Ab_ChillyReception.description>[Ice-type | Status] Affects the whole battlefield. Changes the weather to snow.</PKC_Ab_ChillyReception.description>
+  <PKC_Ab_ChipAway.label>Chip Away</PKC_Ab_ChipAway.label>
+  <PKC_Ab_ChipAway.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_ChipAway.description>
+  <PKC_Ab_Chloroblast.label>Chloroblast</PKC_Ab_Chloroblast.label>
+  <PKC_Ab_Chloroblast.description>[Grass-type | Special | Base Power 150 | Accuracy 95%] Strikes a single target. The user takes 50% recoil damage.</PKC_Ab_Chloroblast.description>
+  <PKC_Ab_CircleThrow.label>Circle Throw</PKC_Ab_CircleThrow.label>
+  <PKC_Ab_CircleThrow.description>[Fighting-type | Physical | Base Power 60 | Accuracy 90%] Strikes a single target. Priority -6.</PKC_Ab_CircleThrow.description>
+  <PKC_Ab_Clamp.label>Clamp</PKC_Ab_Clamp.label>
+  <PKC_Ab_Clamp.description>[Water-type | Physical | Base Power 35 | Accuracy 85%] Strikes a single target.</PKC_Ab_Clamp.description>
+  <PKC_Ab_ClangingScales.label>Clanging Scales</PKC_Ab_ClangingScales.label>
+  <PKC_Ab_ClangingScales.description>[Dragon-type | Special | Base Power 110 | Accuracy 100%] Hits all enemies in the area. Lowers Defense by 1 stage.</PKC_Ab_ClangingScales.description>
+  <PKC_Ab_ClangorousSoul.label>Clangorous Soul</PKC_Ab_ClangorousSoul.label>
+  <PKC_Ab_ClangorousSoul.description>[Dragon-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage and Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_ClangorousSoul.description>
+  <PKC_Ab_ClearSmog.label>Clear Smog</PKC_Ab_ClearSmog.label>
+  <PKC_Ab_ClearSmog.description>[Poison-type | Special | Base Power 50 | Accuracy —] Strikes a single target.</PKC_Ab_ClearSmog.description>
+  <PKC_Ab_CloseCombat.label>Close Combat</PKC_Ab_CloseCombat.label>
+  <PKC_Ab_CloseCombat.description>[Fighting-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_CloseCombat.description>
+  <PKC_Ab_Coaching.label>Coaching</PKC_Ab_Coaching.label>
+  <PKC_Ab_Coaching.description>[Fighting-type | Status] Affects the target. Raises Attack by 1 stage and Defense by 1 stage.</PKC_Ab_Coaching.description>
+  <PKC_Ab_Coil.label>Coil</PKC_Ab_Coil.label>
+  <PKC_Ab_Coil.description>[Poison-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage.</PKC_Ab_Coil.description>
+  <PKC_Ab_CollisionCourse.label>Collision Course</PKC_Ab_CollisionCourse.label>
+  <PKC_Ab_CollisionCourse.description>[Fighting-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_CollisionCourse.description>
+  <PKC_Ab_CombatTorque.label>Combat Torque</PKC_Ab_CombatTorque.label>
+  <PKC_Ab_CombatTorque.description>[Fighting-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_CombatTorque.description>
+  <PKC_Ab_CometPunch.label>Comet Punch</PKC_Ab_CometPunch.label>
+  <PKC_Ab_CometPunch.description>[Normal-type | Physical | Base Power 18 | Accuracy 85%] Strikes a single target. Hits 2-5 times.</PKC_Ab_CometPunch.description>
+  <PKC_Ab_Comeuppance.label>Comeuppance</PKC_Ab_Comeuppance.label>
+  <PKC_Ab_Comeuppance.description>[Dark-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Comeuppance.description>
+  <PKC_Ab_Confide.label>Confide</PKC_Ab_Confide.label>
+  <PKC_Ab_Confide.description>[Normal-type | Status] Affects the target. Lowers Sp. Atk by 1 stage.</PKC_Ab_Confide.description>
+  <PKC_Ab_ConfuseRay.label>Confuse Ray</PKC_Ab_ConfuseRay.label>
+  <PKC_Ab_ConfuseRay.description>[Ghost-type | Status] Affects the target.</PKC_Ab_ConfuseRay.description>
+  <PKC_Ab_Confusion.label>Confusion</PKC_Ab_Confusion.label>
+  <PKC_Ab_Confusion.description>[Psychic-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_Confusion.description>
+  <PKC_Ab_Constrict.label>Constrict</PKC_Ab_Constrict.label>
+  <PKC_Ab_Constrict.description>[Normal-type | Physical | Base Power 10 | Accuracy 100%] Strikes a single target. 10% chance to lower Speed by 1 stage.</PKC_Ab_Constrict.description>
+  <PKC_Ab_Conversion.label>Conversion</PKC_Ab_Conversion.label>
+  <PKC_Ab_Conversion.description>[Normal-type | Status] Targets the user.</PKC_Ab_Conversion.description>
+  <PKC_Ab_Conversion2.label>Conversion 2</PKC_Ab_Conversion2.label>
+  <PKC_Ab_Conversion2.description>[Normal-type | Status] Affects the target.</PKC_Ab_Conversion2.description>
+  <PKC_Ab_Copycat.label>Copycat</PKC_Ab_Copycat.label>
+  <PKC_Ab_Copycat.description>[Normal-type | Status] Targets the user.</PKC_Ab_Copycat.description>
+  <PKC_Ab_CoreEnforcer.label>Core Enforcer</PKC_Ab_CoreEnforcer.label>
+  <PKC_Ab_CoreEnforcer.description>[Dragon-type | Special | Base Power 100 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_CoreEnforcer.description>
+  <PKC_Ab_CorrosiveGas.label>Corrosive Gas</PKC_Ab_CorrosiveGas.label>
+  <PKC_Ab_CorrosiveGas.description>[Poison-type | Status] Hits all enemies in the area. Lowers Defense by 1 stage.</PKC_Ab_CorrosiveGas.description>
+  <PKC_Ab_CosmicPower.label>Cosmic Power</PKC_Ab_CosmicPower.label>
+  <PKC_Ab_CosmicPower.description>[Psychic-type | Status] Targets the user. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_CosmicPower.description>
+  <PKC_Ab_CottonGuard.label>Cotton Guard</PKC_Ab_CottonGuard.label>
+  <PKC_Ab_CottonGuard.description>[Grass-type | Status] Targets the user. Raises Defense by 3 stages.</PKC_Ab_CottonGuard.description>
+  <PKC_Ab_CottonSpore.label>Cotton Spore</PKC_Ab_CottonSpore.label>
+  <PKC_Ab_CottonSpore.description>[Grass-type | Status] Hits all enemies in the area. Lowers Speed by 2 stages.</PKC_Ab_CottonSpore.description>
+  <PKC_Ab_Counter.label>Counter</PKC_Ab_Counter.label>
+  <PKC_Ab_Counter.description>[Fighting-type | Physical | Base Power — | Accuracy 100%] Strikes a single target. Priority -5.</PKC_Ab_Counter.description>
+  <PKC_Ab_CourtChange.label>Court Change</PKC_Ab_CourtChange.label>
+  <PKC_Ab_CourtChange.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_CourtChange.description>
+  <PKC_Ab_Covet.label>Covet</PKC_Ab_Covet.label>
+  <PKC_Ab_Covet.description>[Normal-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Covet.description>
+  <PKC_Ab_Crabhammer.label>Crabhammer</PKC_Ab_Crabhammer.label>
+  <PKC_Ab_Crabhammer.description>[Water-type | Physical | Base Power 100 | Accuracy 90%] Strikes a single target.</PKC_Ab_Crabhammer.description>
+  <PKC_Ab_CraftyShield.label>Crafty Shield</PKC_Ab_CraftyShield.label>
+  <PKC_Ab_CraftyShield.description>[Fairy-type | Status] Affects the whole battlefield. Priority +3.</PKC_Ab_CraftyShield.description>
+  <PKC_Ab_CrossChop.label>Cross Chop</PKC_Ab_CrossChop.label>
+  <PKC_Ab_CrossChop.description>[Fighting-type | Physical | Base Power 100 | Accuracy 80%] Strikes a single target.</PKC_Ab_CrossChop.description>
+  <PKC_Ab_CrossPoison.label>Cross Poison</PKC_Ab_CrossPoison.label>
+  <PKC_Ab_CrossPoison.description>[Poison-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target. 10% chance to inflict poison.</PKC_Ab_CrossPoison.description>
+  <PKC_Ab_Crunch.label>Crunch</PKC_Ab_Crunch.label>
+  <PKC_Ab_Crunch.description>[Dark-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. 20% chance to lower Defense by 1 stage.</PKC_Ab_Crunch.description>
+  <PKC_Ab_CrushClaw.label>Crush Claw</PKC_Ab_CrushClaw.label>
+  <PKC_Ab_CrushClaw.description>[Normal-type | Physical | Base Power 75 | Accuracy 95%] Strikes a single target. 50% chance to lower Defense by 1 stage.</PKC_Ab_CrushClaw.description>
+  <PKC_Ab_CrushGrip.label>Crush Grip</PKC_Ab_CrushGrip.label>
+  <PKC_Ab_CrushGrip.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_CrushGrip.description>
+  <PKC_Ab_Curse.label>Curse</PKC_Ab_Curse.label>
+  <PKC_Ab_Curse.description>[Ghost-type | Status] Affects the target. Raises Attack by 1 stage and Defense by 1 stage and Speed by 1 stage.</PKC_Ab_Curse.description>
+  <PKC_Ab_Cut.label>Cut</PKC_Ab_Cut.label>
+  <PKC_Ab_Cut.description>[Normal-type | Physical | Base Power 50 | Accuracy 95%] Strikes a single target.</PKC_Ab_Cut.description>
+  <PKC_Ab_DarkestLariat.label>Darkest Lariat</PKC_Ab_DarkestLariat.label>
+  <PKC_Ab_DarkestLariat.description>[Dark-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_DarkestLariat.description>
+  <PKC_Ab_DarkPulse.label>Dark Pulse</PKC_Ab_DarkPulse.label>
+  <PKC_Ab_DarkPulse.description>[Dark-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_DarkPulse.description>
+  <PKC_Ab_DarkVoid.label>Dark Void</PKC_Ab_DarkVoid.label>
+  <PKC_Ab_DarkVoid.description>[Dark-type | Status] Hits all enemies in the area. 100% chance to inflict sleep.</PKC_Ab_DarkVoid.description>
+  <PKC_Ab_DazzlingGleam.label>Dazzling Gleam</PKC_Ab_DazzlingGleam.label>
+  <PKC_Ab_DazzlingGleam.description>[Fairy-type | Special | Base Power 80 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_DazzlingGleam.description>
+  <PKC_Ab_Decorate.label>Decorate</PKC_Ab_Decorate.label>
+  <PKC_Ab_Decorate.description>[Fairy-type | Status] Affects the target. Raises Attack by 2 stages and Sp. Atk by 2 stages.</PKC_Ab_Decorate.description>
+  <PKC_Ab_DefendOrder.label>Defend Order</PKC_Ab_DefendOrder.label>
+  <PKC_Ab_DefendOrder.description>[Bug-type | Status] Targets the user. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_DefendOrder.description>
+  <PKC_Ab_DefenseCurl.label>Defense Curl</PKC_Ab_DefenseCurl.label>
+  <PKC_Ab_DefenseCurl.description>[Normal-type | Status] Targets the user. Raises Defense by 1 stage.</PKC_Ab_DefenseCurl.description>
+  <PKC_Ab_Defog.label>Defog</PKC_Ab_Defog.label>
+  <PKC_Ab_Defog.description>[Flying-type | Status] Affects the target.</PKC_Ab_Defog.description>
+  <PKC_Ab_DestinyBond.label>Destiny Bond</PKC_Ab_DestinyBond.label>
+  <PKC_Ab_DestinyBond.description>[Ghost-type | Status] Targets the user.</PKC_Ab_DestinyBond.description>
+  <PKC_Ab_Detect.label>Detect</PKC_Ab_Detect.label>
+  <PKC_Ab_Detect.description>[Fighting-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_Detect.description>
+  <PKC_Ab_DiamondStorm.label>Diamond Storm</PKC_Ab_DiamondStorm.label>
+  <PKC_Ab_DiamondStorm.description>[Rock-type | Physical | Base Power 100 | Accuracy 95%] Hits all enemies in the area. Raises Defense by 2 stages.</PKC_Ab_DiamondStorm.description>
+  <PKC_Ab_Dig.label>Dig</PKC_Ab_Dig.label>
+  <PKC_Ab_Dig.description>[Ground-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Dig.description>
+  <PKC_Ab_DireClaw.label>Dire Claw</PKC_Ab_DireClaw.label>
+  <PKC_Ab_DireClaw.description>[Poison-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_DireClaw.description>
+  <PKC_Ab_Disable.label>Disable</PKC_Ab_Disable.label>
+  <PKC_Ab_Disable.description>[Normal-type | Status] Affects the target.</PKC_Ab_Disable.description>
+  <PKC_Ab_DisarmingVoice.label>Disarming Voice</PKC_Ab_DisarmingVoice.label>
+  <PKC_Ab_DisarmingVoice.description>[Fairy-type | Special | Base Power 40 | Accuracy —] Hits all enemies in the area.</PKC_Ab_DisarmingVoice.description>
+  <PKC_Ab_Discharge.label>Discharge</PKC_Ab_Discharge.label>
+  <PKC_Ab_Discharge.description>[Electric-type | Special | Base Power 80 | Accuracy 100%] Hits all enemies in the area. 30% chance to inflict paralysis.</PKC_Ab_Discharge.description>
+  <PKC_Ab_Dive.label>Dive</PKC_Ab_Dive.label>
+  <PKC_Ab_Dive.description>[Water-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Dive.description>
+  <PKC_Ab_DizzyPunch.label>Dizzy Punch</PKC_Ab_DizzyPunch.label>
+  <PKC_Ab_DizzyPunch.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_DizzyPunch.description>
+  <PKC_Ab_Doodle.label>Doodle</PKC_Ab_Doodle.label>
+  <PKC_Ab_Doodle.description>[Normal-type | Status] Affects the target.</PKC_Ab_Doodle.description>
+  <PKC_Ab_DoomDesire.label>Doom Desire</PKC_Ab_DoomDesire.label>
+  <PKC_Ab_DoomDesire.description>[Steel-type | Special | Base Power 140 | Accuracy 100%] Strikes a single target.</PKC_Ab_DoomDesire.description>
+  <PKC_Ab_DoubleEdge.label>Double-Edge</PKC_Ab_DoubleEdge.label>
+  <PKC_Ab_DoubleEdge.description>[Normal-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage.</PKC_Ab_DoubleEdge.description>
+  <PKC_Ab_DoubleHit.label>Double Hit</PKC_Ab_DoubleHit.label>
+  <PKC_Ab_DoubleHit.description>[Normal-type | Physical | Base Power 35 | Accuracy 90%] Strikes a single target. Hits 2 times.</PKC_Ab_DoubleHit.description>
+  <PKC_Ab_DoubleIronBash.label>Double Iron Bash</PKC_Ab_DoubleIronBash.label>
+  <PKC_Ab_DoubleIronBash.description>[Steel-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. Hits 2 times.</PKC_Ab_DoubleIronBash.description>
+  <PKC_Ab_DoubleKick.label>Double Kick</PKC_Ab_DoubleKick.label>
+  <PKC_Ab_DoubleKick.description>[Fighting-type | Physical | Base Power 30 | Accuracy 100%] Strikes a single target. Hits 2 times.</PKC_Ab_DoubleKick.description>
+  <PKC_Ab_DoubleShock.label>Double Shock</PKC_Ab_DoubleShock.label>
+  <PKC_Ab_DoubleShock.description>[Electric-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_DoubleShock.description>
+  <PKC_Ab_DoubleSlap.label>Double Slap</PKC_Ab_DoubleSlap.label>
+  <PKC_Ab_DoubleSlap.description>[Normal-type | Physical | Base Power 15 | Accuracy 85%] Strikes a single target. Hits 2-5 times.</PKC_Ab_DoubleSlap.description>
+  <PKC_Ab_DoubleTeam.label>Double Team</PKC_Ab_DoubleTeam.label>
+  <PKC_Ab_DoubleTeam.description>[Normal-type | Status] Targets the user.</PKC_Ab_DoubleTeam.description>
+  <PKC_Ab_DracoMeteor.label>Draco Meteor</PKC_Ab_DracoMeteor.label>
+  <PKC_Ab_DracoMeteor.description>[Dragon-type | Special | Base Power 130 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 2 stages.</PKC_Ab_DracoMeteor.description>
+  <PKC_Ab_DragonAscent.label>Dragon Ascent</PKC_Ab_DragonAscent.label>
+  <PKC_Ab_DragonAscent.description>[Flying-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_DragonAscent.description>
+  <PKC_Ab_DragonBreath.label>Dragon Breath</PKC_Ab_DragonBreath.label>
+  <PKC_Ab_DragonBreath.description>[Dragon-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_DragonBreath.description>
+  <PKC_Ab_DragonCheer.label>Dragon Cheer</PKC_Ab_DragonCheer.label>
+  <PKC_Ab_DragonCheer.description>[Dragon-type | Status] Affects the target.</PKC_Ab_DragonCheer.description>
+  <PKC_Ab_DragonClaw.label>Dragon Claw</PKC_Ab_DragonClaw.label>
+  <PKC_Ab_DragonClaw.description>[Dragon-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_DragonClaw.description>
+  <PKC_Ab_DragonDance.label>Dragon Dance</PKC_Ab_DragonDance.label>
+  <PKC_Ab_DragonDance.description>[Dragon-type | Status] Targets the user. Raises Attack by 1 stage and Speed by 1 stage.</PKC_Ab_DragonDance.description>
+  <PKC_Ab_DragonDarts.label>Dragon Darts</PKC_Ab_DragonDarts.label>
+  <PKC_Ab_DragonDarts.description>[Dragon-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. Hits 2 times.</PKC_Ab_DragonDarts.description>
+  <PKC_Ab_DragonEnergy.label>Dragon Energy</PKC_Ab_DragonEnergy.label>
+  <PKC_Ab_DragonEnergy.description>[Dragon-type | Special | Base Power 150 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_DragonEnergy.description>
+  <PKC_Ab_DragonHammer.label>Dragon Hammer</PKC_Ab_DragonHammer.label>
+  <PKC_Ab_DragonHammer.description>[Dragon-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_DragonHammer.description>
+  <PKC_Ab_DragonPulse.label>Dragon Pulse</PKC_Ab_DragonPulse.label>
+  <PKC_Ab_DragonPulse.description>[Dragon-type | Special | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_DragonPulse.description>
+  <PKC_Ab_DragonRage.label>Dragon Rage</PKC_Ab_DragonRage.label>
+  <PKC_Ab_DragonRage.description>[Dragon-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_DragonRage.description>
+  <PKC_Ab_DragonRush.label>Dragon Rush</PKC_Ab_DragonRush.label>
+  <PKC_Ab_DragonRush.description>[Dragon-type | Physical | Base Power 100 | Accuracy 75%] Strikes a single target.</PKC_Ab_DragonRush.description>
+  <PKC_Ab_DragonTail.label>Dragon Tail</PKC_Ab_DragonTail.label>
+  <PKC_Ab_DragonTail.description>[Dragon-type | Physical | Base Power 60 | Accuracy 90%] Strikes a single target. Priority -6.</PKC_Ab_DragonTail.description>
+  <PKC_Ab_DrainingKiss.label>Draining Kiss</PKC_Ab_DrainingKiss.label>
+  <PKC_Ab_DrainingKiss.description>[Fairy-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target. Heals the user for 75% of the damage dealt.</PKC_Ab_DrainingKiss.description>
+  <PKC_Ab_DrainPunch.label>Drain Punch</PKC_Ab_DrainPunch.label>
+  <PKC_Ab_DrainPunch.description>[Fighting-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_DrainPunch.description>
+  <PKC_Ab_DreamEater.label>Dream Eater</PKC_Ab_DreamEater.label>
+  <PKC_Ab_DreamEater.description>[Psychic-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_DreamEater.description>
+  <PKC_Ab_DrillPeck.label>Drill Peck</PKC_Ab_DrillPeck.label>
+  <PKC_Ab_DrillPeck.description>[Flying-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_DrillPeck.description>
+  <PKC_Ab_DrillRun.label>Drill Run</PKC_Ab_DrillRun.label>
+  <PKC_Ab_DrillRun.description>[Ground-type | Physical | Base Power 80 | Accuracy 95%] Strikes a single target.</PKC_Ab_DrillRun.description>
+  <PKC_Ab_DrumBeating.label>Drum Beating</PKC_Ab_DrumBeating.label>
+  <PKC_Ab_DrumBeating.description>[Grass-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_DrumBeating.description>
+  <PKC_Ab_DualChop.label>Dual Chop</PKC_Ab_DualChop.label>
+  <PKC_Ab_DualChop.description>[Dragon-type | Physical | Base Power 40 | Accuracy 90%] Strikes a single target. Hits 2 times.</PKC_Ab_DualChop.description>
+  <PKC_Ab_DualWingbeat.label>Dual Wingbeat</PKC_Ab_DualWingbeat.label>
+  <PKC_Ab_DualWingbeat.description>[Flying-type | Physical | Base Power 40 | Accuracy 90%] Strikes a single target. Hits 2 times.</PKC_Ab_DualWingbeat.description>
+  <PKC_Ab_DynamaxCannon.label>Dynamax Cannon</PKC_Ab_DynamaxCannon.label>
+  <PKC_Ab_DynamaxCannon.description>[Dragon-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_DynamaxCannon.description>
+  <PKC_Ab_DynamicPunch.label>Dynamic Punch</PKC_Ab_DynamicPunch.label>
+  <PKC_Ab_DynamicPunch.description>[Fighting-type | Physical | Base Power 100 | Accuracy 50%] Strikes a single target.</PKC_Ab_DynamicPunch.description>
+  <PKC_Ab_EarthPower.label>Earth Power</PKC_Ab_EarthPower.label>
+  <PKC_Ab_EarthPower.description>[Ground-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_EarthPower.description>
+  <PKC_Ab_Earthquake.label>Earthquake</PKC_Ab_Earthquake.label>
+  <PKC_Ab_Earthquake.description>[Ground-type | Physical | Base Power 100 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Earthquake.description>
+  <PKC_Ab_EchoedVoice.label>Echoed Voice</PKC_Ab_EchoedVoice.label>
+  <PKC_Ab_EchoedVoice.description>[Normal-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_EchoedVoice.description>
+  <PKC_Ab_EerieImpulse.label>Eerie Impulse</PKC_Ab_EerieImpulse.label>
+  <PKC_Ab_EerieImpulse.description>[Electric-type | Status] Affects the target. Lowers Sp. Atk by 2 stages.</PKC_Ab_EerieImpulse.description>
+  <PKC_Ab_EerieSpell.label>Eerie Spell</PKC_Ab_EerieSpell.label>
+  <PKC_Ab_EerieSpell.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_EerieSpell.description>
+  <PKC_Ab_EggBomb.label>Egg Bomb</PKC_Ab_EggBomb.label>
+  <PKC_Ab_EggBomb.description>[Normal-type | Physical | Base Power 100 | Accuracy 75%] Hits all enemies in the area.</PKC_Ab_EggBomb.description>
+  <PKC_Ab_ElectricTerrain.label>Electric Terrain</PKC_Ab_ElectricTerrain.label>
+  <PKC_Ab_ElectricTerrain.description>[Electric-type | Status] Affects the whole battlefield.</PKC_Ab_ElectricTerrain.description>
+  <PKC_Ab_Electrify.label>Electrify</PKC_Ab_Electrify.label>
+  <PKC_Ab_Electrify.description>[Electric-type | Status] Affects the target.</PKC_Ab_Electrify.description>
+  <PKC_Ab_ElectroBall.label>Electro Ball</PKC_Ab_ElectroBall.label>
+  <PKC_Ab_ElectroBall.description>[Electric-type | Special | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_ElectroBall.description>
+  <PKC_Ab_ElectroDrift.label>Electro Drift</PKC_Ab_ElectroDrift.label>
+  <PKC_Ab_ElectroDrift.description>[Electric-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_ElectroDrift.description>
+  <PKC_Ab_ElectroShot.label>Electro Shot</PKC_Ab_ElectroShot.label>
+  <PKC_Ab_ElectroShot.description>[Electric-type | Special | Base Power 130 | Accuracy 100%] Strikes a single target.</PKC_Ab_ElectroShot.description>
+  <PKC_Ab_Electroweb.label>Electroweb</PKC_Ab_Electroweb.label>
+  <PKC_Ab_Electroweb.description>[Electric-type | Special | Base Power 55 | Accuracy 95%] Hits all enemies in the area. Lowers Speed by 1 stage.</PKC_Ab_Electroweb.description>
+  <PKC_Ab_Embargo.label>Embargo</PKC_Ab_Embargo.label>
+  <PKC_Ab_Embargo.description>[Dark-type | Status] Affects the target.</PKC_Ab_Embargo.description>
+  <PKC_Ab_Ember.label>Ember</PKC_Ab_Ember.label>
+  <PKC_Ab_Ember.description>[Fire-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_Ember.description>
+  <PKC_Ab_Encore.label>Encore</PKC_Ab_Encore.label>
+  <PKC_Ab_Encore.description>[Normal-type | Status] Affects the target.</PKC_Ab_Encore.description>
+  <PKC_Ab_Endeavor.label>Endeavor</PKC_Ab_Endeavor.label>
+  <PKC_Ab_Endeavor.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Endeavor.description>
+  <PKC_Ab_Endure.label>Endure</PKC_Ab_Endure.label>
+  <PKC_Ab_Endure.description>[Normal-type | Status] Targets the user. Priority +4.</PKC_Ab_Endure.description>
+  <PKC_Ab_EnergyBall.label>Energy Ball</PKC_Ab_EnergyBall.label>
+  <PKC_Ab_EnergyBall.description>[Grass-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_EnergyBall.description>
+  <PKC_Ab_Entrainment.label>Entrainment</PKC_Ab_Entrainment.label>
+  <PKC_Ab_Entrainment.description>[Normal-type | Status] Affects the target.</PKC_Ab_Entrainment.description>
+  <PKC_Ab_Eruption.label>Eruption</PKC_Ab_Eruption.label>
+  <PKC_Ab_Eruption.description>[Fire-type | Special | Base Power 150 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Eruption.description>
+  <PKC_Ab_EsperWing.label>Esper Wing</PKC_Ab_EsperWing.label>
+  <PKC_Ab_EsperWing.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_EsperWing.description>
+  <PKC_Ab_Eternabeam.label>Eternabeam</PKC_Ab_Eternabeam.label>
+  <PKC_Ab_Eternabeam.description>[Dragon-type | Special | Base Power 160 | Accuracy 90%] Hits all enemies in the area.</PKC_Ab_Eternabeam.description>
+  <PKC_Ab_ExpandingForce.label>Expanding Force</PKC_Ab_ExpandingForce.label>
+  <PKC_Ab_ExpandingForce.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_ExpandingForce.description>
+  <PKC_Ab_Explosion.label>Explosion</PKC_Ab_Explosion.label>
+  <PKC_Ab_Explosion.description>[Normal-type | Physical | Base Power 250 | Accuracy 100%] Hits all enemies in the area. The user faints after using this move.</PKC_Ab_Explosion.description>
+  <PKC_Ab_Extrasensory.label>Extrasensory</PKC_Ab_Extrasensory.label>
+  <PKC_Ab_Extrasensory.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Extrasensory.description>
+  <PKC_Ab_ExtremeSpeed.label>Extreme Speed</PKC_Ab_ExtremeSpeed.label>
+  <PKC_Ab_ExtremeSpeed.description>[Normal-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Priority +2.</PKC_Ab_ExtremeSpeed.description>
+  <PKC_Ab_Facade.label>Facade</PKC_Ab_Facade.label>
+  <PKC_Ab_Facade.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_Facade.description>
+  <PKC_Ab_FairyLock.label>Fairy Lock</PKC_Ab_FairyLock.label>
+  <PKC_Ab_FairyLock.description>[Fairy-type | Status] Affects the whole battlefield.</PKC_Ab_FairyLock.description>
+  <PKC_Ab_FairyWind.label>Fairy Wind</PKC_Ab_FairyWind.label>
+  <PKC_Ab_FairyWind.description>[Fairy-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_FairyWind.description>
+  <PKC_Ab_FakeOut.label>Fake Out</PKC_Ab_FakeOut.label>
+  <PKC_Ab_FakeOut.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +3.</PKC_Ab_FakeOut.description>
+  <PKC_Ab_FakeTears.label>Fake Tears</PKC_Ab_FakeTears.label>
+  <PKC_Ab_FakeTears.description>[Dark-type | Status] Affects the target. Lowers Sp. Def by 2 stages.</PKC_Ab_FakeTears.description>
+  <PKC_Ab_FalseSurrender.label>False Surrender</PKC_Ab_FalseSurrender.label>
+  <PKC_Ab_FalseSurrender.description>[Dark-type | Physical | Base Power 80 | Accuracy —] Strikes a single target.</PKC_Ab_FalseSurrender.description>
+  <PKC_Ab_FalseSwipe.label>False Swipe</PKC_Ab_FalseSwipe.label>
+  <PKC_Ab_FalseSwipe.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_FalseSwipe.description>
+  <PKC_Ab_FeatherDance.label>Feather Dance</PKC_Ab_FeatherDance.label>
+  <PKC_Ab_FeatherDance.description>[Flying-type | Status] Affects the target. Lowers Attack by 2 stages.</PKC_Ab_FeatherDance.description>
+  <PKC_Ab_Feint.label>Feint</PKC_Ab_Feint.label>
+  <PKC_Ab_Feint.description>[Normal-type | Physical | Base Power 30 | Accuracy 100%] Strikes a single target. Priority +2.</PKC_Ab_Feint.description>
+  <PKC_Ab_FeintAttack.label>Feint Attack</PKC_Ab_FeintAttack.label>
+  <PKC_Ab_FeintAttack.description>[Dark-type | Physical | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_FeintAttack.description>
+  <PKC_Ab_FellStinger.label>Fell Stinger</PKC_Ab_FellStinger.label>
+  <PKC_Ab_FellStinger.description>[Bug-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_FellStinger.description>
+  <PKC_Ab_FickleBeam.label>Fickle Beam</PKC_Ab_FickleBeam.label>
+  <PKC_Ab_FickleBeam.description>[Dragon-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_FickleBeam.description>
+  <PKC_Ab_FieryDance.label>Fiery Dance</PKC_Ab_FieryDance.label>
+  <PKC_Ab_FieryDance.description>[Fire-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Raises Sp. Atk by 1 stage.</PKC_Ab_FieryDance.description>
+  <PKC_Ab_FieryWrath.label>Fiery Wrath</PKC_Ab_FieryWrath.label>
+  <PKC_Ab_FieryWrath.description>[Dark-type | Special | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_FieryWrath.description>
+  <PKC_Ab_FilletAway.label>Fillet Away</PKC_Ab_FilletAway.label>
+  <PKC_Ab_FilletAway.description>[Normal-type | Status] Targets the user. Raises Attack by 2 stages and Sp. Atk by 2 stages and Speed by 2 stages.</PKC_Ab_FilletAway.description>
+  <PKC_Ab_FinalGambit.label>Final Gambit</PKC_Ab_FinalGambit.label>
+  <PKC_Ab_FinalGambit.description>[Fighting-type | Special | Base Power — | Accuracy 100%] Strikes a single target. The user faints after using this move.</PKC_Ab_FinalGambit.description>
+  <PKC_Ab_FireBlast.label>Fire Blast</PKC_Ab_FireBlast.label>
+  <PKC_Ab_FireBlast.description>[Fire-type | Special | Base Power 110 | Accuracy 85%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_FireBlast.description>
+  <PKC_Ab_FireFang.label>Fire Fang</PKC_Ab_FireFang.label>
+  <PKC_Ab_FireFang.description>[Fire-type | Physical | Base Power 65 | Accuracy 95%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_FireFang.description>
+  <PKC_Ab_FireLash.label>Fire Lash</PKC_Ab_FireLash.label>
+  <PKC_Ab_FireLash.description>[Fire-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Defense by 1 stage.</PKC_Ab_FireLash.description>
+  <PKC_Ab_FirePledge.label>Fire Pledge</PKC_Ab_FirePledge.label>
+  <PKC_Ab_FirePledge.description>[Fire-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_FirePledge.description>
+  <PKC_Ab_FirePunch.label>Fire Punch</PKC_Ab_FirePunch.label>
+  <PKC_Ab_FirePunch.description>[Fire-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_FirePunch.description>
+  <PKC_Ab_FireSpin.label>Fire Spin</PKC_Ab_FireSpin.label>
+  <PKC_Ab_FireSpin.description>[Fire-type | Special | Base Power 35 | Accuracy 85%] Strikes a single target.</PKC_Ab_FireSpin.description>
+  <PKC_Ab_FirstImpression.label>First Impression</PKC_Ab_FirstImpression.label>
+  <PKC_Ab_FirstImpression.description>[Bug-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target. Priority +2.</PKC_Ab_FirstImpression.description>
+  <PKC_Ab_FishiousRend.label>Fishious Rend</PKC_Ab_FishiousRend.label>
+  <PKC_Ab_FishiousRend.description>[Water-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_FishiousRend.description>
+  <PKC_Ab_Fissure.label>Fissure</PKC_Ab_Fissure.label>
+  <PKC_Ab_Fissure.description>[Ground-type | Physical | Base Power — | Accuracy 30%] Strikes a single target. May knock out the target instantly.</PKC_Ab_Fissure.description>
+  <PKC_Ab_Flail.label>Flail</PKC_Ab_Flail.label>
+  <PKC_Ab_Flail.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Flail.description>
+  <PKC_Ab_FlameBurst.label>Flame Burst</PKC_Ab_FlameBurst.label>
+  <PKC_Ab_FlameBurst.description>[Fire-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_FlameBurst.description>
+  <PKC_Ab_FlameCharge.label>Flame Charge</PKC_Ab_FlameCharge.label>
+  <PKC_Ab_FlameCharge.description>[Fire-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_FlameCharge.description>
+  <PKC_Ab_Flamethrower.label>Flamethrower</PKC_Ab_Flamethrower.label>
+  <PKC_Ab_Flamethrower.description>[Fire-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_Flamethrower.description>
+  <PKC_Ab_FlameWheel.label>Flame Wheel</PKC_Ab_FlameWheel.label>
+  <PKC_Ab_FlameWheel.description>[Fire-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_FlameWheel.description>
+  <PKC_Ab_FlareBlitz.label>Flare Blitz</PKC_Ab_FlareBlitz.label>
+  <PKC_Ab_FlareBlitz.description>[Fire-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage. 10% chance to inflict burn.</PKC_Ab_FlareBlitz.description>
+  <PKC_Ab_Flash.label>Flash</PKC_Ab_Flash.label>
+  <PKC_Ab_Flash.description>[Normal-type | Status] Affects the target.</PKC_Ab_Flash.description>
+  <PKC_Ab_FlashCannon.label>Flash Cannon</PKC_Ab_FlashCannon.label>
+  <PKC_Ab_FlashCannon.description>[Steel-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_FlashCannon.description>
+  <PKC_Ab_Flatter.label>Flatter</PKC_Ab_Flatter.label>
+  <PKC_Ab_Flatter.description>[Dark-type | Status] Affects the target. Raises Sp. Atk by 1 stage.</PKC_Ab_Flatter.description>
+  <PKC_Ab_FleurCannon.label>Fleur Cannon</PKC_Ab_FleurCannon.label>
+  <PKC_Ab_FleurCannon.description>[Fairy-type | Special | Base Power 130 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 2 stages.</PKC_Ab_FleurCannon.description>
+  <PKC_Ab_Fling.label>Fling</PKC_Ab_Fling.label>
+  <PKC_Ab_Fling.description>[Dark-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Fling.description>
+  <PKC_Ab_FlipTurn.label>Flip Turn</PKC_Ab_FlipTurn.label>
+  <PKC_Ab_FlipTurn.description>[Water-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_FlipTurn.description>
+  <PKC_Ab_FloatyFall.label>Floaty Fall</PKC_Ab_FloatyFall.label>
+  <PKC_Ab_FloatyFall.description>[Flying-type | Physical | Base Power 90 | Accuracy 95%] Strikes a single target.</PKC_Ab_FloatyFall.description>
+  <PKC_Ab_FloralHealing.label>Floral Healing</PKC_Ab_FloralHealing.label>
+  <PKC_Ab_FloralHealing.description>[Fairy-type | Status] Affects the target.</PKC_Ab_FloralHealing.description>
+  <PKC_Ab_FlowerShield.label>Flower Shield</PKC_Ab_FlowerShield.label>
+  <PKC_Ab_FlowerShield.description>[Fairy-type | Status] Affects the whole battlefield.</PKC_Ab_FlowerShield.description>
+  <PKC_Ab_FlowerTrick.label>Flower Trick</PKC_Ab_FlowerTrick.label>
+  <PKC_Ab_FlowerTrick.description>[Grass-type | Physical | Base Power 70 | Accuracy —] Strikes a single target.</PKC_Ab_FlowerTrick.description>
+  <PKC_Ab_Fly.label>Fly</PKC_Ab_Fly.label>
+  <PKC_Ab_Fly.description>[Flying-type | Physical | Base Power 90 | Accuracy 95%] Strikes a single target.</PKC_Ab_Fly.description>
+  <PKC_Ab_FlyingPress.label>Flying Press</PKC_Ab_FlyingPress.label>
+  <PKC_Ab_FlyingPress.description>[Fighting-type | Physical | Base Power 100 | Accuracy 95%] Strikes a single target.</PKC_Ab_FlyingPress.description>
+  <PKC_Ab_FocusBlast.label>Focus Blast</PKC_Ab_FocusBlast.label>
+  <PKC_Ab_FocusBlast.description>[Fighting-type | Special | Base Power 120 | Accuracy 70%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_FocusBlast.description>
+  <PKC_Ab_FocusEnergy.label>Focus Energy</PKC_Ab_FocusEnergy.label>
+  <PKC_Ab_FocusEnergy.description>[Normal-type | Status] Targets the user.</PKC_Ab_FocusEnergy.description>
+  <PKC_Ab_FocusPunch.label>Focus Punch</PKC_Ab_FocusPunch.label>
+  <PKC_Ab_FocusPunch.description>[Fighting-type | Physical | Base Power 150 | Accuracy 100%] Strikes a single target. Priority -3.</PKC_Ab_FocusPunch.description>
+  <PKC_Ab_FollowMe.label>Follow Me</PKC_Ab_FollowMe.label>
+  <PKC_Ab_FollowMe.description>[Normal-type | Status] Targets the user. Priority +2.</PKC_Ab_FollowMe.description>
+  <PKC_Ab_ForcePalm.label>Force Palm</PKC_Ab_ForcePalm.label>
+  <PKC_Ab_ForcePalm.description>[Fighting-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_ForcePalm.description>
+  <PKC_Ab_Foresight.label>Foresight</PKC_Ab_Foresight.label>
+  <PKC_Ab_Foresight.description>[Normal-type | Status] Affects the target.</PKC_Ab_Foresight.description>
+  <PKC_Ab_ForestSCurse.label>Forest's Curse</PKC_Ab_ForestSCurse.label>
+  <PKC_Ab_ForestSCurse.description>[Grass-type | Status] Affects the target.</PKC_Ab_ForestSCurse.description>
+  <PKC_Ab_FoulPlay.label>Foul Play</PKC_Ab_FoulPlay.label>
+  <PKC_Ab_FoulPlay.description>[Dark-type | Physical | Base Power 95 | Accuracy 100%] Strikes a single target.</PKC_Ab_FoulPlay.description>
+  <PKC_Ab_FreezeDry.label>Freeze-Dry</PKC_Ab_FreezeDry.label>
+  <PKC_Ab_FreezeDry.description>[Ice-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target. 10% chance to inflict freeze.</PKC_Ab_FreezeDry.description>
+  <PKC_Ab_FreezeShock.label>Freeze Shock</PKC_Ab_FreezeShock.label>
+  <PKC_Ab_FreezeShock.description>[Ice-type | Physical | Base Power 140 | Accuracy 90%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_FreezeShock.description>
+  <PKC_Ab_FreezingGlare.label>Freezing Glare</PKC_Ab_FreezingGlare.label>
+  <PKC_Ab_FreezingGlare.description>[Psychic-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to inflict freeze.</PKC_Ab_FreezingGlare.description>
+  <PKC_Ab_FreezyFrost.label>Freezy Frost</PKC_Ab_FreezyFrost.label>
+  <PKC_Ab_FreezyFrost.description>[Ice-type | Special | Base Power 100 | Accuracy 90%] Strikes a single target.</PKC_Ab_FreezyFrost.description>
+  <PKC_Ab_FrenzyPlant.label>Frenzy Plant</PKC_Ab_FrenzyPlant.label>
+  <PKC_Ab_FrenzyPlant.description>[Grass-type | Special | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_FrenzyPlant.description>
+  <PKC_Ab_FrostBreath.label>Frost Breath</PKC_Ab_FrostBreath.label>
+  <PKC_Ab_FrostBreath.description>[Ice-type | Special | Base Power 60 | Accuracy 90%] Strikes a single target.</PKC_Ab_FrostBreath.description>
+  <PKC_Ab_Frustration.label>Frustration</PKC_Ab_Frustration.label>
+  <PKC_Ab_Frustration.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Frustration.description>
+  <PKC_Ab_FuryAttack.label>Fury Attack</PKC_Ab_FuryAttack.label>
+  <PKC_Ab_FuryAttack.description>[Normal-type | Physical | Base Power 15 | Accuracy 85%] Strikes a single target. Hits 2-5 times.</PKC_Ab_FuryAttack.description>
+  <PKC_Ab_FuryCutter.label>Fury Cutter</PKC_Ab_FuryCutter.label>
+  <PKC_Ab_FuryCutter.description>[Bug-type | Physical | Base Power 40 | Accuracy 95%] Strikes a single target.</PKC_Ab_FuryCutter.description>
+  <PKC_Ab_FurySwipes.label>Fury Swipes</PKC_Ab_FurySwipes.label>
+  <PKC_Ab_FurySwipes.description>[Normal-type | Physical | Base Power 18 | Accuracy 80%] Strikes a single target. Hits 2-5 times.</PKC_Ab_FurySwipes.description>
+  <PKC_Ab_FusionBolt.label>Fusion Bolt</PKC_Ab_FusionBolt.label>
+  <PKC_Ab_FusionBolt.description>[Electric-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_FusionBolt.description>
+  <PKC_Ab_FusionFlare.label>Fusion Flare</PKC_Ab_FusionFlare.label>
+  <PKC_Ab_FusionFlare.description>[Fire-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_FusionFlare.description>
+  <PKC_Ab_FutureSight.label>Future Sight</PKC_Ab_FutureSight.label>
+  <PKC_Ab_FutureSight.description>[Psychic-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_FutureSight.description>
+  <PKC_Ab_GastroAcid.label>Gastro Acid</PKC_Ab_GastroAcid.label>
+  <PKC_Ab_GastroAcid.description>[Poison-type | Status] Affects the target.</PKC_Ab_GastroAcid.description>
+  <PKC_Ab_GearGrind.label>Gear Grind</PKC_Ab_GearGrind.label>
+  <PKC_Ab_GearGrind.description>[Steel-type | Physical | Base Power 50 | Accuracy 85%] Strikes a single target. Hits 2 times.</PKC_Ab_GearGrind.description>
+  <PKC_Ab_GearUp.label>Gear Up</PKC_Ab_GearUp.label>
+  <PKC_Ab_GearUp.description>[Steel-type | Status] Affects the whole battlefield.</PKC_Ab_GearUp.description>
+  <PKC_Ab_Geomancy.label>Geomancy</PKC_Ab_Geomancy.label>
+  <PKC_Ab_Geomancy.description>[Fairy-type | Status] Targets the user. Raises Sp. Atk by 2 stages and Sp. Def by 2 stages and Speed by 2 stages.</PKC_Ab_Geomancy.description>
+  <PKC_Ab_GigaDrain.label>Giga Drain</PKC_Ab_GigaDrain.label>
+  <PKC_Ab_GigaDrain.description>[Grass-type | Special | Base Power 75 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_GigaDrain.description>
+  <PKC_Ab_GigaImpact.label>Giga Impact</PKC_Ab_GigaImpact.label>
+  <PKC_Ab_GigaImpact.description>[Normal-type | Physical | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_GigaImpact.description>
+  <PKC_Ab_GigatonHammer.label>Gigaton Hammer</PKC_Ab_GigatonHammer.label>
+  <PKC_Ab_GigatonHammer.description>[Steel-type | Physical | Base Power 160 | Accuracy 100%] Strikes a single target.</PKC_Ab_GigatonHammer.description>
+  <PKC_Ab_GlacialLance.label>Glacial Lance</PKC_Ab_GlacialLance.label>
+  <PKC_Ab_GlacialLance.description>[Ice-type | Physical | Base Power 120 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_GlacialLance.description>
+  <PKC_Ab_Glaciate.label>Glaciate</PKC_Ab_Glaciate.label>
+  <PKC_Ab_Glaciate.description>[Ice-type | Special | Base Power 65 | Accuracy 95%] Hits all enemies in the area. Lowers Speed by 1 stage.</PKC_Ab_Glaciate.description>
+  <PKC_Ab_GlaiveRush.label>Glaive Rush</PKC_Ab_GlaiveRush.label>
+  <PKC_Ab_GlaiveRush.description>[Dragon-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_GlaiveRush.description>
+  <PKC_Ab_Glare.label>Glare</PKC_Ab_Glare.label>
+  <PKC_Ab_Glare.description>[Normal-type | Status] Affects the target. 100% chance to inflict paralysis.</PKC_Ab_Glare.description>
+  <PKC_Ab_GlitzyGlow.label>Glitzy Glow</PKC_Ab_GlitzyGlow.label>
+  <PKC_Ab_GlitzyGlow.description>[Psychic-type | Special | Base Power 80 | Accuracy 95%] Strikes a single target. Raises Sp. Def by 1 stage.</PKC_Ab_GlitzyGlow.description>
+  <PKC_Ab_GrassKnot.label>Grass Knot</PKC_Ab_GrassKnot.label>
+  <PKC_Ab_GrassKnot.description>[Grass-type | Special | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_GrassKnot.description>
+  <PKC_Ab_GrassPledge.label>Grass Pledge</PKC_Ab_GrassPledge.label>
+  <PKC_Ab_GrassPledge.description>[Grass-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_GrassPledge.description>
+  <PKC_Ab_GrassWhistle.label>Grass Whistle</PKC_Ab_GrassWhistle.label>
+  <PKC_Ab_GrassWhistle.description>[Grass-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_GrassWhistle.description>
+  <PKC_Ab_GrassyGlide.label>Grassy Glide</PKC_Ab_GrassyGlide.label>
+  <PKC_Ab_GrassyGlide.description>[Grass-type | Physical | Base Power 55 | Accuracy 100%] Strikes a single target.</PKC_Ab_GrassyGlide.description>
+  <PKC_Ab_GrassyTerrain.label>Grassy Terrain</PKC_Ab_GrassyTerrain.label>
+  <PKC_Ab_GrassyTerrain.description>[Grass-type | Status] Affects the whole battlefield.</PKC_Ab_GrassyTerrain.description>
+  <PKC_Ab_GravApple.label>Grav Apple</PKC_Ab_GravApple.label>
+  <PKC_Ab_GravApple.description>[Grass-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Defense by 1 stage.</PKC_Ab_GravApple.description>
+  <PKC_Ab_Gravity.label>Gravity</PKC_Ab_Gravity.label>
+  <PKC_Ab_Gravity.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_Gravity.description>
+  <PKC_Ab_Growl.label>Growl</PKC_Ab_Growl.label>
+  <PKC_Ab_Growl.description>[Normal-type | Status] Hits all enemies in the area. Lowers Attack by 1 stage.</PKC_Ab_Growl.description>
+  <PKC_Ab_Growth.label>Growth</PKC_Ab_Growth.label>
+  <PKC_Ab_Growth.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_Growth.description>
+  <PKC_Ab_Grudge.label>Grudge</PKC_Ab_Grudge.label>
+  <PKC_Ab_Grudge.description>[Ghost-type | Status] Targets the user.</PKC_Ab_Grudge.description>
+  <PKC_Ab_GuardSplit.label>Guard Split</PKC_Ab_GuardSplit.label>
+  <PKC_Ab_GuardSplit.description>[Psychic-type | Status] Affects the target.</PKC_Ab_GuardSplit.description>
+  <PKC_Ab_GuardSwap.label>Guard Swap</PKC_Ab_GuardSwap.label>
+  <PKC_Ab_GuardSwap.description>[Psychic-type | Status] Affects the target.</PKC_Ab_GuardSwap.description>
+  <PKC_Ab_Guillotine.label>Guillotine</PKC_Ab_Guillotine.label>
+  <PKC_Ab_Guillotine.description>[Normal-type | Physical | Base Power — | Accuracy 30%] Strikes a single target. May knock out the target instantly.</PKC_Ab_Guillotine.description>
+  <PKC_Ab_GunkShot.label>Gunk Shot</PKC_Ab_GunkShot.label>
+  <PKC_Ab_GunkShot.description>[Poison-type | Physical | Base Power 120 | Accuracy 80%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_GunkShot.description>
+  <PKC_Ab_Gust.label>Gust</PKC_Ab_Gust.label>
+  <PKC_Ab_Gust.description>[Flying-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Gust.description>
+  <PKC_Ab_GyroBall.label>Gyro Ball</PKC_Ab_GyroBall.label>
+  <PKC_Ab_GyroBall.description>[Steel-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_GyroBall.description>
+  <PKC_Ab_Hail.label>Hail</PKC_Ab_Hail.label>
+  <PKC_Ab_Hail.description>[Ice-type | Status] Affects the whole battlefield. Changes the weather to hail.</PKC_Ab_Hail.description>
+  <PKC_Ab_HammerArm.label>Hammer Arm</PKC_Ab_HammerArm.label>
+  <PKC_Ab_HammerArm.description>[Fighting-type | Physical | Base Power 100 | Accuracy 90%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_HammerArm.description>
+  <PKC_Ab_HappyHour.label>Happy Hour</PKC_Ab_HappyHour.label>
+  <PKC_Ab_HappyHour.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage and Speed by 1 stage.</PKC_Ab_HappyHour.description>
+  <PKC_Ab_Harden.label>Harden</PKC_Ab_Harden.label>
+  <PKC_Ab_Harden.description>[Normal-type | Status] Targets the user. Raises Defense by 1 stage.</PKC_Ab_Harden.description>
+  <PKC_Ab_HardPress.label>Hard Press</PKC_Ab_HardPress.label>
+  <PKC_Ab_HardPress.description>[Steel-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_HardPress.description>
+  <PKC_Ab_Haze.label>Haze</PKC_Ab_Haze.label>
+  <PKC_Ab_Haze.description>[Ice-type | Status] Affects the whole battlefield.</PKC_Ab_Haze.description>
+  <PKC_Ab_Headbutt.label>Headbutt</PKC_Ab_Headbutt.label>
+  <PKC_Ab_Headbutt.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_Headbutt.description>
+  <PKC_Ab_HeadCharge.label>Head Charge</PKC_Ab_HeadCharge.label>
+  <PKC_Ab_HeadCharge.description>[Normal-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_HeadCharge.description>
+  <PKC_Ab_HeadlongRush.label>Headlong Rush</PKC_Ab_HeadlongRush.label>
+  <PKC_Ab_HeadlongRush.description>[Ground-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_HeadlongRush.description>
+  <PKC_Ab_HeadSmash.label>Head Smash</PKC_Ab_HeadSmash.label>
+  <PKC_Ab_HeadSmash.description>[Rock-type | Physical | Base Power 150 | Accuracy 80%] Strikes a single target. The user takes 50% recoil damage.</PKC_Ab_HeadSmash.description>
+  <PKC_Ab_HealBell.label>Heal Bell</PKC_Ab_HealBell.label>
+  <PKC_Ab_HealBell.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_HealBell.description>
+  <PKC_Ab_HealBlock.label>Heal Block</PKC_Ab_HealBlock.label>
+  <PKC_Ab_HealBlock.description>[Psychic-type | Status] Hits all enemies in the area.</PKC_Ab_HealBlock.description>
+  <PKC_Ab_HealingWish.label>Healing Wish</PKC_Ab_HealingWish.label>
+  <PKC_Ab_HealingWish.description>[Psychic-type | Status] Targets the user. The user faints after using this move.</PKC_Ab_HealingWish.description>
+  <PKC_Ab_HealOrder.label>Heal Order</PKC_Ab_HealOrder.label>
+  <PKC_Ab_HealOrder.description>[Bug-type | Status] Targets the user.</PKC_Ab_HealOrder.description>
+  <PKC_Ab_HealPulse.label>Heal Pulse</PKC_Ab_HealPulse.label>
+  <PKC_Ab_HealPulse.description>[Psychic-type | Status] Affects the target.</PKC_Ab_HealPulse.description>
+  <PKC_Ab_HeartStamp.label>Heart Stamp</PKC_Ab_HeartStamp.label>
+  <PKC_Ab_HeartStamp.description>[Psychic-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_HeartStamp.description>
+  <PKC_Ab_HeartSwap.label>Heart Swap</PKC_Ab_HeartSwap.label>
+  <PKC_Ab_HeartSwap.description>[Psychic-type | Status] Affects the target.</PKC_Ab_HeartSwap.description>
+  <PKC_Ab_HeatCrash.label>Heat Crash</PKC_Ab_HeatCrash.label>
+  <PKC_Ab_HeatCrash.description>[Fire-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_HeatCrash.description>
+  <PKC_Ab_HeatWave.label>Heat Wave</PKC_Ab_HeatWave.label>
+  <PKC_Ab_HeatWave.description>[Fire-type | Special | Base Power 95 | Accuracy 90%] Hits all enemies in the area. 10% chance to inflict burn.</PKC_Ab_HeatWave.description>
+  <PKC_Ab_HeavySlam.label>Heavy Slam</PKC_Ab_HeavySlam.label>
+  <PKC_Ab_HeavySlam.description>[Steel-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_HeavySlam.description>
+  <PKC_Ab_HelpingHand.label>Helping Hand</PKC_Ab_HelpingHand.label>
+  <PKC_Ab_HelpingHand.description>[Normal-type | Status] Affects the target. Priority +5.</PKC_Ab_HelpingHand.description>
+  <PKC_Ab_Hex.label>Hex</PKC_Ab_Hex.label>
+  <PKC_Ab_Hex.description>[Ghost-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Hex.description>
+  <PKC_Ab_HiddenPower.label>Hidden Power</PKC_Ab_HiddenPower.label>
+  <PKC_Ab_HiddenPower.description>[Normal-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_HiddenPower.description>
+  <PKC_Ab_HighHorsepower.label>High Horsepower</PKC_Ab_HighHorsepower.label>
+  <PKC_Ab_HighHorsepower.description>[Ground-type | Physical | Base Power 95 | Accuracy 95%] Strikes a single target.</PKC_Ab_HighHorsepower.description>
+  <PKC_Ab_HighJumpKick.label>High Jump Kick</PKC_Ab_HighJumpKick.label>
+  <PKC_Ab_HighJumpKick.description>[Fighting-type | Physical | Base Power 130 | Accuracy 90%] Strikes a single target.</PKC_Ab_HighJumpKick.description>
+  <PKC_Ab_HoldBack.label>Hold Back</PKC_Ab_HoldBack.label>
+  <PKC_Ab_HoldBack.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_HoldBack.description>
+  <PKC_Ab_HoldHands.label>Hold Hands</PKC_Ab_HoldHands.label>
+  <PKC_Ab_HoldHands.description>[Normal-type | Status] Targets the user. Raises Defense by 1 stage and Sp. Def by 1 stage.</PKC_Ab_HoldHands.description>
+  <PKC_Ab_HoneClaws.label>Hone Claws</PKC_Ab_HoneClaws.label>
+  <PKC_Ab_HoneClaws.description>[Dark-type | Status] Targets the user. Raises Attack by 1 stage.</PKC_Ab_HoneClaws.description>
+  <PKC_Ab_HornAttack.label>Horn Attack</PKC_Ab_HornAttack.label>
+  <PKC_Ab_HornAttack.description>[Normal-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_HornAttack.description>
+  <PKC_Ab_HornDrill.label>Horn Drill</PKC_Ab_HornDrill.label>
+  <PKC_Ab_HornDrill.description>[Normal-type | Physical | Base Power — | Accuracy 30%] Strikes a single target. May knock out the target instantly.</PKC_Ab_HornDrill.description>
+  <PKC_Ab_HornLeech.label>Horn Leech</PKC_Ab_HornLeech.label>
+  <PKC_Ab_HornLeech.description>[Grass-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_HornLeech.description>
+  <PKC_Ab_Howl.label>Howl</PKC_Ab_Howl.label>
+  <PKC_Ab_Howl.description>[Normal-type | Status] Affects the whole battlefield. Raises Attack by 1 stage.</PKC_Ab_Howl.description>
+  <PKC_Ab_Hurricane.label>Hurricane</PKC_Ab_Hurricane.label>
+  <PKC_Ab_Hurricane.description>[Flying-type | Special | Base Power 110 | Accuracy 70%] Strikes a single target.</PKC_Ab_Hurricane.description>
+  <PKC_Ab_HydroCannon.label>Hydro Cannon</PKC_Ab_HydroCannon.label>
+  <PKC_Ab_HydroCannon.description>[Water-type | Special | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_HydroCannon.description>
+  <PKC_Ab_HydroPump.label>Hydro Pump</PKC_Ab_HydroPump.label>
+  <PKC_Ab_HydroPump.description>[Water-type | Special | Base Power 110 | Accuracy 80%] Strikes a single target.</PKC_Ab_HydroPump.description>
+  <PKC_Ab_HydroSteam.label>Hydro Steam</PKC_Ab_HydroSteam.label>
+  <PKC_Ab_HydroSteam.description>[Water-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_HydroSteam.description>
+  <PKC_Ab_HyperBeam.label>Hyper Beam</PKC_Ab_HyperBeam.label>
+  <PKC_Ab_HyperBeam.description>[Normal-type | Special | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_HyperBeam.description>
+  <PKC_Ab_HyperDrill.label>Hyper Drill</PKC_Ab_HyperDrill.label>
+  <PKC_Ab_HyperDrill.description>[Normal-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_HyperDrill.description>
+  <PKC_Ab_HyperFang.label>Hyper Fang</PKC_Ab_HyperFang.label>
+  <PKC_Ab_HyperFang.description>[Normal-type | Physical | Base Power 80 | Accuracy 90%] Strikes a single target.</PKC_Ab_HyperFang.description>
+  <PKC_Ab_HyperspaceFury.label>Hyperspace Fury</PKC_Ab_HyperspaceFury.label>
+  <PKC_Ab_HyperspaceFury.description>[Dark-type | Physical | Base Power 100 | Accuracy —] Strikes a single target. Raises Defense by 1 stage.</PKC_Ab_HyperspaceFury.description>
+  <PKC_Ab_HyperspaceHole.label>Hyperspace Hole</PKC_Ab_HyperspaceHole.label>
+  <PKC_Ab_HyperspaceHole.description>[Psychic-type | Special | Base Power 80 | Accuracy —] Strikes a single target.</PKC_Ab_HyperspaceHole.description>
+  <PKC_Ab_HyperVoice.label>Hyper Voice</PKC_Ab_HyperVoice.label>
+  <PKC_Ab_HyperVoice.description>[Normal-type | Special | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_HyperVoice.description>
+  <PKC_Ab_Hypnosis.label>Hypnosis</PKC_Ab_Hypnosis.label>
+  <PKC_Ab_Hypnosis.description>[Psychic-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_Hypnosis.description>
+  <PKC_Ab_IceBall.label>Ice Ball</PKC_Ab_IceBall.label>
+  <PKC_Ab_IceBall.description>[Ice-type | Physical | Base Power 50 | Accuracy 90%] Strikes a single target.</PKC_Ab_IceBall.description>
+  <PKC_Ab_IceBeam.label>Ice Beam</PKC_Ab_IceBeam.label>
+  <PKC_Ab_IceBeam.description>[Ice-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to inflict freeze.</PKC_Ab_IceBeam.description>
+  <PKC_Ab_IceBurn.label>Ice Burn</PKC_Ab_IceBurn.label>
+  <PKC_Ab_IceBurn.description>[Ice-type | Special | Base Power 140 | Accuracy 90%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_IceBurn.description>
+  <PKC_Ab_IceFang.label>Ice Fang</PKC_Ab_IceFang.label>
+  <PKC_Ab_IceFang.description>[Ice-type | Physical | Base Power 65 | Accuracy 95%] Strikes a single target. 10% chance to inflict freeze.</PKC_Ab_IceFang.description>
+  <PKC_Ab_IceHammer.label>Ice Hammer</PKC_Ab_IceHammer.label>
+  <PKC_Ab_IceHammer.description>[Ice-type | Physical | Base Power 100 | Accuracy 90%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_IceHammer.description>
+  <PKC_Ab_IcePunch.label>Ice Punch</PKC_Ab_IcePunch.label>
+  <PKC_Ab_IcePunch.description>[Ice-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. 10% chance to inflict freeze.</PKC_Ab_IcePunch.description>
+  <PKC_Ab_IceShard.label>Ice Shard</PKC_Ab_IceShard.label>
+  <PKC_Ab_IceShard.description>[Ice-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_IceShard.description>
+  <PKC_Ab_IceSpinner.label>Ice Spinner</PKC_Ab_IceSpinner.label>
+  <PKC_Ab_IceSpinner.description>[Ice-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_IceSpinner.description>
+  <PKC_Ab_IcicleCrash.label>Icicle Crash</PKC_Ab_IcicleCrash.label>
+  <PKC_Ab_IcicleCrash.description>[Ice-type | Physical | Base Power 85 | Accuracy 90%] Strikes a single target.</PKC_Ab_IcicleCrash.description>
+  <PKC_Ab_IcicleSpear.label>Icicle Spear</PKC_Ab_IcicleSpear.label>
+  <PKC_Ab_IcicleSpear.description>[Ice-type | Physical | Base Power 25 | Accuracy 100%] Strikes a single target. Hits 2-5 times.</PKC_Ab_IcicleSpear.description>
+  <PKC_Ab_IcyWind.label>Icy Wind</PKC_Ab_IcyWind.label>
+  <PKC_Ab_IcyWind.description>[Ice-type | Special | Base Power 55 | Accuracy 95%] Hits all enemies in the area. Lowers Speed by 1 stage.</PKC_Ab_IcyWind.description>
+  <PKC_Ab_Imprison.label>Imprison</PKC_Ab_Imprison.label>
+  <PKC_Ab_Imprison.description>[Psychic-type | Status] Targets the user.</PKC_Ab_Imprison.description>
+  <PKC_Ab_Incinerate.label>Incinerate</PKC_Ab_Incinerate.label>
+  <PKC_Ab_Incinerate.description>[Fire-type | Special | Base Power 60 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Incinerate.description>
+  <PKC_Ab_InfernalParade.label>Infernal Parade</PKC_Ab_InfernalParade.label>
+  <PKC_Ab_InfernalParade.description>[Ghost-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_InfernalParade.description>
+  <PKC_Ab_Inferno.label>Inferno</PKC_Ab_Inferno.label>
+  <PKC_Ab_Inferno.description>[Fire-type | Special | Base Power 100 | Accuracy 50%] Strikes a single target. 100% chance to inflict burn.</PKC_Ab_Inferno.description>
+  <PKC_Ab_Infestation.label>Infestation</PKC_Ab_Infestation.label>
+  <PKC_Ab_Infestation.description>[Bug-type | Special | Base Power 20 | Accuracy 100%] Strikes a single target.</PKC_Ab_Infestation.description>
+  <PKC_Ab_Ingrain.label>Ingrain</PKC_Ab_Ingrain.label>
+  <PKC_Ab_Ingrain.description>[Grass-type | Status] Targets the user.</PKC_Ab_Ingrain.description>
+  <PKC_Ab_Instruct.label>Instruct</PKC_Ab_Instruct.label>
+  <PKC_Ab_Instruct.description>[Psychic-type | Status] Affects the target.</PKC_Ab_Instruct.description>
+  <PKC_Ab_IonDeluge.label>Ion Deluge</PKC_Ab_IonDeluge.label>
+  <PKC_Ab_IonDeluge.description>[Electric-type | Status] Affects the whole battlefield. Priority +1.</PKC_Ab_IonDeluge.description>
+  <PKC_Ab_IronDefense.label>Iron Defense</PKC_Ab_IronDefense.label>
+  <PKC_Ab_IronDefense.description>[Steel-type | Status] Targets the user. Raises Defense by 2 stages.</PKC_Ab_IronDefense.description>
+  <PKC_Ab_IronHead.label>Iron Head</PKC_Ab_IronHead.label>
+  <PKC_Ab_IronHead.description>[Steel-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_IronHead.description>
+  <PKC_Ab_IronTail.label>Iron Tail</PKC_Ab_IronTail.label>
+  <PKC_Ab_IronTail.description>[Steel-type | Physical | Base Power 100 | Accuracy 75%] Strikes a single target. 30% chance to lower Defense by 1 stage.</PKC_Ab_IronTail.description>
+  <PKC_Ab_IvyCudgel.label>Ivy Cudgel</PKC_Ab_IvyCudgel.label>
+  <PKC_Ab_IvyCudgel.description>[Grass-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_IvyCudgel.description>
+  <PKC_Ab_JawLock.label>Jaw Lock</PKC_Ab_JawLock.label>
+  <PKC_Ab_JawLock.description>[Dark-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_JawLock.description>
+  <PKC_Ab_JetPunch.label>Jet Punch</PKC_Ab_JetPunch.label>
+  <PKC_Ab_JetPunch.description>[Water-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_JetPunch.description>
+  <PKC_Ab_Judgment.label>Judgment</PKC_Ab_Judgment.label>
+  <PKC_Ab_Judgment.description>[Normal-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_Judgment.description>
+  <PKC_Ab_JumpKick.label>Jump Kick</PKC_Ab_JumpKick.label>
+  <PKC_Ab_JumpKick.description>[Fighting-type | Physical | Base Power 100 | Accuracy 95%] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_JumpKick.description>
+  <PKC_Ab_JungleHealing.label>Jungle Healing</PKC_Ab_JungleHealing.label>
+  <PKC_Ab_JungleHealing.description>[Grass-type | Status] Affects the whole battlefield.</PKC_Ab_JungleHealing.description>
+  <PKC_Ab_KarateChop.label>Karate Chop</PKC_Ab_KarateChop.label>
+  <PKC_Ab_KarateChop.description>[Fighting-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_KarateChop.description>
+  <PKC_Ab_Kinesis.label>Kinesis</PKC_Ab_Kinesis.label>
+  <PKC_Ab_Kinesis.description>[Psychic-type | Status] Affects the target.</PKC_Ab_Kinesis.description>
+  <PKC_Ab_KingSShield.label>King's Shield</PKC_Ab_KingSShield.label>
+  <PKC_Ab_KingSShield.description>[Steel-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_KingSShield.description>
+  <PKC_Ab_KnockOff.label>Knock Off</PKC_Ab_KnockOff.label>
+  <PKC_Ab_KnockOff.description>[Dark-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_KnockOff.description>
+  <PKC_Ab_KowtowCleave.label>Kowtow Cleave</PKC_Ab_KowtowCleave.label>
+  <PKC_Ab_KowtowCleave.description>[Dark-type | Physical | Base Power 85 | Accuracy —] Strikes a single target.</PKC_Ab_KowtowCleave.description>
+  <PKC_Ab_LandSWrath.label>Land's Wrath</PKC_Ab_LandSWrath.label>
+  <PKC_Ab_LandSWrath.description>[Ground-type | Physical | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_LandSWrath.description>
+  <PKC_Ab_LaserFocus.label>Laser Focus</PKC_Ab_LaserFocus.label>
+  <PKC_Ab_LaserFocus.description>[Normal-type | Status] Targets the user.</PKC_Ab_LaserFocus.description>
+  <PKC_Ab_LashOut.label>Lash Out</PKC_Ab_LashOut.label>
+  <PKC_Ab_LashOut.description>[Dark-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_LashOut.description>
+  <PKC_Ab_LastResort.label>Last Resort</PKC_Ab_LastResort.label>
+  <PKC_Ab_LastResort.description>[Normal-type | Physical | Base Power 140 | Accuracy 100%] Strikes a single target.</PKC_Ab_LastResort.description>
+  <PKC_Ab_LastRespects.label>Last Respects</PKC_Ab_LastRespects.label>
+  <PKC_Ab_LastRespects.description>[Ghost-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_LastRespects.description>
+  <PKC_Ab_LavaPlume.label>Lava Plume</PKC_Ab_LavaPlume.label>
+  <PKC_Ab_LavaPlume.description>[Fire-type | Special | Base Power 80 | Accuracy 100%] Hits all enemies in the area. 30% chance to inflict burn.</PKC_Ab_LavaPlume.description>
+  <PKC_Ab_Leafage.label>Leafage</PKC_Ab_Leafage.label>
+  <PKC_Ab_Leafage.description>[Grass-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Leafage.description>
+  <PKC_Ab_LeafBlade.label>Leaf Blade</PKC_Ab_LeafBlade.label>
+  <PKC_Ab_LeafBlade.description>[Grass-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_LeafBlade.description>
+  <PKC_Ab_LeafStorm.label>Leaf Storm</PKC_Ab_LeafStorm.label>
+  <PKC_Ab_LeafStorm.description>[Grass-type | Special | Base Power 130 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 2 stages.</PKC_Ab_LeafStorm.description>
+  <PKC_Ab_LeafTornado.label>Leaf Tornado</PKC_Ab_LeafTornado.label>
+  <PKC_Ab_LeafTornado.description>[Grass-type | Special | Base Power 65 | Accuracy 90%] Strikes a single target.</PKC_Ab_LeafTornado.description>
+  <PKC_Ab_LeechLife.label>Leech Life</PKC_Ab_LeechLife.label>
+  <PKC_Ab_LeechLife.description>[Bug-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_LeechLife.description>
+  <PKC_Ab_LeechSeed.label>Leech Seed</PKC_Ab_LeechSeed.label>
+  <PKC_Ab_LeechSeed.description>[Grass-type | Status] Affects the target.</PKC_Ab_LeechSeed.description>
+  <PKC_Ab_Leer.label>Leer</PKC_Ab_Leer.label>
+  <PKC_Ab_Leer.description>[Normal-type | Status] Hits all enemies in the area. Lowers Defense by 1 stage.</PKC_Ab_Leer.description>
+  <PKC_Ab_Lick.label>Lick</PKC_Ab_Lick.label>
+  <PKC_Ab_Lick.description>[Ghost-type | Physical | Base Power 30 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_Lick.description>
+  <PKC_Ab_LifeDew.label>Life Dew</PKC_Ab_LifeDew.label>
+  <PKC_Ab_LifeDew.description>[Water-type | Status] Affects the whole battlefield. Restores 25% of the user's maximum HP.</PKC_Ab_LifeDew.description>
+  <PKC_Ab_LightOfRuin.label>Light of Ruin</PKC_Ab_LightOfRuin.label>
+  <PKC_Ab_LightOfRuin.description>[Fairy-type | Special | Base Power 140 | Accuracy 90%] Hits all enemies in the area. The user takes 50% recoil damage.</PKC_Ab_LightOfRuin.description>
+  <PKC_Ab_LightScreen.label>Light Screen</PKC_Ab_LightScreen.label>
+  <PKC_Ab_LightScreen.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_LightScreen.description>
+  <PKC_Ab_Liquidation.label>Liquidation</PKC_Ab_Liquidation.label>
+  <PKC_Ab_Liquidation.description>[Water-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target. 20% chance to lower Defense by 1 stage.</PKC_Ab_Liquidation.description>
+  <PKC_Ab_LockOn.label>Lock-On</PKC_Ab_LockOn.label>
+  <PKC_Ab_LockOn.description>[Normal-type | Status] Affects the target.</PKC_Ab_LockOn.description>
+  <PKC_Ab_LovelyKiss.label>Lovely Kiss</PKC_Ab_LovelyKiss.label>
+  <PKC_Ab_LovelyKiss.description>[Normal-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_LovelyKiss.description>
+  <PKC_Ab_LowKick.label>Low Kick</PKC_Ab_LowKick.label>
+  <PKC_Ab_LowKick.description>[Fighting-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_LowKick.description>
+  <PKC_Ab_LowSweep.label>Low Sweep</PKC_Ab_LowSweep.label>
+  <PKC_Ab_LowSweep.description>[Fighting-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_LowSweep.description>
+  <PKC_Ab_LuckyChant.label>Lucky Chant</PKC_Ab_LuckyChant.label>
+  <PKC_Ab_LuckyChant.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_LuckyChant.description>
+  <PKC_Ab_LuminaCrash.label>Lumina Crash</PKC_Ab_LuminaCrash.label>
+  <PKC_Ab_LuminaCrash.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Sp. Def by 2 stages.</PKC_Ab_LuminaCrash.description>
+  <PKC_Ab_LunarBlessing.label>Lunar Blessing</PKC_Ab_LunarBlessing.label>
+  <PKC_Ab_LunarBlessing.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_LunarBlessing.description>
+  <PKC_Ab_LunarDance.label>Lunar Dance</PKC_Ab_LunarDance.label>
+  <PKC_Ab_LunarDance.description>[Psychic-type | Status] Targets the user. The user faints after using this move.</PKC_Ab_LunarDance.description>
+  <PKC_Ab_Lunge.label>Lunge</PKC_Ab_Lunge.label>
+  <PKC_Ab_Lunge.description>[Bug-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Attack by 1 stage.</PKC_Ab_Lunge.description>
+  <PKC_Ab_LusterPurge.label>Luster Purge</PKC_Ab_LusterPurge.label>
+  <PKC_Ab_LusterPurge.description>[Psychic-type | Special | Base Power 95 | Accuracy 100%] Strikes a single target. 50% chance to lower Sp. Def by 1 stage.</PKC_Ab_LusterPurge.description>
+  <PKC_Ab_MachPunch.label>Mach Punch</PKC_Ab_MachPunch.label>
+  <PKC_Ab_MachPunch.description>[Fighting-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_MachPunch.description>
+  <PKC_Ab_MagicalLeaf.label>Magical Leaf</PKC_Ab_MagicalLeaf.label>
+  <PKC_Ab_MagicalLeaf.description>[Grass-type | Special | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_MagicalLeaf.description>
+  <PKC_Ab_MagicalTorque.label>Magical Torque</PKC_Ab_MagicalTorque.label>
+  <PKC_Ab_MagicalTorque.description>[Fairy-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_MagicalTorque.description>
+  <PKC_Ab_MagicCoat.label>Magic Coat</PKC_Ab_MagicCoat.label>
+  <PKC_Ab_MagicCoat.description>[Psychic-type | Status] Targets the user. Priority +4.</PKC_Ab_MagicCoat.description>
+  <PKC_Ab_MagicPowder.label>Magic Powder</PKC_Ab_MagicPowder.label>
+  <PKC_Ab_MagicPowder.description>[Psychic-type | Status] Affects the target.</PKC_Ab_MagicPowder.description>
+  <PKC_Ab_MagicRoom.label>Magic Room</PKC_Ab_MagicRoom.label>
+  <PKC_Ab_MagicRoom.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_MagicRoom.description>
+  <PKC_Ab_MagmaStorm.label>Magma Storm</PKC_Ab_MagmaStorm.label>
+  <PKC_Ab_MagmaStorm.description>[Fire-type | Special | Base Power 100 | Accuracy 75%] Strikes a single target.</PKC_Ab_MagmaStorm.description>
+  <PKC_Ab_MagnetBomb.label>Magnet Bomb</PKC_Ab_MagnetBomb.label>
+  <PKC_Ab_MagnetBomb.description>[Steel-type | Physical | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_MagnetBomb.description>
+  <PKC_Ab_MagneticFlux.label>Magnetic Flux</PKC_Ab_MagneticFlux.label>
+  <PKC_Ab_MagneticFlux.description>[Electric-type | Status] Affects the whole battlefield.</PKC_Ab_MagneticFlux.description>
+  <PKC_Ab_MagnetRise.label>Magnet Rise</PKC_Ab_MagnetRise.label>
+  <PKC_Ab_MagnetRise.description>[Electric-type | Status] Targets the user.</PKC_Ab_MagnetRise.description>
+  <PKC_Ab_Magnitude.label>Magnitude</PKC_Ab_Magnitude.label>
+  <PKC_Ab_Magnitude.description>[Ground-type | Physical | Base Power — | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Magnitude.description>
+  <PKC_Ab_MakeItRain.label>Make It Rain</PKC_Ab_MakeItRain.label>
+  <PKC_Ab_MakeItRain.description>[Steel-type | Special | Base Power 120 | Accuracy 100%] Hits all enemies in the area. Raises Sp. Atk by 1 stage.</PKC_Ab_MakeItRain.description>
+  <PKC_Ab_MalignantChain.label>Malignant Chain</PKC_Ab_MalignantChain.label>
+  <PKC_Ab_MalignantChain.description>[Poison-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target. 50% chance to inflict badly poison.</PKC_Ab_MalignantChain.description>
+  <PKC_Ab_MatBlock.label>Mat Block</PKC_Ab_MatBlock.label>
+  <PKC_Ab_MatBlock.description>[Fighting-type | Status] Targets the user. Protects the user from most attacks this turn.</PKC_Ab_MatBlock.description>
+  <PKC_Ab_MatchaGotcha.label>Matcha Gotcha</PKC_Ab_MatchaGotcha.label>
+  <PKC_Ab_MatchaGotcha.description>[Grass-type | Special | Base Power 80 | Accuracy 90%] Hits all enemies in the area. Heals the user for 50% of the damage dealt. 20% chance to inflict burn.</PKC_Ab_MatchaGotcha.description>
+  <PKC_Ab_MeanLook.label>Mean Look</PKC_Ab_MeanLook.label>
+  <PKC_Ab_MeanLook.description>[Normal-type | Status] Affects the target.</PKC_Ab_MeanLook.description>
+  <PKC_Ab_Meditate.label>Meditate</PKC_Ab_Meditate.label>
+  <PKC_Ab_Meditate.description>[Psychic-type | Status] Targets the user. Raises Attack by 1 stage.</PKC_Ab_Meditate.description>
+  <PKC_Ab_MeFirst.label>Me First</PKC_Ab_MeFirst.label>
+  <PKC_Ab_MeFirst.description>[Normal-type | Status] Affects the target.</PKC_Ab_MeFirst.description>
+  <PKC_Ab_MegaDrain.label>Mega Drain</PKC_Ab_MegaDrain.label>
+  <PKC_Ab_MegaDrain.description>[Grass-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. Heals the user for 50% of the damage dealt.</PKC_Ab_MegaDrain.description>
+  <PKC_Ab_Megahorn.label>Megahorn</PKC_Ab_Megahorn.label>
+  <PKC_Ab_Megahorn.description>[Bug-type | Physical | Base Power 120 | Accuracy 85%] Strikes a single target.</PKC_Ab_Megahorn.description>
+  <PKC_Ab_MegaKick.label>Mega Kick</PKC_Ab_MegaKick.label>
+  <PKC_Ab_MegaKick.description>[Normal-type | Physical | Base Power 120 | Accuracy 75%] Strikes a single target.</PKC_Ab_MegaKick.description>
+  <PKC_Ab_MegaPunch.label>Mega Punch</PKC_Ab_MegaPunch.label>
+  <PKC_Ab_MegaPunch.description>[Normal-type | Physical | Base Power 80 | Accuracy 85%] Strikes a single target.</PKC_Ab_MegaPunch.description>
+  <PKC_Ab_Memento.label>Memento</PKC_Ab_Memento.label>
+  <PKC_Ab_Memento.description>[Dark-type | Status] Affects the target. Lowers Attack by 2 stages and Sp. Atk by 2 stages. The user faints after using this move.</PKC_Ab_Memento.description>
+  <PKC_Ab_MetalBurst.label>Metal Burst</PKC_Ab_MetalBurst.label>
+  <PKC_Ab_MetalBurst.description>[Steel-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_MetalBurst.description>
+  <PKC_Ab_MetalClaw.label>Metal Claw</PKC_Ab_MetalClaw.label>
+  <PKC_Ab_MetalClaw.description>[Steel-type | Physical | Base Power 50 | Accuracy 95%] Strikes a single target. Raises Attack by 1 stage.</PKC_Ab_MetalClaw.description>
+  <PKC_Ab_MetalSound.label>Metal Sound</PKC_Ab_MetalSound.label>
+  <PKC_Ab_MetalSound.description>[Steel-type | Status] Affects the target. Lowers Sp. Def by 2 stages.</PKC_Ab_MetalSound.description>
+  <PKC_Ab_MeteorAssault.label>Meteor Assault</PKC_Ab_MeteorAssault.label>
+  <PKC_Ab_MeteorAssault.description>[Fighting-type | Physical | Base Power 150 | Accuracy 100%] Strikes a single target.</PKC_Ab_MeteorAssault.description>
+  <PKC_Ab_MeteorBeam.label>Meteor Beam</PKC_Ab_MeteorBeam.label>
+  <PKC_Ab_MeteorBeam.description>[Rock-type | Special | Base Power 120 | Accuracy 90%] Strikes a single target.</PKC_Ab_MeteorBeam.description>
+  <PKC_Ab_MeteorMash.label>Meteor Mash</PKC_Ab_MeteorMash.label>
+  <PKC_Ab_MeteorMash.description>[Steel-type | Physical | Base Power 90 | Accuracy 90%] Strikes a single target. Raises Attack by 1 stage.</PKC_Ab_MeteorMash.description>
+  <PKC_Ab_Metronome.label>Metronome</PKC_Ab_Metronome.label>
+  <PKC_Ab_Metronome.description>[Normal-type | Status] Targets the user.</PKC_Ab_Metronome.description>
+  <PKC_Ab_MightyCleave.label>Mighty Cleave</PKC_Ab_MightyCleave.label>
+  <PKC_Ab_MightyCleave.description>[Rock-type | Physical | Base Power 95 | Accuracy 100%] Strikes a single target.</PKC_Ab_MightyCleave.description>
+  <PKC_Ab_MilkDrink.label>Milk Drink</PKC_Ab_MilkDrink.label>
+  <PKC_Ab_MilkDrink.description>[Normal-type | Status] Targets the user. Restores 50% of the user's maximum HP.</PKC_Ab_MilkDrink.description>
+  <PKC_Ab_Mimic.label>Mimic</PKC_Ab_Mimic.label>
+  <PKC_Ab_Mimic.description>[Normal-type | Status] Affects the target.</PKC_Ab_Mimic.description>
+  <PKC_Ab_MindBlown.label>Mind Blown</PKC_Ab_MindBlown.label>
+  <PKC_Ab_MindBlown.description>[Fire-type | Special | Base Power 150 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_MindBlown.description>
+  <PKC_Ab_MindReader.label>Mind Reader</PKC_Ab_MindReader.label>
+  <PKC_Ab_MindReader.description>[Normal-type | Status] Affects the target.</PKC_Ab_MindReader.description>
+  <PKC_Ab_Minimize.label>Minimize</PKC_Ab_Minimize.label>
+  <PKC_Ab_Minimize.description>[Normal-type | Status] Targets the user.</PKC_Ab_Minimize.description>
+  <PKC_Ab_MiracleEye.label>Miracle Eye</PKC_Ab_MiracleEye.label>
+  <PKC_Ab_MiracleEye.description>[Psychic-type | Status] Affects the target.</PKC_Ab_MiracleEye.description>
+  <PKC_Ab_MirrorCoat.label>Mirror Coat</PKC_Ab_MirrorCoat.label>
+  <PKC_Ab_MirrorCoat.description>[Psychic-type | Special | Base Power — | Accuracy 100%] Strikes a single target. Priority -5.</PKC_Ab_MirrorCoat.description>
+  <PKC_Ab_MirrorMove.label>Mirror Move</PKC_Ab_MirrorMove.label>
+  <PKC_Ab_MirrorMove.description>[Flying-type | Status] Affects the target.</PKC_Ab_MirrorMove.description>
+  <PKC_Ab_MirrorShot.label>Mirror Shot</PKC_Ab_MirrorShot.label>
+  <PKC_Ab_MirrorShot.description>[Steel-type | Special | Base Power 65 | Accuracy 85%] Strikes a single target.</PKC_Ab_MirrorShot.description>
+  <PKC_Ab_Mist.label>Mist</PKC_Ab_Mist.label>
+  <PKC_Ab_Mist.description>[Ice-type | Status] Affects the whole battlefield.</PKC_Ab_Mist.description>
+  <PKC_Ab_MistBall.label>Mist Ball</PKC_Ab_MistBall.label>
+  <PKC_Ab_MistBall.description>[Psychic-type | Special | Base Power 95 | Accuracy 100%] Strikes a single target. 50% chance to lower Sp. Atk by 1 stage.</PKC_Ab_MistBall.description>
+  <PKC_Ab_MistyExplosion.label>Misty Explosion</PKC_Ab_MistyExplosion.label>
+  <PKC_Ab_MistyExplosion.description>[Fairy-type | Special | Base Power 100 | Accuracy 100%] Hits all enemies in the area. The user faints after using this move.</PKC_Ab_MistyExplosion.description>
+  <PKC_Ab_MistyTerrain.label>Misty Terrain</PKC_Ab_MistyTerrain.label>
+  <PKC_Ab_MistyTerrain.description>[Fairy-type | Status] Affects the whole battlefield.</PKC_Ab_MistyTerrain.description>
+  <PKC_Ab_Moonblast.label>Moonblast</PKC_Ab_Moonblast.label>
+  <PKC_Ab_Moonblast.description>[Fairy-type | Special | Base Power 95 | Accuracy 100%] Strikes a single target. 30% chance to lower Sp. Atk by 1 stage.</PKC_Ab_Moonblast.description>
+  <PKC_Ab_MoongeistBeam.label>Moongeist Beam</PKC_Ab_MoongeistBeam.label>
+  <PKC_Ab_MoongeistBeam.description>[Ghost-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_MoongeistBeam.description>
+  <PKC_Ab_Moonlight.label>Moonlight</PKC_Ab_Moonlight.label>
+  <PKC_Ab_Moonlight.description>[Fairy-type | Status] Targets the user.</PKC_Ab_Moonlight.description>
+  <PKC_Ab_MorningSun.label>Morning Sun</PKC_Ab_MorningSun.label>
+  <PKC_Ab_MorningSun.description>[Normal-type | Status] Targets the user.</PKC_Ab_MorningSun.description>
+  <PKC_Ab_MortalSpin.label>Mortal Spin</PKC_Ab_MortalSpin.label>
+  <PKC_Ab_MortalSpin.description>[Poison-type | Physical | Base Power 30 | Accuracy 100%] Hits all enemies in the area. 100% chance to inflict poison.</PKC_Ab_MortalSpin.description>
+  <PKC_Ab_MountainGale.label>Mountain Gale</PKC_Ab_MountainGale.label>
+  <PKC_Ab_MountainGale.description>[Ice-type | Physical | Base Power 100 | Accuracy 85%] Strikes a single target.</PKC_Ab_MountainGale.description>
+  <PKC_Ab_MudBomb.label>Mud Bomb</PKC_Ab_MudBomb.label>
+  <PKC_Ab_MudBomb.description>[Ground-type | Special | Base Power 65 | Accuracy 85%] Strikes a single target.</PKC_Ab_MudBomb.description>
+  <PKC_Ab_MuddyWater.label>Muddy Water</PKC_Ab_MuddyWater.label>
+  <PKC_Ab_MuddyWater.description>[Water-type | Special | Base Power 90 | Accuracy 85%] Hits all enemies in the area.</PKC_Ab_MuddyWater.description>
+  <PKC_Ab_MudShot.label>Mud Shot</PKC_Ab_MudShot.label>
+  <PKC_Ab_MudShot.description>[Ground-type | Special | Base Power 55 | Accuracy 95%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_MudShot.description>
+  <PKC_Ab_MudSlap.label>Mud-Slap</PKC_Ab_MudSlap.label>
+  <PKC_Ab_MudSlap.description>[Ground-type | Special | Base Power 20 | Accuracy 100%] Strikes a single target.</PKC_Ab_MudSlap.description>
+  <PKC_Ab_MudSport.label>Mud Sport</PKC_Ab_MudSport.label>
+  <PKC_Ab_MudSport.description>[Ground-type | Status] Affects the whole battlefield.</PKC_Ab_MudSport.description>
+  <PKC_Ab_MultiAttack.label>Multi-Attack</PKC_Ab_MultiAttack.label>
+  <PKC_Ab_MultiAttack.description>[Normal-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_MultiAttack.description>
+  <PKC_Ab_MysticalFire.label>Mystical Fire</PKC_Ab_MysticalFire.label>
+  <PKC_Ab_MysticalFire.description>[Fire-type | Special | Base Power 75 | Accuracy 100%] Strikes a single target. Lowers Sp. Atk by 1 stage.</PKC_Ab_MysticalFire.description>
+  <PKC_Ab_MysticalPower.label>Mystical Power</PKC_Ab_MysticalPower.label>
+  <PKC_Ab_MysticalPower.description>[Psychic-type | Special | Base Power 70 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 1 stage.</PKC_Ab_MysticalPower.description>
+  <PKC_Ab_NastyPlot.label>Nasty Plot</PKC_Ab_NastyPlot.label>
+  <PKC_Ab_NastyPlot.description>[Dark-type | Status] Targets the user. Raises Sp. Atk by 2 stages.</PKC_Ab_NastyPlot.description>
+  <PKC_Ab_NaturalGift.label>Natural Gift</PKC_Ab_NaturalGift.label>
+  <PKC_Ab_NaturalGift.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_NaturalGift.description>
+  <PKC_Ab_NaturePower.label>Nature Power</PKC_Ab_NaturePower.label>
+  <PKC_Ab_NaturePower.description>[Normal-type | Status] Affects the target.</PKC_Ab_NaturePower.description>
+  <PKC_Ab_NatureSMadness.label>Nature's Madness</PKC_Ab_NatureSMadness.label>
+  <PKC_Ab_NatureSMadness.description>[Fairy-type | Special | Base Power — | Accuracy 90%] Strikes a single target.</PKC_Ab_NatureSMadness.description>
+  <PKC_Ab_NeedleArm.label>Needle Arm</PKC_Ab_NeedleArm.label>
+  <PKC_Ab_NeedleArm.description>[Grass-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_NeedleArm.description>
+  <PKC_Ab_NightDaze.label>Night Daze</PKC_Ab_NightDaze.label>
+  <PKC_Ab_NightDaze.description>[Dark-type | Special | Base Power 85 | Accuracy 95%] Strikes a single target.</PKC_Ab_NightDaze.description>
+  <PKC_Ab_Nightmare.label>Nightmare</PKC_Ab_Nightmare.label>
+  <PKC_Ab_Nightmare.description>[Ghost-type | Status] Affects the target.</PKC_Ab_Nightmare.description>
+  <PKC_Ab_NightShade.label>Night Shade</PKC_Ab_NightShade.label>
+  <PKC_Ab_NightShade.description>[Ghost-type | Special | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_NightShade.description>
+  <PKC_Ab_NightSlash.label>Night Slash</PKC_Ab_NightSlash.label>
+  <PKC_Ab_NightSlash.description>[Dark-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_NightSlash.description>
+  <PKC_Ab_NihilLight.label>Nihil Light</PKC_Ab_NihilLight.label>
+  <PKC_Ab_NihilLight.description>[Dragon-type | Special | Base Power 100 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_NihilLight.description>
+  <PKC_Ab_NobleRoar.label>Noble Roar</PKC_Ab_NobleRoar.label>
+  <PKC_Ab_NobleRoar.description>[Normal-type | Status] Affects the target. Lowers Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_NobleRoar.description>
+  <PKC_Ab_NoRetreat.label>No Retreat</PKC_Ab_NoRetreat.label>
+  <PKC_Ab_NoRetreat.description>[Fighting-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage and Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_NoRetreat.description>
+  <PKC_Ab_NoxiousTorque.label>Noxious Torque</PKC_Ab_NoxiousTorque.label>
+  <PKC_Ab_NoxiousTorque.description>[Poison-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_NoxiousTorque.description>
+  <PKC_Ab_Nuzzle.label>Nuzzle</PKC_Ab_Nuzzle.label>
+  <PKC_Ab_Nuzzle.description>[Electric-type | Physical | Base Power 20 | Accuracy 100%] Strikes a single target. 100% chance to inflict paralysis.</PKC_Ab_Nuzzle.description>
+  <PKC_Ab_OblivionWing.label>Oblivion Wing</PKC_Ab_OblivionWing.label>
+  <PKC_Ab_OblivionWing.description>[Flying-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Heals the user for 75% of the damage dealt.</PKC_Ab_OblivionWing.description>
+  <PKC_Ab_Obstruct.label>Obstruct</PKC_Ab_Obstruct.label>
+  <PKC_Ab_Obstruct.description>[Dark-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_Obstruct.description>
+  <PKC_Ab_Octazooka.label>Octazooka</PKC_Ab_Octazooka.label>
+  <PKC_Ab_Octazooka.description>[Water-type | Special | Base Power 65 | Accuracy 85%] Strikes a single target.</PKC_Ab_Octazooka.description>
+  <PKC_Ab_Octolock.label>Octolock</PKC_Ab_Octolock.label>
+  <PKC_Ab_Octolock.description>[Fighting-type | Status] Affects the target.</PKC_Ab_Octolock.description>
+  <PKC_Ab_OdorSleuth.label>Odor Sleuth</PKC_Ab_OdorSleuth.label>
+  <PKC_Ab_OdorSleuth.description>[Normal-type | Status] Affects the target.</PKC_Ab_OdorSleuth.description>
+  <PKC_Ab_OminousWind.label>Ominous Wind</PKC_Ab_OminousWind.label>
+  <PKC_Ab_OminousWind.description>[Ghost-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. Raises Attack by 1 stage and Defense by 1 stage and Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_OminousWind.description>
+  <PKC_Ab_OrderUp.label>Order Up</PKC_Ab_OrderUp.label>
+  <PKC_Ab_OrderUp.description>[Dragon-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_OrderUp.description>
+  <PKC_Ab_OriginPulse.label>Origin Pulse</PKC_Ab_OriginPulse.label>
+  <PKC_Ab_OriginPulse.description>[Water-type | Special | Base Power 110 | Accuracy 85%] Hits all enemies in the area.</PKC_Ab_OriginPulse.description>
+  <PKC_Ab_Outrage.label>Outrage</PKC_Ab_Outrage.label>
+  <PKC_Ab_Outrage.description>[Dragon-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_Outrage.description>
+  <PKC_Ab_Overdrive.label>Overdrive</PKC_Ab_Overdrive.label>
+  <PKC_Ab_Overdrive.description>[Electric-type | Special | Base Power 80 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Overdrive.description>
+  <PKC_Ab_Overheat.label>Overheat</PKC_Ab_Overheat.label>
+  <PKC_Ab_Overheat.description>[Fire-type | Special | Base Power 130 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 2 stages.</PKC_Ab_Overheat.description>
+  <PKC_Ab_PainSplit.label>Pain Split</PKC_Ab_PainSplit.label>
+  <PKC_Ab_PainSplit.description>[Normal-type | Status] Affects the target.</PKC_Ab_PainSplit.description>
+  <PKC_Ab_ParabolicCharge.label>Parabolic Charge</PKC_Ab_ParabolicCharge.label>
+  <PKC_Ab_ParabolicCharge.description>[Electric-type | Special | Base Power 65 | Accuracy 100%] Hits all enemies in the area. Heals the user for 50% of the damage dealt.</PKC_Ab_ParabolicCharge.description>
+  <PKC_Ab_PartingShot.label>Parting Shot</PKC_Ab_PartingShot.label>
+  <PKC_Ab_PartingShot.description>[Dark-type | Status] Affects the target.</PKC_Ab_PartingShot.description>
+  <PKC_Ab_Payback.label>Payback</PKC_Ab_Payback.label>
+  <PKC_Ab_Payback.description>[Dark-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_Payback.description>
+  <PKC_Ab_PayDay.label>Pay Day</PKC_Ab_PayDay.label>
+  <PKC_Ab_PayDay.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_PayDay.description>
+  <PKC_Ab_Peck.label>Peck</PKC_Ab_Peck.label>
+  <PKC_Ab_Peck.description>[Flying-type | Physical | Base Power 35 | Accuracy 100%] Strikes a single target.</PKC_Ab_Peck.description>
+  <PKC_Ab_PerishSong.label>Perish Song</PKC_Ab_PerishSong.label>
+  <PKC_Ab_PerishSong.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_PerishSong.description>
+  <PKC_Ab_PetalBlizzard.label>Petal Blizzard</PKC_Ab_PetalBlizzard.label>
+  <PKC_Ab_PetalBlizzard.description>[Grass-type | Physical | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_PetalBlizzard.description>
+  <PKC_Ab_PetalDance.label>Petal Dance</PKC_Ab_PetalDance.label>
+  <PKC_Ab_PetalDance.description>[Grass-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_PetalDance.description>
+  <PKC_Ab_PhantomForce.label>Phantom Force</PKC_Ab_PhantomForce.label>
+  <PKC_Ab_PhantomForce.description>[Ghost-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_PhantomForce.description>
+  <PKC_Ab_PhotonGeyser.label>Photon Geyser</PKC_Ab_PhotonGeyser.label>
+  <PKC_Ab_PhotonGeyser.description>[Psychic-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_PhotonGeyser.description>
+  <PKC_Ab_PikaPapow.label>Pika Papow</PKC_Ab_PikaPapow.label>
+  <PKC_Ab_PikaPapow.description>[Electric-type | Special | Base Power 102 | Accuracy —] Strikes a single target.</PKC_Ab_PikaPapow.description>
+  <PKC_Ab_PinMissile.label>Pin Missile</PKC_Ab_PinMissile.label>
+  <PKC_Ab_PinMissile.description>[Bug-type | Physical | Base Power 25 | Accuracy 95%] Strikes a single target. Hits 2-5 times.</PKC_Ab_PinMissile.description>
+  <PKC_Ab_PlasmaFists.label>Plasma Fists</PKC_Ab_PlasmaFists.label>
+  <PKC_Ab_PlasmaFists.description>[Electric-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_PlasmaFists.description>
+  <PKC_Ab_PlayNice.label>Play Nice</PKC_Ab_PlayNice.label>
+  <PKC_Ab_PlayNice.description>[Normal-type | Status] Affects the target. Lowers Attack by 1 stage.</PKC_Ab_PlayNice.description>
+  <PKC_Ab_PlayRough.label>Play Rough</PKC_Ab_PlayRough.label>
+  <PKC_Ab_PlayRough.description>[Fairy-type | Physical | Base Power 90 | Accuracy 90%] Strikes a single target. 10% chance to lower Attack by 1 stage.</PKC_Ab_PlayRough.description>
+  <PKC_Ab_Pluck.label>Pluck</PKC_Ab_Pluck.label>
+  <PKC_Ab_Pluck.description>[Flying-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Pluck.description>
+  <PKC_Ab_PoisonFang.label>Poison Fang</PKC_Ab_PoisonFang.label>
+  <PKC_Ab_PoisonFang.description>[Poison-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. 50% chance to inflict badly poison.</PKC_Ab_PoisonFang.description>
+  <PKC_Ab_PoisonGas.label>Poison Gas</PKC_Ab_PoisonGas.label>
+  <PKC_Ab_PoisonGas.description>[Poison-type | Status] Hits all enemies in the area. 100% chance to inflict poison.</PKC_Ab_PoisonGas.description>
+  <PKC_Ab_PoisonJab.label>Poison Jab</PKC_Ab_PoisonJab.label>
+  <PKC_Ab_PoisonJab.description>[Poison-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_PoisonJab.description>
+  <PKC_Ab_PoisonPowder.label>Poison Powder</PKC_Ab_PoisonPowder.label>
+  <PKC_Ab_PoisonPowder.description>[Poison-type | Status] Affects the target. 100% chance to inflict poison.</PKC_Ab_PoisonPowder.description>
+  <PKC_Ab_PoisonSting.label>Poison Sting</PKC_Ab_PoisonSting.label>
+  <PKC_Ab_PoisonSting.description>[Poison-type | Physical | Base Power 15 | Accuracy 100%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_PoisonSting.description>
+  <PKC_Ab_PoisonTail.label>Poison Tail</PKC_Ab_PoisonTail.label>
+  <PKC_Ab_PoisonTail.description>[Poison-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. 10% chance to inflict poison.</PKC_Ab_PoisonTail.description>
+  <PKC_Ab_PollenPuff.label>Pollen Puff</PKC_Ab_PollenPuff.label>
+  <PKC_Ab_PollenPuff.description>[Bug-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_PollenPuff.description>
+  <PKC_Ab_Poltergeist.label>Poltergeist</PKC_Ab_Poltergeist.label>
+  <PKC_Ab_Poltergeist.description>[Ghost-type | Physical | Base Power 110 | Accuracy 90%] Strikes a single target.</PKC_Ab_Poltergeist.description>
+  <PKC_Ab_PopulationBomb.label>Population Bomb</PKC_Ab_PopulationBomb.label>
+  <PKC_Ab_PopulationBomb.description>[Normal-type | Physical | Base Power 20 | Accuracy 90%] Strikes a single target. Hits 10 times.</PKC_Ab_PopulationBomb.description>
+  <PKC_Ab_Pounce.label>Pounce</PKC_Ab_Pounce.label>
+  <PKC_Ab_Pounce.description>[Bug-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_Pounce.description>
+  <PKC_Ab_Pound.label>Pound</PKC_Ab_Pound.label>
+  <PKC_Ab_Pound.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Pound.description>
+  <PKC_Ab_Powder.label>Powder</PKC_Ab_Powder.label>
+  <PKC_Ab_Powder.description>[Bug-type | Status] Affects the target. Lowers Sp. Atk by 1 stage.</PKC_Ab_Powder.description>
+  <PKC_Ab_PowderSnow.label>Powder Snow</PKC_Ab_PowderSnow.label>
+  <PKC_Ab_PowderSnow.description>[Ice-type | Special | Base Power 40 | Accuracy 100%] Hits all enemies in the area. 10% chance to inflict freeze.</PKC_Ab_PowderSnow.description>
+  <PKC_Ab_PowerGem.label>Power Gem</PKC_Ab_PowerGem.label>
+  <PKC_Ab_PowerGem.description>[Rock-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_PowerGem.description>
+  <PKC_Ab_PowerShift.label>Power Shift</PKC_Ab_PowerShift.label>
+  <PKC_Ab_PowerShift.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage.</PKC_Ab_PowerShift.description>
+  <PKC_Ab_PowerSplit.label>Power Split</PKC_Ab_PowerSplit.label>
+  <PKC_Ab_PowerSplit.description>[Psychic-type | Status] Affects the target.</PKC_Ab_PowerSplit.description>
+  <PKC_Ab_PowerSwap.label>Power Swap</PKC_Ab_PowerSwap.label>
+  <PKC_Ab_PowerSwap.description>[Psychic-type | Status] Affects the target.</PKC_Ab_PowerSwap.description>
+  <PKC_Ab_PowerTrick.label>Power Trick</PKC_Ab_PowerTrick.label>
+  <PKC_Ab_PowerTrick.description>[Psychic-type | Status] Targets the user.</PKC_Ab_PowerTrick.description>
+  <PKC_Ab_PowerTrip.label>Power Trip</PKC_Ab_PowerTrip.label>
+  <PKC_Ab_PowerTrip.description>[Dark-type | Physical | Base Power 20 | Accuracy 100%] Strikes a single target.</PKC_Ab_PowerTrip.description>
+  <PKC_Ab_PowerUpPunch.label>Power-Up Punch</PKC_Ab_PowerUpPunch.label>
+  <PKC_Ab_PowerUpPunch.description>[Fighting-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Raises Attack by 1 stage.</PKC_Ab_PowerUpPunch.description>
+  <PKC_Ab_PowerWhip.label>Power Whip</PKC_Ab_PowerWhip.label>
+  <PKC_Ab_PowerWhip.description>[Grass-type | Physical | Base Power 120 | Accuracy 85%] Strikes a single target.</PKC_Ab_PowerWhip.description>
+  <PKC_Ab_PrecipiceBlades.label>Precipice Blades</PKC_Ab_PrecipiceBlades.label>
+  <PKC_Ab_PrecipiceBlades.description>[Ground-type | Physical | Base Power 120 | Accuracy 85%] Hits all enemies in the area.</PKC_Ab_PrecipiceBlades.description>
+  <PKC_Ab_Present.label>Present</PKC_Ab_Present.label>
+  <PKC_Ab_Present.description>[Normal-type | Physical | Base Power — | Accuracy 90%] Strikes a single target.</PKC_Ab_Present.description>
+  <PKC_Ab_PrismaticLaser.label>Prismatic Laser</PKC_Ab_PrismaticLaser.label>
+  <PKC_Ab_PrismaticLaser.description>[Psychic-type | Special | Base Power 160 | Accuracy 100%] Strikes a single target.</PKC_Ab_PrismaticLaser.description>
+  <PKC_Ab_Protect.label>Protect</PKC_Ab_Protect.label>
+  <PKC_Ab_Protect.description>[Normal-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_Protect.description>
+  <PKC_Ab_Psybeam.label>Psybeam</PKC_Ab_Psybeam.label>
+  <PKC_Ab_Psybeam.description>[Psychic-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Psybeam.description>
+  <PKC_Ab_Psyblade.label>Psyblade</PKC_Ab_Psyblade.label>
+  <PKC_Ab_Psyblade.description>[Psychic-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Psyblade.description>
+  <PKC_Ab_Psychic.label>Psychic</PKC_Ab_Psychic.label>
+  <PKC_Ab_Psychic.description>[Psychic-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to lower Sp. Def by 1 stage.</PKC_Ab_Psychic.description>
+  <PKC_Ab_PsychicFangs.label>Psychic Fangs</PKC_Ab_PsychicFangs.label>
+  <PKC_Ab_PsychicFangs.description>[Psychic-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_PsychicFangs.description>
+  <PKC_Ab_PsychicNoise.label>Psychic Noise</PKC_Ab_PsychicNoise.label>
+  <PKC_Ab_PsychicNoise.description>[Psychic-type | Special | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_PsychicNoise.description>
+  <PKC_Ab_PsychicTerrain.label>Psychic Terrain</PKC_Ab_PsychicTerrain.label>
+  <PKC_Ab_PsychicTerrain.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_PsychicTerrain.description>
+  <PKC_Ab_PsychoBoost.label>Psycho Boost</PKC_Ab_PsychoBoost.label>
+  <PKC_Ab_PsychoBoost.description>[Psychic-type | Special | Base Power 140 | Accuracy 90%] Strikes a single target. Raises Sp. Atk by 2 stages.</PKC_Ab_PsychoBoost.description>
+  <PKC_Ab_PsychoCut.label>Psycho Cut</PKC_Ab_PsychoCut.label>
+  <PKC_Ab_PsychoCut.description>[Psychic-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_PsychoCut.description>
+  <PKC_Ab_PsychoShift.label>Psycho Shift</PKC_Ab_PsychoShift.label>
+  <PKC_Ab_PsychoShift.description>[Psychic-type | Status] Affects the target.</PKC_Ab_PsychoShift.description>
+  <PKC_Ab_PsychUp.label>Psych Up</PKC_Ab_PsychUp.label>
+  <PKC_Ab_PsychUp.description>[Normal-type | Status] Affects the target.</PKC_Ab_PsychUp.description>
+  <PKC_Ab_PsyshieldBash.label>Psyshield Bash</PKC_Ab_PsyshieldBash.label>
+  <PKC_Ab_PsyshieldBash.description>[Psychic-type | Physical | Base Power 70 | Accuracy 90%] Strikes a single target. Raises Defense by 1 stage.</PKC_Ab_PsyshieldBash.description>
+  <PKC_Ab_Psyshock.label>Psyshock</PKC_Ab_Psyshock.label>
+  <PKC_Ab_Psyshock.description>[Psychic-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Psyshock.description>
+  <PKC_Ab_Psystrike.label>Psystrike</PKC_Ab_Psystrike.label>
+  <PKC_Ab_Psystrike.description>[Psychic-type | Special | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_Psystrike.description>
+  <PKC_Ab_Psywave.label>Psywave</PKC_Ab_Psywave.label>
+  <PKC_Ab_Psywave.description>[Psychic-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_Psywave.description>
+  <PKC_Ab_Punishment.label>Punishment</PKC_Ab_Punishment.label>
+  <PKC_Ab_Punishment.description>[Dark-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Punishment.description>
+  <PKC_Ab_Purify.label>Purify</PKC_Ab_Purify.label>
+  <PKC_Ab_Purify.description>[Poison-type | Status] Affects the target.</PKC_Ab_Purify.description>
+  <PKC_Ab_Pursuit.label>Pursuit</PKC_Ab_Pursuit.label>
+  <PKC_Ab_Pursuit.description>[Dark-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Pursuit.description>
+  <PKC_Ab_PyroBall.label>Pyro Ball</PKC_Ab_PyroBall.label>
+  <PKC_Ab_PyroBall.description>[Fire-type | Physical | Base Power 120 | Accuracy 90%] Strikes a single target. 10% chance to inflict burn.</PKC_Ab_PyroBall.description>
+  <PKC_Ab_Quash.label>Quash</PKC_Ab_Quash.label>
+  <PKC_Ab_Quash.description>[Dark-type | Status] Affects the target.</PKC_Ab_Quash.description>
+  <PKC_Ab_QuickAttack.label>Quick Attack</PKC_Ab_QuickAttack.label>
+  <PKC_Ab_QuickAttack.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_QuickAttack.description>
+  <PKC_Ab_QuickGuard.label>Quick Guard</PKC_Ab_QuickGuard.label>
+  <PKC_Ab_QuickGuard.description>[Fighting-type | Status] Affects the whole battlefield. Priority +3.</PKC_Ab_QuickGuard.description>
+  <PKC_Ab_QuiverDance.label>Quiver Dance</PKC_Ab_QuiverDance.label>
+  <PKC_Ab_QuiverDance.description>[Bug-type | Status] Targets the user. Raises Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_QuiverDance.description>
+  <PKC_Ab_Rage.label>Rage</PKC_Ab_Rage.label>
+  <PKC_Ab_Rage.description>[Normal-type | Physical | Base Power 20 | Accuracy 100%] Strikes a single target.</PKC_Ab_Rage.description>
+  <PKC_Ab_RageFist.label>Rage Fist</PKC_Ab_RageFist.label>
+  <PKC_Ab_RageFist.description>[Ghost-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_RageFist.description>
+  <PKC_Ab_RagePowder.label>Rage Powder</PKC_Ab_RagePowder.label>
+  <PKC_Ab_RagePowder.description>[Bug-type | Status] Targets the user. Priority +2.</PKC_Ab_RagePowder.description>
+  <PKC_Ab_RagingBull.label>Raging Bull</PKC_Ab_RagingBull.label>
+  <PKC_Ab_RagingBull.description>[Normal-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_RagingBull.description>
+  <PKC_Ab_RagingFury.label>Raging Fury</PKC_Ab_RagingFury.label>
+  <PKC_Ab_RagingFury.description>[Fire-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_RagingFury.description>
+  <PKC_Ab_RainDance.label>Rain Dance</PKC_Ab_RainDance.label>
+  <PKC_Ab_RainDance.description>[Water-type | Status] Affects the whole battlefield. Changes the weather to rain.</PKC_Ab_RainDance.description>
+  <PKC_Ab_RapidSpin.label>Rapid Spin</PKC_Ab_RapidSpin.label>
+  <PKC_Ab_RapidSpin.description>[Normal-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_RapidSpin.description>
+  <PKC_Ab_RazorLeaf.label>Razor Leaf</PKC_Ab_RazorLeaf.label>
+  <PKC_Ab_RazorLeaf.description>[Grass-type | Physical | Base Power 55 | Accuracy 95%] Hits all enemies in the area.</PKC_Ab_RazorLeaf.description>
+  <PKC_Ab_RazorShell.label>Razor Shell</PKC_Ab_RazorShell.label>
+  <PKC_Ab_RazorShell.description>[Water-type | Physical | Base Power 75 | Accuracy 95%] Strikes a single target. 50% chance to lower Defense by 1 stage.</PKC_Ab_RazorShell.description>
+  <PKC_Ab_RazorWind.label>Razor Wind</PKC_Ab_RazorWind.label>
+  <PKC_Ab_RazorWind.description>[Normal-type | Special | Base Power 80 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_RazorWind.description>
+  <PKC_Ab_Recover.label>Recover</PKC_Ab_Recover.label>
+  <PKC_Ab_Recover.description>[Normal-type | Status] Targets the user. Restores 50% of the user's maximum HP.</PKC_Ab_Recover.description>
+  <PKC_Ab_Recycle.label>Recycle</PKC_Ab_Recycle.label>
+  <PKC_Ab_Recycle.description>[Normal-type | Status] Targets the user.</PKC_Ab_Recycle.description>
+  <PKC_Ab_Reflect.label>Reflect</PKC_Ab_Reflect.label>
+  <PKC_Ab_Reflect.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_Reflect.description>
+  <PKC_Ab_ReflectType.label>Reflect Type</PKC_Ab_ReflectType.label>
+  <PKC_Ab_ReflectType.description>[Normal-type | Status] Affects the target.</PKC_Ab_ReflectType.description>
+  <PKC_Ab_Refresh.label>Refresh</PKC_Ab_Refresh.label>
+  <PKC_Ab_Refresh.description>[Normal-type | Status] Targets the user.</PKC_Ab_Refresh.description>
+  <PKC_Ab_RelicSong.label>Relic Song</PKC_Ab_RelicSong.label>
+  <PKC_Ab_RelicSong.description>[Normal-type | Special | Base Power 75 | Accuracy 100%] Hits all enemies in the area. 10% chance to inflict sleep.</PKC_Ab_RelicSong.description>
+  <PKC_Ab_Rest.label>Rest</PKC_Ab_Rest.label>
+  <PKC_Ab_Rest.description>[Psychic-type | Status] Targets the user.</PKC_Ab_Rest.description>
+  <PKC_Ab_Retaliate.label>Retaliate</PKC_Ab_Retaliate.label>
+  <PKC_Ab_Retaliate.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_Retaliate.description>
+  <PKC_Ab_Return.label>Return</PKC_Ab_Return.label>
+  <PKC_Ab_Return.description>[Normal-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Return.description>
+  <PKC_Ab_RevelationDance.label>Revelation Dance</PKC_Ab_RevelationDance.label>
+  <PKC_Ab_RevelationDance.description>[Normal-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_RevelationDance.description>
+  <PKC_Ab_Revenge.label>Revenge</PKC_Ab_Revenge.label>
+  <PKC_Ab_Revenge.description>[Fighting-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. Priority -4.</PKC_Ab_Revenge.description>
+  <PKC_Ab_Reversal.label>Reversal</PKC_Ab_Reversal.label>
+  <PKC_Ab_Reversal.description>[Fighting-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_Reversal.description>
+  <PKC_Ab_RevivalBlessing.label>Revival Blessing</PKC_Ab_RevivalBlessing.label>
+  <PKC_Ab_RevivalBlessing.description>[Normal-type | Status] Targets the user.</PKC_Ab_RevivalBlessing.description>
+  <PKC_Ab_RisingVoltage.label>Rising Voltage</PKC_Ab_RisingVoltage.label>
+  <PKC_Ab_RisingVoltage.description>[Electric-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_RisingVoltage.description>
+  <PKC_Ab_Roar.label>Roar</PKC_Ab_Roar.label>
+  <PKC_Ab_Roar.description>[Normal-type | Status] Affects the target. Priority -6.</PKC_Ab_Roar.description>
+  <PKC_Ab_RoarOfTime.label>Roar of Time</PKC_Ab_RoarOfTime.label>
+  <PKC_Ab_RoarOfTime.description>[Dragon-type | Special | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_RoarOfTime.description>
+  <PKC_Ab_RockBlast.label>Rock Blast</PKC_Ab_RockBlast.label>
+  <PKC_Ab_RockBlast.description>[Rock-type | Physical | Base Power 25 | Accuracy 90%] Strikes a single target. Hits 2-5 times.</PKC_Ab_RockBlast.description>
+  <PKC_Ab_RockClimb.label>Rock Climb</PKC_Ab_RockClimb.label>
+  <PKC_Ab_RockClimb.description>[Normal-type | Physical | Base Power 90 | Accuracy 85%] Strikes a single target.</PKC_Ab_RockClimb.description>
+  <PKC_Ab_RockPolish.label>Rock Polish</PKC_Ab_RockPolish.label>
+  <PKC_Ab_RockPolish.description>[Rock-type | Status] Targets the user. Raises Speed by 2 stages.</PKC_Ab_RockPolish.description>
+  <PKC_Ab_RockSlide.label>Rock Slide</PKC_Ab_RockSlide.label>
+  <PKC_Ab_RockSlide.description>[Rock-type | Physical | Base Power 75 | Accuracy 90%] Hits all enemies in the area.</PKC_Ab_RockSlide.description>
+  <PKC_Ab_RockSmash.label>Rock Smash</PKC_Ab_RockSmash.label>
+  <PKC_Ab_RockSmash.description>[Fighting-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. 50% chance to lower Defense by 1 stage.</PKC_Ab_RockSmash.description>
+  <PKC_Ab_RockThrow.label>Rock Throw</PKC_Ab_RockThrow.label>
+  <PKC_Ab_RockThrow.description>[Rock-type | Physical | Base Power 50 | Accuracy 90%] Strikes a single target.</PKC_Ab_RockThrow.description>
+  <PKC_Ab_RockTomb.label>Rock Tomb</PKC_Ab_RockTomb.label>
+  <PKC_Ab_RockTomb.description>[Rock-type | Physical | Base Power 60 | Accuracy 95%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_RockTomb.description>
+  <PKC_Ab_RockWrecker.label>Rock Wrecker</PKC_Ab_RockWrecker.label>
+  <PKC_Ab_RockWrecker.description>[Rock-type | Physical | Base Power 150 | Accuracy 90%] Strikes a single target.</PKC_Ab_RockWrecker.description>
+  <PKC_Ab_RolePlay.label>Role Play</PKC_Ab_RolePlay.label>
+  <PKC_Ab_RolePlay.description>[Psychic-type | Status] Affects the target.</PKC_Ab_RolePlay.description>
+  <PKC_Ab_RollingKick.label>Rolling Kick</PKC_Ab_RollingKick.label>
+  <PKC_Ab_RollingKick.description>[Fighting-type | Physical | Base Power 60 | Accuracy 85%] Strikes a single target.</PKC_Ab_RollingKick.description>
+  <PKC_Ab_Rollout.label>Rollout</PKC_Ab_Rollout.label>
+  <PKC_Ab_Rollout.description>[Rock-type | Physical | Base Power 30 | Accuracy 90%] Strikes a single target.</PKC_Ab_Rollout.description>
+  <PKC_Ab_Roost.label>Roost</PKC_Ab_Roost.label>
+  <PKC_Ab_Roost.description>[Flying-type | Status] Targets the user. Restores 50% of the user's maximum HP.</PKC_Ab_Roost.description>
+  <PKC_Ab_Rototiller.label>Rototiller</PKC_Ab_Rototiller.label>
+  <PKC_Ab_Rototiller.description>[Ground-type | Status] Affects the whole battlefield.</PKC_Ab_Rototiller.description>
+  <PKC_Ab_Round.label>Round</PKC_Ab_Round.label>
+  <PKC_Ab_Round.description>[Normal-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Round.description>
+  <PKC_Ab_Ruination.label>Ruination</PKC_Ab_Ruination.label>
+  <PKC_Ab_Ruination.description>[Dark-type | Special | Base Power — | Accuracy 90%] Strikes a single target.</PKC_Ab_Ruination.description>
+  <PKC_Ab_SacredFire.label>Sacred Fire</PKC_Ab_SacredFire.label>
+  <PKC_Ab_SacredFire.description>[Fire-type | Physical | Base Power 100 | Accuracy 95%] Strikes a single target. 50% chance to inflict burn.</PKC_Ab_SacredFire.description>
+  <PKC_Ab_SacredSword.label>Sacred Sword</PKC_Ab_SacredSword.label>
+  <PKC_Ab_SacredSword.description>[Fighting-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_SacredSword.description>
+  <PKC_Ab_Safeguard.label>Safeguard</PKC_Ab_Safeguard.label>
+  <PKC_Ab_Safeguard.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_Safeguard.description>
+  <PKC_Ab_SaltCure.label>Salt Cure</PKC_Ab_SaltCure.label>
+  <PKC_Ab_SaltCure.description>[Rock-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_SaltCure.description>
+  <PKC_Ab_SandAttack.label>Sand Attack</PKC_Ab_SandAttack.label>
+  <PKC_Ab_SandAttack.description>[Ground-type | Status] Affects the target.</PKC_Ab_SandAttack.description>
+  <PKC_Ab_SandsearStorm.label>Sandsear Storm</PKC_Ab_SandsearStorm.label>
+  <PKC_Ab_SandsearStorm.description>[Ground-type | Special | Base Power 100 | Accuracy 80%] Hits all enemies in the area. 20% chance to inflict burn.</PKC_Ab_SandsearStorm.description>
+  <PKC_Ab_Sandstorm.label>Sandstorm</PKC_Ab_Sandstorm.label>
+  <PKC_Ab_Sandstorm.description>[Rock-type | Status] Affects the whole battlefield. Changes the weather to a sandstorm.</PKC_Ab_Sandstorm.description>
+  <PKC_Ab_SandTomb.label>Sand Tomb</PKC_Ab_SandTomb.label>
+  <PKC_Ab_SandTomb.description>[Ground-type | Physical | Base Power 35 | Accuracy 85%] Strikes a single target.</PKC_Ab_SandTomb.description>
+  <PKC_Ab_SappySeed.label>Sappy Seed</PKC_Ab_SappySeed.label>
+  <PKC_Ab_SappySeed.description>[Grass-type | Physical | Base Power 100 | Accuracy 90%] Strikes a single target. Heals the user for 35% of the damage dealt.</PKC_Ab_SappySeed.description>
+  <PKC_Ab_Scald.label>Scald</PKC_Ab_Scald.label>
+  <PKC_Ab_Scald.description>[Water-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_Scald.description>
+  <PKC_Ab_ScaleShot.label>Scale Shot</PKC_Ab_ScaleShot.label>
+  <PKC_Ab_ScaleShot.description>[Dragon-type | Physical | Base Power 25 | Accuracy 90%] Strikes a single target. Hits 2-5 times. Raises Defense by 1 stage and Speed by 1 stage.</PKC_Ab_ScaleShot.description>
+  <PKC_Ab_ScaryFace.label>Scary Face</PKC_Ab_ScaryFace.label>
+  <PKC_Ab_ScaryFace.description>[Normal-type | Status] Affects the target. Lowers Speed by 2 stages.</PKC_Ab_ScaryFace.description>
+  <PKC_Ab_ScorchingSands.label>Scorching Sands</PKC_Ab_ScorchingSands.label>
+  <PKC_Ab_ScorchingSands.description>[Ground-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_ScorchingSands.description>
+  <PKC_Ab_Scratch.label>Scratch</PKC_Ab_Scratch.label>
+  <PKC_Ab_Scratch.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Scratch.description>
+  <PKC_Ab_Screech.label>Screech</PKC_Ab_Screech.label>
+  <PKC_Ab_Screech.description>[Normal-type | Status] Affects the target. Lowers Defense by 2 stages.</PKC_Ab_Screech.description>
+  <PKC_Ab_SearingShot.label>Searing Shot</PKC_Ab_SearingShot.label>
+  <PKC_Ab_SearingShot.description>[Fire-type | Special | Base Power 100 | Accuracy 100%] Hits all enemies in the area. 30% chance to inflict burn.</PKC_Ab_SearingShot.description>
+  <PKC_Ab_SecretPower.label>Secret Power</PKC_Ab_SecretPower.label>
+  <PKC_Ab_SecretPower.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_SecretPower.description>
+  <PKC_Ab_SecretSword.label>Secret Sword</PKC_Ab_SecretSword.label>
+  <PKC_Ab_SecretSword.description>[Fighting-type | Special | Base Power 85 | Accuracy 100%] Strikes a single target.</PKC_Ab_SecretSword.description>
+  <PKC_Ab_SeedBomb.label>Seed Bomb</PKC_Ab_SeedBomb.label>
+  <PKC_Ab_SeedBomb.description>[Grass-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_SeedBomb.description>
+  <PKC_Ab_SeedFlare.label>Seed Flare</PKC_Ab_SeedFlare.label>
+  <PKC_Ab_SeedFlare.description>[Grass-type | Special | Base Power 120 | Accuracy 85%] Strikes a single target. 40% chance to lower Sp. Def by 2 stages.</PKC_Ab_SeedFlare.description>
+  <PKC_Ab_SeismicToss.label>Seismic Toss</PKC_Ab_SeismicToss.label>
+  <PKC_Ab_SeismicToss.description>[Fighting-type | Physical | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_SeismicToss.description>
+  <PKC_Ab_SelfDestruct.label>Self-Destruct</PKC_Ab_SelfDestruct.label>
+  <PKC_Ab_SelfDestruct.description>[Normal-type | Physical | Base Power 200 | Accuracy 100%] Hits all enemies in the area. The user faints after using this move.</PKC_Ab_SelfDestruct.description>
+  <PKC_Ab_ShadowBall.label>Shadow Ball</PKC_Ab_ShadowBall.label>
+  <PKC_Ab_ShadowBall.description>[Ghost-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. 20% chance to lower Sp. Def by 1 stage.</PKC_Ab_ShadowBall.description>
+  <PKC_Ab_ShadowBone.label>Shadow Bone</PKC_Ab_ShadowBone.label>
+  <PKC_Ab_ShadowBone.description>[Ghost-type | Physical | Base Power 85 | Accuracy 100%] Strikes a single target. Lowers Defense by 1 stage.</PKC_Ab_ShadowBone.description>
+  <PKC_Ab_ShadowClaw.label>Shadow Claw</PKC_Ab_ShadowClaw.label>
+  <PKC_Ab_ShadowClaw.description>[Ghost-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_ShadowClaw.description>
+  <PKC_Ab_ShadowForce.label>Shadow Force</PKC_Ab_ShadowForce.label>
+  <PKC_Ab_ShadowForce.description>[Ghost-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_ShadowForce.description>
+  <PKC_Ab_ShadowPunch.label>Shadow Punch</PKC_Ab_ShadowPunch.label>
+  <PKC_Ab_ShadowPunch.description>[Ghost-type | Physical | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_ShadowPunch.description>
+  <PKC_Ab_ShadowSneak.label>Shadow Sneak</PKC_Ab_ShadowSneak.label>
+  <PKC_Ab_ShadowSneak.description>[Ghost-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_ShadowSneak.description>
+  <PKC_Ab_Sharpen.label>Sharpen</PKC_Ab_Sharpen.label>
+  <PKC_Ab_Sharpen.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage.</PKC_Ab_Sharpen.description>
+  <PKC_Ab_ShedTail.label>Shed Tail</PKC_Ab_ShedTail.label>
+  <PKC_Ab_ShedTail.description>[Normal-type | Status] Targets the user.</PKC_Ab_ShedTail.description>
+  <PKC_Ab_SheerCold.label>Sheer Cold</PKC_Ab_SheerCold.label>
+  <PKC_Ab_SheerCold.description>[Ice-type | Special | Base Power — | Accuracy 30%] Strikes a single target. May knock out the target instantly.</PKC_Ab_SheerCold.description>
+  <PKC_Ab_ShellSideArm.label>Shell Side Arm</PKC_Ab_ShellSideArm.label>
+  <PKC_Ab_ShellSideArm.description>[Poison-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 20% chance to inflict poison.</PKC_Ab_ShellSideArm.description>
+  <PKC_Ab_ShellSmash.label>Shell Smash</PKC_Ab_ShellSmash.label>
+  <PKC_Ab_ShellSmash.description>[Normal-type | Status] Targets the user. Raises Attack by 2 stages and Defense by 1 stage and Sp. Atk by 2 stages and Sp. Def by 1 stage and Speed by 2 stages.</PKC_Ab_ShellSmash.description>
+  <PKC_Ab_ShellTrap.label>Shell Trap</PKC_Ab_ShellTrap.label>
+  <PKC_Ab_ShellTrap.description>[Fire-type | Special | Base Power 150 | Accuracy 100%] Hits all enemies in the area. Priority -3.</PKC_Ab_ShellTrap.description>
+  <PKC_Ab_Shelter.label>Shelter</PKC_Ab_Shelter.label>
+  <PKC_Ab_Shelter.description>[Steel-type | Status] Targets the user. Raises Defense by 2 stages.</PKC_Ab_Shelter.description>
+  <PKC_Ab_ShiftGear.label>Shift Gear</PKC_Ab_ShiftGear.label>
+  <PKC_Ab_ShiftGear.description>[Steel-type | Status] Targets the user. Raises Attack by 1 stage and Speed by 2 stages.</PKC_Ab_ShiftGear.description>
+  <PKC_Ab_ShockWave.label>Shock Wave</PKC_Ab_ShockWave.label>
+  <PKC_Ab_ShockWave.description>[Electric-type | Special | Base Power 60 | Accuracy —] Strikes a single target.</PKC_Ab_ShockWave.description>
+  <PKC_Ab_ShoreUp.label>Shore Up</PKC_Ab_ShoreUp.label>
+  <PKC_Ab_ShoreUp.description>[Ground-type | Status] Targets the user.</PKC_Ab_ShoreUp.description>
+  <PKC_Ab_SignalBeam.label>Signal Beam</PKC_Ab_SignalBeam.label>
+  <PKC_Ab_SignalBeam.description>[Bug-type | Special | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_SignalBeam.description>
+  <PKC_Ab_SilkTrap.label>Silk Trap</PKC_Ab_SilkTrap.label>
+  <PKC_Ab_SilkTrap.description>[Bug-type | Status] Targets the user. Priority +4.</PKC_Ab_SilkTrap.description>
+  <PKC_Ab_SilverWind.label>Silver Wind</PKC_Ab_SilverWind.label>
+  <PKC_Ab_SilverWind.description>[Bug-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target. Raises Attack by 1 stage and Defense by 1 stage and Sp. Atk by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_SilverWind.description>
+  <PKC_Ab_SimpleBeam.label>Simple Beam</PKC_Ab_SimpleBeam.label>
+  <PKC_Ab_SimpleBeam.description>[Normal-type | Status] Affects the target.</PKC_Ab_SimpleBeam.description>
+  <PKC_Ab_Sing.label>Sing</PKC_Ab_Sing.label>
+  <PKC_Ab_Sing.description>[Normal-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_Sing.description>
+  <PKC_Ab_SizzlySlide.label>Sizzly Slide</PKC_Ab_SizzlySlide.label>
+  <PKC_Ab_SizzlySlide.description>[Fire-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target. 100% chance to inflict burn.</PKC_Ab_SizzlySlide.description>
+  <PKC_Ab_Sketch.label>Sketch</PKC_Ab_Sketch.label>
+  <PKC_Ab_Sketch.description>[Normal-type | Status] Affects the target.</PKC_Ab_Sketch.description>
+  <PKC_Ab_SkillSwap.label>Skill Swap</PKC_Ab_SkillSwap.label>
+  <PKC_Ab_SkillSwap.description>[Psychic-type | Status] Affects the target.</PKC_Ab_SkillSwap.description>
+  <PKC_Ab_SkitterSmack.label>Skitter Smack</PKC_Ab_SkitterSmack.label>
+  <PKC_Ab_SkitterSmack.description>[Bug-type | Physical | Base Power 70 | Accuracy 90%] Strikes a single target. Lowers Sp. Atk by 1 stage.</PKC_Ab_SkitterSmack.description>
+  <PKC_Ab_SkullBash.label>Skull Bash</PKC_Ab_SkullBash.label>
+  <PKC_Ab_SkullBash.description>[Normal-type | Physical | Base Power 130 | Accuracy 100%] Strikes a single target.</PKC_Ab_SkullBash.description>
+  <PKC_Ab_SkyAttack.label>Sky Attack</PKC_Ab_SkyAttack.label>
+  <PKC_Ab_SkyAttack.description>[Flying-type | Physical | Base Power 140 | Accuracy 90%] Strikes a single target.</PKC_Ab_SkyAttack.description>
+  <PKC_Ab_SkyDrop.label>Sky Drop</PKC_Ab_SkyDrop.label>
+  <PKC_Ab_SkyDrop.description>[Flying-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_SkyDrop.description>
+  <PKC_Ab_SkyUppercut.label>Sky Uppercut</PKC_Ab_SkyUppercut.label>
+  <PKC_Ab_SkyUppercut.description>[Fighting-type | Physical | Base Power 85 | Accuracy 90%] Strikes a single target.</PKC_Ab_SkyUppercut.description>
+  <PKC_Ab_SlackOff.label>Slack Off</PKC_Ab_SlackOff.label>
+  <PKC_Ab_SlackOff.description>[Normal-type | Status] Targets the user. Restores 50% of the user's maximum HP.</PKC_Ab_SlackOff.description>
+  <PKC_Ab_Slam.label>Slam</PKC_Ab_Slam.label>
+  <PKC_Ab_Slam.description>[Normal-type | Physical | Base Power 80 | Accuracy 75%] Strikes a single target.</PKC_Ab_Slam.description>
+  <PKC_Ab_Slash.label>Slash</PKC_Ab_Slash.label>
+  <PKC_Ab_Slash.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_Slash.description>
+  <PKC_Ab_SleepPowder.label>Sleep Powder</PKC_Ab_SleepPowder.label>
+  <PKC_Ab_SleepPowder.description>[Grass-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_SleepPowder.description>
+  <PKC_Ab_SleepTalk.label>Sleep Talk</PKC_Ab_SleepTalk.label>
+  <PKC_Ab_SleepTalk.description>[Normal-type | Status] Targets the user.</PKC_Ab_SleepTalk.description>
+  <PKC_Ab_Sludge.label>Sludge</PKC_Ab_Sludge.label>
+  <PKC_Ab_Sludge.description>[Poison-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_Sludge.description>
+  <PKC_Ab_SludgeBomb.label>Sludge Bomb</PKC_Ab_SludgeBomb.label>
+  <PKC_Ab_SludgeBomb.description>[Poison-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 30% chance to inflict poison.</PKC_Ab_SludgeBomb.description>
+  <PKC_Ab_SludgeWave.label>Sludge Wave</PKC_Ab_SludgeWave.label>
+  <PKC_Ab_SludgeWave.description>[Poison-type | Special | Base Power 95 | Accuracy 100%] Hits all enemies in the area. 10% chance to inflict poison.</PKC_Ab_SludgeWave.description>
+  <PKC_Ab_SmackDown.label>Smack Down</PKC_Ab_SmackDown.label>
+  <PKC_Ab_SmackDown.description>[Rock-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_SmackDown.description>
+  <PKC_Ab_SmartStrike.label>Smart Strike</PKC_Ab_SmartStrike.label>
+  <PKC_Ab_SmartStrike.description>[Steel-type | Physical | Base Power 70 | Accuracy —] Strikes a single target.</PKC_Ab_SmartStrike.description>
+  <PKC_Ab_SmellingSalts.label>Smelling Salts</PKC_Ab_SmellingSalts.label>
+  <PKC_Ab_SmellingSalts.description>[Normal-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_SmellingSalts.description>
+  <PKC_Ab_Smog.label>Smog</PKC_Ab_Smog.label>
+  <PKC_Ab_Smog.description>[Poison-type | Special | Base Power 30 | Accuracy 70%] Strikes a single target. 40% chance to inflict poison.</PKC_Ab_Smog.description>
+  <PKC_Ab_Smokescreen.label>Smokescreen</PKC_Ab_Smokescreen.label>
+  <PKC_Ab_Smokescreen.description>[Normal-type | Status] Affects the target.</PKC_Ab_Smokescreen.description>
+  <PKC_Ab_SnapTrap.label>Snap Trap</PKC_Ab_SnapTrap.label>
+  <PKC_Ab_SnapTrap.description>[Grass-type | Physical | Base Power 35 | Accuracy 100%] Strikes a single target. Lowers Speed by 1 stage.</PKC_Ab_SnapTrap.description>
+  <PKC_Ab_Snarl.label>Snarl</PKC_Ab_Snarl.label>
+  <PKC_Ab_Snarl.description>[Dark-type | Special | Base Power 55 | Accuracy 95%] Hits all enemies in the area. Lowers Sp. Atk by 1 stage.</PKC_Ab_Snarl.description>
+  <PKC_Ab_Snatch.label>Snatch</PKC_Ab_Snatch.label>
+  <PKC_Ab_Snatch.description>[Dark-type | Status] Targets the user. Priority +4.</PKC_Ab_Snatch.description>
+  <PKC_Ab_SnipeShot.label>Snipe Shot</PKC_Ab_SnipeShot.label>
+  <PKC_Ab_SnipeShot.description>[Water-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_SnipeShot.description>
+  <PKC_Ab_Snore.label>Snore</PKC_Ab_Snore.label>
+  <PKC_Ab_Snore.description>[Normal-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_Snore.description>
+  <PKC_Ab_Snowscape.label>Snowscape</PKC_Ab_Snowscape.label>
+  <PKC_Ab_Snowscape.description>[Ice-type | Status] Affects the whole battlefield. Changes the weather to snow.</PKC_Ab_Snowscape.description>
+  <PKC_Ab_Soak.label>Soak</PKC_Ab_Soak.label>
+  <PKC_Ab_Soak.description>[Water-type | Status] Affects the target.</PKC_Ab_Soak.description>
+  <PKC_Ab_SoftBoiled.label>Soft-Boiled</PKC_Ab_SoftBoiled.label>
+  <PKC_Ab_SoftBoiled.description>[Normal-type | Status] Targets the user. Restores 50% of the user's maximum HP.</PKC_Ab_SoftBoiled.description>
+  <PKC_Ab_SolarBeam.label>Solar Beam</PKC_Ab_SolarBeam.label>
+  <PKC_Ab_SolarBeam.description>[Grass-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_SolarBeam.description>
+  <PKC_Ab_SolarBlade.label>Solar Blade</PKC_Ab_SolarBlade.label>
+  <PKC_Ab_SolarBlade.description>[Grass-type | Physical | Base Power 125 | Accuracy 100%] Strikes a single target.</PKC_Ab_SolarBlade.description>
+  <PKC_Ab_SonicBoom.label>Sonic Boom</PKC_Ab_SonicBoom.label>
+  <PKC_Ab_SonicBoom.description>[Normal-type | Special | Base Power — | Accuracy 90%] Strikes a single target.</PKC_Ab_SonicBoom.description>
+  <PKC_Ab_SpacialRend.label>Spacial Rend</PKC_Ab_SpacialRend.label>
+  <PKC_Ab_SpacialRend.description>[Dragon-type | Special | Base Power 100 | Accuracy 95%] Strikes a single target.</PKC_Ab_SpacialRend.description>
+  <PKC_Ab_Spark.label>Spark</PKC_Ab_Spark.label>
+  <PKC_Ab_Spark.description>[Electric-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_Spark.description>
+  <PKC_Ab_SparklingAria.label>Sparkling Aria</PKC_Ab_SparklingAria.label>
+  <PKC_Ab_SparklingAria.description>[Water-type | Special | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_SparklingAria.description>
+  <PKC_Ab_SparklySwirl.label>Sparkly Swirl</PKC_Ab_SparklySwirl.label>
+  <PKC_Ab_SparklySwirl.description>[Fairy-type | Special | Base Power 120 | Accuracy 85%] Hits all enemies in the area.</PKC_Ab_SparklySwirl.description>
+  <PKC_Ab_SpectralThief.label>Spectral Thief</PKC_Ab_SpectralThief.label>
+  <PKC_Ab_SpectralThief.description>[Ghost-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_SpectralThief.description>
+  <PKC_Ab_SpeedSwap.label>Speed Swap</PKC_Ab_SpeedSwap.label>
+  <PKC_Ab_SpeedSwap.description>[Psychic-type | Status] Affects the target.</PKC_Ab_SpeedSwap.description>
+  <PKC_Ab_SpicyExtract.label>Spicy Extract</PKC_Ab_SpicyExtract.label>
+  <PKC_Ab_SpicyExtract.description>[Grass-type | Status] Affects the target. Raises Attack by 2 stages and Defense by 2 stages.</PKC_Ab_SpicyExtract.description>
+  <PKC_Ab_SpiderWeb.label>Spider Web</PKC_Ab_SpiderWeb.label>
+  <PKC_Ab_SpiderWeb.description>[Bug-type | Status] Affects the target. Lowers Speed by 2 stages.</PKC_Ab_SpiderWeb.description>
+  <PKC_Ab_SpikeCannon.label>Spike Cannon</PKC_Ab_SpikeCannon.label>
+  <PKC_Ab_SpikeCannon.description>[Normal-type | Physical | Base Power 20 | Accuracy 100%] Strikes a single target. Hits 2-5 times.</PKC_Ab_SpikeCannon.description>
+  <PKC_Ab_Spikes.label>Spikes</PKC_Ab_Spikes.label>
+  <PKC_Ab_Spikes.description>[Ground-type | Status] Affects the whole battlefield.</PKC_Ab_Spikes.description>
+  <PKC_Ab_SpikyShield.label>Spiky Shield</PKC_Ab_SpikyShield.label>
+  <PKC_Ab_SpikyShield.description>[Grass-type | Status] Targets the user. Priority +4. Protects the user from most attacks this turn.</PKC_Ab_SpikyShield.description>
+  <PKC_Ab_SpinOut.label>Spin Out</PKC_Ab_SpinOut.label>
+  <PKC_Ab_SpinOut.description>[Steel-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target. Raises Speed by 2 stages.</PKC_Ab_SpinOut.description>
+  <PKC_Ab_SpiritBreak.label>Spirit Break</PKC_Ab_SpiritBreak.label>
+  <PKC_Ab_SpiritBreak.description>[Fairy-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. Lowers Sp. Atk by 1 stage.</PKC_Ab_SpiritBreak.description>
+  <PKC_Ab_SpiritShackle.label>Spirit Shackle</PKC_Ab_SpiritShackle.label>
+  <PKC_Ab_SpiritShackle.description>[Ghost-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_SpiritShackle.description>
+  <PKC_Ab_Spite.label>Spite</PKC_Ab_Spite.label>
+  <PKC_Ab_Spite.description>[Ghost-type | Status] Affects the target.</PKC_Ab_Spite.description>
+  <PKC_Ab_SpitUp.label>Spit Up</PKC_Ab_SpitUp.label>
+  <PKC_Ab_SpitUp.description>[Normal-type | Special | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_SpitUp.description>
+  <PKC_Ab_Splash.label>Splash</PKC_Ab_Splash.label>
+  <PKC_Ab_Splash.description>[Normal-type | Status] Targets the user. Does nothing.</PKC_Ab_Splash.description>
+  <PKC_Ab_SplishySplash.label>Splishy Splash</PKC_Ab_SplishySplash.label>
+  <PKC_Ab_SplishySplash.description>[Water-type | Special | Base Power 90 | Accuracy 100%] Hits all enemies in the area. 30% chance to inflict paralysis.</PKC_Ab_SplishySplash.description>
+  <PKC_Ab_Spore.label>Spore</PKC_Ab_Spore.label>
+  <PKC_Ab_Spore.description>[Grass-type | Status] Affects the target. 100% chance to inflict sleep.</PKC_Ab_Spore.description>
+  <PKC_Ab_Spotlight.label>Spotlight</PKC_Ab_Spotlight.label>
+  <PKC_Ab_Spotlight.description>[Normal-type | Status] Affects the target. Priority +3.</PKC_Ab_Spotlight.description>
+  <PKC_Ab_SpringtideStorm.label>Springtide Storm</PKC_Ab_SpringtideStorm.label>
+  <PKC_Ab_SpringtideStorm.description>[Fairy-type | Special | Base Power 100 | Accuracy 80%] Hits all enemies in the area. 30% chance to lower Attack by 1 stage.</PKC_Ab_SpringtideStorm.description>
+  <PKC_Ab_StealthRock.label>Stealth Rock</PKC_Ab_StealthRock.label>
+  <PKC_Ab_StealthRock.description>[Rock-type | Status] Affects the whole battlefield.</PKC_Ab_StealthRock.description>
+  <PKC_Ab_SteamEruption.label>Steam Eruption</PKC_Ab_SteamEruption.label>
+  <PKC_Ab_SteamEruption.description>[Water-type | Special | Base Power 110 | Accuracy 95%] Strikes a single target. 30% chance to inflict burn.</PKC_Ab_SteamEruption.description>
+  <PKC_Ab_Steamroller.label>Steamroller</PKC_Ab_Steamroller.label>
+  <PKC_Ab_Steamroller.description>[Bug-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Steamroller.description>
+  <PKC_Ab_SteelBeam.label>Steel Beam</PKC_Ab_SteelBeam.label>
+  <PKC_Ab_SteelBeam.description>[Steel-type | Special | Base Power 140 | Accuracy 95%] Strikes a single target.</PKC_Ab_SteelBeam.description>
+  <PKC_Ab_SteelRoller.label>Steel Roller</PKC_Ab_SteelRoller.label>
+  <PKC_Ab_SteelRoller.description>[Steel-type | Physical | Base Power 130 | Accuracy 100%] Strikes a single target.</PKC_Ab_SteelRoller.description>
+  <PKC_Ab_SteelWing.label>Steel Wing</PKC_Ab_SteelWing.label>
+  <PKC_Ab_SteelWing.description>[Steel-type | Physical | Base Power 70 | Accuracy 90%] Strikes a single target. Raises Defense by 1 stage.</PKC_Ab_SteelWing.description>
+  <PKC_Ab_StickyWeb.label>Sticky Web</PKC_Ab_StickyWeb.label>
+  <PKC_Ab_StickyWeb.description>[Bug-type | Status] Affects the whole battlefield.</PKC_Ab_StickyWeb.description>
+  <PKC_Ab_Stockpile.label>Stockpile</PKC_Ab_Stockpile.label>
+  <PKC_Ab_Stockpile.description>[Normal-type | Status] Targets the user.</PKC_Ab_Stockpile.description>
+  <PKC_Ab_Stomp.label>Stomp</PKC_Ab_Stomp.label>
+  <PKC_Ab_Stomp.description>[Normal-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Stomp.description>
+  <PKC_Ab_StompingTantrum.label>Stomping Tantrum</PKC_Ab_StompingTantrum.label>
+  <PKC_Ab_StompingTantrum.description>[Ground-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_StompingTantrum.description>
+  <PKC_Ab_StoneAxe.label>Stone Axe</PKC_Ab_StoneAxe.label>
+  <PKC_Ab_StoneAxe.description>[Rock-type | Physical | Base Power 65 | Accuracy 90%] Strikes a single target.</PKC_Ab_StoneAxe.description>
+  <PKC_Ab_StoneEdge.label>Stone Edge</PKC_Ab_StoneEdge.label>
+  <PKC_Ab_StoneEdge.description>[Rock-type | Physical | Base Power 100 | Accuracy 80%] Strikes a single target.</PKC_Ab_StoneEdge.description>
+  <PKC_Ab_StoredPower.label>Stored Power</PKC_Ab_StoredPower.label>
+  <PKC_Ab_StoredPower.description>[Psychic-type | Special | Base Power 20 | Accuracy 100%] Strikes a single target.</PKC_Ab_StoredPower.description>
+  <PKC_Ab_StormThrow.label>Storm Throw</PKC_Ab_StormThrow.label>
+  <PKC_Ab_StormThrow.description>[Fighting-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_StormThrow.description>
+  <PKC_Ab_StrangeSteam.label>Strange Steam</PKC_Ab_StrangeSteam.label>
+  <PKC_Ab_StrangeSteam.description>[Fairy-type | Special | Base Power 90 | Accuracy 95%] Strikes a single target.</PKC_Ab_StrangeSteam.description>
+  <PKC_Ab_Strength.label>Strength</PKC_Ab_Strength.label>
+  <PKC_Ab_Strength.description>[Normal-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Strength.description>
+  <PKC_Ab_StrengthSap.label>Strength Sap</PKC_Ab_StrengthSap.label>
+  <PKC_Ab_StrengthSap.description>[Grass-type | Status] Affects the target.</PKC_Ab_StrengthSap.description>
+  <PKC_Ab_StringShot.label>String Shot</PKC_Ab_StringShot.label>
+  <PKC_Ab_StringShot.description>[Bug-type | Status] Hits all enemies in the area. Lowers Speed by 2 stages.</PKC_Ab_StringShot.description>
+  <PKC_Ab_Struggle.label>Struggle</PKC_Ab_Struggle.label>
+  <PKC_Ab_Struggle.description>[Normal-type | Physical | Base Power 50 | Accuracy —] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_Struggle.description>
+  <PKC_Ab_StruggleBug.label>Struggle Bug</PKC_Ab_StruggleBug.label>
+  <PKC_Ab_StruggleBug.description>[Bug-type | Special | Base Power 50 | Accuracy 100%] Hits all enemies in the area. Lowers Sp. Atk by 1 stage.</PKC_Ab_StruggleBug.description>
+  <PKC_Ab_StuffCheeks.label>Stuff Cheeks</PKC_Ab_StuffCheeks.label>
+  <PKC_Ab_StuffCheeks.description>[Normal-type | Status] Targets the user.</PKC_Ab_StuffCheeks.description>
+  <PKC_Ab_StunSpore.label>Stun Spore</PKC_Ab_StunSpore.label>
+  <PKC_Ab_StunSpore.description>[Grass-type | Status] Affects the target. 100% chance to inflict paralysis.</PKC_Ab_StunSpore.description>
+  <PKC_Ab_Submission.label>Submission</PKC_Ab_Submission.label>
+  <PKC_Ab_Submission.description>[Fighting-type | Physical | Base Power 80 | Accuracy 80%] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_Submission.description>
+  <PKC_Ab_Substitute.label>Substitute</PKC_Ab_Substitute.label>
+  <PKC_Ab_Substitute.description>[Normal-type | Status] Targets the user.</PKC_Ab_Substitute.description>
+  <PKC_Ab_SuckerPunch.label>Sucker Punch</PKC_Ab_SuckerPunch.label>
+  <PKC_Ab_SuckerPunch.description>[Dark-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_SuckerPunch.description>
+  <PKC_Ab_SunnyDay.label>Sunny Day</PKC_Ab_SunnyDay.label>
+  <PKC_Ab_SunnyDay.description>[Fire-type | Status] Affects the whole battlefield. Changes the weather to harsh sunlight.</PKC_Ab_SunnyDay.description>
+  <PKC_Ab_SunsteelStrike.label>Sunsteel Strike</PKC_Ab_SunsteelStrike.label>
+  <PKC_Ab_SunsteelStrike.description>[Steel-type | Physical | Base Power 100 | Accuracy 100%] Strikes a single target.</PKC_Ab_SunsteelStrike.description>
+  <PKC_Ab_SupercellSlam.label>Supercell Slam</PKC_Ab_SupercellSlam.label>
+  <PKC_Ab_SupercellSlam.description>[Electric-type | Physical | Base Power 100 | Accuracy 95%] Strikes a single target.</PKC_Ab_SupercellSlam.description>
+  <PKC_Ab_SuperFang.label>Super Fang</PKC_Ab_SuperFang.label>
+  <PKC_Ab_SuperFang.description>[Normal-type | Physical | Base Power — | Accuracy 90%] Strikes a single target.</PKC_Ab_SuperFang.description>
+  <PKC_Ab_Superpower.label>Superpower</PKC_Ab_Superpower.label>
+  <PKC_Ab_Superpower.description>[Fighting-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. Raises Attack by 1 stage and Defense by 1 stage.</PKC_Ab_Superpower.description>
+  <PKC_Ab_Supersonic.label>Supersonic</PKC_Ab_Supersonic.label>
+  <PKC_Ab_Supersonic.description>[Normal-type | Status] Affects the target.</PKC_Ab_Supersonic.description>
+  <PKC_Ab_Surf.label>Surf</PKC_Ab_Surf.label>
+  <PKC_Ab_Surf.description>[Water-type | Special | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Surf.description>
+  <PKC_Ab_SurgingStrikes.label>Surging Strikes</PKC_Ab_SurgingStrikes.label>
+  <PKC_Ab_SurgingStrikes.description>[Water-type | Physical | Base Power 25 | Accuracy 100%] Strikes a single target. Hits 3 times.</PKC_Ab_SurgingStrikes.description>
+  <PKC_Ab_Swagger.label>Swagger</PKC_Ab_Swagger.label>
+  <PKC_Ab_Swagger.description>[Normal-type | Status] Affects the target. Raises Attack by 2 stages.</PKC_Ab_Swagger.description>
+  <PKC_Ab_Swallow.label>Swallow</PKC_Ab_Swallow.label>
+  <PKC_Ab_Swallow.description>[Normal-type | Status] Targets the user.</PKC_Ab_Swallow.description>
+  <PKC_Ab_SweetKiss.label>Sweet Kiss</PKC_Ab_SweetKiss.label>
+  <PKC_Ab_SweetKiss.description>[Fairy-type | Status] Affects the target.</PKC_Ab_SweetKiss.description>
+  <PKC_Ab_SweetScent.label>Sweet Scent</PKC_Ab_SweetScent.label>
+  <PKC_Ab_SweetScent.description>[Normal-type | Status] Hits all enemies in the area.</PKC_Ab_SweetScent.description>
+  <PKC_Ab_Swift.label>Swift</PKC_Ab_Swift.label>
+  <PKC_Ab_Swift.description>[Normal-type | Special | Base Power 60 | Accuracy —] Hits all enemies in the area.</PKC_Ab_Swift.description>
+  <PKC_Ab_Switcheroo.label>Switcheroo</PKC_Ab_Switcheroo.label>
+  <PKC_Ab_Switcheroo.description>[Dark-type | Status] Affects the target.</PKC_Ab_Switcheroo.description>
+  <PKC_Ab_SwordsDance.label>Swords Dance</PKC_Ab_SwordsDance.label>
+  <PKC_Ab_SwordsDance.description>[Normal-type | Status] Targets the user. Raises Attack by 2 stages.</PKC_Ab_SwordsDance.description>
+  <PKC_Ab_Synchronoise.label>Synchronoise</PKC_Ab_Synchronoise.label>
+  <PKC_Ab_Synchronoise.description>[Psychic-type | Special | Base Power 120 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Synchronoise.description>
+  <PKC_Ab_Synthesis.label>Synthesis</PKC_Ab_Synthesis.label>
+  <PKC_Ab_Synthesis.description>[Grass-type | Status] Targets the user.</PKC_Ab_Synthesis.description>
+  <PKC_Ab_SyrupBomb.label>Syrup Bomb</PKC_Ab_SyrupBomb.label>
+  <PKC_Ab_SyrupBomb.description>[Grass-type | Special | Base Power 60 | Accuracy 85%] Strikes a single target.</PKC_Ab_SyrupBomb.description>
+  <PKC_Ab_TachyonCutter.label>Tachyon Cutter</PKC_Ab_TachyonCutter.label>
+  <PKC_Ab_TachyonCutter.description>[Steel-type | Special | Base Power 50 | Accuracy —] Strikes a single target. Hits 2 times.</PKC_Ab_TachyonCutter.description>
+  <PKC_Ab_Tackle.label>Tackle</PKC_Ab_Tackle.label>
+  <PKC_Ab_Tackle.description>[Normal-type | Physical | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_Tackle.description>
+  <PKC_Ab_TailGlow.label>Tail Glow</PKC_Ab_TailGlow.label>
+  <PKC_Ab_TailGlow.description>[Bug-type | Status] Targets the user. Raises Sp. Atk by 3 stages.</PKC_Ab_TailGlow.description>
+  <PKC_Ab_TailSlap.label>Tail Slap</PKC_Ab_TailSlap.label>
+  <PKC_Ab_TailSlap.description>[Normal-type | Physical | Base Power 25 | Accuracy 85%] Strikes a single target. Hits 2-5 times.</PKC_Ab_TailSlap.description>
+  <PKC_Ab_TailWhip.label>Tail Whip</PKC_Ab_TailWhip.label>
+  <PKC_Ab_TailWhip.description>[Normal-type | Status] Hits all enemies in the area. Lowers Defense by 1 stage.</PKC_Ab_TailWhip.description>
+  <PKC_Ab_Tailwind.label>Tailwind</PKC_Ab_Tailwind.label>
+  <PKC_Ab_Tailwind.description>[Flying-type | Status] Affects the whole battlefield.</PKC_Ab_Tailwind.description>
+  <PKC_Ab_TakeDown.label>Take Down</PKC_Ab_TakeDown.label>
+  <PKC_Ab_TakeDown.description>[Normal-type | Physical | Base Power 90 | Accuracy 85%] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_TakeDown.description>
+  <PKC_Ab_TakeHeart.label>Take Heart</PKC_Ab_TakeHeart.label>
+  <PKC_Ab_TakeHeart.description>[Psychic-type | Status] Targets the user.</PKC_Ab_TakeHeart.description>
+  <PKC_Ab_TarShot.label>Tar Shot</PKC_Ab_TarShot.label>
+  <PKC_Ab_TarShot.description>[Rock-type | Status] Affects the target. Lowers Speed by 1 stage.</PKC_Ab_TarShot.description>
+  <PKC_Ab_Taunt.label>Taunt</PKC_Ab_Taunt.label>
+  <PKC_Ab_Taunt.description>[Dark-type | Status] Affects the target.</PKC_Ab_Taunt.description>
+  <PKC_Ab_TearfulLook.label>Tearful Look</PKC_Ab_TearfulLook.label>
+  <PKC_Ab_TearfulLook.description>[Normal-type | Status] Affects the target. Lowers Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_TearfulLook.description>
+  <PKC_Ab_Teatime.label>Teatime</PKC_Ab_Teatime.label>
+  <PKC_Ab_Teatime.description>[Normal-type | Status] Affects the whole battlefield.</PKC_Ab_Teatime.description>
+  <PKC_Ab_TechnoBlast.label>Techno Blast</PKC_Ab_TechnoBlast.label>
+  <PKC_Ab_TechnoBlast.description>[Normal-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_TechnoBlast.description>
+  <PKC_Ab_TeeterDance.label>Teeter Dance</PKC_Ab_TeeterDance.label>
+  <PKC_Ab_TeeterDance.description>[Normal-type | Status] Hits all enemies in the area.</PKC_Ab_TeeterDance.description>
+  <PKC_Ab_Telekinesis.label>Telekinesis</PKC_Ab_Telekinesis.label>
+  <PKC_Ab_Telekinesis.description>[Psychic-type | Status] Affects the target. Lowers Defense by 1 stage.</PKC_Ab_Telekinesis.description>
+  <PKC_Ab_Teleport.label>Teleport</PKC_Ab_Teleport.label>
+  <PKC_Ab_Teleport.description>[Psychic-type | Status] Targets the user. Priority -6. Teleports the user away.</PKC_Ab_Teleport.description>
+  <PKC_Ab_TemperFlare.label>Temper Flare</PKC_Ab_TemperFlare.label>
+  <PKC_Ab_TemperFlare.description>[Fire-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_TemperFlare.description>
+  <PKC_Ab_TeraBlast.label>Tera Blast</PKC_Ab_TeraBlast.label>
+  <PKC_Ab_TeraBlast.description>[Normal-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Lowers Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_TeraBlast.description>
+  <PKC_Ab_TeraStarstorm.label>Tera Starstorm</PKC_Ab_TeraStarstorm.label>
+  <PKC_Ab_TeraStarstorm.description>[Normal-type | Special | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_TeraStarstorm.description>
+  <PKC_Ab_TerrainPulse.label>Terrain Pulse</PKC_Ab_TerrainPulse.label>
+  <PKC_Ab_TerrainPulse.description>[Normal-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_TerrainPulse.description>
+  <PKC_Ab_Thief.label>Thief</PKC_Ab_Thief.label>
+  <PKC_Ab_Thief.description>[Dark-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_Thief.description>
+  <PKC_Ab_ThousandArrows.label>Thousand Arrows</PKC_Ab_ThousandArrows.label>
+  <PKC_Ab_ThousandArrows.description>[Ground-type | Physical | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_ThousandArrows.description>
+  <PKC_Ab_ThousandWaves.label>Thousand Waves</PKC_Ab_ThousandWaves.label>
+  <PKC_Ab_ThousandWaves.description>[Ground-type | Physical | Base Power 90 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_ThousandWaves.description>
+  <PKC_Ab_Thrash.label>Thrash</PKC_Ab_Thrash.label>
+  <PKC_Ab_Thrash.description>[Normal-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target.</PKC_Ab_Thrash.description>
+  <PKC_Ab_ThroatChop.label>Throat Chop</PKC_Ab_ThroatChop.label>
+  <PKC_Ab_ThroatChop.description>[Dark-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_ThroatChop.description>
+  <PKC_Ab_Thunder.label>Thunder</PKC_Ab_Thunder.label>
+  <PKC_Ab_Thunder.description>[Electric-type | Special | Base Power 110 | Accuracy 70%] Strikes a single target. 30% chance to inflict paralysis.</PKC_Ab_Thunder.description>
+  <PKC_Ab_Thunderbolt.label>Thunderbolt</PKC_Ab_Thunderbolt.label>
+  <PKC_Ab_Thunderbolt.description>[Electric-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target. 10% chance to inflict paralysis.</PKC_Ab_Thunderbolt.description>
+  <PKC_Ab_ThunderCage.label>Thunder Cage</PKC_Ab_ThunderCage.label>
+  <PKC_Ab_ThunderCage.description>[Electric-type | Special | Base Power 80 | Accuracy 90%] Strikes a single target.</PKC_Ab_ThunderCage.description>
+  <PKC_Ab_Thunderclap.label>Thunderclap</PKC_Ab_Thunderclap.label>
+  <PKC_Ab_Thunderclap.description>[Electric-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_Thunderclap.description>
+  <PKC_Ab_ThunderFang.label>Thunder Fang</PKC_Ab_ThunderFang.label>
+  <PKC_Ab_ThunderFang.description>[Electric-type | Physical | Base Power 65 | Accuracy 95%] Strikes a single target. 10% chance to inflict paralysis.</PKC_Ab_ThunderFang.description>
+  <PKC_Ab_ThunderousKick.label>Thunderous Kick</PKC_Ab_ThunderousKick.label>
+  <PKC_Ab_ThunderousKick.description>[Fighting-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target. Lowers Defense by 1 stage.</PKC_Ab_ThunderousKick.description>
+  <PKC_Ab_ThunderPunch.label>Thunder Punch</PKC_Ab_ThunderPunch.label>
+  <PKC_Ab_ThunderPunch.description>[Electric-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target. 10% chance to inflict paralysis.</PKC_Ab_ThunderPunch.description>
+  <PKC_Ab_ThunderShock.label>Thunder Shock</PKC_Ab_ThunderShock.label>
+  <PKC_Ab_ThunderShock.description>[Electric-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. 10% chance to inflict paralysis.</PKC_Ab_ThunderShock.description>
+  <PKC_Ab_ThunderWave.label>Thunder Wave</PKC_Ab_ThunderWave.label>
+  <PKC_Ab_ThunderWave.description>[Electric-type | Status] Affects the target. 100% chance to inflict paralysis.</PKC_Ab_ThunderWave.description>
+  <PKC_Ab_Tickle.label>Tickle</PKC_Ab_Tickle.label>
+  <PKC_Ab_Tickle.description>[Normal-type | Status] Affects the target. Lowers Attack by 1 stage and Defense by 1 stage.</PKC_Ab_Tickle.description>
+  <PKC_Ab_TidyUp.label>Tidy Up</PKC_Ab_TidyUp.label>
+  <PKC_Ab_TidyUp.description>[Normal-type | Status] Targets the user.</PKC_Ab_TidyUp.description>
+  <PKC_Ab_TopsyTurvy.label>Topsy-Turvy</PKC_Ab_TopsyTurvy.label>
+  <PKC_Ab_TopsyTurvy.description>[Dark-type | Status] Affects the target.</PKC_Ab_TopsyTurvy.description>
+  <PKC_Ab_TorchSong.label>Torch Song</PKC_Ab_TorchSong.label>
+  <PKC_Ab_TorchSong.description>[Fire-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target. Raises Sp. Atk by 1 stage.</PKC_Ab_TorchSong.description>
+  <PKC_Ab_Torment.label>Torment</PKC_Ab_Torment.label>
+  <PKC_Ab_Torment.description>[Dark-type | Status] Affects the target.</PKC_Ab_Torment.description>
+  <PKC_Ab_Toxic.label>Toxic</PKC_Ab_Toxic.label>
+  <PKC_Ab_Toxic.description>[Poison-type | Status] Affects the target. 100% chance to inflict badly poison.</PKC_Ab_Toxic.description>
+  <PKC_Ab_ToxicSpikes.label>Toxic Spikes</PKC_Ab_ToxicSpikes.label>
+  <PKC_Ab_ToxicSpikes.description>[Poison-type | Status] Affects the whole battlefield.</PKC_Ab_ToxicSpikes.description>
+  <PKC_Ab_ToxicThread.label>Toxic Thread</PKC_Ab_ToxicThread.label>
+  <PKC_Ab_ToxicThread.description>[Poison-type | Status] Affects the target. 100% chance to inflict poison. Lowers Speed by 1 stage.</PKC_Ab_ToxicThread.description>
+  <PKC_Ab_Trailblaze.label>Trailblaze</PKC_Ab_Trailblaze.label>
+  <PKC_Ab_Trailblaze.description>[Grass-type | Physical | Base Power 50 | Accuracy 100%] Strikes a single target. Raises Speed by 1 stage.</PKC_Ab_Trailblaze.description>
+  <PKC_Ab_Transform.label>Transform</PKC_Ab_Transform.label>
+  <PKC_Ab_Transform.description>[Normal-type | Status] Affects the target.</PKC_Ab_Transform.description>
+  <PKC_Ab_TriAttack.label>Tri Attack</PKC_Ab_TriAttack.label>
+  <PKC_Ab_TriAttack.description>[Normal-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_TriAttack.description>
+  <PKC_Ab_Trick.label>Trick</PKC_Ab_Trick.label>
+  <PKC_Ab_Trick.description>[Psychic-type | Status] Affects the target.</PKC_Ab_Trick.description>
+  <PKC_Ab_TrickOrTreat.label>Trick-or-Treat</PKC_Ab_TrickOrTreat.label>
+  <PKC_Ab_TrickOrTreat.description>[Ghost-type | Status] Affects the target.</PKC_Ab_TrickOrTreat.description>
+  <PKC_Ab_TrickRoom.label>Trick Room</PKC_Ab_TrickRoom.label>
+  <PKC_Ab_TrickRoom.description>[Psychic-type | Status] Affects the whole battlefield. Priority -7.</PKC_Ab_TrickRoom.description>
+  <PKC_Ab_TripleArrows.label>Triple Arrows</PKC_Ab_TripleArrows.label>
+  <PKC_Ab_TripleArrows.description>[Fighting-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target. Lowers Defense by 1 stage.</PKC_Ab_TripleArrows.description>
+  <PKC_Ab_TripleAxel.label>Triple Axel</PKC_Ab_TripleAxel.label>
+  <PKC_Ab_TripleAxel.description>[Ice-type | Physical | Base Power 20 | Accuracy 90%] Strikes a single target. Hits 3 times.</PKC_Ab_TripleAxel.description>
+  <PKC_Ab_TripleDive.label>Triple Dive</PKC_Ab_TripleDive.label>
+  <PKC_Ab_TripleDive.description>[Water-type | Physical | Base Power 30 | Accuracy 95%] Strikes a single target. Hits 3 times.</PKC_Ab_TripleDive.description>
+  <PKC_Ab_TripleKick.label>Triple Kick</PKC_Ab_TripleKick.label>
+  <PKC_Ab_TripleKick.description>[Fighting-type | Physical | Base Power 10 | Accuracy 90%] Strikes a single target. Hits 3 times.</PKC_Ab_TripleKick.description>
+  <PKC_Ab_TropKick.label>Trop Kick</PKC_Ab_TropKick.label>
+  <PKC_Ab_TropKick.description>[Grass-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target. Lowers Attack by 1 stage.</PKC_Ab_TropKick.description>
+  <PKC_Ab_TrumpCard.label>Trump Card</PKC_Ab_TrumpCard.label>
+  <PKC_Ab_TrumpCard.description>[Normal-type | Special | Base Power — | Accuracy —] Strikes a single target.</PKC_Ab_TrumpCard.description>
+  <PKC_Ab_TwinBeam.label>Twin Beam</PKC_Ab_TwinBeam.label>
+  <PKC_Ab_TwinBeam.description>[Psychic-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. Hits 2 times.</PKC_Ab_TwinBeam.description>
+  <PKC_Ab_Twineedle.label>Twineedle</PKC_Ab_Twineedle.label>
+  <PKC_Ab_Twineedle.description>[Bug-type | Physical | Base Power 25 | Accuracy 100%] Strikes a single target. Hits 2 times. 20% chance to inflict poison.</PKC_Ab_Twineedle.description>
+  <PKC_Ab_Twister.label>Twister</PKC_Ab_Twister.label>
+  <PKC_Ab_Twister.description>[Dragon-type | Special | Base Power 40 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_Twister.description>
+  <PKC_Ab_UpperHand.label>Upper Hand</PKC_Ab_UpperHand.label>
+  <PKC_Ab_UpperHand.description>[Fighting-type | Physical | Base Power 65 | Accuracy 100%] Strikes a single target. Priority +3.</PKC_Ab_UpperHand.description>
+  <PKC_Ab_Uproar.label>Uproar</PKC_Ab_Uproar.label>
+  <PKC_Ab_Uproar.description>[Normal-type | Special | Base Power 90 | Accuracy 100%] Strikes a single target.</PKC_Ab_Uproar.description>
+  <PKC_Ab_UTurn.label>U-turn</PKC_Ab_UTurn.label>
+  <PKC_Ab_UTurn.description>[Bug-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_UTurn.description>
+  <PKC_Ab_VacuumWave.label>Vacuum Wave</PKC_Ab_VacuumWave.label>
+  <PKC_Ab_VacuumWave.description>[Fighting-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target. Priority +1.</PKC_Ab_VacuumWave.description>
+  <PKC_Ab_VCreate.label>V-create</PKC_Ab_VCreate.label>
+  <PKC_Ab_VCreate.description>[Fire-type | Physical | Base Power 180 | Accuracy 95%] Strikes a single target. Raises Defense by 1 stage and Sp. Def by 1 stage and Speed by 1 stage.</PKC_Ab_VCreate.description>
+  <PKC_Ab_VeeveeVolley.label>Veevee Volley</PKC_Ab_VeeveeVolley.label>
+  <PKC_Ab_VeeveeVolley.description>[Normal-type | Physical | Base Power 102 | Accuracy —] Strikes a single target.</PKC_Ab_VeeveeVolley.description>
+  <PKC_Ab_VenomDrench.label>Venom Drench</PKC_Ab_VenomDrench.label>
+  <PKC_Ab_VenomDrench.description>[Poison-type | Status] Hits all enemies in the area.</PKC_Ab_VenomDrench.description>
+  <PKC_Ab_Venoshock.label>Venoshock</PKC_Ab_Venoshock.label>
+  <PKC_Ab_Venoshock.description>[Poison-type | Special | Base Power 65 | Accuracy 100%] Strikes a single target.</PKC_Ab_Venoshock.description>
+  <PKC_Ab_VictoryDance.label>Victory Dance</PKC_Ab_VictoryDance.label>
+  <PKC_Ab_VictoryDance.description>[Fighting-type | Status] Targets the user. Raises Attack by 1 stage and Defense by 1 stage and Speed by 1 stage.</PKC_Ab_VictoryDance.description>
+  <PKC_Ab_VineWhip.label>Vine Whip</PKC_Ab_VineWhip.label>
+  <PKC_Ab_VineWhip.description>[Grass-type | Physical | Base Power 45 | Accuracy 100%] Strikes a single target.</PKC_Ab_VineWhip.description>
+  <PKC_Ab_ViseGrip.label>Vise Grip</PKC_Ab_ViseGrip.label>
+  <PKC_Ab_ViseGrip.description>[Normal-type | Physical | Base Power 55 | Accuracy 100%] Strikes a single target.</PKC_Ab_ViseGrip.description>
+  <PKC_Ab_VitalThrow.label>Vital Throw</PKC_Ab_VitalThrow.label>
+  <PKC_Ab_VitalThrow.description>[Fighting-type | Physical | Base Power 70 | Accuracy —] Strikes a single target. Priority -1.</PKC_Ab_VitalThrow.description>
+  <PKC_Ab_VoltSwitch.label>Volt Switch</PKC_Ab_VoltSwitch.label>
+  <PKC_Ab_VoltSwitch.description>[Electric-type | Special | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_VoltSwitch.description>
+  <PKC_Ab_VoltTackle.label>Volt Tackle</PKC_Ab_VoltTackle.label>
+  <PKC_Ab_VoltTackle.description>[Electric-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage. 10% chance to inflict paralysis.</PKC_Ab_VoltTackle.description>
+  <PKC_Ab_WakeUpSlap.label>Wake-Up Slap</PKC_Ab_WakeUpSlap.label>
+  <PKC_Ab_WakeUpSlap.description>[Fighting-type | Physical | Base Power 70 | Accuracy 100%] Strikes a single target.</PKC_Ab_WakeUpSlap.description>
+  <PKC_Ab_Waterfall.label>Waterfall</PKC_Ab_Waterfall.label>
+  <PKC_Ab_Waterfall.description>[Water-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_Waterfall.description>
+  <PKC_Ab_WaterGun.label>Water Gun</PKC_Ab_WaterGun.label>
+  <PKC_Ab_WaterGun.description>[Water-type | Special | Base Power 40 | Accuracy 100%] Strikes a single target.</PKC_Ab_WaterGun.description>
+  <PKC_Ab_WaterPledge.label>Water Pledge</PKC_Ab_WaterPledge.label>
+  <PKC_Ab_WaterPledge.description>[Water-type | Special | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_WaterPledge.description>
+  <PKC_Ab_WaterPulse.label>Water Pulse</PKC_Ab_WaterPulse.label>
+  <PKC_Ab_WaterPulse.description>[Water-type | Special | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_WaterPulse.description>
+  <PKC_Ab_WaterShuriken.label>Water Shuriken</PKC_Ab_WaterShuriken.label>
+  <PKC_Ab_WaterShuriken.description>[Water-type | Special | Base Power 15 | Accuracy 100%] Strikes a single target. Hits 2-5 times. Priority +1.</PKC_Ab_WaterShuriken.description>
+  <PKC_Ab_WaterSport.label>Water Sport</PKC_Ab_WaterSport.label>
+  <PKC_Ab_WaterSport.description>[Water-type | Status] Affects the whole battlefield.</PKC_Ab_WaterSport.description>
+  <PKC_Ab_WaterSpout.label>Water Spout</PKC_Ab_WaterSpout.label>
+  <PKC_Ab_WaterSpout.description>[Water-type | Special | Base Power 150 | Accuracy 100%] Hits all enemies in the area.</PKC_Ab_WaterSpout.description>
+  <PKC_Ab_WaveCrash.label>Wave Crash</PKC_Ab_WaveCrash.label>
+  <PKC_Ab_WaveCrash.description>[Water-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage.</PKC_Ab_WaveCrash.description>
+  <PKC_Ab_WeatherBall.label>Weather Ball</PKC_Ab_WeatherBall.label>
+  <PKC_Ab_WeatherBall.description>[Normal-type | Special | Base Power 50 | Accuracy 100%] Strikes a single target.</PKC_Ab_WeatherBall.description>
+  <PKC_Ab_Whirlpool.label>Whirlpool</PKC_Ab_Whirlpool.label>
+  <PKC_Ab_Whirlpool.description>[Water-type | Special | Base Power 35 | Accuracy 85%] Strikes a single target.</PKC_Ab_Whirlpool.description>
+  <PKC_Ab_Whirlwind.label>Whirlwind</PKC_Ab_Whirlwind.label>
+  <PKC_Ab_Whirlwind.description>[Normal-type | Status] Affects the target. Priority -6.</PKC_Ab_Whirlwind.description>
+  <PKC_Ab_WickedBlow.label>Wicked Blow</PKC_Ab_WickedBlow.label>
+  <PKC_Ab_WickedBlow.description>[Dark-type | Physical | Base Power 75 | Accuracy 100%] Strikes a single target.</PKC_Ab_WickedBlow.description>
+  <PKC_Ab_WickedTorque.label>Wicked Torque</PKC_Ab_WickedTorque.label>
+  <PKC_Ab_WickedTorque.description>[Dark-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. 15% chance to inflict sleep.</PKC_Ab_WickedTorque.description>
+  <PKC_Ab_WideGuard.label>Wide Guard</PKC_Ab_WideGuard.label>
+  <PKC_Ab_WideGuard.description>[Rock-type | Status] Affects the whole battlefield. Priority +3.</PKC_Ab_WideGuard.description>
+  <PKC_Ab_WildboltStorm.label>Wildbolt Storm</PKC_Ab_WildboltStorm.label>
+  <PKC_Ab_WildboltStorm.description>[Electric-type | Special | Base Power 100 | Accuracy 80%] Hits all enemies in the area. 20% chance to inflict paralysis.</PKC_Ab_WildboltStorm.description>
+  <PKC_Ab_WildCharge.label>Wild Charge</PKC_Ab_WildCharge.label>
+  <PKC_Ab_WildCharge.description>[Electric-type | Physical | Base Power 90 | Accuracy 100%] Strikes a single target. The user takes 25% recoil damage.</PKC_Ab_WildCharge.description>
+  <PKC_Ab_WillOWisp.label>Will-O-Wisp</PKC_Ab_WillOWisp.label>
+  <PKC_Ab_WillOWisp.description>[Fire-type | Status] Affects the target. 100% chance to inflict burn.</PKC_Ab_WillOWisp.description>
+  <PKC_Ab_WingAttack.label>Wing Attack</PKC_Ab_WingAttack.label>
+  <PKC_Ab_WingAttack.description>[Flying-type | Physical | Base Power 60 | Accuracy 100%] Strikes a single target.</PKC_Ab_WingAttack.description>
+  <PKC_Ab_Wish.label>Wish</PKC_Ab_Wish.label>
+  <PKC_Ab_Wish.description>[Normal-type | Status] Targets the user.</PKC_Ab_Wish.description>
+  <PKC_Ab_Withdraw.label>Withdraw</PKC_Ab_Withdraw.label>
+  <PKC_Ab_Withdraw.description>[Water-type | Status] Targets the user. Raises Defense by 1 stage.</PKC_Ab_Withdraw.description>
+  <PKC_Ab_WonderRoom.label>Wonder Room</PKC_Ab_WonderRoom.label>
+  <PKC_Ab_WonderRoom.description>[Psychic-type | Status] Affects the whole battlefield.</PKC_Ab_WonderRoom.description>
+  <PKC_Ab_WoodHammer.label>Wood Hammer</PKC_Ab_WoodHammer.label>
+  <PKC_Ab_WoodHammer.description>[Grass-type | Physical | Base Power 120 | Accuracy 100%] Strikes a single target. The user takes 33% recoil damage.</PKC_Ab_WoodHammer.description>
+  <PKC_Ab_WorkUp.label>Work Up</PKC_Ab_WorkUp.label>
+  <PKC_Ab_WorkUp.description>[Normal-type | Status] Targets the user. Raises Attack by 1 stage and Sp. Atk by 1 stage.</PKC_Ab_WorkUp.description>
+  <PKC_Ab_WorrySeed.label>Worry Seed</PKC_Ab_WorrySeed.label>
+  <PKC_Ab_WorrySeed.description>[Grass-type | Status] Affects the target.</PKC_Ab_WorrySeed.description>
+  <PKC_Ab_Wrap.label>Wrap</PKC_Ab_Wrap.label>
+  <PKC_Ab_Wrap.description>[Normal-type | Physical | Base Power 15 | Accuracy 90%] Strikes a single target.</PKC_Ab_Wrap.description>
+  <PKC_Ab_WringOut.label>Wring Out</PKC_Ab_WringOut.label>
+  <PKC_Ab_WringOut.description>[Normal-type | Special | Base Power — | Accuracy 100%] Strikes a single target.</PKC_Ab_WringOut.description>
+  <PKC_Ab_XScissor.label>X-Scissor</PKC_Ab_XScissor.label>
+  <PKC_Ab_XScissor.description>[Bug-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_XScissor.description>
+  <PKC_Ab_Yawn.label>Yawn</PKC_Ab_Yawn.label>
+  <PKC_Ab_Yawn.description>[Normal-type | Status] Affects the target.</PKC_Ab_Yawn.description>
+  <PKC_Ab_ZapCannon.label>Zap Cannon</PKC_Ab_ZapCannon.label>
+  <PKC_Ab_ZapCannon.description>[Electric-type | Special | Base Power 120 | Accuracy 50%] Strikes a single target. 100% chance to inflict paralysis.</PKC_Ab_ZapCannon.description>
+  <PKC_Ab_ZenHeadbutt.label>Zen Headbutt</PKC_Ab_ZenHeadbutt.label>
+  <PKC_Ab_ZenHeadbutt.description>[Psychic-type | Physical | Base Power 80 | Accuracy 90%] Strikes a single target.</PKC_Ab_ZenHeadbutt.description>
+  <PKC_Ab_ZingZap.label>Zing Zap</PKC_Ab_ZingZap.label>
+  <PKC_Ab_ZingZap.description>[Electric-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target.</PKC_Ab_ZingZap.description>
+  <PKC_Ab_ZippyZap.label>Zippy Zap</PKC_Ab_ZippyZap.label>
+  <PKC_Ab_ZippyZap.description>[Electric-type | Physical | Base Power 80 | Accuracy 100%] Strikes a single target. Priority +2.</PKC_Ab_ZippyZap.description>
+  <PKC_Ab_DoomWish.label>Doom Desire</PKC_Ab_DoomWish.label>
+  <PKC_Ab_DoomWish.description>[Steel-type | Special | Base Power 140 | Accuracy 100%] Strikes a single target after a delayed blast.</PKC_Ab_DoomWish.description>
+</LanguageData>

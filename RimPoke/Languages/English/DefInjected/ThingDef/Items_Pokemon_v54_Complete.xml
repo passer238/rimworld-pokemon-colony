@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_SafariBall.label>Hunting ball</PKC_SafariBall.label>
+  <PKC_SafariBall.description>Hunting Zone Classic Camouflage Poké Ball! It is extremely efficient at catching wild Pokémon in temperate forests, grasslands, and wilderness ecosystems (multiplier ×1.5).</PKC_SafariBall.description>
+  <PKC_SportBall.label>Competition ball</PKC_SportBall.label>
+  <PKC_SportBall.description>Bug Catching Contest commemorates red and white Poké Balls! The capture bonus for Bug-type and forest agile Pokémon is significant (multiplier ×1.5).</PKC_SportBall.description>
+  <PKC_LureBall.label>Bait ball</PKC_LureBall.label>
+  <PKC_LureBall.description>Lure Poké Ball specially designed for water fishing and waterside hunting! The capture rate of wild Pokémon lured by water and fishing rods is extremely high (magnification ×1.8).</PKC_LureBall.description>
+  <PKC_ParkBall.label>Park ball</PKC_ParkBall.label>
+  <PKC_ParkBall.description>A special golden commemorative ball for Partner Park! It has extremely high stability and guaranteed capture efficiency, and is suitable for the protection and containment of rare partners.</PKC_ParkBall.description>
+  <PKC_CherishBall.label>Precious ball</PKC_CherishBall.label>
+  <PKC_CherishBall.description>A crimson-colored collection-level precious ball! The captured Pokémon has excellent initial trust (multiplier ×2.2).</PKC_CherishBall.description>
+  <PKC_FeatherBall.label>Shuttle ball</PKC_FeatherBall.label>
+  <PKC_FeatherBall.description>The Ancient Light Feather Poké Ball! Suitable for high-speed throwing in open terrain to capture flying and light targets (magnification ×1.6).</PKC_FeatherBall.description>
+  <PKC_WingBall.label>Wing ball</PKC_WingBall.label>
+  <PKC_WingBall.description>Wash Cui's advanced flying winged Poké Ball! The streamlined wing shape greatly improves the stability of long-distance throwing and capturing (magnification × 2.0).</PKC_WingBall.description>
+  <PKC_JetBall.label>Jet ball</PKC_JetBall.label>
+  <PKC_JetBall.description>Xi Cui’s highest specification jet Poké Ball! Flying straight and at super high speed, it can easily capture high-level high-speed wild targets (magnification × 2.5).</PKC_JetBall.description>
+  <PKC_GigatonBall.label>Lagigaton Ball</PKC_GigatonBall.label>
+  <PKC_GigatonBall.description>Hisuian's heavy ball finally comes to the top! Made of fine iron, it exerts an overwhelming capture multiplier (×2.6) against large, heavily armored, and Alpha-level wild Pokémon.</PKC_GigatonBall.description>
+  <PKC_OriginBall.label>Laorigin Ball</PKC_OriginBall.label>
+  <PKC_OriginBall.description>A sacred Poké Ball engraved with the emblem of the origin of Sinnoh! With 100% sure-hit capture power, even the Legendary Pokémon of time and space can be captured.</PKC_OriginBall.description>
+  <PKC_StrangeBall.label>Strange ball</PKC_StrangeBall.label>
+  <PKC_StrangeBall.description>A strange emerald Poké Ball that spans time and space! The capture efficiency is significantly improved when facing rare foreign Pokémon that have not been registered in the Pokédex (multiplier ×2.1).</PKC_StrangeBall.description>
+  <PKC_Upgrade.label>Upgrade data</PKC_Upgrade.label>
+  <PKC_Upgrade.description>Transparent data disk developed by Silver Company! Can catalyze the evolution of Porygon into Porygon Type 2.</PKC_Upgrade.description>
+  <PKC_DubiousDisc.label>Suspicious patch</PKC_DubiousDisc.label>
+  <PKC_DubiousDisc.description>A data disk filled with strange encryption codes! Can catalyze the evolution of Porygon Type 2 into Porygon Z.</PKC_DubiousDisc.description>
+  <PKC_DeepSeaTooth.label>Deep Sea Tooth</PKC_DeepSeaTooth.label>
+  <PKC_DeepSeaTooth.description>The sharp teeth of the deep sea shiny with cold light! Can catalyze the evolution of pearl oysters into hunter fish.</PKC_DeepSeaTooth.description>
+  <PKC_DeepSeaScale.label>Deep Sea Scale</PKC_DeepSeaScale.label>
+  <PKC_DeepSeaScale.description>Deep sea soft scales flowing with dreamy pastels! Can catalyze the evolution of pearl oysters into cherry blossom fish.</PKC_DeepSeaScale.description>
+  <PKC_DragonScale.label>Dragon Scales</PKC_DragonScale.label>
+  <PKC_DragonScale.description>Hard and shining azure luster of cologne scales! Can catalyze the evolution of Sea Spiny Dragon into Spiny Dragon King.</PKC_DragonScale.description>
+  <PKC_Sachet.label>Sachet</PKC_Sachet.label>
+  <PKC_Sachet.description>A pink bag full of fragrant flowers! It can catalyze the evolution of powdery fragrance into aromatic essence.</PKC_Sachet.description>
+  <PKC_WhippedDream.label>Whipped Dream</PKC_WhippedDream.label>
+  <PKC_WhippedDream.description>Fluffy and sweet dreamy cream! Can catalyze the evolution of Puff into Fatty.</PKC_WhippedDream.description>
+  <PKC_StrawberrySweet.label>Strawberry candy decoration</PKC_StrawberrySweet.label>
+  <PKC_StrawberrySweet.description>Bright red and sweet strawberry-shaped candy decorations! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_StrawberrySweet.description>
+  <PKC_LoveSweet.label>Heart candy</PKC_LoveSweet.label>
+  <PKC_LoveSweet.description>Romantic pink love candy decoration! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_LoveSweet.description>
+  <PKC_BerrySweet.label>Berry candy decoration</PKC_BerrySweet.label>
+  <PKC_BerrySweet.description>Fresh blueberry-shaped candy decorations! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_BerrySweet.description>
+  <PKC_CloverSweet.label>Shamrock candy decorations</PKC_CloverSweet.label>
+  <PKC_CloverSweet.description>A shamrock candy symbolizing good luck! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_CloverSweet.description>
+  <PKC_FlowerSweet.label>Flower sugar decorations</PKC_FlowerSweet.label>
+  <PKC_FlowerSweet.description>Bright and sunny flower candy decorations! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_FlowerSweet.description>
+  <PKC_StarSweet.label>Star candy decorations</PKC_StarSweet.label>
+  <PKC_StarSweet.description>Dazzling star-shaped candy decorations! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_StarSweet.description>
+  <PKC_RibbonSweet.label>Bow candy decorations</PKC_RibbonSweet.label>
+  <PKC_RibbonSweet.description>Elegant and exquisite sugar bow decoration! Can catalyze the evolution of Fairy Milk into Frost Milk Fairy.</PKC_RibbonSweet.description>
+  <PKC_GalaricaCuff.label>Galar cardamom bracelet</PKC_GalaricaCuff.label>
+  <PKC_GalaricaCuff.description>A bracelet woven from Galar cardamom branches! It can catalyze the evolution of Slowpoke's branch on the Isle of Armor.</PKC_GalaricaCuff.description>
+  <PKC_GalaricaWreath.label>Galarian Cardamom Wreath</PKC_GalaricaWreath.label>
+  <PKC_GalaricaWreath.description>A crown garland woven with Galarian cardamom! It can catalyze the evolution of Slowpoke's branch in the Crown Snowfield.</PKC_GalaricaWreath.description>
+  <PKC_CrackedPot.label>Cracked teapot</PKC_CrackedPot.label>
+  <PKC_CrackedPot.description>A ceramic teapot with antique cracks! It can catalyze the evolution of the Lai Sad Tea into the Horrifying Si Pot.</PKC_CrackedPot.description>
+  <PKC_ChippedPot.label>Chipped teapot</PKC_ChippedPot.label>
+  <PKC_ChippedPot.description>Antique teapot with authentic signature! It can catalyze the evolution of Lai Sad Tea into the authentic Horror Teapot.</PKC_ChippedPot.description>
+  <PKC_UnremarkableTeacup.label>Unremarkable Teacup</PKC_UnremarkableTeacup.label>
+  <PKC_UnremarkableTeacup.description>A warm and elegant matcha tea bowl! It can catalyze the evolution of Si Mo tea into Lai Hui tea.</PKC_UnremarkableTeacup.description>
+  <PKC_MasterpieceTeacup.label>Masterpiece tea bowl</PKC_MasterpieceTeacup.label>
+  <PKC_MasterpieceTeacup.description>An ancient tea bowl handmade by a famous craftsman! It can catalyze the evolution of Si Mo tea into a masterpiece of Lai Sad tea.</PKC_MasterpieceTeacup.description>
+  <PKC_MetalAlloy.label>Composite metal</PKC_MetalAlloy.label>
+  <PKC_MetalAlloy.description>High-strength alloy refined by Blueberry Academy! Can catalyze the evolution of Aluminum Steel Dragon into Aluminum Steel Bridge Dragon.</PKC_MetalAlloy.description>
+  <PKC_TealMask.label>Teal Mask</PKC_TealMask.label>
+  <PKC_TealMask.description>Ergui's green grass mask! It can be carried in a single cell. During the period of carrying, the power of grass-type moves is additionally ×1.22 and echoes &quot;Shadow Reflection&quot;.</PKC_TealMask.description>
+  <PKC_WellspringMask.label>Wellspring Mask</PKC_WellspringMask.label>
+  <PKC_WellspringMask.description>Ergui's well mask! It can be carried in a single cell. During the period of carrying, the power of water attribute moves will be extra ×1.22.</PKC_WellspringMask.description>
+  <PKC_HearthflameMask.label>Hearthflame Mask</PKC_HearthflameMask.label>
+  <PKC_HearthflameMask.description>Ergui's Fire Stove Mask! It can be carried in a single cell. During the period of carrying, the power of fire attribute moves will be extra ×1.22.</PKC_HearthflameMask.description>
+  <PKC_CornerstoneMask.label>Foundation Stone Mask</PKC_CornerstoneMask.label>
+  <PKC_CornerstoneMask.description>The foundation stone mask of Ergui! It can be carried in a single cell. During the period of carrying, the power of rock attribute moves is extra ×1.22.</PKC_CornerstoneMask.description>
+  <PKC_CoverFossil.label>Dorsal cover fossil</PKC_CoverFossil.label>
+  <PKC_CoverFossil.description>Complete carapace fossils of ancient sea turtles from the Unova area! [Original Sea Turtle] can be awakened in the paleontology fossil resurrection machine!</PKC_CoverFossil.description>
+  <PKC_BoosterEnergy.label>Driving energy</PKC_BoosterEnergy.label>
+  <PKC_BoosterEnergy.description>A crystal capsule containing the strange energy of Area Zero! After being carried, it stimulates paradoxical/potential resonance, and the power of all attack moves is increased by ×1.25!</PKC_BoosterEnergy.description>
+  <PKC_CovertCloak.label>Covert Cloak</PKC_CovertCloak.label>
+  <PKC_CovertCloak.description>A secret cloak that isolates power fluctuations! While carrying, you are immune to additional abnormalities and weakening caused by enemy moves.</PKC_CovertCloak.description>
+  <PKC_ClearAmulet.label>Purity pendant</PKC_ClearAmulet.label>
+  <PKC_ClearAmulet.description>Crystal clear heart-purifying amulet! While carrying it, it completely prevents one's own abilities from being intimidated by the enemy or reduced by debuff moves.</PKC_ClearAmulet.description>
+  <PKC_EjectButton.label>Escape button</PKC_EjectButton.label>
+  <PKC_EjectButton.description>Localized emergency escape button! When the bearer is hit hard, emergency defense and accelerated escape are triggered.</PKC_EjectButton.description>
+  <PKC_EjectPack.label>Escape backpack</PKC_EjectPack.label>
+  <PKC_EjectPack.description>Localized tactical evacuation backpack! Provides rapid mobility to regroup when abilities are suppressed.</PKC_EjectPack.description>
+  <PKC_RedCard.label>Red card</PKC_RedCard.label>
+  <PKC_RedCard.description>Warning red card! When hit, it stuns and repels enemy targets that attack closely.</PKC_RedCard.description>
+  <PKC_ElectricSeed.label>Electrical seeds</PKC_ElectricSeed.label>
+  <PKC_ElectricSeed.description>Electric storage seeds of resonance electric field! Significantly strengthens defense in electrical fields or thunderstorms.</PKC_ElectricSeed.description>
+  <PKC_GrassySeed.label>Grass seeds</PKC_GrassySeed.label>
+  <PKC_GrassySeed.description>Resonating with the vital seeds of a grassy field! Strengthen Defense in grassy fields or forests.</PKC_GrassySeed.description>
+  <PKC_MistySeed.label>Mist seeds</PKC_MistySeed.label>
+  <PKC_MistySeed.description>Soft mist seeds that resonate with the mist field! Strengthen Sp. Def in mist fields.</PKC_MistySeed.description>
+  <PKC_PsychicSeed.label>Spiritual Seed</PKC_PsychicSeed.label>
+  <PKC_PsychicSeed.description>The seeds of telepathy that resonate in the spiritual field! Strengthen Sp. Def in the spiritual field.</PKC_PsychicSeed.description>
+  <PKC_ThroatSpray.label>Throat spray</PKC_ThroatSpray.label>
+  <PKC_ThroatSpray.description>Throat amplification spray! While being carried, the power of special moves and sound moves is greatly increased by ×1.20.</PKC_ThroatSpray.description>
+  <PKC_LoadedDice.label>Machine dice</PKC_LoadedDice.label>
+  <PKC_LoadedDice.description>Lead-filled tactical dice! During the period of carrying, the stability of multiple consecutive attacks increases, and the overall power of the moves increases by ×1.18!</PKC_LoadedDice.description>
+  <PKC_PunchingGlove.label>Boxing gloves</PKC_PunchingGlove.label>
+  <PKC_PunchingGlove.description>Fighting champion boxing gloves! While being carried, the power of physical and boxing moves is increased by ×1.18 and some retaliatory damage is avoided.</PKC_PunchingGlove.description>
+  <PKC_PowerHerb.label>Power Herb</PKC_PowerHerb.label>
+  <PKC_PowerHerb.description>The powerful herb that condenses the aura of the sun! The forward swing of the charged ultimate is greatly shortened and the attack power is increased by ×1.16.</PKC_PowerHerb.description>
+  <PKC_WhiteHerb.label>White Herb</PKC_WhiteHerb.label>
+  <PKC_WhiteHerb.description>Pure white purifying vanilla! Automatically neutralizes and restores weakened combat capabilities while being carried.</PKC_WhiteHerb.description>
+  <PKC_MentalHerb.label>Mind Vanilla</PKC_MentalHerb.label>
+  <PKC_MentalHerb.description>A calming herb for the soul! Can remove Taunt, confusion and mental disturbance abnormalities.</PKC_MentalHerb.description>
+  <PKC_TerrainExtender.label>Terrain Extender</PKC_TerrainExtender.label>
+  <PKC_TerrainExtender.description>The energy film that condenses the veins of the earth! Extend the duration of your own four major venues.</PKC_TerrainExtender.description>
+  <PKC_GripClaw.label>Tightly wrapped hook</PKC_GripClaw.label>
+  <PKC_GripClaw.description>Barbed restraint claws! Strengthen the suppressive power of continuous restraint moves such as entanglement, whirlpool, and quicksand.</PKC_GripClaw.description>
+  <PKC_BindingBand.label>Restraint straps</PKC_BindingBand.label>
+  <PKC_BindingBand.description>Highly elastic tactical restraints! Significantly strengthens the erosion damage per tick of continuous restraint skills.</PKC_BindingBand.description>
+  <PKC_IronBall.label>Iron ball</PKC_IronBall.label>
+  <PKC_IronBall.description>An extremely heavy fine iron suppression ball! Reduces movement speed but allows the bearer to stabilize the ground and enhance resistance to heavy pressure.</PKC_IronBall.description>
+  <PKC_LaggingTail.label>Tail of back attack</PKC_LaggingTail.label>
+  <PKC_LaggingTail.description>Heavy weighted tail! Suitable for backhand counterattack tactics and space position team configuration.</PKC_LaggingTail.description>
+  <PKC_StickyBarb.label>Attachment needle</PKC_StickyBarb.label>
+  <PKC_StickyBarb.description>Thorn needles with sticky stingers! Stabs the enemy target when encountering melee contact.</PKC_StickyBarb.description>
+  <PKC_FlyingGem.label>Flying gem</PKC_FlyingGem.label>
+  <PKC_FlyingGem.description>A crystal gem containing the power of clear wind! While being carried, the power of flying attribute moves is greatly increased by ×1.35!</PKC_FlyingGem.description>
+  <PKC_BurnDrive.label>Flame cassette</PKC_BurnDrive.label>
+  <PKC_BurnDrive.description>Genesect-exclusive flame cassette! While carrying, the power of fire attribute moves and technological light cannons is increased by ×1.25!</PKC_BurnDrive.description>
+  <PKC_ShockDrive.label>Lightning cassette</PKC_ShockDrive.label>
+  <PKC_ShockDrive.description>Genesect-specific lightning cassette! While being carried, the power of electric-type moves and technological light cannons is increased by ×1.25!</PKC_ShockDrive.description>
+  <PKC_ChillDrive.label>Frozen cassette</PKC_ChillDrive.label>
+  <PKC_ChillDrive.description>Genesect's exclusive frozen cassette! During the period of carrying, the power of ice attribute moves and technological light cannons is increased by ×1.25!</PKC_ChillDrive.description>
+  <PKC_DouseDrive.label>Water flow cassette</PKC_DouseDrive.label>
+  <PKC_DouseDrive.description>Genesect's exclusive water flow cassette! During the period of carrying, the power of water attribute moves and technological light cannons is increased by ×1.25!</PKC_DouseDrive.description>
+  <PKC_FigyBerry.label>Kiwi fruit</PKC_FigyBerry.label>
+  <PKC_FigyBerry.description>Hot half-blood big recovery result! When life is in crisis, it will automatically ingest and restore a large amount of injuries.</PKC_FigyBerry.description>
+  <PKC_WikiBerry.label>Figy Berry</PKC_WikiBerry.label>
+  <PKC_WikiBerry.description>Astringent half-blood recovery effect! When life is in crisis, it will automatically ingest and restore a large amount of injuries.</PKC_WikiBerry.description>
+  <PKC_MagoBerry.label>Mago Berry</PKC_MagoBerry.label>
+  <PKC_MagoBerry.description>Sweet half-blood recovery effect! When life is in crisis, it will automatically ingest and restore a large amount of injuries.</PKC_MagoBerry.description>
+  <PKC_AguavBerry.label>Leba fruit</PKC_AguavBerry.label>
+  <PKC_AguavBerry.description>The result of clear and half-blood recovery! When life is in crisis, it will automatically ingest and restore a large amount of injuries.</PKC_AguavBerry.description>
+  <PKC_IapapaBerry.label>Baya fruit</PKC_IapapaBerry.label>
+  <PKC_IapapaBerry.description>The sour and refreshing half-blood recovery effect! When life is in crisis, it will automatically ingest and restore a large amount of injuries.</PKC_IapapaBerry.description>
+  <PKC_OccaBerry.label>Occa Berry</PKC_OccaBerry.label>
+  <PKC_OccaBerry.description>Fire nemesis resistance fruit! When carrying it, if it is hit by the extremely effective [Fire] attribute, it will be automatically swallowed, halving the damage of the hit!</PKC_OccaBerry.description>
+  <PKC_PasshoBerry.label>Passho Berry</PKC_PasshoBerry.label>
+  <PKC_PasshoBerry.description>Water nemesis resistance fruit! When carrying it, if it is hit by the extremely effective [water] attribute, it will be automatically swallowed, halving the damage of the hit!</PKC_PasshoBerry.description>
+  <PKC_WacanBerry.label>Candlewood fruit</PKC_WacanBerry.label>
+  <PKC_WacanBerry.description>Electric nemesis resistance fruit! When carrying it, if it is hit by the extremely effective [Electric] attribute, it will be automatically swallowed to halve the damage of the hit!</PKC_WacanBerry.description>
+  <PKC_RindoBerry.label>Luo Ziguo</PKC_RindoBerry.label>
+  <PKC_RindoBerry.description>Grass nemesis resistance fruit! When carrying it, if it is hit by the extremely effective [Grass] attribute, it will be automatically devoured to halve the damage of the hit!</PKC_RindoBerry.description>
+  <PKC_KebiaBerry.label>Kebia Berry</PKC_KebiaBerry.label>
+  <PKC_KebiaBerry.description>Poison nemesis resistance fruit (Fulu/Tongtong fruit)! When carrying it, if you are hit by the extremely effective [Poison] attribute, the damage will be halved by automatically swallowing it!</PKC_KebiaBerry.description>
+  <PKC_CobaBerry.label>Melon fruit</PKC_CobaBerry.label>
+  <PKC_CobaBerry.description>Flying nemesis resistance fruit! When carrying it, it is hit by the extremely effective [Flying] attribute, and the damage will be halved by automatic devouring!</PKC_CobaBerry.description>
+  <PKC_PayapaBerry.label>Phlox fruit</PKC_PayapaBerry.label>
+  <PKC_PayapaBerry.description>Psychic nemesis resistance fruit! When carrying it, if you are hit by the extremely effective [Psychic] attribute, the damage will be halved by automatic devouring!</PKC_PayapaBerry.description>
+  <PKC_TangaBerry.label>Flat cherry fruit</PKC_TangaBerry.label>
+  <PKC_TangaBerry.description>Bug nemesis resistance fruit! When carrying it, if you are hit by the extremely effective [Bug] attribute, the damage will be halved by automatically devouring it!</PKC_TangaBerry.description>
+  <PKC_ChartiBerry.label>Grass silkworm fruit</PKC_ChartiBerry.label>
+  <PKC_ChartiBerry.description>Rock Buster Resistance Fruit! When carrying it, it is hit by the extremely effective [Rock] attribute, and the damage will be halved by automatically swallowing it!</PKC_ChartiBerry.description>
+  <PKC_KasibBerry.label>Bergamot</PKC_KasibBerry.label>
+  <PKC_KasibBerry.description>Ghost buster resistance fruit! When carrying it, if you are hit by the extremely effective [Ghost] attribute, the damage will be halved by automatic devouring!</PKC_KasibBerry.description>
+  <PKC_HabanBerry.label>Haban Berry</PKC_HabanBerry.label>
+  <PKC_HabanBerry.description>Dragon nemesis resistance fruit! When carrying it, if you are hit by the extremely effective [Dragon] attribute, the damage will be halved by automatic devouring!</PKC_HabanBerry.description>
+  <PKC_ColburBerry.label>Colbur Berry</PKC_ColburBerry.label>
+  <PKC_ColburBerry.description>Dark nemesis resistance fruit! When carrying it, if you are hit by an extremely effective [Dark] attribute, the damage will be halved by automatically devouring it!</PKC_ColburBerry.description>
+  <PKC_BabiriBerry.label>Pili fruit</PKC_BabiriBerry.label>
+  <PKC_BabiriBerry.description>Steel nemesis resistance fruit! When carrying it, it is hit by the extremely effective [Steel] attribute, and the damage will be halved by automatically swallowing it!</PKC_BabiriBerry.description>
+  <PKC_ChilanBerry.label>Light berry</PKC_ChilanBerry.label>
+  <PKC_ChilanBerry.description>Normal attribute resistance fruit! When carrying it, if you are hit by a [normal] move with high attributes, the damage will be halved by automatic devouring!</PKC_ChilanBerry.description>
+  <PKC_GanlonBerry.label>Long eye fruit</PKC_GanlonBerry.label>
+  <PKC_GanlonBerry.description>Crisis defense strengthening effect! When the health is critical, it will automatically swallow to greatly increase Defense.</PKC_GanlonBerry.description>
+  <PKC_SalacBerry.label>Aphrodisiac</PKC_SalacBerry.label>
+  <PKC_SalacBerry.description>Crisis accelerates results! When the blood volume is critical, it will automatically devour it, greatly increasing the movement and shooting speed.</PKC_SalacBerry.description>
+  <PKC_PetayaBerry.label>Dragon fruit</PKC_PetayaBerry.label>
+  <PKC_PetayaBerry.description>Crisis Sp. Atk enhanced effects! When the health is critical, it will be automatically swallowed to greatly increase the Sp. Atk.</PKC_PetayaBerry.description>
+  <PKC_ApicotBerry.label>Apicot Berry</PKC_ApicotBerry.label>
+  <PKC_ApicotBerry.description>Crisis Sp. Def enhancement effect! When the health is critical, it will be automatically swallowed to greatly increase Sp. Def.</PKC_ApicotBerry.description>
+  <PKC_LansatBerry.label>Lanza fruit</PKC_LansatBerry.label>
+  <PKC_LansatBerry.description>The legendary knowing crisis fruit! When the health is critical, the critical hit rate of all moves will be greatly increased.</PKC_LansatBerry.description>
+  <PKC_StarfBerry.label>Starf Berry</PKC_StarfBerry.label>
+  <PKC_StarfBerry.description>Star Potential Fruit! When the blood volume is critical, the random core ability will be greatly stimulated to increase sharply.</PKC_StarfBerry.description>
+  <PKC_CustapBerry.label>Buddha fruit</PKC_CustapBerry.label>
+  <PKC_CustapBerry.description>Preempt the consequences of counterattack! When your health is critical, seize the opportunity to quickly execute the next move.</PKC_CustapBerry.description>
+  <PKC_JabocaBerry.label>Jaboca Berry</PKC_JabocaBerry.label>
+  <PKC_JabocaBerry.description>Physical shock effect! Deals knockback damage to the attacker when taking Attack.</PKC_JabocaBerry.description>
+  <PKC_RowapBerry.label>Mist Lotus Fruit</PKC_RowapBerry.label>
+  <PKC_RowapBerry.description>Special counterattack fruit! Deals knockback damage to the attacker when taking a Sp. Atk.</PKC_RowapBerry.description>
+  <PKC_KeeBerry.label>Asian fruit</PKC_KeeBerry.label>
+  <PKC_KeeBerry.description>The fruit of defense when attacked! Immediately improve your Defense after enduring a Attack.</PKC_KeeBerry.description>
+  <PKC_MarangaBerry.label>Xiangluo fruit</PKC_MarangaBerry.label>
+  <PKC_MarangaBerry.description>When attacked, the result is solid resistance! Immediately improve your own Sp. Def after receiving a Sp. Atk.</PKC_MarangaBerry.description>
+  <PKC_PomegBerry.label>Pomeg Berry</PKC_PomegBerry.label>
+  <PKC_PomegBerry.description>A classic cultivated Berry that clears [Life HP] -10 EV and greatly increases +20 affection!</PKC_PomegBerry.description>
+  <PKC_KelpsyBerry.label>Kelpsy Berry</PKC_KelpsyBerry.label>
+  <PKC_KelpsyBerry.description>A classic cultivated Berry that clears [Atk] EV by -10 and greatly increases affection by +20!</PKC_KelpsyBerry.description>
+  <PKC_QualotBerry.label>Qualot Berry</PKC_QualotBerry.label>
+  <PKC_QualotBerry.description>A classic cultivated Berry that clears the [Defense Def] EV by -10 and greatly increases affection by +20!</PKC_QualotBerry.description>
+  <PKC_HondewBerry.label>Hondew Berry</PKC_HondewBerry.label>
+  <PKC_HondewBerry.description>A classic cultivated Berry that clears [Sp. Atk SpA] -10 EV and greatly increases +20 affection!</PKC_HondewBerry.description>
+  <PKC_GrepaBerry.label>Portuguese fruit</PKC_GrepaBerry.label>
+  <PKC_GrepaBerry.description>A classic cultivated Berry that clears the [Sp. Def SpD] EV by -10 and greatly increases affection by +20!</PKC_GrepaBerry.description>
+  <PKC_TamatoBerry.label>Tamato Berry</PKC_TamatoBerry.label>
+  <PKC_TamatoBerry.description>A classic cultivated Berry that clears the [Speed ​​Spe] EV by -10 and greatly increases affection by +20!</PKC_TamatoBerry.description>
+  <PKC_RageCandyBar.label>Angry steamed buns</PKC_RageCandyBar.label>
+  <PKC_RageCandyBar.description>The famous snacks of Kaji Town, the capital city! Crispy and delicious, it can not only satisfy your hunger and boost your mood, but also clear your partner's abnormal status.</PKC_RageCandyBar.description>
+  <PKC_LavaCookie.label>Kamayan senbei</PKC_LavaCookie.label>
+  <PKC_LavaCookie.description>Fengyuan Fuyan Town hot spring spot! Warm and spicy, it is rich in nutrients and soothes the mind and body.</PKC_LavaCookie.description>
+  <PKC_OldGateau.label>Old Gateau</PKC_OldGateau.label>
+  <PKC_OldGateau.description>Sinnoh EMI Forest Secret Dessert! Delicate and dense, it can quickly soothe fatigue and negative states.</PKC_OldGateau.description>
+  <PKC_Casteliacone.label>Feiyun Ice Cream</PKC_Casteliacone.label>
+  <PKC_Casteliacone.description>Popular cones in Hezhong Feiyun City! It is refreshing and refreshing to consume in hot summer, and it can instantly dispel the heat and abnormality.</PKC_Casteliacone.description>
+  <PKC_LumioseGalette.label>Miaregre pie</PKC_LumioseGalette.label>
+  <PKC_LumioseGalette.description>Crepes from Carlos Miare! Golden in color, highly nutritious and highly ceremonial.</PKC_LumioseGalette.description>
+  <PKC_BigMalasada.label>Malasada</PKC_BigMalasada.label>
+  <PKC_BigMalasada.description>Alola’s hot-selling fried sweet bread! Crispy on the outside and tender on the inside, it is a favorite among colonists and Pokémon companions.</PKC_BigMalasada.description>
+  <PKC_GalaricaCurry.label>Galar Cardamom Curry</PKC_GalaricaCurry.label>
+  <PKC_GalaricaCurry.description>A rich, slow-cooked curry infused with rare Galarian cardamom! Extremely nutritious and satiating, stomach-warming and refreshing.</PKC_GalaricaCurry.description>
+  <PKC_RedNectar.label>Red lotus nectar</PKC_RedNectar.label>
+  <PKC_RedNectar.description>Bright red nectar collected from the Alola Ula Ula Garden! The sweet and fragrant fragrance can not only heal your partners, but also make your own &quot;Flower Dance Bird&quot; switch to the fire/flying type [Hot and Spicy Style].</PKC_RedNectar.description>
+  <PKC_SweetHoney.label>Honey</PKC_SweetHoney.label>
+  <PKC_SweetHoney.description>Mellow and sweet brewed by Three Bees! Excellent cooking seasoning and fruit drink sweetener.</PKC_SweetHoney.description>
+  <PKC_MaxPotion.label>Full of medicine</PKC_MaxPotion.label>
+  <PKC_MaxPotion.description>The most efficient monomer recovery spray! Instantly heal all non-permanent wounds of your Pokémon or colonists to full health!</PKC_MaxPotion.description>
+  <PKC_Ether.label>PP single recovery agent</PKC_Ether.label>
+  <PKC_Ether.description>A recovery drink containing spiritual power crystals! Immediately refreshes the Pokémon's active moves currently on cooldown after use.</PKC_Ether.description>
+  <PKC_PPUp.label>PP lifting agent</PKC_PPUp.label>
+  <PKC_PPUp.description>Precious move potential enhancer! Refresh the cooldown and temper the power of Pokémon moves by +1 level, while injecting actual combat experience!</PKC_PPUp.description>
+  <PKC_PPMax.label>PP ultimate lifting agent</PKC_PPMax.label>
+  <PKC_PPMax.description>Top move ultimate tempering agent! Refresh the cooldown and increase the power of Pokémon moves in one go, tempering +2 levels and massive experience!</PKC_PPMax.description>
+  <PKC_RevivalHerb.label>Resurrection grass</PKC_RevivalHerb.label>
+  <PKC_RevivalHerb.description>The mountain resurrection grass tastes good but tastes bitter! The cost is low, but it can completely resuscitate seriously injured and fallen partners and purify the abnormality (it is slightly less intimate due to the extreme pain).</PKC_RevivalHerb.description>
+  <PKC_EnergyRoot.label>Spiritual root</PKC_EnergyRoot.label>
+  <PKC_EnergyRoot.description>Cost-effective bitter medicinal root! Can quickly repair a large number of trauma, suitable for edge camps with early medical stress (slightly lower affection).</PKC_EnergyRoot.description>
+  <PKC_EnergyPowder.label>Power powder</PKC_EnergyPowder.label>
+  <PKC_EnergyPowder.description>Cheap Paleo Bitter Herbal Powder! It can quickly stop bleeding and heal injuries, and is a practical substitute for Potion (slightly less effective).</PKC_EnergyPowder.description>
+  <PKC_HealPowder.label>All purpose powder</PKC_HealPowder.label>
+  <PKC_HealPowder.description>Ancient method of detoxifying and bitter medicinal powder! Clear all paralysis, poisoning, burn, sleep and freezing abnormalities at once (slightly lower affection).</PKC_HealPowder.description>
+  <PKC_HealthFeather.label>Feather of HP</PKC_HealthFeather.label>
+  <PKC_HealthFeather.description>Light, emerald green cultivated feathers! Accuracy adds +2 [HP] EV to Pokémon, which is suitable for fine distribution of points with full EV.</PKC_HealthFeather.description>
+  <PKC_MuscleFeather.label>Muscle Wing</PKC_MuscleFeather.label>
+  <PKC_MuscleFeather.description>Fiery red and light breeding feathers! Accuracy adds +2 [Atk] EV to the Pokémon.</PKC_MuscleFeather.description>
+  <PKC_ResistFeather.label>Resist Wing</PKC_ResistFeather.label>
+  <PKC_ResistFeather.description>Amber light nurturing feathers! Accuracy adds +2 [Defense] EV to the Pokémon.</PKC_ResistFeather.description>
+  <PKC_GeniusFeather.label>Genius Wing</PKC_GeniusFeather.label>
+  <PKC_GeniusFeather.description>Blue light breeding feathers! Accuracy adds +2 [Sp. Atk SpA] effort to the Pokémon.</PKC_GeniusFeather.description>
+  <PKC_CleverFeather.label>Clever Wing</PKC_CleverFeather.label>
+  <PKC_CleverFeather.description>Amethyst light nurturing feathers! Accuracy adds +2 [Sp. Def SpD] effort to the Pokémon.</PKC_CleverFeather.description>
+  <PKC_SwiftFeather.label>Instant Feather</PKC_SwiftFeather.label>
+  <PKC_SwiftFeather.description>Bright yellow and light bred feathers! Accuracy adds +2 [Speed ​​Spe] effort to the Pokémon.</PKC_SwiftFeather.description>
+  <PKC_Repel.label>Bug spray</PKC_Repel.label>
+  <PKC_Repel.description>Basic outdoor repellent spray! Form a mild scent barrier around the camp to repel harassment from weak wild Pokémon.</PKC_Repel.description>
+  <PKC_SuperRepel.label>Silver spray</PKC_SuperRepel.label>
+  <PKC_SuperRepel.description>Advanced long-lasting silver repellent spray! Lasts longer and protects farmland and pastures from wild harassment.</PKC_SuperRepel.description>
+  <PKC_EscapeRope.label>Leaving hole rope</PKC_EscapeRope.label>
+  <PKC_EscapeRope.description>RimWorld localized emergency escape device! Use it when you are under siege or in danger when going out to instantly pull the user and the surrounding Pokémon safely back to the base assembly point!</PKC_EscapeRope.description>
+  <PKC_PokeDoll.label>Pokémon doll</PKC_PokeDoll.label>
+  <PKC_PokeDoll.description>Cute Pippi-shaped comfort doll! Used on a furious or hostile target to gently distract them and defuse the conflict.</PKC_PokeDoll.description>
+  <PKC_OvalCharm.label>Oval Talisman</PKC_OvalCharm.label>
+  <PKC_OvalCharm.description>The oval talisman that symbolizes the reproduction of life! After activation, the affection and breeding vitality of all Pokémon in the camp will be greatly increased!</PKC_OvalCharm.description>
+  <PKC_CatchingCharm.label>Capture Talisman</PKC_CatchingCharm.label>
+  <PKC_CatchingCharm.description>Catcher's Glory Talisman issued by the league! After activation, it will boost the coordination and morale of all camp partners!</PKC_CatchingCharm.description>
+  <PKC_SootheBell.label>Soothing Bell</PKC_SootheBell.label>
+  <PKC_SootheBell.description>A small silver and gold bell with a soft sound! It can be carried in a single compartment to bring peace of mind to partners and smoother affection growth.</PKC_SootheBell.description>
+  <PKC_PokeFlute.label>Pokémon Flute</PKC_PokeFlute.label>
+  <PKC_PokeFlute.description>A quaint flute that plays melodious melodies! Awaken all hypnotized/sleeping Pokémon and colonists across the map with one click!</PKC_PokeFlute.description>
+  <PKC_DowsingMachine.label>Treasure detector</PKC_DowsingMachine.label>
+  <PKC_DowsingMachine.description>RimWorld localized underground treasure hunting radar! Click to scan to discover hidden silver, evolutionary stones, gold beads or paleontological fossils around the camp!</PKC_DowsingMachine.description>
+  <PKC_OldRod.label>Worn fishing rod</PKC_OldRod.label>
+  <PKC_OldRod.description>Entry-level wooden handle fishing rod! Fishing in the camp can attract common water-type wild Pokémon such as Magikarp and Mosquito Tadpole.</PKC_OldRod.description>
+  <PKC_GoodRod.label>Good fishing rod</PKC_GoodRod.label>
+  <PKC_GoodRod.description>Refined carbon fiber advanced fishing rod! Fishing can attract mid-level water partners such as starfish, big-tongued clams, black seahorses, and light flutters.</PKC_GoodRod.description>
+  <PKC_SuperRod.label>Awesome fishing rod</PKC_SuperRod.label>
+  <PKC_SuperRod.description>Master alloy fishing rod! Fishing has a chance to attract mini dragons, gargoyles, Gyarados, Lapras, sea turtles and gillfish sea monsters!</PKC_SuperRod.description>
+  <PKC_CaptureStyler.label>Ranger trap</PKC_CaptureStyler.label>
+  <PKC_CaptureStyler.description>A special capture gyroscope for Pokémon rangers! Use it on wild Pokémon to establish gentle resonance and capture them with a high multiplier (magnification × 2.4)!</PKC_CaptureStyler.description>
+  <PKC_BadgeCase.label>Badge box</PKC_BadgeCase.label>
+  <PKC_BadgeCase.description>A velvet gift box that collects the glory badges of previous gyms! Showing reviews can encourage all camp partners to gain experience and trust.</PKC_BadgeCase.description>
+  <PKC_VsRecorder.label>Battle recorder</PKC_VsRecorder.label>
+  <PKC_VsRecorder.description>Alliance tactical battle review terminal! After activation, the battle examples will be reviewed for all Pokémon in the camp, and +260 practical experience will be collectively injected!</PKC_VsRecorder.description>
+</LanguageData>

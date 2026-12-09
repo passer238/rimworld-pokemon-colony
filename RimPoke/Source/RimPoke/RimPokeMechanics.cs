@@ -232,7 +232,7 @@ namespace RimPoke
                     if (pulseHealed > 0)
                     {
                         FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), map, 1.5f);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "生物静电·耀斑急救!", new Color(0.55f, 0.90f, 1.0f), 2.1f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "生物静电·耀斑急救!", new Color(0.55f, 0.90f, 1.0f), 2.1f);
                     }
                 }
             }
@@ -307,8 +307,8 @@ namespace RimPoke
                             nextCalmTick[col.thingIDNumber] = now + 15000;
                             col.mindState.mentalStateHandler.Reset();
                             FleckMaker.ThrowLightningGlow(col.Position.ToVector3Shifted(), map, 1.4f);
-                            MoteMaker.ThrowText(col.Position.ToVector3Shifted(), map, "心灵安抚·化解崩溃!", new Color(0.95f, 0.72f, 0.96f), 2.3f);
-                            Messages.Message(string.Format("心灵守护！【{0}】温柔安抚了情绪崩溃的 {1}，使其重拾理智！",
+                            PKC_UI.ThrowText(col.Position.ToVector3Shifted(), map, "心灵安抚·化解崩溃!", new Color(0.95f, 0.72f, 0.96f), 2.3f);
+                            PKC_UI.Message(string.Format("心灵守护！【{0}】温柔安抚了情绪崩溃的 {1}，使其重拾理智！",
                                 pawn.LabelShortCap, col.LabelShortCap), col, MessageTypeDefOf.PositiveEvent, false);
                         }
                     }
@@ -330,7 +330,7 @@ namespace RimPoke
                         pris.guest.resistance = Math.Max(0f, pris.guest.resistance - drop);
                         if (Rand.Chance(0.4f))
                         {
-                            MoteMaker.ThrowText(pris.Position.ToVector3Shifted(), map, string.Format("萌系感化 抵抗-{0:F1}", drop), new Color(1.0f, 0.72f, 0.88f), 1.8f);
+                            PKC_UI.ThrowText(pris.Position.ToVector3Shifted(), map, string.Format("萌系感化 抵抗-{0:F1}", drop), new Color(1.0f, 0.72f, 0.88f), 1.8f);
                         }
                     }
                 }
@@ -354,8 +354,8 @@ namespace RimPoke
                         && pris.mindState != null && pris.mindState.mentalStateHandler != null)
                     {
                         pris.mindState.mentalStateHandler.Reset();
-                        MoteMaker.ThrowText(pris.Position.ToVector3Shifted(), map, "暗夜威慑·制止越狱!", new Color(0.75f, 0.45f, 0.95f), 2.4f);
-                        Messages.Message(string.Format("暗夜狱警震慑！{0} 及时压制并平息了囚犯 {1} 的越狱图谋！",
+                        PKC_UI.ThrowText(pris.Position.ToVector3Shifted(), map, "暗夜威慑·制止越狱!", new Color(0.75f, 0.45f, 0.95f), 2.4f);
+                        PKC_UI.Message(string.Format("暗夜狱警震慑！{0} 及时压制并平息了囚犯 {1} 的越狱图谋！",
                             pawn.LabelShortCap, pris.LabelShortCap), pris, MessageTypeDefOf.NeutralEvent, false);
                     }
                 }
@@ -453,7 +453,7 @@ namespace RimPoke
                         if (col.Position.DistanceToSquared(pawn.Position) <= 36f)
                         {
                             col.skills.Learn(SkillDefOf.Melee, 65f, false);
-                            MoteMaker.ThrowText(col.Position.ToVector3Shifted(), map, "格斗陪练·近战+!", new Color(1.0f, 0.68f, 0.45f), 1.6f);
+                            PKC_UI.ThrowText(col.Position.ToVector3Shifted(), map, "格斗陪练·近战+!", new Color(1.0f, 0.68f, 0.45f), 1.6f);
                             break;
                         }
                     }
@@ -477,7 +477,7 @@ namespace RimPoke
                         {
                             wild.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Intimidated, wild, null), null, null, null);
                         }
-                        MoteMaker.ThrowText(wild.Position.ToVector3Shifted(), map, "真龙镇宅·退散!", new Color(1.0f, 0.82f, 0.35f), 2.0f);
+                        PKC_UI.ThrowText(wild.Position.ToVector3Shifted(), map, "真龙镇宅·退散!", new Color(1.0f, 0.82f, 0.35f), 2.0f);
                     }
                 }
             }
@@ -516,7 +516,7 @@ namespace RimPoke
                 Thing silk = ThingMaker.MakeThing(PokemonDefOf.PKC_PokemonSilk, null);
                 silk.stackCount = amt;
                 GenPlace.TryPlaceThing(silk, pawn.Position, map, ThingPlaceMode.Near, null, null, default(Rot4));
-                Messages.Message(string.Format("{0} 吐丝凝聚出 {1} 份高品质【{2}】！", pawn.LabelShortCap, amt, silk.LabelCap),
+                PKC_UI.Message(string.Format("{0} 吐丝凝聚出 {1} 份高品质【{2}】！", pawn.LabelShortCap, amt, silk.LabelCap),
                     silk, MessageTypeDefOf.PositiveEvent, false);
             }
             if (comp.HasType("毒") && PokemonDefOf.PKC_AntidoteSerum != null && Rand.Chance(0.65f))
@@ -524,7 +524,7 @@ namespace RimPoke
                 Thing serum = ThingMaker.MakeThing(PokemonDefOf.PKC_AntidoteSerum, null);
                 serum.stackCount = 1;
                 GenPlace.TryPlaceThing(serum, pawn.Position, map, ThingPlaceMode.Near, null, null, default(Rot4));
-                Messages.Message(string.Format("{0} 通过生物腺体提纯出 1 支非杀生【{1}】！", pawn.LabelShortCap, serum.LabelCap),
+                PKC_UI.Message(string.Format("{0} 通过生物腺体提纯出 1 支非杀生【{1}】！", pawn.LabelShortCap, serum.LabelCap),
                     serum, MessageTypeDefOf.PositiveEvent, false);
             }
             if ((comp.HasType("草") || comp.HasType("妖精")) && PokemonDefOf.PKC_CalmingPollen != null && Rand.Chance(0.55f))
@@ -532,7 +532,7 @@ namespace RimPoke
                 Thing pollen = ThingMaker.MakeThing(PokemonDefOf.PKC_CalmingPollen, null);
                 pollen.stackCount = 1;
                 GenPlace.TryPlaceThing(pollen, pawn.Position, map, ThingPlaceMode.Near, null, null, default(Rot4));
-                Messages.Message(string.Format("{0} 抖落收集了 1 份芬芳【{1}】！", pawn.LabelShortCap, pollen.LabelCap),
+                PKC_UI.Message(string.Format("{0} 抖落收集了 1 份芬芳【{1}】！", pawn.LabelShortCap, pollen.LabelCap),
                     pollen, MessageTypeDefOf.PositiveEvent, false);
             }
         }
@@ -568,7 +568,7 @@ namespace RimPoke
                     GenPlace.TryPlaceThing(extra, victim.Position, map, ThingPlaceMode.Near, null, null, default(Rot4));
                 }
             }
-            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, string.Format("恶系巧手·摸宝白银+{0}", silverAmt), new Color(0.78f, 0.62f, 0.98f), 2.1f);
+            PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, string.Format("恶系巧手·摸宝白银+{0}", silverAmt), new Color(0.78f, 0.62f, 0.98f), 2.1f);
         }
 
         // ==================== 轻度战斗劳损与康复回报 ====================
@@ -599,7 +599,7 @@ namespace RimPoke
                 pawn.health.AddHediff(HediffMaker.MakeHediff(pick, pawn, null), null, null, null);
                 if (pawn.Spawned && pawn.Map != null)
                 {
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, pick.label, new Color(0.98f, 0.72f, 0.35f), 2.0f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, pick.label, new Color(0.98f, 0.72f, 0.35f), 2.0f);
                 }
             }
         }
@@ -656,7 +656,7 @@ namespace RimPoke
             }
             if (pawn.Spawned && pawn.Map != null)
             {
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "劳损康复·羁绊+8!", new Color(0.62f, 0.96f, 0.72f), 2.1f);
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "劳损康复·羁绊+8!", new Color(0.62f, 0.96f, 0.72f), 2.1f);
             }
             return true;
         }
@@ -671,7 +671,7 @@ namespace RimPoke
             if (ter == TerrainDefOf.Soil || ter.defName == "Gravel")
             {
                 map.terrainGrid.SetTerrain(c, TerrainDefOf.SoilRich);
-                MoteMaker.ThrowText(c.ToVector3Shifted(), map, "丰壤沃土化!", new Color(0.55f, 0.95f, 0.45f), 1.8f);
+                PKC_UI.ThrowText(c.ToVector3Shifted(), map, "丰壤沃土化!", new Color(0.55f, 0.95f, 0.45f), 1.8f);
                 return true;
             }
             return false;
@@ -814,8 +814,8 @@ namespace RimPoke
             {
                 spottedOreThingIds.Add(bestMine.thingIDNumber);
                 FleckMaker.ThrowLightningGlow(bestMine.Position.ToVector3Shifted(), map, 2.0f);
-                MoteMaker.ThrowText(bestMine.Position.ToVector3Shifted(), map, "波导探矿·" + bestMine.LabelCap, new Color(0.45f, 0.92f, 1.0f), 2.5f);
-                Messages.Message(string.Format("磁力波导探矿！【{0}】感应到山岩中埋藏着宝贵的【{1}】矿脉！",
+                PKC_UI.ThrowText(bestMine.Position.ToVector3Shifted(), map, "波导探矿·" + bestMine.LabelCap, new Color(0.45f, 0.92f, 1.0f), 2.5f);
+                PKC_UI.Message(string.Format("磁力波导探矿！【{0}】感应到山岩中埋藏着宝贵的【{1}】矿脉！",
                     pawn.LabelShortCap, bestMine.LabelCap), new LookTargets(bestMine), MessageTypeDefOf.PositiveEvent, false);
             }
         }
@@ -877,8 +877,8 @@ namespace RimPoke
                     {
                         cq.SetQuality(newQ, ArtGenerationContext.Colony);
                         FleckMaker.ThrowLightningGlow(it.Position.ToVector3Shifted(), map, 1.5f);
-                        MoteMaker.ThrowText(it.Position.ToVector3Shifted(), map, "★ 精工品控·" + newQ.GetLabel(), new Color(1.0f, 0.88f, 0.40f), 2.4f);
-                        Messages.Message(string.Format("工坊精工助工！【{0}】对【{1}】进行了精密抛光，品质跃升至【{2}】！",
+                        PKC_UI.ThrowText(it.Position.ToVector3Shifted(), map, "★ 精工品控·" + newQ.GetLabel(), new Color(1.0f, 0.88f, 0.40f), 2.4f);
+                        PKC_UI.Message(string.Format("工坊精工助工！【{0}】对【{1}】进行了精密抛光，品质跃升至【{2}】！",
                             worker.LabelShortCap, it.LabelCap, newQ.GetLabel()), it, MessageTypeDefOf.PositiveEvent, false);
                     }
                     return true;
@@ -929,7 +929,7 @@ namespace RimPoke
                 Projectile_PokemonMove.HealPawnWoundsStatic(usedBy, 12f);
                 if (map != null)
                 {
-                    MoteMaker.ThrowText(usedBy.Position.ToVector3Shifted(), map, "畅饮树果活力饮!", new Color(1.0f, 0.78f, 0.42f), 2.1f);
+                    PKC_UI.ThrowText(usedBy.Position.ToVector3Shifted(), map, "畅饮树果活力饮!", new Color(1.0f, 0.78f, 0.42f), 2.1f);
                 }
             }
             else if (kind == "serum")
@@ -944,7 +944,7 @@ namespace RimPoke
                 if (map != null)
                 {
                     FleckMaker.ThrowLightningGlow(usedBy.Position.ToVector3Shifted(), map, 1.4f);
-                    MoteMaker.ThrowText(usedBy.Position.ToVector3Shifted(), map, "抗毒血清·免疫+35%!", new Color(0.45f, 0.95f, 0.72f), 2.3f);
+                    PKC_UI.ThrowText(usedBy.Position.ToVector3Shifted(), map, "抗毒血清·免疫+35%!", new Color(0.45f, 0.95f, 0.72f), 2.3f);
                 }
             }
             else if (kind == "pollen")
@@ -974,7 +974,7 @@ namespace RimPoke
                             }
                         }
                     }
-                    MoteMaker.ThrowText(usedBy.Position.ToVector3Shifted(), map, "安神花粉·沁人心脾!", new Color(0.92f, 0.75f, 1.0f), 2.2f);
+                    PKC_UI.ThrowText(usedBy.Position.ToVector3Shifted(), map, "安神花粉·沁人心脾!", new Color(0.92f, 0.75f, 1.0f), 2.2f);
                 }
             }
         }
@@ -1016,7 +1016,7 @@ namespace RimPoke
                     for (int ai = 0; ai < p.abilities.abilities.Count; ai++)
                     {
                         Ability ab = p.abilities.abilities[ai];
-                        if (ab != null && ab.def != null && !string.IsNullOrEmpty(ab.def.label) && ab.def.label.Contains(reqMoveSub))
+                        if (ab != null && ab.def != null && MoveMatchesWeatherRequirement(ab.def, reqMoveSub))
                         {
                             return true;
                         }
@@ -1024,6 +1024,22 @@ namespace RimPoke
                 }
             }
             return false;
+        }
+
+        // Requirement text comes from Chinese XML. Match by defName first, so
+        // English labels cannot disable the weather synergy.
+        private static bool MoveMatchesWeatherRequirement(AbilityDef def, string zhName)
+        {
+            if (def == null || string.IsNullOrEmpty(zhName))
+            {
+                return false;
+            }
+            string id = def.defName;
+            if (id == "PKC_Ab_RainDance" && zhName.IndexOf("求雨", StringComparison.Ordinal) >= 0) return true;
+            if (id == "PKC_Ab_SunnyDay" && zhName.IndexOf("晴天", StringComparison.Ordinal) >= 0) return true;
+            if (id == "PKC_Ab_Blizzard" && zhName.IndexOf("暴风雪", StringComparison.Ordinal) >= 0) return true;
+            if (id == "PKC_Ab_Sandstorm" && zhName.IndexOf("沙暴", StringComparison.Ordinal) >= 0) return true;
+            return !string.IsNullOrEmpty(def.label) && def.label.IndexOf(zhName, StringComparison.Ordinal) >= 0;
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -1070,8 +1086,8 @@ namespace RimPoke
             string endCond1, string altType, Color textColor)
         {
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = title;
-            cmd.defaultDesc = desc;
+            cmd.defaultLabel = PKC_L10n.Display(title);
+            cmd.defaultDesc = PKC_L10n.Display(desc);
             cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/WishIcon", false);
 
             bool hasPartner = this.HasMapPokemonForWeather(map, reqType, reqMove)
@@ -1079,16 +1095,16 @@ namespace RimPoke
 
             if (!powered)
             {
-                cmd.Disable("基地气象调谐台需要接通电力才能启动。");
+                PKC_UI.Disable(cmd, "基地气象调谐台需要接通电力才能启动。");
             }
             else if (!hasPartner)
             {
-                cmd.Disable(string.Format("营地当前没有可协同共鸣的 {0} 系（或掌握「{1}」）宝可梦。", reqType, reqMove));
+                PKC_UI.Disable(cmd, string.Format("营地当前没有可协同共鸣的 {0} 系（或掌握「{1}」）宝可梦。", reqType, reqMove));
             }
             else if (now < this.readyTick)
             {
                 float hrs = (this.readyTick - now) / 2500f;
-                cmd.Disable(string.Format("气象谐振器冷却中（还需 {0:F1} 小时）。", hrs));
+                PKC_UI.Disable(cmd, string.Format("气象谐振器冷却中（还需 {0:F1} 小时）。", hrs));
             }
 
             cmd.action = delegate
@@ -1136,8 +1152,8 @@ namespace RimPoke
 
                 this.readyTick = Find.TickManager.TicksGame + 15000;
                 FleckMaker.ThrowLightningGlow(this.parent.Position.ToVector3Shifted(), map, 3.0f);
-                MoteMaker.ThrowText(this.parent.Position.ToVector3Shifted(), map, title + " 启动!", textColor, 2.5f);
-                Messages.Message(string.Format("基地气象干预成功！宝可梦与气象调谐台共鸣触发【{0}】，成功扭转营地天象！", title),
+                PKC_UI.ThrowText(this.parent.Position.ToVector3Shifted(), map, title + " 启动!", textColor, 2.5f);
+                PKC_UI.Message(string.Format("基地气象干预成功！宝可梦与气象调谐台共鸣触发【{0}】，成功扭转营地天象！", title),
                     this.parent, MessageTypeDefOf.PositiveEvent, false);
             };
             return cmd;

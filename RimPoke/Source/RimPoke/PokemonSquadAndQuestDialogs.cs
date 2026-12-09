@@ -73,10 +73,10 @@ namespace RimPoke
             }
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width - 120f, 32f), "宝可梦编队管理");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width - 120f, 32f), "宝可梦编队管理");
             Text.Font = GameFont.Small;
             GUI.color = new Color(0.76f, 0.88f, 0.97f);
-            Widgets.Label(new Rect(inRect.x, inRect.y + 30f, inRect.width, 20f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y + 30f, inRect.width, 20f),
                 string.Format("当前编队：{0}（{1} 只）｜共 {2} 个编队",
                     cur.name, cur.memberIds.Count, gc.squads.Count));
             GUI.color = Color.white;
@@ -97,7 +97,7 @@ namespace RimPoke
                 Color oldColor = GUI.color;
                 GUI.color = selected ? new Color(1f, 0.88f, 0.48f) : Color.white;
                 string tabLabel = string.Format("{0} ({1})", squad.name, squad.memberIds.Count);
-                if (Widgets.ButtonText(tabR, tabLabel, true, true, true, null))
+                if (PKC_UI.ButtonText(tabR, tabLabel, true, true, true, null))
                 {
                     this.selectedSquadIndex = i;
                     this.renaming = false;
@@ -111,7 +111,7 @@ namespace RimPoke
             if (this.renaming)
             {
                 this.renameBuffer = Widgets.TextField(new Rect(inRect.x, y, 260f, 28f), this.renameBuffer ?? "");
-                if (Widgets.ButtonText(new Rect(inRect.x + 266f, y, 58f, 28f), "确定", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 266f, y, 58f, 28f), "确定", true, true, true, null))
                 {
                     string trimmed = (this.renameBuffer ?? "").Trim();
                     if (trimmed.Length > 0)
@@ -120,34 +120,34 @@ namespace RimPoke
                     }
                     this.renaming = false;
                 }
-                if (Widgets.ButtonText(new Rect(inRect.x + 330f, y, 58f, 28f), "取消", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 330f, y, 58f, 28f), "取消", true, true, true, null))
                 {
                     this.renaming = false;
                 }
             }
             else
             {
-                if (Widgets.ButtonText(new Rect(inRect.x, y, 112f, 28f), "+ 新建编队", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x, y, 112f, 28f), "+ 新建编队", true, true, true, null))
                 {
                     gc.CreateSquad(gc.NextSquadName());
                     this.selectedSquadIndex = gc.squads.Count - 1;
                 }
-                if (Widgets.ButtonText(new Rect(inRect.x + 118f, y, 112f, 28f), "重命名当前", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 118f, y, 112f, 28f), "重命名当前", true, true, true, null))
                 {
                     this.renaming = true;
                     this.renameBuffer = cur.name;
                 }
-                if (Widgets.ButtonText(new Rect(inRect.x + 236f, y, 112f, 28f), "删除当前编队", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 236f, y, 112f, 28f), "删除当前编队", true, true, true, null))
                 {
                     if (gc.squads.Count <= 1)
                     {
-                        Messages.Message("至少需要保留 1 个编队。", MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message("至少需要保留 1 个编队。", MessageTypeDefOf.RejectInput, false);
                     }
                     else
                     {
                         PokemonSquad toDelete = cur;
                         Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
-                            string.Format("确定删除编队【{0}】？该编队内的宝可梦会回到未编队状态，不会被伤害或删除。", toDelete.name),
+                            PKC_L10n.Display(string.Format("确定删除编队【{0}】？该编队内的宝可梦会回到未编队状态，不会被伤害或删除。", toDelete.name)),
                             delegate
                             {
                                 gc.DeleteSquad(toDelete);
@@ -161,7 +161,7 @@ namespace RimPoke
 
             // ==================== 编队快捷指令 ====================
             float btnW = (inRect.width - 28f) / 5f;
-            if (Widgets.ButtonText(new Rect(inRect.x, y, btnW, 28f), "框选本编队", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x, y, btnW, 28f), "框选本编队", true, true, true, null))
             {
                 Find.Selector.ClearSelection();
                 int selCount = 0;
@@ -175,22 +175,22 @@ namespace RimPoke
                 }
                 if (selCount == 0)
                 {
-                    Messages.Message("当前地图没有处于释放状态的本编队成员。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前地图没有处于释放状态的本编队成员。", MessageTypeDefOf.RejectInput, false);
                 }
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + (btnW + 7f), y, btnW, 28f), "本队：主动迎敌", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + (btnW + 7f), y, btnW, 28f), "本队：主动迎敌", true, true, true, null))
             {
                 this.SetSquadStance(cur, mapPokemon, 0, "主动迎敌");
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + (btnW + 7f) * 2f, y, btnW, 28f), "本队：跟随主人", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + (btnW + 7f) * 2f, y, btnW, 28f), "本队：跟随主人", true, true, true, null))
             {
                 this.SetSquadStance(cur, mapPokemon, 1, "跟随主人");
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + (btnW + 7f) * 3f, y, btnW, 28f), "本队：原地坚守", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + (btnW + 7f) * 3f, y, btnW, 28f), "本队：原地坚守", true, true, true, null))
             {
                 this.SetSquadStance(cur, mapPokemon, 2, "原地坚守");
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + (btnW + 7f) * 4f, y, btnW, 28f), "本队太晶/停工", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + (btnW + 7f) * 4f, y, btnW, 28f), "本队太晶/停工", true, true, true, null))
             {
                 List<FloatMenuOption> qOpts = new List<FloatMenuOption>();
                 qOpts.Add(new FloatMenuOption("本编队暂停营地打工（专注战斗待命）", delegate
@@ -214,7 +214,7 @@ namespace RimPoke
                             act++;
                         }
                     }
-                    Messages.Message(string.Format("已为本编队 {0} 只成员同步展开太晶化！", act), MessageTypeDefOf.PositiveEvent, false);
+                    PKC_UI.Message(string.Format("已为本编队 {0} 只成员同步展开太晶化！", act), MessageTypeDefOf.PositiveEvent, false);
                 }));
                 for (int ti = 0; ti < PokemonAiTacticHelper.TacticCount; ti++)
                 {
@@ -232,16 +232,16 @@ namespace RimPoke
                                 tc++;
                             }
                         }
-                        Messages.Message(string.Format("已将本编队 {0} 名成员 AI 战术切换为【{1}】！", tc, PokemonAiTacticHelper.GetLabel(pickTactic)),
+                        PKC_UI.Message(string.Format("已将本编队 {0} 名成员 AI 战术切换为【{1}】！", tc, PokemonAiTacticHelper.GetLabel(pickTactic)),
                             MessageTypeDefOf.PositiveEvent, false);
                     }));
                 }
-                Find.WindowStack.Add(new FloatMenu(qOpts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(qOpts));
             }
             y += 34f;
 
             float halfBtnW = (inRect.width - 10f) * 0.5f;
-            if (Widgets.ButtonText(new Rect(inRect.x, y, halfBtnW, 28f), "一键收回本编队地图成员进精灵球", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x, y, halfBtnW, 28f), "一键收回本编队地图成员进精灵球", true, true, true, null))
             {
                 int recalled = 0;
                 for (int i = 0; i < mapPokemon.Count; i++)
@@ -255,9 +255,9 @@ namespace RimPoke
                         }
                     }
                 }
-                Messages.Message(string.Format("已将 {0} 只本编队成员收回随身精灵球。", recalled), MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("已将 {0} 只本编队成员收回随身精灵球。", recalled), MessageTypeDefOf.PositiveEvent, false);
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + halfBtnW + 10f, y, halfBtnW, 28f), "一键放出本编队全部成员（含地面球与电脑箱）", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + halfBtnW + 10f, y, halfBtnW, 28f), "一键放出本编队全部成员（含地面球与电脑箱）", true, true, true, null))
             {
                 int released = 0;
                 for (int i = 0; i < mapBalls.Count; i++)
@@ -282,13 +282,13 @@ namespace RimPoke
                         if (pc.WithdrawPawn(pull[k])) released++;
                     }
                 }
-                Messages.Message(string.Format("已从精灵球/电脑箱召唤 {0} 只本编队成员上线出战！", released), MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("已从精灵球/电脑箱召唤 {0} 只本编队成员上线出战！", released), MessageTypeDefOf.PositiveEvent, false);
             }
             y += 36f;
 
             // ==================== 当前编队阵型共鸣 ====================
             List<SquadSynergyInfo> synergies = PokemonSquadSynergyHelper.GetActiveSynergies(this.map, cur);
-            Widgets.Label(new Rect(inRect.x, y, 168f, 22f), "【本编队阵型共鸣】");
+            PKC_UI.Label(new Rect(inRect.x, y, 168f, 22f), "【本编队阵型共鸣】");
             if (synergies.Count > 0)
             {
                 string synText = "";
@@ -299,7 +299,7 @@ namespace RimPoke
                 }
                 GUI.color = new Color(1.0f, 0.88f, 0.42f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(inRect.x + 170f, y + 3f, inRect.width - 170f, 20f), synText);
+                PKC_UI.Label(new Rect(inRect.x + 170f, y + 3f, inRect.width - 170f, 20f), synText);
                 Text.Font = GameFont.Small;
                 GUI.color = Color.white;
             }
@@ -307,7 +307,7 @@ namespace RimPoke
             {
                 GUI.color = new Color(0.62f, 0.66f, 0.72f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(inRect.x + 170f, y + 3f, inRect.width - 170f, 20f),
+                PKC_UI.Label(new Rect(inRect.x + 170f, y + 3f, inRect.width - 170f, 20f),
                     "阵型未激活：本编队至少需要 2 只在线成员，并搭配 火+草 / 水+电 / 岩地钢 / 冰水 / 超能暗影 / 龙妖 等组合");
                 Text.Font = GameFont.Small;
                 GUI.color = Color.white;
@@ -315,7 +315,7 @@ namespace RimPoke
             y += 26f;
 
             // ==================== 当前编队成员（滚动显示） ====================
-            Widgets.Label(new Rect(inRect.x, y, inRect.width, 22f),
+            PKC_UI.Label(new Rect(inRect.x, y, inRect.width, 22f),
                 string.Format("【当前编队成员（{0} 只）】", cur.memberIds.Count));
             y += 24f;
             float memberAreaH = Mathf.Clamp(cur.memberIds.Count * 50f + 4f, 92f, 220f);
@@ -350,21 +350,21 @@ namespace RimPoke
 
                     GUI.color = new Color(0.74f, 0.86f, 0.96f);
                     Text.Font = GameFont.Tiny;
-                    Widgets.Label(new Rect(r.x + 8f, r.y + 26f, r.width - 176f, 18f),
+                    PKC_UI.Label(new Rect(r.x + 8f, r.y + 26f, r.width - 176f, 18f),
                         string.Format("位置:{0}｜太晶:{1}｜携带:{2}｜{3}", locTag, tera, heldName,
                             cp != null ? PokemonRimTraitHelper.FormatTraitsLine(cp.rimTraits) : ""));
                     Text.Font = GameFont.Small;
                     GUI.color = Color.white;
 
-                    if (member.Spawned && Widgets.ButtonText(new Rect(r.xMax - 158f, r.y + 10f, 48f, 26f), "定位", true, true, true, null))
+                    if (member.Spawned && PKC_UI.ButtonText(new Rect(r.xMax - 158f, r.y + 10f, 48f, 26f), "定位", true, true, true, null))
                     {
                         CameraJumper.TryJumpAndSelect(member);
                     }
-                    if (member.Spawned && cp != null && Widgets.ButtonText(new Rect(r.xMax - 106f, r.y + 10f, 48f, 26f), "换装", true, true, true, null))
+                    if (member.Spawned && cp != null && PKC_UI.ButtonText(new Rect(r.xMax - 106f, r.y + 10f, 48f, 26f), "换装", true, true, true, null))
                     {
                         this.OpenQuickEquipMenu(member, cp);
                     }
-                    if (Widgets.ButtonText(new Rect(r.xMax - 54f, r.y + 10f, 48f, 26f), "移出", true, true, true, null))
+                    if (PKC_UI.ButtonText(new Rect(r.xMax - 54f, r.y + 10f, 48f, 26f), "移出", true, true, true, null))
                     {
                         gc.RemoveFromSquad(pid, cur);
                         break;
@@ -372,8 +372,8 @@ namespace RimPoke
                 }
                 else
                 {
-                    Widgets.Label(new Rect(r.x + 8f, r.y + 6f, r.width - 176f, 36f), "队员不在当前地图 / 精灵球 / 电脑箱中");
-                    if (Widgets.ButtonText(new Rect(r.xMax - 54f, r.y + 10f, 48f, 26f), "清理", true, true, true, null))
+                    PKC_UI.Label(new Rect(r.x + 8f, r.y + 6f, r.width - 176f, 36f), "队员不在当前地图 / 精灵球 / 电脑箱中");
+                    if (PKC_UI.ButtonText(new Rect(r.xMax - 54f, r.y + 10f, 48f, 26f), "清理", true, true, true, null))
                     {
                         gc.RemoveFromSquad(pid, cur);
                         break;
@@ -384,7 +384,7 @@ namespace RimPoke
             {
                 GUI.color = new Color(0.62f, 0.66f, 0.72f);
                 Text.Anchor = TextAnchor.MiddleCenter;
-                Widgets.Label(memberArea, "本编队还没有成员，可从下方列表编入宝可梦。");
+                PKC_UI.Label(memberArea, "本编队还没有成员，可从下方列表编入宝可梦。");
                 Text.Anchor = TextAnchor.UpperLeft;
                 GUI.color = Color.white;
             }
@@ -421,7 +421,7 @@ namespace RimPoke
                 }
             }
 
-            Widgets.Label(new Rect(inRect.x, y, inRect.width, 22f),
+            PKC_UI.Label(new Rect(inRect.x, y, inRect.width, 22f),
                 string.Format("【可编入当前编队（地图 / 精灵球 / 电脑箱 共 {0} 只）】", candidates.Count));
             y += 24f;
 
@@ -444,7 +444,7 @@ namespace RimPoke
                     cp != null ? cp.GetTeraType() : "一般");
                 PokemonUIHelpers.PawnNameLink(new Rect(r.x + 8f, r.y + 10f, viewW - 142f, 24f), cpawn, line,
                     GameFont.Small, null, null);
-                if (Widgets.ButtonText(new Rect(r.xMax - 122f, r.y + 7f, 114f, 28f), "编入当前编队", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(r.xMax - 122f, r.y + 7f, 114f, 28f), "编入当前编队", true, true, true, null))
                 {
                     gc.AddToSquad(cpawn.thingIDNumber, cur);
                     break;
@@ -454,7 +454,7 @@ namespace RimPoke
             {
                 GUI.color = new Color(0.62f, 0.66f, 0.72f);
                 Text.Anchor = TextAnchor.MiddleCenter;
-                Widgets.Label(listR, "当前没有可编入的宝可梦（地图 / 精灵球 / 电脑箱均已编入编队）。");
+                PKC_UI.Label(listR, "当前没有可编入的宝可梦（地图 / 精灵球 / 电脑箱均已编入编队）。");
                 Text.Anchor = TextAnchor.UpperLeft;
                 GUI.color = Color.white;
             }
@@ -510,7 +510,7 @@ namespace RimPoke
                     cnt++;
                 }
             }
-            Messages.Message(string.Format("已将本编队地图上 {0} 名成员切换为【{1}】姿态！", cnt, label), MessageTypeDefOf.PositiveEvent, false);
+            PKC_UI.Message(string.Format("已将本编队地图上 {0} 名成员切换为【{1}】姿态！", cnt, label), MessageTypeDefOf.PositiveEvent, false);
         }
 
         private void SetSquadAutoWork(PokemonSquad squad, List<Pawn> mapPokemon, bool enableWork)
@@ -527,7 +527,7 @@ namespace RimPoke
                     cnt++;
                 }
             }
-            Messages.Message(string.Format("已将本编队 {0} 名成员设定为：{1}。", cnt, enableWork ? "恢复营地打工" : "暂停打工专心战斗"),
+            PKC_UI.Message(string.Format("已将本编队 {0} 名成员设定为：{1}。", cnt, enableWork ? "恢复营地打工" : "暂停打工专心战斗"),
                 MessageTypeDefOf.PositiveEvent, false);
         }
 
@@ -545,7 +545,7 @@ namespace RimPoke
                 {
                     if (PokemonHeldItemHelper.UnequipHeldItem(member, cp))
                     {
-                        Messages.Message(string.Format("已卸下 {0} 携带的【{1}】。", member.LabelShortCap, curLbl),
+                        PKC_UI.Message(string.Format("已卸下 {0} 携带的【{1}】。", member.LabelShortCap, curLbl),
                             member, MessageTypeDefOf.NeutralEvent, false);
                     }
                 }));
@@ -555,7 +555,7 @@ namespace RimPoke
                     delegate
                     {
                         cp.preferredHeldItemDefName = isLocked ? "" : equipDef;
-                        Messages.Message(
+                        PKC_UI.Message(
                             isLocked
                                 ? string.Format("已取消 {0} 的携带道具自动补货。", member.LabelShortCap)
                                 : string.Format("已锁定 {0} 自动补货【{1}】（消耗后脱战自动补装）。", member.LabelShortCap, curLbl),
@@ -571,7 +571,7 @@ namespace RimPoke
                 opts.Add(new FloatMenuOption(string.Format("取消自动补货锁定（当前：【{0}】）", prefLbl), delegate
                 {
                     cp.preferredHeldItemDefName = "";
-                    Messages.Message(string.Format("已取消 {0} 的携带道具自动补货。", member.LabelShortCap),
+                    PKC_UI.Message(string.Format("已取消 {0} 的携带道具自动补货。", member.LabelShortCap),
                         member, MessageTypeDefOf.NeutralEvent, false);
                 }));
             }
@@ -606,22 +606,22 @@ namespace RimPoke
                 {
                     if (sample.Destroyed || !sample.Spawned || sample.stackCount <= 0)
                     {
-                        Messages.Message(string.Format("【{0}】已被取走或消耗。", itemTd.LabelCap), MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message(string.Format("【{0}】已被取走或消耗。", itemTd.LabelCap), MessageTypeDefOf.RejectInput, false);
                         return;
                     }
                     sample.SplitOff(1).Destroy(DestroyMode.Vanish);
                     PokemonHeldItemHelper.EquipHeldItem(member, cp, itemTd.defName, true);
-                    Messages.Message(string.Format("已为 {0} 快速换装【{1}】！", member.LabelShortCap, itemTd.LabelCap),
+                    PKC_UI.Message(string.Format("已为 {0} 快速换装【{1}】！", member.LabelShortCap, itemTd.LabelCap),
                         member, MessageTypeDefOf.PositiveEvent, false);
                 }));
             }
 
             if (opts.Count == 0)
             {
-                Messages.Message("当前地图中没有处于可用状态的宝可梦携带道具。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前地图中没有处于可用状态的宝可梦携带道具。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
     }
 
@@ -652,9 +652,9 @@ namespace RimPoke
             }
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f), "宝可梦联盟委托板（原版派系外交 & 赏金行动）");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f), "宝可梦联盟委托板（原版派系外交 & 赏金行动）");
             Text.Font = GameFont.Small;
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 144f, inRect.y, 136f, 30f), "传说远征", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 144f, inRect.y, 136f, 30f), "传说远征", true, true, true, null))
             {
                 Find.WindowStack.Add(new Dialog_PokemonLegendQuests(this.map));
             }
@@ -669,9 +669,9 @@ namespace RimPoke
             string rocketStr = rocketFac != null
                 ? string.Format("敌对盗猎派系：【{0}】   外交关系：{1}", rocketFac.Name, rocketFac.PlayerRelationKind.GetLabel())
                 : "敌对盗猎派系：由地图外盗猎团与远古敌对武装代表。";
-            Widgets.Label(new Rect(inRect.x + 12f, y + 6f, inRect.width - 24f, 24f), leagueStr);
+            PKC_UI.Label(new Rect(inRect.x + 12f, y + 6f, inRect.width - 24f, 24f), leagueStr);
             GUI.color = new Color(0.95f, 0.68f, 0.65f);
-            Widgets.Label(new Rect(inRect.x + 12f, y + 32f, inRect.width - 24f, 24f), rocketStr);
+            PKC_UI.Label(new Rect(inRect.x + 12f, y + 32f, inRect.width - 24f, 24f), rocketStr);
             GUI.color = Color.white;
             y += 76f;
 
@@ -679,10 +679,10 @@ namespace RimPoke
             {
                 Widgets.DrawBoxSolid(new Rect(inRect.x, y, inRect.width, 220f), new Color(1f, 1f, 1f, 0.04f));
                 Text.Anchor = TextAnchor.MiddleCenter;
-                Widgets.Label(new Rect(inRect.x + 20f, y + 30f, inRect.width - 40f, 80f),
+                PKC_UI.Label(new Rect(inRect.x + 20f, y + 30f, inRect.width - 40f, 80f),
                     "当前委托板暂无悬赏单。\n你可以等待联盟不定期推送新委托，也可以立刻连线联盟护林员刷新一条最新委托！");
                 Text.Anchor = TextAnchor.UpperLeft;
-                if (Widgets.ButtonText(new Rect(inRect.x + (inRect.width - 240f) * 0.5f, y + 130f, 240f, 38f), "立刻接收一条联盟委托", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + (inRect.width - 240f) * 0.5f, y + 130f, 240f, 38f), "立刻接收一条联盟委托", true, true, true, null))
                 {
                     gc.GenerateRandomCommission(this.map);
                 }
@@ -692,12 +692,12 @@ namespace RimPoke
             Widgets.DrawBoxSolid(new Rect(inRect.x, y, inRect.width, 270f), new Color(0.14f, 0.18f, 0.24f, 0.85f));
             Text.Font = GameFont.Medium;
             GUI.color = gc.commissionAccepted ? new Color(0.55f, 0.96f, 0.72f) : new Color(1.0f, 0.88f, 0.45f);
-            Widgets.Label(new Rect(inRect.x + 14f, y + 10f, inRect.width - 28f, 30f),
+            PKC_UI.Label(new Rect(inRect.x + 14f, y + 10f, inRect.width - 28f, 30f),
                 string.Format("{0}  {1}", gc.commissionAccepted ? "[进行中]" : "[可接取]", gc.commissionTitle));
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
 
-            Widgets.Label(new Rect(inRect.x + 14f, y + 48f, inRect.width - 28f, 88f), gc.commissionDesc);
+            PKC_UI.Label(new Rect(inRect.x + 14f, y + 48f, inRect.width - 28f, 88f), gc.commissionDesc);
 
             string rewardHint = gc.commissionKind == 0
                 ? "委托奖励：成功营救宝可梦归队 + 联盟好感 +22 + 神奇糖果/银色王冠/高级球空投"
@@ -705,16 +705,16 @@ namespace RimPoke
                     ? "委托奖励：白银 ×350 + 银色/金色王冠 + 太晶调和珠/大师球概率 + 联盟好感 +25"
                     : "委托奖励：白银 ×280 + 神奇糖果 ×3 + 太晶调和珠/特性膏药/招式学习器 + 联盟好感 +18");
             GUI.color = new Color(0.75f, 0.90f, 1.0f);
-            Widgets.Label(new Rect(inRect.x + 14f, y + 144f, inRect.width - 28f, 36f), rewardHint);
+            PKC_UI.Label(new Rect(inRect.x + 14f, y + 144f, inRect.width - 28f, 36f), rewardHint);
             GUI.color = Color.white;
 
             if (!gc.commissionAccepted)
             {
-                if (Widgets.ButtonText(new Rect(inRect.x + 14f, y + 204f, 220f, 38f), "接取并立即执行委托", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 14f, y + 204f, 220f, 38f), "接取并立即执行委托", true, true, true, null))
                 {
                     gc.TryAcceptCommission(this.map);
                 }
-                if (Widgets.ButtonText(new Rect(inRect.x + 246f, y + 204f, 180f, 38f), "刷新更换其它委托", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + 246f, y + 204f, 180f, 38f), "刷新更换其它委托", true, true, true, null))
                 {
                     gc.GenerateRandomCommission(this.map);
                 }
@@ -735,9 +735,9 @@ namespace RimPoke
                         }
                     }
                     string itemLbl = td != null ? td.label : gc.commissionTargetDefName;
-                    Widgets.Label(new Rect(inRect.x + 14f, y + 180f, inRect.width - 28f, 24f),
+                    PKC_UI.Label(new Rect(inRect.x + 14f, y + 180f, inRect.width - 28f, 24f),
                         string.Format("当前营地可用【{0}】库存：{1} / {2}", itemLbl, have, gc.commissionTargetCount));
-                    if (Widgets.ButtonText(new Rect(inRect.x + 14f, y + 210f, 230f, 38f), "交付采样物资并领取赏金", true, true, have >= gc.commissionTargetCount, null))
+                    if (PKC_UI.ButtonText(new Rect(inRect.x + 14f, y + 210f, 230f, 38f), "交付采样物资并领取赏金", true, true, have >= gc.commissionTargetCount, null))
                     {
                         gc.TryDeliverSupplyCommission(this.map);
                     }
@@ -745,9 +745,9 @@ namespace RimPoke
                 else
                 {
                     int aliveEnemies = gc.CountRemainingCommissionEnemies(this.map);
-                    Widgets.Label(new Rect(inRect.x + 14f, y + 180f, inRect.width - 28f, 24f),
+                    PKC_UI.Label(new Rect(inRect.x + 14f, y + 180f, inRect.width - 28f, 24f),
                         string.Format("战斗进展：当前地图仍剩余 {0} 名盗猎团/火箭队敌对单位。", aliveEnemies));
-                    if (Widgets.ButtonText(new Rect(inRect.x + 14f, y + 210f, 180f, 38f), "放弃此战斗委托", true, true, true, null))
+                    if (PKC_UI.ButtonText(new Rect(inRect.x + 14f, y + 210f, 180f, 38f), "放弃此战斗委托", true, true, true, null))
                     {
                         gc.CancelCommission();
                     }
@@ -773,9 +773,9 @@ namespace RimPoke
 
             gc.GenerateRandomCommission(map);
             base.SendStandardLetter(
-                "联盟新委托：" + gc.commissionTitle,
-                string.Format("宝可梦联盟护林员通讯站向你的殖民地发来了一项新委托：\n\n【{0}】\n{1}\n\n请打开「图鉴 -> 联盟委托板」或点击孤岛道馆上的「联盟委托板」接取执行！",
-                    gc.commissionTitle, gc.commissionDesc),
+                PKC_L10n.Display("联盟新委托：" + gc.commissionTitle),
+                PKC_L10n.Display(string.Format("宝可梦联盟护林员通讯站向你的殖民地发来了一项新委托：\n\n【{0}】\n{1}\n\n请打开「图鉴 -> 联盟委托板」或点击孤岛道馆上的「联盟委托板」接取执行！",
+                    gc.commissionTitle, gc.commissionDesc)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 LookTargets.Invalid

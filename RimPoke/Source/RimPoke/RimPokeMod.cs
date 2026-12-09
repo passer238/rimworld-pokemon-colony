@@ -135,7 +135,7 @@ namespace RimPoke
 
         public override string SettingsCategory()
         {
-            return "RimPoke 边缘宝可梦";
+            return PKC_L10n.Display("RimPoke 边缘宝可梦");
         }
 
         // 打开随模组/安装包分发的本地 Wiki；优先找模组内 Wiki，其次找 Mods/Wiki 同级目录。
@@ -144,7 +144,7 @@ namespace RimPoke
             string root = ModRootDir;
             if (string.IsNullOrEmpty(root))
             {
-                Messages.Message("未找到模组目录，无法打开 Wiki。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("未找到模组目录，无法打开 Wiki。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             string[] relativePaths = new string[]
@@ -172,7 +172,7 @@ namespace RimPoke
                 {
                 }
             }
-            Messages.Message("未找到 Wiki 文件。请将 Wiki 文件夹放到 Mods/Wiki（与 Mods/RimPoke 同级），或放到模组目录的 Wiki/ 下。", MessageTypeDefOf.RejectInput, false);
+            PKC_UI.Message("未找到 Wiki 文件。请将 Wiki 文件夹放到 Mods/Wiki（与 Mods/RimPoke 同级），或放到模组目录的 Wiki/ 下。", MessageTypeDefOf.RejectInput, false);
         }
 
         public override void DoSettingsWindowContents(Rect inRect)
@@ -186,69 +186,69 @@ namespace RimPoke
             list.Begin(viewRect);
 
             Text.Font = GameFont.Medium;
-            list.Label("战斗与历代爆发平衡", -1f, (TipSignal?)null);
+            list.Label(PKC_L10n.Display("战斗与历代爆发平衡"), -1f, (TipSignal?)null);
             Text.Font = GameFont.Small;
 
             s.moveDamageMultiplier = list.SliderLabeled(
-                string.Format("元素招式伤害倍率：{0:P0}（默认 100%）", s.moveDamageMultiplier),
+                PKC_L10n.Display(string.Format("元素招式伤害倍率：{0:P0}（默认 100%）", s.moveDamageMultiplier)),
                 s.moveDamageMultiplier, 0.4f, 2.0f, 0.55f, null);
             s.aiCooldownMultiplier = list.SliderLabeled(
-                string.Format("野生/自动 AI 施法冷却倍率：{0:P0}（越高越慢，默认 100%）", s.aiCooldownMultiplier),
+                PKC_L10n.Display(string.Format("野生/自动 AI 施法冷却倍率：{0:P0}（越高越慢，默认 100%）", s.aiCooldownMultiplier)),
                 s.aiCooldownMultiplier, 0.5f, 2.5f, 0.55f, null);
-            list.CheckboxLabeled("AOE 与远程招式友军防误伤保护（推荐开启，不波及友方与己方建筑）", ref s.friendlyFireSafe, null);
-            list.CheckboxLabeled("历代爆发互斥规则（开启后单只宝可梦同时仅能激活 Mega/极巨/太晶/原始 之一）", ref s.strictOneGimmickPerPokemon, null);
-            list.CheckboxLabeled("硬核爆发限制：发动 Mega/Z招式前必须先为该宝可梦携带对应进化石/Z手环", ref s.requireItemForMegaAndZ, null);
-            list.CheckboxLabeled("元素招式环境交互（电克机械族附带 EMP、火/飞/岩克虫族与虫巢、水/冰灭火与降温）", ref s.allowElementalEnvEffects, null);
-            list.CheckboxLabeled("高威火系招式在非己方地格落点小概率引燃着火（需开启环境交互）", ref s.allowFireMoveIgnition, null);
-            list.CheckboxLabeled("启用 9 大战场元素物理连携、状态连招、光照暗影与临时结晶掩体", ref s.enableElementalCombos, null);
-            list.CheckboxLabeled("允许岩石/地面/格斗重型招式破拆敌方沙袋与掩体（绝不误拆己方建筑）", ref s.enableCoverDestruction, null);
+            list.CheckboxLabeled(PKC_L10n.Display("AOE 与远程招式友军防误伤保护（推荐开启，不波及友方与己方建筑）"), ref s.friendlyFireSafe, null);
+            list.CheckboxLabeled(PKC_L10n.Display("历代爆发互斥规则（开启后单只宝可梦同时仅能激活 Mega/极巨/太晶/原始 之一）"), ref s.strictOneGimmickPerPokemon, null);
+            list.CheckboxLabeled(PKC_L10n.Display("硬核爆发限制：发动 Mega/Z招式前必须先为该宝可梦携带对应进化石/Z手环"), ref s.requireItemForMegaAndZ, null);
+            list.CheckboxLabeled(PKC_L10n.Display("元素招式环境交互（电克机械族附带 EMP、火/飞/岩克虫族与虫巢、水/冰灭火与降温）"), ref s.allowElementalEnvEffects, null);
+            list.CheckboxLabeled(PKC_L10n.Display("高威火系招式在非己方地格落点小概率引燃着火（需开启环境交互）"), ref s.allowFireMoveIgnition, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用 9 大战场元素物理连携、状态连招、光照暗影与临时结晶掩体"), ref s.enableElementalCombos, null);
+            list.CheckboxLabeled(PKC_L10n.Display("允许岩石/地面/格斗重型招式破拆敌方沙袋与掩体（绝不误拆己方建筑）"), ref s.enableCoverDestruction, null);
 
             list.GapLine(10f);
             Text.Font = GameFont.Medium;
-            list.Label("培育、捕获与野生生成", -1f, (TipSignal?)null);
+            list.Label(PKC_L10n.Display("培育、捕获与野生生成"), -1f, (TipSignal?)null);
             Text.Font = GameFont.Small;
 
             s.expMultiplier = list.SliderLabeled(
-                string.Format("宝可梦经验获取倍率：{0:P0}（默认 100%）", s.expMultiplier),
+                PKC_L10n.Display(string.Format("宝可梦经验获取倍率：{0:P0}（默认 100%）", s.expMultiplier)),
                 s.expMultiplier, 0.5f, 3.0f, 0.55f, null);
             s.catchRateMultiplier = list.SliderLabeled(
-                string.Format("精灵球捕获倍率加成：{0:P0}（默认 100%）", s.catchRateMultiplier),
+                PKC_L10n.Display(string.Format("精灵球捕获倍率加成：{0:P0}（默认 100%）", s.catchRateMultiplier)),
                 s.catchRateMultiplier, 0.5f, 2.5f, 0.55f, null);
             float shinyFloat = list.SliderLabeled(
-                string.Format("野生基础闪光概率：1 / {0}（越小越稀有，默认 1/256）", s.shinyRateDenominator),
+                PKC_L10n.Display(string.Format("野生基础闪光概率：1 / {0}（越小越稀有，默认 1/256）", s.shinyRateDenominator)),
                 s.shinyRateDenominator, 32f, 1024f, 0.55f, null);
             s.shinyRateDenominator = Mathf.Clamp(Mathf.RoundToInt(shinyFloat), 32, 1024);
             s.alphaSpawnChance = list.SliderLabeled(
-                string.Format("野生「霸主 / Alpha」自然刷新率：{0:P1}（默认 3.0%）", s.alphaSpawnChance),
+                PKC_L10n.Display(string.Format("野生「霸主 / Alpha」自然刷新率：{0:P1}（默认 3.0%）", s.alphaSpawnChance)),
                 s.alphaSpawnChance, 0.0f, 0.15f, 0.55f, null);
 
             list.GapLine(10f);
             Text.Font = GameFont.Medium;
-            list.Label("营地分工与环世界机制", -1f, (TipSignal?)null);
+            list.Label(PKC_L10n.Display("营地分工与环世界机制"), -1f, (TipSignal?)null);
             Text.Font = GameFont.Small;
 
             s.workSpeedMultiplier = list.SliderLabeled(
-                string.Format("宝可梦营地打工工作效率：{0:P0}（默认 100%）", s.workSpeedMultiplier),
+                PKC_L10n.Display(string.Format("宝可梦营地打工工作效率：{0:P0}（默认 100%）", s.workSpeedMultiplier)),
                 s.workSpeedMultiplier, 0.5f, 2.5f, 0.55f, null);
-            list.CheckboxLabeled("允许火系伙伴为营地炉灶/火盆免费充能添柴", ref s.allowFireFreeRefuel, null);
-            list.CheckboxLabeled("允许高科研适性宝可梦在研究台推进科技进度", ref s.allowPsychicResearch, null);
-            list.CheckboxLabeled("毒系/钢系/超级免疫伙伴在毒尘暴期间自动免疫毒害", ref s.allowToxicFalloutImmunity, null);
-            list.CheckboxLabeled("启用室内「属性生态栖息室」美观与共鸣加成", ref s.enableHabitatRoomBonus, null);
-            list.CheckboxLabeled("启用脱战一次性携带道具自动补货与战后受伤自动排队就医", ref s.enableAutoRestockAndHeal, null);
-            list.CheckboxLabeled("启用全 18 属性生存生态、8 大营地双人组合与天灾反制体系", ref s.enableAttributeColonyMechanics, null);
-            list.CheckboxLabeled("启用高强连战轻度劳损护理（经恢复机或树果康复后回馈亲密与医疗经验）", ref s.enableBattleStrain, null);
-            list.CheckboxLabeled("启用 25 种性格日常活态行为与四季轮转生态迁徙", ref s.enableNatureAndSeasonLife, null);
-            list.CheckboxLabeled("启用野生族群护幼自卫机制（袭击一阶野生幼体会唤来附近高阶同伴护卫）", ref s.enableWildMotherDefense, null);
+            list.CheckboxLabeled(PKC_L10n.Display("允许火系伙伴为营地炉灶/火盆免费充能添柴"), ref s.allowFireFreeRefuel, null);
+            list.CheckboxLabeled(PKC_L10n.Display("允许高科研适性宝可梦在研究台推进科技进度"), ref s.allowPsychicResearch, null);
+            list.CheckboxLabeled(PKC_L10n.Display("毒系/钢系/超级免疫伙伴在毒尘暴期间自动免疫毒害"), ref s.allowToxicFalloutImmunity, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用室内「属性生态栖息室」美观与共鸣加成"), ref s.enableHabitatRoomBonus, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用脱战一次性携带道具自动补货与战后受伤自动排队就医"), ref s.enableAutoRestockAndHeal, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用全 18 属性生存生态、8 大营地双人组合与天灾反制体系"), ref s.enableAttributeColonyMechanics, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用高强连战轻度劳损护理（经恢复机或树果康复后回馈亲密与医疗经验）"), ref s.enableBattleStrain, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用 25 种性格日常活态行为与四季轮转生态迁徙"), ref s.enableNatureAndSeasonLife, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用野生族群护幼自卫机制（袭击一阶野生幼体会唤来附近高阶同伴护卫）"), ref s.enableWildMotherDefense, null);
 
             list.GapLine(10f);
             Text.Font = GameFont.Medium;
-            list.Label("视觉表现与运动动画 (B1 xBRZ + 四态序列帧)", -1f, (TipSignal?)null);
+            list.Label(PKC_L10n.Display("视觉表现与运动动画 (B1 xBRZ + 四态序列帧)"), -1f, (TipSignal?)null);
             Text.Font = GameFont.Small;
 
-            list.CheckboxLabeled("启用宝可梦四态运动序列帧动画（扇翅、行走、待机、闭眼睡眠、攻击）", ref s.enableAnimatedSprites, null);
-            list.CheckboxLabeled("启用待机东张西望与交互对视转头动画", ref s.enableIdleLookAround, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用宝可梦四态运动序列帧动画（扇翅、行走、待机、闭眼睡眠、攻击）"), ref s.enableAnimatedSprites, null);
+            list.CheckboxLabeled(PKC_L10n.Display("启用待机东张西望与交互对视转头动画"), ref s.enableIdleLookAround, null);
             bool prevPoint = s.usePixelPointFilter;
-            list.CheckboxLabeled("使用锐利点采样（Point Filtering；关闭则对 xBRZ 平滑像素使用柔和 Bilinear 抗锯齿）", ref s.usePixelPointFilter, null);
+            list.CheckboxLabeled(PKC_L10n.Display("使用锐利点采样（Point Filtering；关闭则对 xBRZ 平滑像素使用柔和 Bilinear 抗锯齿）"), ref s.usePixelPointFilter, null);
             if (prevPoint != s.usePixelPointFilter)
             {
                 PokemonAnimAtlasCache.ClearCache();
@@ -257,12 +257,12 @@ namespace RimPoke
             list.End();
             Widgets.EndScrollView();
 
-            if (Widgets.ButtonText(new Rect(inRect.x, inRect.yMax - 32f, 180f, 30f), "恢复全部默认设置", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x, inRect.yMax - 32f, 180f, 30f), "恢复全部默认设置", true, true, true, null))
             {
                 s.ResetDefaults();
-                Messages.Message("RimPoke 边缘宝可梦设置已恢复为默认值。", MessageTypeDefOf.NeutralEvent, false);
+                PKC_UI.Message("RimPoke 边缘宝可梦设置已恢复为默认值。", MessageTypeDefOf.NeutralEvent, false);
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + 190f, inRect.yMax - 32f, 180f, 30f), "打开 Wiki", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + 190f, inRect.yMax - 32f, 180f, 30f), "打开 Wiki", true, true, true, null))
             {
                 OpenWiki();
             }

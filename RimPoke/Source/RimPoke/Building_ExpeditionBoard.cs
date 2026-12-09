@@ -188,7 +188,7 @@ namespace RimPoke
             this.jackpotChance = jp;
 
             ExpeditionRouteInfo route = Routes[routeIdx];
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("远征队已出发前往【{0}】！（共 {1} 名伙伴，预计耗时 {2:F1} 小时，大成功概率 {3}%）",
                     route.label, this.expeditionPawns.Count, dur / 2500f, Mathf.RoundToInt(jp * 100f)),
                 this,
@@ -251,14 +251,14 @@ namespace RimPoke
             PokemonVfxHelper.SpawnShinySparkleBurst(map, this.Position.ToVector3Shifted());
 
             Find.LetterStack.ReceiveLetter(
-                jackpot ? "远征大成功凯旋！" : "远征队圆满归来！",
-                string.Format("前往【{0}】的远征队已凯旋{1}！\n\n战利品（共 {2} 份）已空投送至派遣所旁；{3}名队员全员获赠实战经验与亲密度（{4} 只已自动存回电脑箱，{5} 只回到营地）。",
+                PKC_L10n.Display(jackpot ? "远征大成功凯旋！" : "远征队圆满归来！"),
+                PKC_L10n.Display(string.Format("前往【{0}】的远征队已凯旋{1}！\n\n战利品（共 {2} 份）已空投送至派遣所旁；{3}名队员全员获赠实战经验与亲密度（{4} 只已自动存回电脑箱，{5} 只回到营地）。",
                     route.label,
                     jackpot ? "【触发大成功 · 稀有战利品加倍】" : "",
                     rewards.Count,
                     members.Count,
                     returnedToPc,
-                    returnedToMap),
+                    returnedToMap)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(this.Position, map, false),
                 null, null, null, null
@@ -411,7 +411,7 @@ namespace RimPoke
             {
                 status = "派遣所待命中（可随时从 1200 格电脑箱或地图调派 1~6 只宝可梦出发远征）";
             }
-            return string.IsNullOrEmpty(s) ? status : s + "\n" + status;
+            return PKC_L10n.Display(string.IsNullOrEmpty(s) ? status : s + "\n" + status);
         }
 
         public override IEnumerable<Gizmo> GetGizmos()
@@ -423,8 +423,8 @@ namespace RimPoke
             if (this.Spawned && this.Faction == Faction.OfPlayer)
             {
                 Command_Action cmd = new Command_Action();
-                cmd.defaultLabel = this.IsExpeditionActive ? "查看远征进度" : "派遣宝可梦远征";
-                cmd.defaultDesc = "打开远征派遣总控台，从电脑箱或地图挑选 1~6 只宝可梦探索资源区与遗迹，自动带回大量物资与稀有进化秘宝！";
+                cmd.defaultLabel = PKC_L10n.Display(this.IsExpeditionActive ? "查看远征进度" : "派遣宝可梦远征");
+                cmd.defaultDesc = PKC_L10n.Display("打开远征派遣总控台，从电脑箱或地图挑选 1~6 只宝可梦探索资源区与遗迹，自动带回大量物资与稀有进化秘宝！");
                 cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ExpeditionIcon", false);
                 cmd.action = delegate
                 {
@@ -433,8 +433,8 @@ namespace RimPoke
                 yield return cmd;
 
                 Command_Action questCmd = new Command_Action();
-                questCmd.defaultLabel = "联盟委托板";
-                questCmd.defaultDesc = "查看并接取来自宝可梦联盟护林员的营救、清剿与生态采样委托，赢取丰厚赏金与护林员好感度。";
+                questCmd.defaultLabel = PKC_L10n.Display("联盟委托板");
+                questCmd.defaultDesc = PKC_L10n.Display("查看并接取来自宝可梦联盟护林员的营救、清剿与生态采样委托，赢取丰厚赏金与护林员好感度。");
                 questCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/QuestIcon", false);
                 questCmd.action = delegate
                 {
@@ -446,8 +446,8 @@ namespace RimPoke
                 yield return questCmd;
 
                 Command_Action flyCmd = new Command_Action();
-                flyCmd.defaultLabel = "飞空术·商队空投";
-                flyCmd.defaultDesc = "派遣基地内 Lv.30+ 的飞行或龙系伙伴腾空驰援，向大地图在途己方商队即时空投干粮、药品或精灵球与树果补给（冷却 12h）。";
+                flyCmd.defaultLabel = PKC_L10n.Display("飞空术·商队空投");
+                flyCmd.defaultDesc = PKC_L10n.Display("派遣基地内 Lv.30+ 的飞行或龙系伙伴腾空驰援，向大地图在途己方商队即时空投干粮、药品或精灵球与树果补给（冷却 12h）。");
                 flyCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ExpeditionIcon", false);
                 flyCmd.action = delegate
                 {
@@ -456,8 +456,8 @@ namespace RimPoke
                 yield return flyCmd;
 
                 Command_Action tpCmd = new Command_Action();
-                tpCmd.defaultLabel = "瞬间移动·撤回商队";
-                tpCmd.defaultDesc = "借助基地或商队中 Lv.30+ 超能力系伙伴施展空间秘传技，将野外商队连人带物瞬间安全撤回主基地（冷却 24h）！";
+                tpCmd.defaultLabel = PKC_L10n.Display("瞬间移动·撤回商队");
+                tpCmd.defaultDesc = PKC_L10n.Display("借助基地或商队中 Lv.30+ 超能力系伙伴施展空间秘传技，将野外商队连人带物瞬间安全撤回主基地（冷却 24h）！");
                 tpCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/RecallIcon", false);
                 tpCmd.action = delegate
                 {
@@ -466,8 +466,8 @@ namespace RimPoke
                 yield return tpCmd;
 
                 Command_Action handoverCmd = new Command_Action();
-                handoverCmd.defaultLabel = "移交反派战俘";
-                handoverCmd.defaultDesc = "将殖民地关押的偷猎同盟、火岩队、水舰队、银河队等反派战俘正式移交宝可梦联盟押解，换取大量白银、高级球与联盟好感度！";
+                handoverCmd.defaultLabel = PKC_L10n.Display("移交反派战俘");
+                handoverCmd.defaultDesc = PKC_L10n.Display("将殖民地关押的偷猎同盟、火岩队、水舰队、银河队等反派战俘正式移交宝可梦联盟押解，换取大量白银、高级球与联盟好感度！");
                 handoverCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/QuestIcon", false);
                 handoverCmd.action = delegate
                 {
@@ -476,8 +476,8 @@ namespace RimPoke
                 yield return handoverCmd;
 
                 Command_Action reinfCmd = new Command_Action();
-                reinfCmd.defaultLabel = "联盟空降增援";
-                reinfCmd.defaultDesc = "与联盟友好度 ≥40（或地区通关 ≥2场）时，可呼叫 3 名联盟护林员携带高阶搭档空降基地协防御敌（冷却 3 天）。";
+                reinfCmd.defaultLabel = PKC_L10n.Display("联盟空降增援");
+                reinfCmd.defaultDesc = PKC_L10n.Display("与联盟友好度 ≥40（或地区通关 ≥2场）时，可呼叫 3 名联盟护林员携带高阶搭档空降基地协防御敌（冷却 3 天）。");
                 reinfCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/SquadIcon", false);
                 reinfCmd.action = delegate
                 {
@@ -557,7 +557,7 @@ namespace RimPoke
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "宝可梦远征派遣所（联动 1200 格电脑箱 & 地图闲置伙伴）");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "宝可梦远征派遣所（联动 1200 格电脑箱 & 地图闲置伙伴）");
             Text.Font = GameFont.Small;
 
             float y = inRect.y + 42f;
@@ -570,15 +570,15 @@ namespace RimPoke
                 float remHrs = Math.Max(0f, (this.board.finishTick - Find.TickManager.TicksGame) / 2500f);
 
                 Widgets.DrawBoxSolid(new Rect(inRect.x, y, inRect.width, 96f), new Color(0.12f, 0.16f, 0.22f, 0.92f));
-                Widgets.Label(new Rect(inRect.x + 12f, y + 8f, inRect.width - 24f, 26f),
+                PKC_UI.Label(new Rect(inRect.x + 12f, y + 8f, inRect.width - 24f, 26f),
                     string.Format("当前远征路线：【{0}】 | 大成功概率：{1}% | 预计剩余：{2:F1} 小时",
                         activeRoute.label, Mathf.RoundToInt(this.board.jackpotChance * 100f), remHrs));
                 Widgets.FillableBar(new Rect(inRect.x + 12f, y + 38f, inRect.width - 24f, 22f), pct);
-                Widgets.Label(new Rect(inRect.x + 12f, y + 66f, inRect.width - 24f, 24f),
+                PKC_UI.Label(new Rect(inRect.x + 12f, y + 66f, inRect.width - 24f, 24f),
                     activeRoute.desc);
 
                 y += 108f;
-                Widgets.Label(new Rect(inRect.x, y, inRect.width, 26f), string.Format("正在执行任务的远征小队（共 {0} 只）：", this.board.expeditionPawns.Count));
+                PKC_UI.Label(new Rect(inRect.x, y, inRect.width, 26f), string.Format("正在执行任务的远征小队（共 {0} 只）：", this.board.expeditionPawns.Count));
                 y += 30f;
                 for (int i = 0; i < this.board.expeditionPawns.Count; i++)
                 {
@@ -605,7 +605,7 @@ namespace RimPoke
                 int rIdx = i;
                 ExpeditionRouteInfo rInfo = Building_ExpeditionBoard.Routes[i];
                 string btnLbl = (this.selectedRoute == rIdx ? "▶ " : "") + rInfo.label;
-                if (Widgets.ButtonText(new Rect(inRect.x + i * (tabW + 4f), y, tabW, 30f), btnLbl, true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(inRect.x + i * (tabW + 4f), y, tabW, 30f), btnLbl, true, true, true, null))
                 {
                     this.selectedRoute = rIdx;
                 }
@@ -629,12 +629,12 @@ namespace RimPoke
             this.board.ComputePreviewMetrics(this.selectedRoute, chosenList, out previewDur, out previewJp, out matchedCount);
 
             Widgets.DrawBoxSolid(new Rect(inRect.x, y, inRect.width, 58f), new Color(0.14f, 0.16f, 0.14f, 0.9f));
-            Widgets.Label(new Rect(inRect.x + 10f, y + 6f, inRect.width - 170f, 24f), curRoute.desc);
-            Widgets.Label(new Rect(inRect.x + 10f, y + 31f, inRect.width - 170f, 24f),
+            PKC_UI.Label(new Rect(inRect.x + 10f, y + 6f, inRect.width - 170f, 24f), curRoute.desc);
+            PKC_UI.Label(new Rect(inRect.x + 10f, y + 31f, inRect.width - 170f, 24f),
                 string.Format("推荐属性：{0} | 已选：{1}/6 只（属性契合 {2} 只）| 预计耗时：{3:F1} 小时 | 大成功：{4}%",
                     string.Join("/", curRoute.preferredTypes), chosenList.Count, matchedCount, previewDur / 2500f, Mathf.RoundToInt(previewJp * 100f)));
 
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 150f, y + 10f, 140f, 38f), "出发远征!", true, true, chosenList.Count > 0, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 150f, y + 10f, 140f, 38f), "出发远征!", true, true, chosenList.Count > 0, null))
             {
                 if (this.board.LaunchExpedition(this.selectedRoute, chosenList, chosenPcs))
                 {
@@ -644,7 +644,7 @@ namespace RimPoke
             }
             y += 66f;
 
-            Widgets.Label(new Rect(inRect.x, y, inRect.width, 24f),
+            PKC_UI.Label(new Rect(inRect.x, y, inRect.width, 24f),
                 "可选远征队员（优先显示【电脑箱内】闲置宝可梦；归来时自动放回电脑箱）：");
             y += 28f;
 
@@ -692,7 +692,10 @@ namespace RimPoke
                 }
 
                 bool chk = c.selected;
-                Widgets.CheckboxLabeled(new Rect(r.xMax - 110f, r.y + 4f, 102f, 26f), chk ? "已入选" : "勾选出征", ref chk, false, null, null, false, false);
+                GameFont oldCheckboxFont = Text.Font;
+                Text.Font = GameFont.Tiny;
+                Widgets.CheckboxLabeled(new Rect(r.xMax - 110f, r.y + 4f, 102f, 26f), PKC_L10n.Display(chk ? "已入选" : "勾选出征"), ref chk, false, null, null, false, false);
+                Text.Font = oldCheckboxFont;
                 if (chk != c.selected)
                 {
                     if (!chk || chosenList.Count < 6)
@@ -701,7 +704,7 @@ namespace RimPoke
                     }
                     else
                     {
-                        Messages.Message("每次远征最多派遣 6 只宝可梦。", MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message("每次远征最多派遣 6 只宝可梦。", MessageTypeDefOf.RejectInput, false);
                     }
                 }
             }

@@ -86,7 +86,7 @@ namespace RimPoke
                     comp.AddFriendship(3);
                     comp.TriggerJoyAnim(0.55f);
                     PokemonVfxHelper.SpawnHealHeartVisual(map, pawn.DrawPos);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·开心撒娇!", nat), new Color(1.0f, 0.78f, 0.88f), 1.9f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·开心撒娇!", nat), new Color(1.0f, 0.78f, 0.88f), 1.9f);
                 }
                 return;
             }
@@ -109,7 +109,7 @@ namespace RimPoke
                 {
                     col.needs.joy.GainJoy(0.05f, JoyKindDefOf.Social);
                 }
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map,
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map,
                     hearth != null ? string.Format("{0}·灶台觅香~", nat) : string.Format("{0}·慵懒小憩~", nat),
                     new Color(1.0f, 0.88f, 0.56f), 1.8f);
                 return;
@@ -134,7 +134,7 @@ namespace RimPoke
                         break;
                     }
                 }
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·挥爪特训!", nat), new Color(1.0f, 0.58f, 0.35f), 1.9f);
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·挥爪特训!", nat), new Color(1.0f, 0.58f, 0.35f), 1.9f);
                 return;
             }
 
@@ -146,12 +146,12 @@ namespace RimPoke
                     Find.ResearchManager.ResearchPerformed(12f, pawn);
                     comp.TriggerJoyAnim(0.45f);
                     FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), map, 0.9f);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·灵感科研+12", nat), new Color(0.62f, 0.88f, 1.0f), 1.9f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·灵感科研+12", nat), new Color(0.62f, 0.88f, 1.0f), 1.9f);
                 }
                 else
                 {
                     comp.AddExperience(10, true);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·静思悟道~", nat), new Color(0.75f, 0.88f, 1.0f), 1.8f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·静思悟道~", nat), new Color(0.75f, 0.88f, 1.0f), 1.8f);
                 }
                 return;
             }
@@ -167,11 +167,11 @@ namespace RimPoke
                 comp.AddFriendship(5);
                 comp.TriggerJoyAnim(0.55f);
                 PokemonVfxHelper.SpawnHealHeartVisual(map, pawn.DrawPos);
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·依偎主人 羁绊+5!", nat), new Color(0.85f, 0.82f, 1.0f), 1.9f);
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·依偎主人 羁绊+5!", nat), new Color(0.85f, 0.82f, 1.0f), 1.9f);
             }
             else
             {
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·树荫小憩~", nat), new Color(0.80f, 0.92f, 0.84f), 1.7f);
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, string.Format("{0}·树荫小憩~", nat), new Color(0.80f, 0.92f, 0.84f), 1.7f);
             }
         }
 
@@ -307,7 +307,7 @@ namespace RimPoke
             Pawn collector = FindNearbyPlayerColonist(wildPawn, map, 10.0f);
             if (collector == null)
             {
-                Messages.Message("需要至少一名己方殖民者来到 10 格内方可进行温和采集。", wildPawn, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("需要至少一名己方殖民者来到 10 格内方可进行温和采集。", wildPawn, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -321,8 +321,8 @@ namespace RimPoke
                 collector.skills.Learn(SkillDefOf.Animals, 140f, false);
             }
             FleckMaker.ThrowDustPuffThick(wildPawn.Position.ToVector3Shifted(), map, 1.4f, new Color(0.75f, 0.96f, 0.72f));
-            MoteMaker.ThrowText(wildPawn.Position.ToVector3Shifted(), map, string.Format("温和采集·{0}×{1}", loot.LabelNoCount, loot.stackCount), new Color(0.65f, 0.98f, 0.72f), 2.2f);
-            Messages.Message(string.Format("{0} 温柔地从野生【{1}】身上采集了 {2} 份【{3}】，双方友好告别！",
+            PKC_UI.ThrowText(wildPawn.Position.ToVector3Shifted(), map, string.Format("温和采集·{0}×{1}", loot.LabelNoCount, loot.stackCount), new Color(0.65f, 0.98f, 0.72f), 2.2f);
+            PKC_UI.Message(string.Format("{0} 温柔地从野生【{1}】身上采集了 {2} 份【{3}】，双方友好告别！",
                 collector.LabelShortCap, wildPawn.LabelShortCap, loot.stackCount, loot.LabelNoCount), loot, MessageTypeDefOf.PositiveEvent, false);
         }
 
@@ -361,13 +361,13 @@ namespace RimPoke
                     atkJob.checkOverrideOnExpire = true;
                     other.jobs.TryTakeOrderedJob(atkJob, JobTag.Misc, false);
                 }
-                MoteMaker.ThrowText(other.Position.ToVector3Shifted(), map, "族群护幼·守护幼崽!", new Color(1.0f, 0.45f, 0.35f), 2.3f);
+                PKC_UI.ThrowText(other.Position.ToVector3Shifted(), map, "族群护幼·守护幼崽!", new Color(1.0f, 0.45f, 0.35f), 2.3f);
                 alerted++;
                 if (alerted >= 2) break;
             }
             if (alerted > 0)
             {
-                Messages.Message(string.Format("野生族群护幼！惊动了附近 {0} 只高阶野生宝可梦前来护卫幼崽并迎击 {1}！",
+                PKC_UI.Message(string.Format("野生族群护幼！惊动了附近 {0} 只高阶野生宝可梦前来护卫幼崽并迎击 {1}！",
                     alerted, attacker.LabelShortCap), victim, MessageTypeDefOf.ThreatSmall, false);
             }
         }
@@ -444,7 +444,7 @@ namespace RimPoke
 
             if (labels.Count > 0 && firstSpawned != null)
             {
-                Messages.Message(string.Format("季节生态迁徙（{0}）：一群【{1}】乘着季风漫步进入营地边缘栖息。",
+                PKC_UI.Message(string.Format("季节生态迁徙（{0}）：一群【{1}】乘着季风漫步进入营地边缘栖息。",
                     seasonLabel, string.Join("、", labels.ToArray())), new LookTargets(firstSpawned), MessageTypeDefOf.PositiveEvent, false);
             }
         }
@@ -524,21 +524,21 @@ namespace RimPoke
             if (gc != null && now < gc.nextFlyAirdropTick)
             {
                 float hrs = (gc.nextFlyAirdropTick - now) / 2500f;
-                Messages.Message(string.Format("飞空术长途体能冷却中（还需 {0:F1} 小时）。", hrs), MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(string.Format("飞空术长途体能冷却中（还需 {0:F1} 小时）。", hrs), MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
             Pawn carrier = preferredCourier ?? FindFlyCarrier(map);
             if (carrier == null)
             {
-                Messages.Message("需要主基地内拥有至少 1 只 Lv.30 以上的【飞行系】或【龙系】宝可梦才能执行飞空术空投补给！", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("需要主基地内拥有至少 1 只 Lv.30 以上的【飞行系】或【龙系】宝可梦才能执行飞空术空投补给！", MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
             List<Caravan> cars = GetPlayerCaravans();
             if (cars.Count == 0)
             {
-                Messages.Message("大地图当前没有在途的己方远征商队，无需进行空投补给。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("大地图当前没有在途的己方远征商队，无需进行空投补给。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -555,7 +555,7 @@ namespace RimPoke
                     ExecuteFlySupplyBundle(map, targetCar, carrier, false);
                 }));
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         private static void ExecuteFlySupplyBundle(Map map, Caravan car, Pawn carrier, bool foodMedBundle)
@@ -576,7 +576,7 @@ namespace RimPoke
 
             if (transferred.Count == 0)
             {
-                Messages.Message("基地仓库内当前没有足够的可空投物资（干粮/树果/药品或精灵球）。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("基地仓库内当前没有足够的可空投物资（干粮/树果/药品或精灵球）。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -587,9 +587,9 @@ namespace RimPoke
             if (carrier != null && carrier.Spawned && carrier.Map == map)
             {
                 FleckMaker.ThrowDustPuffThick(carrier.Position.ToVector3Shifted(), map, 2.0f, new Color(0.62f, 0.92f, 1.0f));
-                MoteMaker.ThrowText(carrier.Position.ToVector3Shifted(), map, "飞空术·驰援空投!", new Color(0.55f, 0.95f, 1.0f), 2.5f);
+                PKC_UI.ThrowText(carrier.Position.ToVector3Shifted(), map, "飞空术·驰援空投!", new Color(0.55f, 0.95f, 1.0f), 2.5f);
             }
-            Messages.Message(string.Format("飞空术快速后勤！【{0}】腾空而起，向大地图商队【{1}】精准空投了 {2} 批补给物资！",
+            PKC_UI.Message(string.Format("飞空术快速后勤！【{0}】腾空而起，向大地图商队【{1}】精准空投了 {2} 批补给物资！",
                 carrier != null ? carrier.LabelShortCap : "飞行伙伴", car.Label, transferred.Count),
                 new GlobalTargetInfo(car), MessageTypeDefOf.PositiveEvent, false);
         }
@@ -624,14 +624,14 @@ namespace RimPoke
             if (gc != null && now < gc.nextTeleportRecallTick)
             {
                 float hrs = (gc.nextTeleportRecallTick - now) / 2500f;
-                Messages.Message(string.Format("瞬间移动空间共振恢复中（还需 {0:F1} 小时）。", hrs), MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(string.Format("瞬间移动空间共振恢复中（还需 {0:F1} 小时）。", hrs), MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
             List<Caravan> cars = GetPlayerCaravans();
             if (cars.Count == 0)
             {
-                Messages.Message("大地图当前没有在途的己方商队。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("大地图当前没有在途的己方商队。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -652,7 +652,7 @@ namespace RimPoke
                     opts.Add(new FloatMenuOption(string.Format("【{0}】需要营地或该商队含 Lv.30+ 超能力系伙伴", targetCar.Label), null));
                 }
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         private static void ExecuteTeleportRecall(Map homeMap, Caravan car, Pawn psi)
@@ -683,11 +683,11 @@ namespace RimPoke
 
             SoundDef tpSnd = DefDatabase<SoundDef>.GetNamed("PsychicSootheGlobal", false);
             if (tpSnd != null) tpSnd.PlayOneShotOnCamera(homeMap);
-            MoteMaker.ThrowText(dropSpot.ToVector3Shifted(), homeMap, "瞬间移动·全员撤回!", new Color(0.85f, 0.55f, 1.0f), 2.8f);
+            PKC_UI.ThrowText(dropSpot.ToVector3Shifted(), homeMap, "瞬间移动·全员撤回!", new Color(0.85f, 0.55f, 1.0f), 2.8f);
             Find.LetterStack.ReceiveLetter(
-                "瞬间移动紧急撤回成功！",
-                string.Format("在超能力伙伴【{0}】的精神坐标牵引下，野外远征商队【{1}】连同全部随身物资共 {2} 名成员已瞬间安全返回主基地！",
-                    psi != null ? psi.LabelShortCap : "超能力伙伴", carName, members.Count),
+                PKC_L10n.Display("瞬间移动紧急撤回成功！"),
+                PKC_L10n.Display(string.Format("在超能力伙伴【{0}】的精神坐标牵引下，野外远征商队【{1}】连同全部随身物资共 {2} 名成员已瞬间安全返回主基地！",
+                    psi != null ? psi.LabelShortCap : "超能力伙伴", carName, members.Count)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, homeMap, false),
                 null, null, null, null
@@ -705,7 +705,7 @@ namespace RimPoke
             List<Pawn> prisoners = map.mapPawns.PrisonersOfColonySpawned;
             if (prisoners == null || prisoners.Count == 0)
             {
-                Messages.Message("当前殖民地监狱内没有可供移交的俘虏。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前殖民地监狱内没有可供移交的俘虏。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -727,7 +727,7 @@ namespace RimPoke
                     ExecuteHandoverPrisoner(map, pris, isVillainFaction, sourceBuilding);
                 }));
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         private static void ExecuteHandoverPrisoner(Map map, Pawn pris, bool isVillainFaction, Thing sourceBuilding)
@@ -772,8 +772,8 @@ namespace RimPoke
                 gwText = string.Format("\n【{0}】友好度 +{1}！", leagueFac.Name, gw);
             }
             Find.LetterStack.ReceiveLetter(
-                "战俘移交悬赏送达！",
-                string.Format("宝可梦联盟护林员接收并押解了俘虏【{0}】！{1}\n\n联盟悬赏白银与精灵球补给已空投至营地信标区域。", pLabel, gwText),
+                PKC_L10n.Display("战俘移交悬赏送达！"),
+                PKC_L10n.Display(string.Format("宝可梦联盟护林员接收并押解了俘虏【{0}】！{1}\n\n联盟悬赏白银与精灵球补给已空投至营地信标区域。", pLabel, gwText)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, map, false),
                 null, null, null, null
@@ -790,24 +790,24 @@ namespace RimPoke
             if (now < gc.nextLeagueReinforceTick)
             {
                 float days = (gc.nextLeagueReinforceTick - now) / 60000f;
-                Messages.Message(string.Format("联盟护林员增援调度冷却中（还需 {0:F1} 天）。", days), sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(string.Format("联盟护林员增援调度冷却中（还需 {0:F1} 天）。", days), sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
             Faction leagueFac = gc.GetLeagueFaction();
             if (leagueFac == null)
             {
-                Messages.Message("当前世界未生成「宝可梦联盟护林员」派系，无法呼叫联盟支援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前世界未生成「宝可梦联盟护林员」派系，无法呼叫联盟支援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
             if (leagueFac.HostileTo(Faction.OfPlayer))
             {
-                Messages.Message("你与宝可梦联盟目前处于敌对关系，对方拒绝空降增援！", sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("你与宝可梦联盟目前处于敌对关系，对方拒绝空降增援！", sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
             if (leagueFac.PlayerGoodwill < 40 && gc.clearedLeagueStages.Count < 2)
             {
-                Messages.Message("需要「宝可梦联盟护林员」好感度 ≥ 40，或在地区联赛通关 ≥ 2 场后方可呼叫紧急空降增援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("需要「宝可梦联盟护林员」好感度 ≥ 40，或在地区联赛通关 ≥ 2 场后方可呼叫紧急空降增援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -817,7 +817,7 @@ namespace RimPoke
             }
             else if (!ConsumeMapSilver(map, 150))
             {
-                Messages.Message("需要盟友高好感（≥60）或从基地仓库支付 150 白银运输费方可呼叫空降增援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("需要盟友高好感（≥60）或从基地仓库支付 150 白银运输费方可呼叫空降增援。", sourceBuilding, MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -875,8 +875,8 @@ namespace RimPoke
 
             gc.nextLeagueReinforceTick = now + 180000;
             Find.LetterStack.ReceiveLetter(
-                "联盟护林员空降增援抵达！",
-                string.Format("宝可梦联盟响应了你的紧急求援！{0} 名精锐护林员与王牌搭档宝可梦已乘空投舱降落营地，立即协助清剿来犯之敌！", spawned.Count),
+                PKC_L10n.Display("联盟护林员空降增援抵达！"),
+                PKC_L10n.Display(string.Format("宝可梦联盟响应了你的紧急求援！{0} 名精锐护林员与王牌搭档宝可梦已乘空投舱降落营地，立即协助清剿来犯之敌！", spawned.Count)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, map, false),
                 null, null, null, null

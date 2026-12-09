@@ -37,17 +37,17 @@ namespace RimPoke
         {
             if (this.CanCooldown && this.OnCooldown)
             {
-                reason = string.Format("招式冷却中（还需 {0}）", this.CooldownTicksRemaining.ToStringTicksToPeriod(true, false, true, true, false));
+                reason = PKC_L10n.Display(string.Format("招式冷却中（还需 {0}）", this.CooldownTicksRemaining.ToStringTicksToPeriod(true, false, true, true, false)));
                 return true;
             }
             if (this.pawn == null || this.pawn.Dead)
             {
-                reason = "宝可梦无法行动";
+                reason = PKC_L10n.Display("宝可梦无法行动");
                 return true;
             }
             if (this.pawn.Downed)
             {
-                reason = "陷入濒死或倒地状态";
+                reason = PKC_L10n.Display("陷入濒死或倒地状态");
                 return true;
             }
             if (PokemonDefOf.PKC_Taunted != null && this.pawn.health != null && this.pawn.health.hediffSet != null
@@ -56,7 +56,7 @@ namespace RimPoke
                 CompAbilityEffect_PokemonMove eff = this.CompOfType<CompAbilityEffect_PokemonMove>();
                 if (eff != null && string.Equals(eff.Props.moveCategory, "Status", StringComparison.Ordinal))
                 {
-                    reason = "处于【挑衅】封锁状态，无法使用变化类招式";
+                    reason = PKC_L10n.Display("处于【挑衅】封锁状态，无法使用变化类招式");
                     return true;
                 }
             }
@@ -66,7 +66,7 @@ namespace RimPoke
                 CompAbilityEffect_PokemonMove effAv = this.CompOfType<CompAbilityEffect_PokemonMove>();
                 if (effAv != null && string.Equals(effAv.Props.moveCategory, "Status", StringComparison.Ordinal))
                 {
-                    reason = "佩戴【突击背心】期间无法使用变化类招式";
+                    reason = PKC_L10n.Display("佩戴【突击背心】期间无法使用变化类招式");
                     return true;
                 }
             }
@@ -83,7 +83,7 @@ namespace RimPoke
             {
                 if (this.pawn.Spawned && this.pawn.Map != null)
                 {
-                    MoteMaker.ThrowText(this.pawn.Position.ToVector3Shifted(), this.pawn.Map, "因麻痹动弹不得!", new Color(1.0f, 0.90f, 0.35f), 2.1f);
+                    PKC_UI.ThrowText(this.pawn.Position.ToVector3Shifted(), this.pawn.Map, "因麻痹动弹不得!", new Color(1.0f, 0.90f, 0.35f), 2.1f);
                 }
                 this.StartCooldown(180);
                 return false;
@@ -134,7 +134,7 @@ namespace RimPoke
                 }
                 if (this.pawn.Spawned && this.pawn.Map != null)
                 {
-                    MoteMaker.ThrowText(this.pawn.Position.ToVector3Shifted(), this.pawn.Map, "吃下苹野果·技能全刷新!", new Color(1.0f, 0.45f, 0.45f), 2.3f);
+                    PKC_UI.ThrowText(this.pawn.Position.ToVector3Shifted(), this.pawn.Map, "吃下苹野果·技能全刷新!", new Color(1.0f, 0.45f, 0.45f), 2.3f);
                 }
             }
             else if (string.Equals(cp.heldItemDefName, "PKC_ChoiceScarf", StringComparison.Ordinal)
@@ -171,18 +171,18 @@ namespace RimPoke
                 if ((curAbDefNameCd == "PKC_Ab_SolarBeam" || curAbDefNameCd == "PKC_Ab_SolarBlade") && isSunnyDay)
                 {
                     this.StartCooldown(Math.Max(60, Mathf.RoundToInt(this.CooldownTicksRemaining * 0.65f)));
-                    MoteMaker.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "烈日聚能·瞬发冷却!", new Color(1.0f, 0.85f, 0.35f), 2.0f);
+                    PKC_UI.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "烈日聚能·瞬发冷却!", new Color(1.0f, 0.85f, 0.35f), 2.0f);
                 }
                 else if (curAbDefNameCd == "PKC_Ab_ElectroShot" && isRainyWeather)
                 {
                     this.StartCooldown(Math.Max(60, Mathf.RoundToInt(this.CooldownTicksRemaining * 0.65f)));
-                    MoteMaker.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "雨夜导雷·冷却骤减!", new Color(0.55f, 0.90f, 1.0f), 2.0f);
+                    PKC_UI.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "雨夜导雷·冷却骤减!", new Color(0.55f, 0.90f, 1.0f), 2.0f);
                 }
                 else if (this.def != null && this.def.verbProperties != null && this.def.verbProperties.warmupTime >= 0.75f
                     && string.Equals(cp.heldItemDefName, "PKC_PowerHerb", StringComparison.Ordinal))
                 {
                     this.StartCooldown(Math.Max(60, Mathf.RoundToInt(this.CooldownTicksRemaining * 0.70f)));
-                    MoteMaker.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "强力香草·蓄力骤减!", new Color(0.65f, 1.0f, 0.55f), 2.0f);
+                    PKC_UI.ThrowText(this.pawn.Position.ToVector3Shifted(), cdMap, "强力香草·蓄力骤减!", new Color(0.65f, 1.0f, 0.55f), 2.0f);
                 }
             }
             if (cp.HasRimTrait("扳机狂") && this.OnCooldown && this.CooldownTicksRemaining > 60)
@@ -237,7 +237,7 @@ namespace RimPoke
             }
             foreach (Gizmo g in base.GetGizmosExtra())
             {
-                yield return g;
+                yield return PKC_UI.Gizmo(g);
             }
         }
     }
@@ -343,7 +343,7 @@ namespace RimPoke
                 {
                     casterComp.proteanOverrideType = mType;
                     casterComp.proteanUntilTick = Find.TickManager != null ? Find.TickManager.TicksGame + 2500 : 2500;
-                    MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map,
+                    PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map,
                         string.Format("{0}·化作{1}系!", casterEffAb, mType), new Color(0.65f, 0.92f, 1.0f), 2.0f);
                 }
             }
@@ -399,11 +399,11 @@ namespace RimPoke
                     ApplyStatusByDefName(caster, "PKC_TransformedForm");
                     Vector3 vp = caster.Position.ToVector3Shifted();
                     FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                    MoteMaker.ThrowText(vp, map, string.Format("变身·拟态同步【{0}】!", tPawn.LabelShortCap), new Color(0.95f, 0.65f, 1.0f), 2.5f);
+                    PKC_UI.ThrowText(vp, map, string.Format("变身·拟态同步【{0}】!", tPawn.LabelShortCap), new Color(0.95f, 0.65f, 1.0f), 2.5f);
                 }
                 else
                 {
-                    MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, "变身失败·未锁定目标", info.textColor, 2.0f);
+                    PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, "变身失败·未锁定目标", info.textColor, 2.0f);
                 }
                 return;
             }
@@ -412,7 +412,7 @@ namespace RimPoke
             {
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowMetaPuff(vp, map);
-                MoteMaker.ThrowText(vp, map, "跃起·但是什么也没有发生!", new Color(0.85f, 0.90f, 1.0f), 2.3f);
+                PKC_UI.ThrowText(vp, map, "跃起·但是什么也没有发生!", new Color(0.85f, 0.90f, 1.0f), 2.3f);
                 return;
             }
 
@@ -431,7 +431,7 @@ namespace RimPoke
                     caster.Position = destCell;
                     caster.Notify_Teleported(true, false);
                     FleckMaker.ThrowLightningGlow(destCell.ToVector3Shifted(), map, 2.0f);
-                    MoteMaker.ThrowText(destCell.ToVector3Shifted(), map, "瞬间移动!", info.textColor, 2.2f);
+                    PKC_UI.ThrowText(destCell.ToVector3Shifted(), map, "瞬间移动!", info.textColor, 2.2f);
                 }
                 return;
             }
@@ -442,7 +442,7 @@ namespace RimPoke
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 if (casterComp != null && casterComp.lastProtectTick >= 0 && (nowTick - casterComp.lastProtectTick) < 1500 && Rand.Chance(0.50f))
                 {
-                    MoteMaker.ThrowText(vp, map, "连续守住·失败了!", new Color(0.85f, 0.72f, 0.65f), 2.1f);
+                    PKC_UI.ThrowText(vp, map, "连续守住·失败了!", new Color(0.85f, 0.72f, 0.65f), 2.1f);
                     return;
                 }
                 if (casterComp != null)
@@ -451,7 +451,7 @@ namespace RimPoke
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
                 PokemonVfxHelper.SpawnShieldFlash(map, vp, new Color(0.55f, 0.94f, 1.00f), 1.4f);
-                MoteMaker.ThrowText(vp, map, this.parent.def.label + "!", new Color(0.60f, 0.95f, 1.0f), 2.3f);
+                PKC_UI.ThrowText(vp, map, this.parent.def.label + "!", new Color(0.60f, 0.95f, 1.0f), 2.3f);
                 ApplyStatusByDefName(caster, spec == "spiky_protect" ? "PKC_SpikyGuard" : "PKC_ProtectShield");
                 PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
@@ -464,7 +464,7 @@ namespace RimPoke
                 {
                     if (caster.health.summaryHealth == null || caster.health.summaryHealth.SummaryHealthPercent <= 0.32f)
                     {
-                        MoteMaker.ThrowText(vp, map, "体力不足·替身失败!", new Color(0.85f, 0.65f, 0.55f), 2.1f);
+                        PKC_UI.ThrowText(vp, map, "体力不足·替身失败!", new Color(0.85f, 0.65f, 0.55f), 2.1f);
                         return;
                     }
                     float subDmg = Mathf.Clamp(5f + casterComp.Props.baseHp * 0.04f, 4f, 10f);
@@ -475,7 +475,7 @@ namespace RimPoke
                         casterComp.substituteShieldHp = Mathf.Clamp(30f + casterComp.EffectiveLevel * 0.9f + casterComp.Props.baseHp * 0.25f, 30f, 130f);
                         ApplyStatusByDefName(caster, PokemonDefOf.PKC_SubstituteDecoy.defName);
                         FleckMaker.ThrowMetaPuff(vp, map);
-                        MoteMaker.ThrowText(vp, map, string.Format("替身护盾({0:F0})!", casterComp.substituteShieldHp), new Color(0.95f, 0.90f, 0.55f), 2.3f);
+                        PKC_UI.ThrowText(vp, map, string.Format("替身护盾({0:F0})!", casterComp.substituteShieldHp), new Color(0.95f, 0.90f, 0.55f), 2.3f);
                     }
                 }
                 return;
@@ -487,17 +487,17 @@ namespace RimPoke
                 HediffDef restSleep = PokemonDefOf.PKC_RestSleep;
                 if (restSleep == null) return;
                 string ability = casterComp != null ? casterComp.GetEffectiveAbilityName(caster) : "";
-                string reason = PokemonStatusHelper.GetApplicationBlock(caster, restSleep, caster, ability, ability);
+                string reason = PKC_L10n.Display(PokemonStatusHelper.GetApplicationBlock(caster, restSleep, caster, ability, ability));
                 if (!string.IsNullOrEmpty(reason))
                 {
-                    MoteMaker.ThrowText(vp, map, reason, info.textColor, 2.1f);
+                    PKC_UI.ThrowText(vp, map, reason, info.textColor, 2.1f);
                     return;
                 }
                 PokemonStatusHelper.CureMajorStatuses(caster);
                 HealPawnWounds(caster, 999f);
                 ApplyStatusByDefName(caster, restSleep.defName);
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                MoteMaker.ThrowText(vp, map, "睡觉·完全回复陷入沉睡!", new Color(0.65f, 1.0f, 0.78f), 2.4f);
+                PKC_UI.ThrowText(vp, map, "睡觉·完全回复陷入沉睡!", new Color(0.65f, 1.0f, 0.78f), 2.4f);
                 return;
             }
 
@@ -509,7 +509,7 @@ namespace RimPoke
                     ApplyStatusByDefName(caster, PokemonDefOf.PKC_DestinyBond.defName);
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
-                MoteMaker.ThrowText(vp, map, "缔结同命羁绊!", new Color(0.78f, 0.45f, 0.98f), 2.4f);
+                PKC_UI.ThrowText(vp, map, "缔结同命羁绊!", new Color(0.78f, 0.45f, 0.98f), 2.4f);
                 return;
             }
 
@@ -534,7 +534,7 @@ namespace RimPoke
                 }
                 if (receiver == null || caster.health == null || caster.health.hediffSet == null)
                 {
-                    MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, "接棒失败·附近无己方宝可梦", info.textColor, 2.1f);
+                    PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, "接棒失败·附近无己方宝可梦", info.textColor, 2.1f);
                     return;
                 }
                 HediffDef[] passableBuffs = new HediffDef[]
@@ -568,7 +568,7 @@ namespace RimPoke
                 }
                 FleckMaker.ThrowLightningGlow(caster.Position.ToVector3Shifted(), map, 1.8f);
                 FleckMaker.ThrowLightningGlow(receiver.Position.ToVector3Shifted(), map, 2.0f);
-                MoteMaker.ThrowText(receiver.Position.ToVector3Shifted(), map,
+                PKC_UI.ThrowText(receiver.Position.ToVector3Shifted(), map,
                     string.Format("接棒成功! 继承{0}项增幅", passedCount), new Color(0.65f, 0.96f, 1.0f), 2.4f);
                 return;
             }
@@ -579,7 +579,7 @@ namespace RimPoke
                 float amt = this.Props.healAmount > 0f ? this.Props.healAmount : 18f;
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                MoteMaker.ThrowText(vp, map, this.parent.def.label + "·净化治愈!", new Color(0.65f, 1.0f, 0.78f), 2.4f);
+                PKC_UI.ThrowText(vp, map, this.parent.def.label + "·净化治愈!", new Color(0.65f, 1.0f, 0.78f), 2.4f);
                 foreach (IntVec3 c in GenRadial.RadialCellsAround(caster.Position, rad, true))
                 {
                     if (!c.InBounds(map)) continue;
@@ -607,7 +607,7 @@ namespace RimPoke
                 float rad = this.Props.aoeRadius > 0.1f ? this.Props.aoeRadius : 6.0f;
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                MoteMaker.ThrowText(vp, map, this.parent.def.label + "·全队展开!", info.textColor, 2.4f);
+                PKC_UI.ThrowText(vp, map, this.parent.def.label + "·全队展开!", info.textColor, 2.4f);
                 if (!string.IsNullOrEmpty(this.Props.applyHediffDefName))
                 {
                     string buffHdName = this.Props.applyHediffDefName;
@@ -651,7 +651,7 @@ namespace RimPoke
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 if (caster.health == null || caster.health.summaryHealth == null || caster.health.summaryHealth.SummaryHealthPercent <= 0.40f)
                 {
-                    MoteMaker.ThrowText(vp, map, "体力不足·腹鼓失败!", new Color(0.85f, 0.58f, 0.55f), 2.2f);
+                    PKC_UI.ThrowText(vp, map, "体力不足·腹鼓失败!", new Color(0.85f, 0.58f, 0.55f), 2.2f);
                     return;
                 }
                 DamageInfo drumCost = new DamageInfo(DamageDefOf.Blunt, 10f, 0f, -1f, caster, null, null, DamageInfo.SourceCategory.ThingOrUnknown, caster, false, false, QualityCategory.Normal, false, false);
@@ -661,7 +661,7 @@ namespace RimPoke
                     ApplyStatusByDefName(caster, "PKC_SwordsDanceBuff");
                     ApplyStatusByDefName(caster, "PKC_DragonDanceBuff");
                     FleckMaker.ThrowLightningGlow(vp, map, 2.4f);
-                    MoteMaker.ThrowText(vp, map, "腹鼓·物攻极限解放!", new Color(1.0f, 0.55f, 0.45f), 2.5f);
+                    PKC_UI.ThrowText(vp, map, "腹鼓·物攻极限解放!", new Color(1.0f, 0.55f, 0.45f), 2.5f);
                 }
                 return;
             }
@@ -674,7 +674,7 @@ namespace RimPoke
                 ApplyStatusByDefName(caster, "PKC_SpeedUp");
                 ApplyStatusByDefName(caster, "PKC_DefDown");
                 FleckMaker.ThrowLightningGlow(vp, map, 2.3f);
-                MoteMaker.ThrowText(vp, map, "破壳·攻速大爆发!", new Color(1.0f, 0.72f, 0.40f), 2.5f);
+                PKC_UI.ThrowText(vp, map, "破壳·攻速大爆发!", new Color(1.0f, 0.72f, 0.40f), 2.5f);
                 return;
             }
 
@@ -713,7 +713,7 @@ namespace RimPoke
                     ApplyStatusByDefName(bestAlly, "PKC_RegenAura");
                     Vector3 ap = bestAlly.Position.ToVector3Shifted();
                     FleckMaker.ThrowLightningGlow(ap, map, 2.4f);
-                    MoteMaker.ThrowText(ap, map, "复生祈祷·圣光复苏!", new Color(1.0f, 0.92f, 0.55f), 2.6f);
+                    PKC_UI.ThrowText(ap, map, "复生祈祷·圣光复苏!", new Color(1.0f, 0.92f, 0.55f), 2.6f);
                 }
                 else
                 {
@@ -721,7 +721,7 @@ namespace RimPoke
                     HealPawnWounds(caster, 25f);
                     ApplyStatusByDefName(caster, "PKC_RegenAura");
                     FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
-                    MoteMaker.ThrowText(vp, map, "祈祷赐福·生机萦绕!", new Color(1.0f, 0.92f, 0.55f), 2.3f);
+                    PKC_UI.ThrowText(vp, map, "祈祷赐福·生机萦绕!", new Color(1.0f, 0.92f, 0.55f), 2.3f);
                 }
                 PokemonAudio.PlaySfx("Heal", map, caster.Position);
                 return;
@@ -770,7 +770,7 @@ namespace RimPoke
                 ApplyStatusByDefName(boostTarget, hName);
                 Vector3 tp = boostTarget.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(tp, map, 1.8f);
-                MoteMaker.ThrowText(tp, map, string.Format("{0}·支援鼓舞!", this.parent.def.label), new Color(0.75f, 0.95f, 0.65f), 2.3f);
+                PKC_UI.ThrowText(tp, map, string.Format("{0}·支援鼓舞!", this.parent.def.label), new Color(0.75f, 0.95f, 0.65f), 2.3f);
                 PokemonAudio.PlaySfx("StatUp", map, boostTarget.Position);
                 return;
             }
@@ -798,7 +798,7 @@ namespace RimPoke
                     }
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                MoteMaker.ThrowText(vp, map, string.Format("{0}·全队齐心({1})!", this.parent.def.label, cheeredCount), new Color(1.0f, 0.85f, 0.55f), 2.4f);
+                PKC_UI.ThrowText(vp, map, string.Format("{0}·全队齐心({1})!", this.parent.def.label, cheeredCount), new Color(1.0f, 0.85f, 0.55f), 2.4f);
                 PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
@@ -854,7 +854,7 @@ namespace RimPoke
                 }
                 Vector3 fp = focusCell.ToVector3Shifted();
                 FleckMaker.ThrowDustPuffThick(fp, map, 1.8f, info.textColor);
-                MoteMaker.ThrowText(fp, map, string.Format("{0}·击退破阵({1})!", this.parent.def.label, affected), info.textColor, 2.4f);
+                PKC_UI.ThrowText(fp, map, string.Format("{0}·击退破阵({1})!", this.parent.def.label, affected), info.textColor, 2.4f);
                 return;
             }
 
@@ -885,7 +885,7 @@ namespace RimPoke
                     }
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.1f);
-                MoteMaker.ThrowText(vp, map, string.Format("{0}·嘲讽吸引({1})!", this.parent.def.label, drawn), new Color(1.0f, 0.72f, 0.35f), 2.4f);
+                PKC_UI.ThrowText(vp, map, string.Format("{0}·嘲讽吸引({1})!", this.parent.def.label, drawn), new Color(1.0f, 0.72f, 0.35f), 2.4f);
                 return;
             }
 
@@ -935,7 +935,7 @@ namespace RimPoke
                 }
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vp, map, 1.8f);
-                MoteMaker.ThrowText(vp, map, "分担痛楚·均分生命!", new Color(0.92f, 0.60f, 0.92f), 2.3f);
+                PKC_UI.ThrowText(vp, map, "分担痛楚·均分生命!", new Color(0.92f, 0.60f, 0.92f), 2.3f);
                 return;
             }
 
@@ -992,13 +992,13 @@ namespace RimPoke
                         }
                         proj.Launch(caster, caster.DrawPos, foeTarget, foeTarget, ProjectileHitFlags.IntendedTarget, false, null, null);
                     }
-                    MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, string.Format("{0}→{1}系冲击!", this.parent.def.label, rndType), PokemonTypeChart.GetTypeMoveInfo(rndType).textColor, 2.3f);
+                    PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, string.Format("{0}→{1}系冲击!", this.parent.def.label, rndType), PokemonTypeChart.GetTypeMoveInfo(rndType).textColor, 2.3f);
                 }
                 else
                 {
                     string[] randBuffs = new string[] { "PKC_SwordsDanceBuff", "PKC_SpAtkUp", "PKC_IronDefenseBuff", "PKC_SpeedUp", "PKC_CritFocus" };
                     ApplyStatusByDefName(caster, randBuffs[Rand.Range(0, randBuffs.Length)]);
-                    MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, string.Format("{0}·激发潜能!", this.parent.def.label), new Color(0.85f, 0.90f, 1.0f), 2.2f);
+                    PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, string.Format("{0}·激发潜能!", this.parent.def.label), new Color(0.85f, 0.90f, 1.0f), 2.2f);
                 }
                 return;
             }
@@ -1031,7 +1031,7 @@ namespace RimPoke
                     ApplyStatusByDefName(caster, pool[i2]);
                 }
                 FleckMaker.ThrowLightningGlow(vp, map, 2.2f);
-                MoteMaker.ThrowText(vp, map, string.Format("{0}·多重增幅!", this.parent.def.label), info.textColor, 2.4f);
+                PKC_UI.ThrowText(vp, map, string.Format("{0}·多重增幅!", this.parent.def.label), info.textColor, 2.4f);
                 PokemonAudio.PlaySfx("StatUp", map, caster.Position);
                 return;
             }
@@ -1044,8 +1044,8 @@ namespace RimPoke
                     map.weatherManager.TransitionTo(wd);
                     Vector3 vp = caster.Position.ToVector3Shifted();
                     FleckMaker.ThrowLightningGlow(vp, map, 2.5f);
-                    MoteMaker.ThrowText(vp, map, string.Format("{0}·天象变换!", this.parent.def.label), info.textColor, 2.6f);
-                    Messages.Message(
+                    PKC_UI.ThrowText(vp, map, string.Format("{0}·天象变换!", this.parent.def.label), info.textColor, 2.6f);
+                    PKC_UI.Message(
                         string.Format("{0} 施展【{1}】，地图天气转变为了 {2}！", caster.LabelShortCap, this.parent.def.label, wd.label),
                         caster, MessageTypeDefOf.NeutralEvent, false);
                 }
@@ -1139,12 +1139,12 @@ namespace RimPoke
                         }
                     }
                     FleckMaker.ThrowLightningGlow(vp, map, 2.8f);
-                    MoteMaker.ThrowText(vp, map, string.Format("{0}·舍身祈愿({1}友军)!", curMoveLabelTop, healedAllies), new Color(0.95f, 0.78f, 1.0f), 2.6f);
+                    PKC_UI.ThrowText(vp, map, string.Format("{0}·舍身祈愿({1}友军)!", curMoveLabelTop, healedAllies), new Color(0.95f, 0.78f, 1.0f), 2.6f);
                     PokemonAudio.PlaySfx("HealJingle", map, caster.Position);
                     if (PokemonDefOf.PKC_Fainted != null && caster.health != null && caster.health.hediffSet != null)
                     {
                         ApplyStatusByDefName(caster, PokemonDefOf.PKC_Fainted.defName);
-                        Messages.Message(string.Format("{0} 施展【{1}】治愈并净化了 {2} 名友军，自身力竭进入濒死保护状态！",
+                        PKC_UI.Message(string.Format("{0} 施展【{1}】治愈并净化了 {2} 名友军，自身力竭进入濒死保护状态！",
                             caster.LabelShortCap, curMoveLabelTop, healedAllies), caster, MessageTypeDefOf.NeutralEvent, false);
                     }
                     return;
@@ -1174,11 +1174,11 @@ namespace RimPoke
                         }
                     }
                     PokemonTypeChart.SpawnElementalImpactEffects(map, mCenter, info);
-                    MoteMaker.ThrowText(mvp, map, string.Format("{0}·临别削弱({1})!", curMoveLabelTop, debuffedFoes), info.textColor, 2.5f);
+                    PKC_UI.ThrowText(mvp, map, string.Format("{0}·临别削弱({1})!", curMoveLabelTop, debuffedFoes), info.textColor, 2.5f);
                     if (PokemonDefOf.PKC_Fainted != null && caster.health != null && caster.health.hediffSet != null)
                     {
                         ApplyStatusByDefName(caster, PokemonDefOf.PKC_Fainted.defName);
-                        Messages.Message(string.Format("{0} 施展【{1}】大幅削弱了 {2} 名敌方单位的双攻，自身力竭进入濒死保护状态！",
+                        PKC_UI.Message(string.Format("{0} 施展【{1}】大幅削弱了 {2} 名敌方单位的双攻，自身力竭进入濒死保护状态！",
                             caster.LabelShortCap, curMoveLabelTop, debuffedFoes), caster, MessageTypeDefOf.NeutralEvent, false);
                     }
                     return;
@@ -1202,8 +1202,8 @@ namespace RimPoke
                             CompPokemon dampComp = dampPawn.TryGetComp<CompPokemon>();
                             if (dampComp != null && dampComp.GetEffectiveAbilityName(dampPawn) == "湿气")
                             {
-                                MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, "湿气·自爆失效!", new Color(0.45f, 0.85f, 1.0f), 2.4f);
-                                Messages.Message(string.Format("场上的【{0}】因特性「湿气」潮湿空气抑制了 {1} 的自爆招式！",
+                                PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, "湿气·自爆失效!", new Color(0.45f, 0.85f, 1.0f), 2.4f);
+                                PKC_UI.Message(string.Format("场上的【{0}】因特性「湿气」潮湿空气抑制了 {1} 的自爆招式！",
                                     dampPawn.LabelShortCap, caster.LabelShortCap), dampPawn, MessageTypeDefOf.NeutralEvent, false);
                                 return;
                             }
@@ -1239,7 +1239,7 @@ namespace RimPoke
                     {
                         Vector3 hvp = center.ToVector3Shifted();
                         PokemonTypeChart.SpawnElementalImpactEffects(map, center, info);
-                        MoteMaker.ThrowText(hvp, map,
+                        PKC_UI.ThrowText(hvp, map,
                             placedHazards > 0 ? string.Format("{0}·布设陷阱×{1}!", curMoveLabelTop, placedHazards) : (curMoveLabelTop + "·周围已布满!"),
                             info.textColor, 2.4f);
                         return;
@@ -1249,7 +1249,7 @@ namespace RimPoke
                 Vector3 centerV = center.ToVector3Shifted();
                 PokemonTypeChart.SpawnElementalImpactEffects(map, center, info);
                 FleckMaker.ThrowLightningGlow(centerV, map, 2.8f);
-                MoteMaker.ThrowText(centerV, map, this.parent.def.label + "!", info.textColor, 2.8f);
+                PKC_UI.ThrowText(centerV, map, this.parent.def.label + "!", info.textColor, 2.8f);
 
                 bool isAoePhysical = string.Equals(mCat, "Physical", StringComparison.Ordinal);
                 bool electricCharge = mCat != "Status" && PokemonTraitRuntime.ConsumeElectricCharge(caster, mType);
@@ -1272,7 +1272,7 @@ namespace RimPoke
                         bool alwaysHitAoe = Projectile_PokemonMove.IsMoveAlwaysHit(caster, victim, map, this.Props.accuracy, this.Props.alwaysHitInWeather);
                         if (!alwaysHitAoe && !Projectile_PokemonMove.RollMoveHit(caster, victim, map, this.Props.accuracy, this.Props.alwaysHitInWeather, isStatusAoe))
                         {
-                            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
+                            PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
                             continue;
                         }
                         CompPokemon vCompPre = victim.TryGetComp<CompPokemon>();
@@ -1285,7 +1285,7 @@ namespace RimPoke
                                 aoeWeatherSuppressed || PokemonTraitRuntime.IsMoldBreaker(casterAtkAb));
                             if (evasion.Length > 0)
                             {
-                                MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, evasion + "·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
+                                PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, evasion + "·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
                                 continue;
                             }
                         }
@@ -1298,7 +1298,7 @@ namespace RimPoke
                         if (immunity != PokemonMoveImmunity.None && immunity != PokemonMoveImmunity.Protection)
                         {
                             string note = PokemonTraitRuntime.ApplyImmunityReaction(victim, immunity);
-                            MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, note + "!", info.textColor, 2.0f);
+                            PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, note + "!", info.textColor, 2.0f);
                             continue;
                         }
                         string aoeComboTag;
@@ -1370,7 +1370,7 @@ namespace RimPoke
                                 vComp.heldItemCooldownUntilTick = Find.TickManager.TicksGame + 5000;
                                 ApplyStatusByDefName(victim, "PKC_SwordsDanceBuff");
                                 ApplyStatusByDefName(victim, "PKC_SpAtkUp");
-                                MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "弱点保险爆发!", new Color(1.0f, 0.45f, 0.35f), 2.3f);
+                                PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, "弱点保险爆发!", new Color(1.0f, 0.45f, 0.35f), 2.3f);
                             }
                             if (!victim.Dead && hit.TargetEffectHits > 0)
                             {
@@ -1418,7 +1418,7 @@ namespace RimPoke
                         caster.TakeDamage(oozeDmg);
                         if (caster.Spawned && caster.Map != null)
                         {
-                            MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), caster.Map, "污泥浆·反噬吸血!", new Color(0.75f, 0.35f, 0.85f), 2.1f);
+                            PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), caster.Map, "污泥浆·反噬吸血!", new Color(0.75f, 0.35f, 0.85f), 2.1f);
                         }
                     }
                 }
@@ -1439,7 +1439,7 @@ namespace RimPoke
                     PokemonVfxFrames.Spawn(map, center, "Hybrid150/Burst", 0, blastPos, blastPos, info.textColor, 2.4f, 24, false, "", 0f);
                     PokemonVfxFrames.Spawn(map, center, "PixelFx133/Smoke", 0, blastPos, blastPos, new Color(0.95f, 0.90f, 0.85f, 0.85f), 2.2f, 28, false, "", 0f);
                     ApplyStatusByDefName(caster, PokemonDefOf.PKC_Fainted.defName);
-                    Messages.Message(string.Format("{0} 施展【{1}】引爆全场并进入濒死保护状态！", caster.LabelShortCap, this.parent.def.label),
+                    PKC_UI.Message(string.Format("{0} 施展【{1}】引爆全场并进入濒死保护状态！", caster.LabelShortCap, this.parent.def.label),
                         caster, MessageTypeDefOf.NeutralEvent, false);
                 }
                 else if (this.Props.recoilRatio > 0f && totalRecoilDamageBasis > 0f && !caster.Dead
@@ -1509,7 +1509,7 @@ namespace RimPoke
                     string bannerText = isHazeAll
                         ? (this.parent.def.label + "·范围净场!")
                         : (isEnemyAndHazardOnly ? (this.parent.def.label + "·驱障破盾!") : (this.parent.def.label + "·范围清场!"));
-                    MoteMaker.ThrowText(fxPos.ToVector3Shifted(), map, bannerText, info.textColor, 2.3f);
+                    PKC_UI.ThrowText(fxPos.ToVector3Shifted(), map, bannerText, info.textColor, 2.3f);
 
                     HashSet<int> visitedPawns = new HashSet<int>();
                     IntVec3[] scanCenters = (isEnemyAndHazardOnly && center != caster.Position)
@@ -1559,7 +1559,7 @@ namespace RimPoke
                 }
                 float rad = this.Props.aoeRadius > 0.1f ? this.Props.aoeRadius : 1.0f;
                 PokemonTypeChart.SpawnElementalImpactEffects(map, center, info);
-                MoteMaker.ThrowText(center.ToVector3Shifted(), map, this.parent.def.label + "!", info.textColor, 2.2f);
+                PKC_UI.ThrowText(center.ToVector3Shifted(), map, this.parent.def.label + "!", info.textColor, 2.2f);
                 foreach (IntVec3 c in GenRadial.RadialCellsAround(center, rad, true))
                 {
                     if (!c.InBounds(map)) continue;
@@ -1582,7 +1582,7 @@ namespace RimPoke
             {
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vp, map, 1.8f);
-                MoteMaker.ThrowText(vp, map, this.parent.def.label + "!", info.textColor, 2.2f);
+                PKC_UI.ThrowText(vp, map, this.parent.def.label + "!", info.textColor, 2.2f);
                 if (!string.IsNullOrEmpty(this.Props.applyHediffDefName))
                 {
                     HediffDef hd = DefDatabase<HediffDef>.GetNamed(this.Props.applyHediffDefName, false);
@@ -1611,7 +1611,7 @@ namespace RimPoke
                 Vector3 vp = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vp, map, 2.0f);
                 FleckMaker.ThrowDustPuffThick(vp, map, 1.8f, new Color(0.75f, 1.0f, 0.80f));
-                MoteMaker.ThrowText(vp, map, this.parent.def.label + "!", new Color(0.65f, 1.0f, 0.72f), 2.2f);
+                PKC_UI.ThrowText(vp, map, this.parent.def.label + "!", new Color(0.65f, 1.0f, 0.72f), 2.2f);
 
                 if (rad > 0.1f)
                 {
@@ -1654,7 +1654,7 @@ namespace RimPoke
             {
                 Vector3 vpos = caster.Position.ToVector3Shifted();
                 FleckMaker.ThrowLightningGlow(vpos, map, 3.0f);
-                MoteMaker.ThrowText(vpos, map, "千年星愿!", new Color(1.0f, 0.92f, 0.45f), 2.8f);
+                PKC_UI.ThrowText(vpos, map, "千年星愿!", new Color(1.0f, 0.92f, 0.45f), 2.8f);
 
                 List<Thing> gifts = new List<Thing>();
                 if (PokemonDefOf.PKC_RareCandy != null)
@@ -1702,8 +1702,8 @@ namespace RimPoke
                     }
                 }
                 Find.LetterStack.ReceiveLetter(
-                    "基拉祈的千年星愿实现！",
-                    string.Format("{0} 向流星许下千年星愿，礼物空投箱已降落在附近，并温和治愈了周围伙伴的伤势！", caster.LabelShortCap),
+                    PKC_L10n.Display("基拉祈的千年星愿实现！"),
+                    PKC_L10n.Display(string.Format("{0} 向流星许下千年星愿，礼物空投箱已降落在附近，并温和治愈了周围伙伴的伤势！", caster.LabelShortCap)),
                     LetterDefOf.PositiveEvent,
                     new TargetInfo(caster),
                     null, null, null, null
@@ -1782,18 +1782,18 @@ namespace RimPoke
             if (immunity == PokemonMoveImmunity.None && canReflect
                 && PokemonTraitRuntime.ReflectsStatusMove(sourceAbility, targetAbility, abilityDefName))
             {
-                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "魔法镜·反射!", new Color(0.92f, 0.90f, 0.55f), 2.0f);
+                PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, "魔法镜·反射!", new Color(0.92f, 0.90f, 0.55f), 2.0f);
                 return this.TryGetStatusMoveRecipient(target, caster, abilityDefName, moveType, false);
             }
             if (!Projectile_PokemonMove.RollMoveHit(caster, target, target.Map, this.Props.accuracy, this.Props.alwaysHitInWeather, true))
             {
-                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
+                PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, "未命中!", new Color(0.8f, 0.8f, 0.85f), 1.8f);
                 return null;
             }
             if (immunity != PokemonMoveImmunity.None)
             {
                 string note = PokemonTraitRuntime.ApplyImmunityReaction(target, immunity);
-                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), target.Map, note + "!", new Color(0.92f, 0.90f, 0.55f), 2.0f);
+                PKC_UI.ThrowText(target.Position.ToVector3Shifted(), target.Map, note + "!", new Color(0.92f, 0.90f, 0.55f), 2.0f);
                 return null;
             }
             return target;

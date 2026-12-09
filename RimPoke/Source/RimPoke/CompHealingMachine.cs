@@ -60,17 +60,17 @@ namespace RimPoke
             int now = Find.TickManager.TicksGame;
 
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = "宝可梦全队恢复";
-            cmd.defaultDesc = "宝可梦中心经典治愈机！通电状态下立即为周围 9 格内的所有己方宝可梦（含濒死个体及精灵球内的伙伴）满血疗伤、解除全部异常并重置招式冷却！";
+            cmd.defaultLabel = PKC_L10n.Display("宝可梦全队恢复");
+            cmd.defaultDesc = PKC_L10n.Display("宝可梦中心经典治愈机！通电状态下立即为周围 9 格内的所有己方宝可梦（含濒死个体及精灵球内的伙伴）满血疗伤、解除全部异常并重置招式冷却！");
             cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/HealMachineIcon", false);
             if (!powered)
             {
-                cmd.Disable("需要接入电力才能启动回复舱。");
+                PKC_UI.Disable(cmd, "需要接入电力才能启动回复舱。");
             }
             else if (now < this.readyTick)
             {
                 float secs = (this.readyTick - now) / 60f;
-                cmd.Disable(string.Format("能量充能中（还需 {0:F0} 秒）。", secs));
+                PKC_UI.Disable(cmd, string.Format("能量充能中（还需 {0:F0} 秒）。", secs));
             }
             cmd.action = delegate
             {
@@ -127,7 +127,7 @@ namespace RimPoke
             FleckMaker.ThrowLightningGlow(vpos, map, 2.5f);
             FleckMaker.ThrowDustPuffThick(vpos, map, 2.2f, new Color(1.0f, 0.72f, 0.85f));
             PokemonAudio.PlaySfx("HealJingle", map, this.parent.Position);
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("回复完成！宝可梦中心回复机治愈了 {0} 只己方伙伴（外伤/异常/濒死与招式冷却全数恢复）。", healedCount),
                 this.parent,
                 MessageTypeDefOf.PositiveEvent,

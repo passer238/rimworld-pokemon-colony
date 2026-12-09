@@ -37,7 +37,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("只能对己方存活的伙伴或殖民者使用。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("只能对己方存活的伙伴或殖民者使用。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -70,7 +70,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("只能对己方存活的宝可梦伙伴使用。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("只能对己方存活的宝可梦伙伴使用。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -110,7 +110,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("进化石只能对己方清醒的宝可梦使用。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("进化石只能对己方清醒的宝可梦使用。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -120,7 +120,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message(string.Format("{0} 无法与 {1} 产生共鸣。", p.LabelShortCap, this.parent.LabelCap), MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message(string.Format("{0} 无法与 {1} 产生共鸣。", p.LabelShortCap, this.parent.LabelCap), MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -129,7 +129,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message(string.Format("{0} 暂无法使用 {1} 进化：{2}", p.LabelShortCap, this.parent.LabelCap, unmet), MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message(string.Format("{0} 暂无法使用 {1} 进化：{2}", p.LabelShortCap, this.parent.LabelCap, unmet), MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -219,7 +219,7 @@ namespace RimPoke
                 FleckMaker.ThrowMetaPuff(p.Position.ToVector3Shifted(), p.Map);
             }
 
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("已为 {0} 外敷 {1}（处理伤口 {2} 处并加速恢复）。",
                     p.LabelShortCap, this.parent.LabelCap, curedCount),
                 p,
@@ -319,7 +319,7 @@ namespace RimPoke
             string unmet = comp.CheckStoneEvolutionUnmetReason(p, evo);
             if (!string.IsNullOrEmpty(unmet))
             {
-                Messages.Message(string.Format("进化失败：{0}（{1}）", unmet, p.LabelShortCap), p, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(string.Format("进化失败：{0}（{1}）", unmet, p.LabelShortCap), p, MessageTypeDefOf.RejectInput, false);
                 return;
             }
             PokemonUtility.TryEvolvePawn(p, evo.targetDefName, evo.targetLabel);
@@ -433,7 +433,7 @@ namespace RimPoke
                 if (delta <= 0)
                 {
                     this.RefundUsedItem(user, p);
-                    Messages.Message(string.Format("{0} 的【{1}】或总努力值已达上限（252 / 510），营养剂已退还！", p.LabelShortCap, statZh),
+                    PKC_UI.Message(string.Format("{0} 的【{1}】或总努力值已达上限（252 / 510），营养剂已退还！", p.LabelShortCap, statZh),
                         p, MessageTypeDefOf.RejectInput, false);
                     return;
                 }
@@ -448,9 +448,9 @@ namespace RimPoke
                 if (p.Spawned && p.Map != null)
                 {
                     FleckMaker.ThrowLightningGlow(p.Position.ToVector3Shifted(), p.Map, 1.5f);
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, string.Format("{0} +{1}EV!", statZh, delta), new Color(0.55f, 0.95f, 1.0f), 2.3f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, string.Format("{0} +{1}EV!", statZh, delta), new Color(0.55f, 0.95f, 1.0f), 2.3f);
                 }
-                Messages.Message(string.Format("已给 {0} 喂饮【{1}】，{2} 努力值 +{3}（总计 {4}/510）！",
+                PKC_UI.Message(string.Format("已给 {0} 喂饮【{1}】，{2} 努力值 +{3}（总计 {4}/510）！",
                     p.LabelShortCap, this.parent.LabelCap, statZh, delta, comp.GetTotalEv()), p, MessageTypeDefOf.PositiveEvent, false);
                 return;
             }
@@ -463,7 +463,7 @@ namespace RimPoke
                 {
                     this.RefundUsedItem(user, p);
                     string why = comp.abilitySlot == 2 ? "当前为隐藏特性，请使用【特性膏药】" : "该物种仅有一种常规特性";
-                    Messages.Message(string.Format("{0} 无法使用特性胶囊：{1}，胶囊已退还！", p.LabelShortCap, why),
+                    PKC_UI.Message(string.Format("{0} 无法使用特性胶囊：{1}，胶囊已退还！", p.LabelShortCap, why),
                         p, MessageTypeDefOf.RejectInput, false);
                     return;
                 }
@@ -473,9 +473,9 @@ namespace RimPoke
                 if (p.Spawned && p.Map != null)
                 {
                     FleckMaker.ThrowLightningGlow(p.Position.ToVector3Shifted(), p.Map, 1.8f);
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "特性切换·" + comp.abilityName + "!", new Color(0.65f, 0.88f, 1.0f), 2.4f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "特性切换·" + comp.abilityName + "!", new Color(0.65f, 0.88f, 1.0f), 2.4f);
                 }
-                Messages.Message(string.Format("特性胶囊生效！{0} 的特性已切换为【{1}】！", p.LabelShortCap, comp.abilityName),
+                PKC_UI.Message(string.Format("特性胶囊生效！{0} 的特性已切换为【{1}】！", p.LabelShortCap, comp.abilityName),
                     p, MessageTypeDefOf.PositiveEvent, false);
                 return;
             }
@@ -537,9 +537,9 @@ namespace RimPoke
                 if (p.Spawned && p.Map != null)
                 {
                     FleckMaker.ThrowLightningGlow(p.Position.ToVector3Shifted(), p.Map, 2.2f);
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "金色王冠·6V极限完成!", new Color(1.0f, 0.88f, 0.35f), 2.5f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "金色王冠·6V极限完成!", new Color(1.0f, 0.88f, 0.35f), 2.5f);
                 }
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("金色王冠极限特训完成！{0} 全部 6 项个体值（IV）已提升至完美 6V (31)！", p.LabelShortCap),
                     p, MessageTypeDefOf.PositiveEvent, true);
                 return;
@@ -570,7 +570,7 @@ namespace RimPoke
                     }
                     if (p.Spawned && p.Map != null)
                     {
-                        MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "PP全满·技能全刷新!", new Color(0.85f, 0.55f, 1.0f), 2.4f);
+                        PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "PP全满·技能全刷新!", new Color(0.85f, 0.55f, 1.0f), 2.4f);
                     }
                 }
                 if (this.Props.resetMoveCooldown)
@@ -678,7 +678,7 @@ namespace RimPoke
                         ? string.Format("元素招式威力强化至 +{0} 阶！", comp.movePowerTier)
                         : (this.Props.resetMoveCooldown ? "招式与专属技能冷却已重置！" : string.Format("生效条目 {0} 项。", treatedCount))));
 
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("已对 {0} 使用 {1}！{2}", p.LabelShortCap, this.parent.LabelCap, extraNote),
                 p,
                 MessageTypeDefOf.PositiveEvent,
@@ -702,8 +702,8 @@ namespace RimPoke
                 if (!already)
                 {
                     Find.LetterStack.ReceiveLetter(
-                        "闪耀护符已激活！",
-                        string.Format("闪耀护符释放出璀璨的金色微光！\n\n从此刻起，本局游戏中所有野生与诱香召唤宝可梦出现【★ 闪光个体】的概率由 1/{0} 永久大幅提升至约 1/{1}（按当前设置动态计算）。", baseDenom, charmDenom),
+                        PKC_L10n.Display("闪耀护符已激活！"),
+                        PKC_L10n.Display(string.Format("闪耀护符释放出璀璨的金色微光！\n\n从此刻起，本局游戏中所有野生与诱香召唤宝可梦出现【★ 闪光个体】的概率由 1/{0} 永久大幅提升至约 1/{1}（按当前设置动态计算）。", baseDenom, charmDenom)),
                         LetterDefOf.PositiveEvent,
                         usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid,
                         null, null, null, null
@@ -711,7 +711,7 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message(string.Format("闪耀护符效果已在本局处于激活状态（当前闪光率约 1/{0}）。", charmDenom), MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.Message(string.Format("闪耀护符效果已在本局处于激活状态（当前闪光率约 1/{0}）。", charmDenom), MessageTypeDefOf.NeutralEvent, false);
                 }
             }
         }
@@ -780,12 +780,12 @@ namespace RimPoke
             if (p.Spawned && p.Map != null)
             {
                 FleckMaker.ThrowLightningGlow(p.Position.ToVector3Shifted(), p.Map, 1.4f);
-                MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "携带·" + this.parent.LabelCap, new Color(0.85f, 0.95f, 1.0f), 2.1f);
+                PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "携带·" + this.parent.LabelCap, new Color(0.85f, 0.95f, 1.0f), 2.1f);
             }
             string swapNote = !string.IsNullOrEmpty(prevLabel)
                 ? string.Format("（原携带的【{0}】已卸下返还至脚下）", prevLabel)
                 : "";
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("{0} 已将【{1}】放入单格携带道具槽！{2}", p.LabelShortCap, this.parent.LabelCap, swapNote),
                 p, MessageTypeDefOf.PositiveEvent, false);
         }
@@ -828,7 +828,7 @@ namespace RimPoke
                 {
                     Thing refund = ThingMaker.MakeThing(td, null);
                     GenPlace.TryPlaceThing(refund, this.refundPos, this.refundMap, ThingPlaceMode.Near, null, null, default(Rot4));
-                    Messages.Message(string.Format("已取消操作，【{0}】已退回原处。", this.itemLabel), MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.Message(string.Format("已取消操作，【{0}】已退回原处。", this.itemLabel), MessageTypeDefOf.NeutralEvent, false);
                 }
             }
         }
@@ -841,17 +841,17 @@ namespace RimPoke
                 return;
             }
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f),
                 string.Format("双用秘宝抉择：{0}", this.itemLabel));
             Text.Font = GameFont.Small;
 
-            Widgets.Label(new Rect(inRect.x, inRect.y + 40f, inRect.width, 64f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y + 40f, inRect.width, 64f),
                 string.Format("检测到【{0}】既可让 {1} 立刻进化为【{2}】，也可作为对战装备放入携带道具槽，请选择用途：",
                     this.itemLabel, this.targetPawn.LabelShortCap, this.evo.targetLabel));
 
             float btnY = inRect.yMax - 46f;
             float halfW = (inRect.width - 14f) * 0.5f;
-            if (Widgets.ButtonText(new Rect(inRect.x, btnY, halfW, 38f),
+            if (PKC_UI.ButtonText(new Rect(inRect.x, btnY, halfW, 38f),
                 string.Format("触发进化为【{0}】", this.evo.targetLabel), true, true, true, null))
             {
                 this.resolved = true;
@@ -859,7 +859,7 @@ namespace RimPoke
                 this.Close(true);
                 return;
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + halfW + 14f, btnY, halfW, 38f),
+            if (PKC_UI.ButtonText(new Rect(inRect.x + halfW + 14f, btnY, halfW, 38f),
                 "仅装备到携带道具槽", true, true, true, null))
             {
                 this.resolved = true;
@@ -872,12 +872,12 @@ namespace RimPoke
                     if (this.targetPawn.Spawned && this.targetPawn.Map != null)
                     {
                         FleckMaker.ThrowLightningGlow(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map, 1.4f);
-                        MoteMaker.ThrowText(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map, "携带·" + this.itemLabel, new Color(0.85f, 0.95f, 1.0f), 2.1f);
+                        PKC_UI.ThrowText(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map, "携带·" + this.itemLabel, new Color(0.85f, 0.95f, 1.0f), 2.1f);
                     }
                     string swapNote = !string.IsNullOrEmpty(prevLabel)
                         ? string.Format("（原携带的【{0}】已卸下返还）", prevLabel)
                         : "";
-                    Messages.Message(string.Format("{0} 已将【{1}】放入单格携带道具槽！{2}", this.targetPawn.LabelShortCap, this.itemLabel, swapNote),
+                    PKC_UI.Message(string.Format("{0} 已将【{1}】放入单格携带道具槽！{2}", this.targetPawn.LabelShortCap, this.itemLabel, swapNote),
                         this.targetPawn, MessageTypeDefOf.PositiveEvent, false);
                 }
                 this.Close(true);
@@ -948,7 +948,7 @@ namespace RimPoke
             {
                 Thing orb = ThingMaker.MakeThing(PokemonDefOf.PKC_TeraOrb, null);
                 GenPlace.TryPlaceThing(orb, this.refundPos, this.refundMap, ThingPlaceMode.Near, null, null, default(Rot4));
-                Messages.Message("已取消太晶属性切换，太晶调和珠已退回原处。", MessageTypeDefOf.NeutralEvent, false);
+                PKC_UI.Message("已取消太晶属性切换，太晶调和珠已退回原处。", MessageTypeDefOf.NeutralEvent, false);
             }
         }
 
@@ -961,7 +961,7 @@ namespace RimPoke
                 return;
             }
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 32f),
                 string.Format("重塑太晶属性：{0}（当前太晶：【{1}系】）", this.targetPawn.LabelShortCap, comp.GetTeraType()));
             Text.Font = GameFont.Small;
 
@@ -976,7 +976,7 @@ namespace RimPoke
                 Rect r = new Rect(inRect.x + col * (btnW + 12f), y + row * (btnH + 8f), btnW, btnH);
                 bool isCur = string.Equals(comp.GetTeraType(), tName, StringComparison.Ordinal);
                 GUI.color = isCur ? new Color(0.55f, 0.94f, 1.0f) : Color.white;
-                if (Widgets.ButtonText(r, isCur ? tName + "（当前）" : "转换为：" + tName + "系", true, true, !isCur, null))
+                if (PKC_UI.ButtonText(r, isCur ? tName + "（当前）" : "转换为：" + tName + "系", true, true, !isCur, null))
                 {
                     comp.teraType = tName;
                     comp.AddFriendship(20);
@@ -984,10 +984,10 @@ namespace RimPoke
                     if (this.targetPawn.Spawned && this.targetPawn.Map != null)
                     {
                         FleckMaker.ThrowLightningGlow(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map, 1.8f);
-                        MoteMaker.ThrowText(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map,
+                        PKC_UI.ThrowText(this.targetPawn.Position.ToVector3Shifted(), this.targetPawn.Map,
                             string.Format("太晶转换·{0}系!", tName), new Color(0.75f, 0.92f, 1.0f), 2.4f);
                     }
-                    Messages.Message(string.Format("{0} 吸收了太晶调和珠，太晶属性永久重塑为【{1}系】！", this.targetPawn.LabelShortCap, tName),
+                    PKC_UI.Message(string.Format("{0} 吸收了太晶调和珠，太晶属性永久重塑为【{1}系】！", this.targetPawn.LabelShortCap, tName),
                         this.targetPawn, MessageTypeDefOf.PositiveEvent, false);
                     this.Close(true);
                     return;

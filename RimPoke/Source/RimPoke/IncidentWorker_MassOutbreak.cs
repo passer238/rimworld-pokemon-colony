@@ -105,9 +105,9 @@ namespace RimPoke
                 : "\n\n本次大量出现族群极易遇见高潜力与闪光个体（闪光率高达 1/8），不容错过！";
 
             base.SendStandardLetter(
-                "野生宝可梦大量出现！",
-                string.Format("领地监测到稀有的生态群聚现象：一大群野生【{0}】（共 {1} 只）正聚集在边缘林地！{2}",
-                    chosen.LabelCap, count, shinyTip),
+                PKC_L10n.Display("野生宝可梦大量出现！"),
+                PKC_L10n.Display(string.Format("领地监测到稀有的生态群聚现象：一大群野生【{0}】（共 {1} 只）正聚集在边缘林地！{2}",
+                    chosen.LabelCap, count, shinyTip)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 first

@@ -447,7 +447,7 @@ namespace RimPoke
                 this.unburdenUntilTick = Find.TickManager.TicksGame + 3000;
                 if (pawn.Spawned && pawn.Map != null)
                 {
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "轻装发动!", new Color(0.72f, 0.96f, 0.72f), 2.0f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "轻装发动!", new Color(0.72f, 0.96f, 0.72f), 2.0f);
                 }
             }
         }
@@ -494,7 +494,7 @@ namespace RimPoke
             {
                 if (pawn.Spawned && pawn.Map != null)
                 {
-                    Messages.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
                 }
                 return;
             }
@@ -516,10 +516,10 @@ namespace RimPoke
                 PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(1.0f, 0.30f, 0.58f), "dynamax");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.2f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.5f, new Color(0.95f, 0.25f, 0.55f));
-                MoteMaker.ThrowText(vp, pawn.Map, isGMax ? "超极巨化觉醒!" : "极巨化觉醒!", new Color(1.0f, 0.45f, 0.72f), 3.0f);
+                PKC_UI.ThrowText(vp, pawn.Map, isGMax ? "超极巨化觉醒!" : "极巨化觉醒!", new Color(1.0f, 0.45f, 0.72f), 3.0f);
                 PokemonAudio.PlaySfx("Dynamax", pawn.Map, pawn.Position);
                 PokemonAudio.PlayCry(pawn);
-                Messages.Message(string.Format("暗红漩涡冲天而起！{0} 展开了【{1}】（极巨护盾 {2:F0}）！",
+                PKC_UI.Message(string.Format("暗红漩涡冲天而起！{0} 展开了【{1}】（极巨护盾 {2:F0}）！",
                     pawn.LabelShortCap, isGMax ? "超极巨化" : "极巨化", this.dynamaxShieldHp),
                     pawn, MessageTypeDefOf.PositiveEvent, false);
             }
@@ -539,7 +539,7 @@ namespace RimPoke
             {
                 if (pawn.Spawned && pawn.Map != null && !silentAuto)
                 {
-                    Messages.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
                 }
                 return;
             }
@@ -600,12 +600,12 @@ namespace RimPoke
                 PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, col, "mega");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.0f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.2f, col);
-                MoteMaker.ThrowText(vp, pawn.Map, toast, col, 3.0f);
+                PKC_UI.ThrowText(vp, pawn.Map, toast, col, 3.0f);
                 PokemonAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
                 PokemonAudio.PlayCry(pawn);
                 if (!silentAuto)
                 {
-                    Messages.Message(string.Format("{0} 释放了传说共鸣：【{1}】！", pawn.LabelShortCap, toast),
+                    PKC_UI.Message(string.Format("{0} 释放了传说共鸣：【{1}】！", pawn.LabelShortCap, toast),
                         pawn, MessageTypeDefOf.PositiveEvent, false);
                 }
             }
@@ -637,7 +637,7 @@ namespace RimPoke
             {
                 if (pawn.Spawned && pawn.Map != null)
                 {
-                    Messages.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
                 }
                 return;
             }
@@ -664,10 +664,10 @@ namespace RimPoke
                 PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, new Color(0.65f, 0.92f, 1.0f), "tera");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 2.8f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.0f, new Color(0.65f, 0.92f, 1.0f));
-                MoteMaker.ThrowText(vp, pawn.Map, string.Format("太晶化·【{0}】!", this.GetTeraType()), new Color(0.68f, 0.94f, 1.0f), 2.8f);
+                PKC_UI.ThrowText(vp, pawn.Map, string.Format("太晶化·【{0}】!", this.GetTeraType()), new Color(0.68f, 0.94f, 1.0f), 2.8f);
                 PokemonAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
                 PokemonAudio.PlayCry(pawn);
-                Messages.Message(string.Format("太晶能量共鸣！{0} 完成了【太晶化（{1}系）】！", pawn.LabelShortCap, this.GetTeraType()),
+                PKC_UI.Message(string.Format("太晶能量共鸣！{0} 完成了【太晶化（{1}系）】！", pawn.LabelShortCap, this.GetTeraType()),
                     pawn, MessageTypeDefOf.PositiveEvent, false);
             }
         }
@@ -766,7 +766,7 @@ namespace RimPoke
                 if (attackerMap != null && Find.Maps != null && Find.Maps.Contains(attackerMap) && attackerCell.InBounds(attackerMap))
                 {
                     FleckMaker.ThrowLightningGlow(vp, attackerMap, 2.2f);
-                    MoteMaker.ThrowText(vp, attackerMap, "同命·拖入深渊!", new Color(0.75f, 0.40f, 0.95f), 2.5f);
+                    PKC_UI.ThrowText(vp, attackerMap, "同命·拖入深渊!", new Color(0.75f, 0.40f, 0.95f), 2.5f);
                 }
             }
         }
@@ -865,7 +865,7 @@ namespace RimPoke
             {
                 GenPlace.TryPlaceThing(ThingMaker.MakeThing(PokemonDefOf.PKC_GoldBottleCap, null), pos, map, ThingPlaceMode.Near, null, null, default(Rot4));
             }
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("◆击败了霸主宝可梦【{0}】！地面掉落了银色王冠、巨大金珠等稀有霸主战利品！",
                     selfPawn != null ? selfPawn.LabelShortCap : "霸主"),
                 new TargetInfo(pos, map, false),
@@ -957,7 +957,7 @@ namespace RimPoke
                 pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_BondBlessing, pawn, null), null, null, null);
                 if (pawn.Spawned)
                 {
-                    Messages.Message(
+                    PKC_UI.Message(
                         string.Format("挚友羁绊达成！{0} 获得了【羁绊祝福】强化状态！", pawn.LabelShortCap),
                         pawn,
                         MessageTypeDefOf.PositiveEvent,
@@ -1736,7 +1736,7 @@ namespace RimPoke
                     FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), pawn.Map, 1.5f);
                     PokemonAudio.PlaySfx("MoveLearned", pawn.Map, pawn.Position);
                 }
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("升级领悟！{0}（Lv.{1}）学会了新招式【{2}】！",
                         pawn.LabelShortCap, curLv, string.Join("、", newlyLearnedLabels.ToArray())),
                     pawn,
@@ -1880,7 +1880,7 @@ namespace RimPoke
                         this.isShiny = true;
                         if (selfPawn != null && selfPawn.Spawned && selfPawn.Map != null && selfPawn.Map.IsPlayerHome && selfPawn.Faction != Faction.OfPlayer)
                         {
-                            Messages.Message(
+                            PKC_UI.Message(
                                 string.Format("★ 发现野生的闪光【{0} Lv.{1}】出现在营地附近！", selfPawn.LabelShortCap, this.EffectiveLevel),
                                 selfPawn,
                                 MessageTypeDefOf.PositiveEvent,
@@ -2184,7 +2184,7 @@ namespace RimPoke
                     }
                     if (pawn.Spawned && pawn.Map != null)
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "防护反制!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "防护反制!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
                     }
                     return;
                 }
@@ -2194,7 +2194,7 @@ namespace RimPoke
                     PokemonTraitRuntime.RecordMoveAbsorption(pawn, PokemonHitOutcome.Protected, 0f);
                     if (pawn.Spawned && pawn.Map != null)
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "守住了攻击!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "守住了攻击!", new Color(0.65f, 0.95f, 1.0f), 2.0f);
                     }
                     return;
                 }
@@ -2223,13 +2223,13 @@ namespace RimPoke
                             if (pawn.Spawned && pawn.Map != null)
                             {
                                 FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "替身护盾破碎!", new Color(0.95f, 0.72f, 0.45f), 2.1f);
+                                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "替身护盾破碎!", new Color(0.95f, 0.72f, 0.45f), 2.1f);
                             }
                         }
                         else if (pawn.Spawned && pawn.Map != null)
                         {
                             FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map,
+                            PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map,
                                 string.Format("替身抵挡! (余盾{0:F0})", this.substituteShieldHp), new Color(0.95f, 0.90f, 0.55f), 2.0f);
                         }
                         return;
@@ -2258,7 +2258,7 @@ namespace RimPoke
                     if (pawn.Spawned && pawn.Map != null)
                     {
                         FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "画皮·替身抗伤!", new Color(0.95f, 0.85f, 0.45f), 2.3f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "画皮·替身抗伤!", new Color(0.95f, 0.85f, 0.45f), 2.3f);
                     }
                     return;
                 }
@@ -2287,7 +2287,7 @@ namespace RimPoke
                         this.dynamaxShieldHp = 0f;
                         if (pawn.Spawned && pawn.Map != null)
                         {
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "极巨护盾被击碎!", new Color(1.0f, 0.50f, 0.62f), 2.1f);
+                            PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "极巨护盾被击碎!", new Color(1.0f, 0.50f, 0.62f), 2.1f);
                         }
                     }
                 }
@@ -2301,7 +2301,7 @@ namespace RimPoke
                 this.heldItemDefName = "";
                 this.TriggerUnburdenIfApplicable(pawn);
                 if (pawn.Spawned && pawn.Map != null)
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "抗性果发动·伤害减半!", new Color(0.75f, 0.96f, 0.55f), 2.2f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "抗性果发动·伤害减半!", new Color(0.75f, 0.96f, 0.55f), 2.2f);
             }
 
             // 特性防御/减伤与免疫（宝可梦招式伤害已在 ComputeMoveDamage 统一结算，严禁双重叠乘与破格失效）
@@ -2342,7 +2342,7 @@ namespace RimPoke
                             Projectile_PokemonMove.ApplyStatusByDefNameStatic(pawn, "PKC_IronDefenseBuff");
                             if (pawn.Spawned && pawn.Map != null)
                             {
-                                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "焦香之躯·铁壁!", new Color(1.0f, 0.78f, 0.45f), 2.0f);
+                                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "焦香之躯·铁壁!", new Color(1.0f, 0.78f, 0.45f), 2.0f);
                             }
                             return;
                         }
@@ -2414,7 +2414,7 @@ namespace RimPoke
                     dinfo.SetAmount(2.0f);
                     if (pawn.Spawned && pawn.Map != null)
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "咬牙挺住·守住生机!", new Color(1.0f, 0.85f, 0.42f), 2.1f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "咬牙挺住·守住生机!", new Color(1.0f, 0.85f, 0.42f), 2.1f);
                     }
                 }
             }
@@ -2467,7 +2467,7 @@ namespace RimPoke
                         ApplyReactiveDamage(bestTank, guardDinfo);
                         if (tankMap != null && Find.Maps != null && Find.Maps.Contains(tankMap) && tankCell.InBounds(tankMap))
                         {
-                            MoteMaker.ThrowText(tankPos, tankMap, "铁壁援护·分伤!", new Color(0.55f, 0.88f, 1.0f), 1.9f);
+                            PKC_UI.ThrowText(tankPos, tankMap, "铁壁援护·分伤!", new Color(0.55f, 0.88f, 1.0f), 1.9f);
                         }
                     }
                 }
@@ -2485,8 +2485,8 @@ namespace RimPoke
                 if (pawn.Spawned && pawn.Map != null)
                 {
                     FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), pawn.Map, 1.8f);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气势披带·咬牙撑住了!", new Color(1.0f, 0.72f, 0.45f), 2.4f);
-                    Messages.Message(string.Format("{0} 佩戴的【气势披带】碎裂，替它挡下了一次重击！", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气势披带·咬牙撑住了!", new Color(1.0f, 0.72f, 0.45f), 2.4f);
+                    PKC_UI.Message(string.Format("{0} 佩戴的【气势披带】碎裂，替它挡下了一次重击！", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
                 }
                 return;
             }
@@ -2511,8 +2511,8 @@ namespace RimPoke
                     }
                     if (pawn.Spawned && pawn.Map != null)
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "失去战斗能力!", new Color(1.0f, 0.55f, 0.55f), 2.5f);
-                        Messages.Message(
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "失去战斗能力!", new Color(1.0f, 0.55f, 0.55f), 2.5f);
+                        PKC_UI.Message(
                             string.Format("{0} 体力耗尽陷入【濒死保护】昏迷！可使用回复机或活力碎片迅速救起。", pawn.LabelShortCap),
                             pawn,
                             MessageTypeDefOf.NegativeEvent,
@@ -2569,7 +2569,7 @@ namespace RimPoke
                     ApplyReactiveDamage(instigatorPawn, helmDmg);
                     if (pawn.Spawned && pawn.Map != null)
                     {
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "凸凸头盔·反伤!", new Color(0.95f, 0.72f, 0.42f), 2.1f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "凸凸头盔·反伤!", new Color(0.95f, 0.72f, 0.42f), 2.1f);
                     }
                 }
             }
@@ -2580,7 +2580,7 @@ namespace RimPoke
                 if (pawn.Spawned && pawn.Map != null)
                 {
                     FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气球破裂(充气冷却)!", new Color(1.0f, 0.62f, 0.68f), 2.2f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "气球破裂(充气冷却)!", new Color(1.0f, 0.62f, 0.68f), 2.2f);
                 }
             }
         }
@@ -2878,7 +2878,7 @@ namespace RimPoke
                                 && allyP.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_Pokerus) == null)
                             {
                                 allyP.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Pokerus, allyP, null), null, null, null);
-                                MoteMaker.ThrowText(allyP.Position.ToVector3Shifted(), pawn.Map, "★ 宝可梦病毒传播!", new Color(0.95f, 0.55f, 0.92f), 2.0f);
+                                PKC_UI.ThrowText(allyP.Position.ToVector3Shifted(), pawn.Map, "★ 宝可梦病毒传播!", new Color(0.95f, 0.55f, 0.92f), 2.0f);
                                 spread = true;
                                 break;
                             }
@@ -2928,8 +2928,8 @@ namespace RimPoke
                                 && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_GuardianSurge) == null)
                             {
                                 pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_GuardianSurge, pawn, null), null, null, null);
-                                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "★ 护主爆发!", new Color(1.0f, 0.45f, 0.35f), 2.5f);
-                                Messages.Message(string.Format("危急护主！【{0}】感应到主人 {1} 身处险境，全面激发守护力量驰援！",
+                                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "★ 护主爆发!", new Color(1.0f, 0.45f, 0.35f), 2.5f);
+                                PKC_UI.Message(string.Format("危急护主！【{0}】感应到主人 {1} 身处险境，全面激发守护力量驰援！",
                                     pawn.LabelShortCap, guardMaster.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
                             }
                             if (pawn.jobs != null && pawn.Position.DistanceToSquared(guardMaster.Position) > 20f)
@@ -2977,7 +2977,7 @@ namespace RimPoke
                                         {
                                             supply.SplitOff(1).Destroy(DestroyMode.Vanish);
                                             PokemonHeldItemHelper.EquipHeldItem(pawn, this, this.preferredHeldItemDefName, false);
-                                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "自动补货·" + prefTd.label, new Color(0.65f, 0.95f, 0.72f), 2.0f);
+                                            PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "自动补货·" + prefTd.label, new Color(0.65f, 0.95f, 0.72f), 2.0f);
                                             break;
                                         }
                                     }
@@ -3097,7 +3097,7 @@ namespace RimPoke
                         Projectile_PokemonMove.HealPawnWoundsStatic(pawn, 38f);
                         RimPokeMechanics.CureBattleStrainWithReward(pawn, null);
                         FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下文柚果·回血!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下文柚果·回血!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_LumBerry", StringComparison.Ordinal)
                         && PokemonStatusHelper.CureMajorStatuses(pawn))
@@ -3105,7 +3105,7 @@ namespace RimPoke
                         this.heldItemDefName = "";
                         this.TriggerUnburdenIfApplicable(pawn);
                         FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下木子果·解除异常!", new Color(0.55f, 0.96f, 0.55f), 2.3f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下木子果·解除异常!", new Color(0.55f, 0.96f, 0.55f), 2.3f);
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_RawstBerry", StringComparison.Ordinal)
                         && PokemonDefOf.PKC_ElementBurn != null)
@@ -3117,7 +3117,7 @@ namespace RimPoke
                             this.TriggerUnburdenIfApplicable(pawn);
                             pawn.health.RemoveHediff(burnH);
                             FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下莓莓果·退烧灼伤!", new Color(0.55f, 0.96f, 0.65f), 2.3f);
+                            PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下莓莓果·退烧灼伤!", new Color(0.55f, 0.96f, 0.65f), 2.3f);
                         }
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_AspearBerry", StringComparison.Ordinal)
@@ -3130,7 +3130,7 @@ namespace RimPoke
                             this.TriggerUnburdenIfApplicable(pawn);
                             pawn.health.RemoveHediff(frostH);
                             FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), map);
-                            MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下利木果·融冰解冻!", new Color(1.0f, 0.92f, 0.45f), 2.3f);
+                            PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下利木果·融冰解冻!", new Color(1.0f, 0.92f, 0.45f), 2.3f);
                         }
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_LiechiBerry", StringComparison.Ordinal)
@@ -3145,7 +3145,7 @@ namespace RimPoke
                         if (PokemonDefOf.PKC_SpeedUp != null && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_SpeedUp) == null)
                             pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_SpeedUp, pawn, null), null, null, null);
                         FleckMaker.ThrowLightningGlow(pawn.Position.ToVector3Shifted(), map, 1.5f);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下枝荔果·危机爆发!", new Color(1.0f, 0.58f, 0.35f), 2.4f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "吃下枝荔果·危机爆发!", new Color(1.0f, 0.58f, 0.35f), 2.4f);
                     }
                 }
 
@@ -3172,7 +3172,7 @@ namespace RimPoke
                         && pawn.health.hediffSet.GetFirstHediffOfDef(PokemonDefOf.PKC_ElementBurn) == null)
                     {
                         pawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_ElementBurn, pawn, null), null, null, null);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "火焰宝珠·点燃毅力!", new Color(1.0f, 0.52f, 0.28f), 2.1f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "火焰宝珠·点燃毅力!", new Color(1.0f, 0.52f, 0.28f), 2.1f);
                     }
                     else if (string.Equals(this.heldItemDefName, "PKC_ToxicOrb", StringComparison.Ordinal)
                         && pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ToxicBuildup) == null)
@@ -3180,7 +3180,7 @@ namespace RimPoke
                         Hediff toxOrb = HediffMaker.MakeHediff(HediffDefOf.ToxicBuildup, pawn, null);
                         toxOrb.Severity = 0.18f;
                         pawn.health.AddHediff(toxOrb, null, null, null);
-                        MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), map, "剧毒宝珠·注入毒素!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
+                        PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), map, "剧毒宝珠·注入毒素!", new Color(0.75f, 0.45f, 0.95f), 2.1f);
                     }
                 }
             }
@@ -3366,7 +3366,7 @@ namespace RimPoke
             if (caster.Spawned)
             {
                 FleckMaker.ThrowLightningGlow(caster.Position.ToVector3Shifted(), map, 2.2f);
-                MoteMaker.ThrowText(caster.Position.ToVector3Shifted(), map, banner, color, 2.4f);
+                PKC_UI.ThrowText(caster.Position.ToVector3Shifted(), map, banner, color, 2.4f);
             }
         }
 
@@ -3391,7 +3391,7 @@ namespace RimPoke
                     Thing juice = ThingMaker.MakeThing(PokemonDefOf.PKC_BerryJuice, null);
                     juice.stackCount = 2;
                     GenPlace.TryPlaceThing(juice, pawn.Position, pawn.Map, ThingPlaceMode.Near, null, null, default(Rot4));
-                    Messages.Message(string.Format("{0} 辛勤采酿了 2 份【{1}】！", pawn.LabelShortCap, juice.LabelCap),
+                    PKC_UI.Message(string.Format("{0} 辛勤采酿了 2 份【{1}】！", pawn.LabelShortCap, juice.LabelCap),
                         juice, MessageTypeDefOf.PositiveEvent, false);
                 }
             }
@@ -3409,7 +3409,7 @@ namespace RimPoke
                     ob.stackCount = 3;
                     GenPlace.TryPlaceThing(ob, pawn.Position, pawn.Map, ThingPlaceMode.Near, null, null, default(Rot4));
                 }
-                Messages.Message(string.Format("{0} 摇晃脖颈结出了新鲜文柚果与橙橙果！", pawn.LabelShortCap),
+                PKC_UI.Message(string.Format("{0} 摇晃脖颈结出了新鲜文柚果与橙橙果！", pawn.LabelShortCap),
                     pawn, MessageTypeDefOf.PositiveEvent, false);
             }
             else if (sk == "torkoal" || sk == "magcargo" || sk == "coalossal")
@@ -3420,7 +3420,7 @@ namespace RimPoke
                     Thing fuel = ThingMaker.MakeThing(chemDef, null);
                     fuel.stackCount = 10;
                     GenPlace.TryPlaceThing(fuel, pawn.Position, pawn.Map, ThingPlaceMode.Near, null, null, default(Rot4));
-                    Messages.Message(string.Format("{0} 通过体内熔岩炉芯干馏出了 10 份化合燃料！", pawn.LabelShortCap),
+                    PKC_UI.Message(string.Format("{0} 通过体内熔岩炉芯干馏出了 10 份化合燃料！", pawn.LabelShortCap),
                         fuel, MessageTypeDefOf.PositiveEvent, false);
                 }
             }
@@ -3435,7 +3435,7 @@ namespace RimPoke
                 {
                     Thing fossil = ThingMaker.MakeThing(fTd, null);
                     GenPlace.TryPlaceThing(fossil, pawn.Position, pawn.Map, ThingPlaceMode.Near, null, null, default(Rot4));
-                    Messages.Message(string.Format("地质嗅觉发威！{0} 在营地旁刨土寻获了 1 块远古化石【{1}】！", pawn.LabelShortCap, fossil.LabelCap),
+                    PKC_UI.Message(string.Format("地质嗅觉发威！{0} 在营地旁刨土寻获了 1 块远古化石【{1}】！", pawn.LabelShortCap, fossil.LabelCap),
                         fossil, MessageTypeDefOf.PositiveEvent, false);
                 }
             }
@@ -3472,7 +3472,7 @@ namespace RimPoke
                 {
                     Thing item = ThingMaker.MakeThing(pick, null);
                     GenPlace.TryPlaceThing(item, pawn.Position, pawn.Map, ThingPlaceMode.Near, null, null, default(Rot4));
-                    Messages.Message(
+                    PKC_UI.Message(
                         string.Format("【捡拾特性】{0} 蹦蹦跳跳地带回了 1 个【{1}】{2}！", pawn.LabelShortCap, item.LabelCap, dropSand && r > 0 ? "（掉落力三明治加成）" : ""),
                         item,
                         MessageTypeDefOf.PositiveEvent,
@@ -3538,7 +3538,7 @@ namespace RimPoke
                     PokemonVfxHelper.SpawnLevelUpVisual(pawn.Map, pawn.DrawPos);
                 }
                 this.TriggerJoyAnim(0.55f);
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("{0} 升到了 Lv.{1}！", pawn.LabelShortCap, this.level),
                     pawn,
                     MessageTypeDefOf.PositiveEvent,
@@ -3553,7 +3553,7 @@ namespace RimPoke
                     if (this.level >= evos[i].requiredLevel)
                     {
                         this.notifiedReadyToEvolve = true;
-                        Messages.Message(
+                        PKC_UI.Message(
                             string.Format("{0} 已达到 Lv.{1}，可以点击进化按钮进化为 {2}！",
                                 pawn.LabelShortCap, evos[i].requiredLevel, evos[i].targetLabel),
                             pawn,
@@ -3802,19 +3802,19 @@ namespace RimPoke
                         string targetLbl = evo.targetLabel;
                         string condDesc = string.IsNullOrEmpty(evo.conditionSummary) ? string.Format("Lv.{0}", evo.requiredLevel) : evo.conditionSummary;
                         Command_Action cmd = new Command_Action();
-                        cmd.defaultLabel = string.Format("进化为 {0}", targetLbl);
-                        cmd.defaultDesc = string.Format("官方进化条件：{0}。点击立即进化为 {1}！", condDesc, targetLbl);
+                        cmd.defaultLabel = PKC_L10n.Display(string.Format("进化为 {0}", targetLbl));
+                        cmd.defaultDesc = PKC_L10n.Display(string.Format("官方进化条件：{0}。点击立即进化为 {1}！", condDesc, targetLbl));
                         cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/EvolveIcon", false);
                         if (this.IsEverstoneEffective())
                         {
-                            cmd.Disable("已佩戴「不变之石」，进化已被抑制。");
+                            PKC_UI.Disable(cmd, "已佩戴「不变之石」，进化已被抑制。");
                         }
                         else
                         {
                             string condReason = this.CheckLevelEvolutionUnmetReason(pawn, evo);
                             if (!string.IsNullOrEmpty(condReason))
                             {
-                                cmd.Disable(condReason);
+                                PKC_UI.Disable(cmd, condReason);
                             }
                         }
                         cmd.action = delegate
@@ -3835,21 +3835,21 @@ namespace RimPoke
                 if (megaForms != null && megaForms.Count > 0)
                 {
                     Command_Action megaCmd = new Command_Action();
-                    megaCmd.defaultLabel = megaForms.Count > 1 ? "Mega进化 (X/Y)" : "Mega 超级进化";
-                    megaCmd.defaultDesc = "突破界限释放超级进化辉光！使移速、命中、闪避、官方Mega特性与元素战力大幅暴涨（持续约半日）。";
+                    megaCmd.defaultLabel = PKC_L10n.Display(megaForms.Count > 1 ? "Mega进化 (X/Y)" : "Mega 超级进化");
+                    megaCmd.defaultDesc = PKC_L10n.Display("突破界限释放超级进化辉光！使移速、命中、闪避、官方Mega特性与元素战力大幅暴涨（持续约半日）。");
                     megaCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/MegaIcon", false);
                     if (now < this.nextMegaTick)
                     {
                         float hrs = (this.nextMegaTick - now) / 2500f;
-                        megaCmd.Disable(string.Format("超级进化冷却中（{0:F1} 小时）。", hrs));
+                        PKC_UI.Disable(megaCmd, string.Format("超级进化冷却中（{0:F1} 小时）。", hrs));
                     }
                     else if (strictBlocked)
                     {
-                        megaCmd.Disable("已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
+                        PKC_UI.Disable(megaCmd, "已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
                     }
                     else if (reqItem && !string.Equals(this.heldItemDefName, "PKC_MegaStone", StringComparison.Ordinal))
                     {
-                        megaCmd.Disable("硬核规则：需要先让该宝可梦携带【超级进化石】。");
+                        PKC_UI.Disable(megaCmd, "硬核规则：需要先让该宝可梦携带【超级进化石】。");
                     }
                     megaCmd.action = delegate
                     {
@@ -3863,7 +3863,7 @@ namespace RimPoke
                                     string.Format("{0}（特性：{1}）", form.label, form.megaAbility),
                                     delegate { this.ActivateMegaEvolution(pawn, form.formId); }));
                             }
-                            Find.WindowStack.Add(new FloatMenu(mOpts));
+                            Find.WindowStack.Add(PKC_UI.FloatMenu(mOpts));
                         }
                         else
                         {
@@ -3878,18 +3878,18 @@ namespace RimPoke
                 if (!string.IsNullOrEmpty(spAwaken))
                 {
                     Command_Action spCmd = new Command_Action();
-                    spCmd.defaultLabel = spAwaken == "battle_bond" ? "羁绊变身"
-                        : (spAwaken == "ultra_necrozma" ? "究极爆发" : "原始回归");
-                    spCmd.defaultDesc = "释放专属传说/羁绊共鸣形态！大幅强化全面属性、觉醒专属能力并引发对应天地异象。";
+                    spCmd.defaultLabel = PKC_L10n.Display(spAwaken == "battle_bond" ? "羁绊变身"
+                        : (spAwaken == "ultra_necrozma" ? "究极爆发" : "原始回归"));
+                    spCmd.defaultDesc = PKC_L10n.Display("释放专属传说/羁绊共鸣形态！大幅强化全面属性、觉醒专属能力并引发对应天地异象。");
                     spCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/PrimalIcon", false);
                     if (now < this.nextPrimalTick)
                     {
                         float hrsP = (this.nextPrimalTick - now) / 2500f;
-                        spCmd.Disable(string.Format("觉醒冷却中（{0:F1} 小时）。", hrsP));
+                        PKC_UI.Disable(spCmd, string.Format("觉醒冷却中（{0:F1} 小时）。", hrsP));
                     }
                     else if (strictBlocked)
                     {
-                        spCmd.Disable("已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
+                        PKC_UI.Disable(spCmd, "已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
                     }
                     spCmd.action = delegate { this.ActivateSpecialForm(pawn, false); };
                     yield return spCmd;
@@ -3898,19 +3898,19 @@ namespace RimPoke
                 // 2.02 全物种通用：极巨化 / 超极巨化
                 bool isGMaxSpecies = PokemonGimmickHelper.CanGigantamax(this.Props.speciesKey);
                 Command_Action dmaxCmd = new Command_Action();
-                dmaxCmd.defaultLabel = isGMaxSpecies ? "★超极巨化" : "极巨化";
-                dmaxCmd.defaultDesc = isGMaxSpecies
+                dmaxCmd.defaultLabel = PKC_L10n.Display(isGMaxSpecies ? "★超极巨化" : "极巨化");
+                dmaxCmd.defaultDesc = PKC_L10n.Display(isGMaxSpecies
                     ? "释放超极巨化能量！体型巨幅膨胀、获得厚重极巨护盾、全攻击威力+38%并触发超极巨专属毁灭特效！"
-                    : "释放极巨化能量！体型膨胀至1.85×、获得极巨护盾与全抗性提升，施放技能自动触发18属性极巨场域效果！";
+                    : "释放极巨化能量！体型膨胀至1.85×、获得极巨护盾与全抗性提升，施放技能自动触发18属性极巨场域效果！");
                 dmaxCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/DynamaxIcon", false);
                 if (now < this.nextDynamaxTick)
                 {
                     float hrsD = (this.nextDynamaxTick - now) / 2500f;
-                    dmaxCmd.Disable(string.Format("极巨能量恢复中（{0:F1} 小时）。", hrsD));
+                    PKC_UI.Disable(dmaxCmd, string.Format("极巨能量恢复中（{0:F1} 小时）。", hrsD));
                 }
                 else if (strictBlocked)
                 {
-                    dmaxCmd.Disable("已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
+                    PKC_UI.Disable(dmaxCmd, "已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
                 }
                 dmaxCmd.action = delegate { this.ActivateDynamax(pawn); };
                 yield return dmaxCmd;
@@ -3918,18 +3918,18 @@ namespace RimPoke
                 // 2.03 全物种通用：Z 必杀招式（含 13 种专属 Z + 18 属性通用 Z）
                 ZMoveSpecInfo zSpec = PokemonGimmickHelper.GetZMoveSpec(pawn, this);
                 Command_Action zCmd = new Command_Action();
-                zCmd.defaultLabel = "Z招式:" + zSpec.moveName;
-                zCmd.defaultDesc = string.Format("施放必中·破防 Z 必杀技【{0}】（{1}系，45%穿透守住！携带 Z手环威力+18%且冷却-25%）。",
-                    zSpec.moveName, zSpec.moveType);
+                zCmd.defaultLabel = PKC_L10n.Display("Z招式:" + zSpec.moveName);
+                zCmd.defaultDesc = PKC_L10n.Display(string.Format("施放必中·破防 Z 必杀技【{0}】（{1}系，45%穿透守住！携带 Z手环威力+18%且冷却-25%）。",
+                    zSpec.moveName, zSpec.moveType));
                 zCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ZMoveIcon", false);
                 if (now < this.nextZMoveTick)
                 {
                     float hrsZ = (this.nextZMoveTick - now) / 2500f;
-                    zCmd.Disable(string.Format("Z力量积蓄中（{0:F1} 小时）。", hrsZ));
+                    PKC_UI.Disable(zCmd, string.Format("Z力量积蓄中（{0:F1} 小时）。", hrsZ));
                 }
                 else if (reqItem && !string.Equals(this.heldItemDefName, "PKC_ZRing", StringComparison.Ordinal))
                 {
-                    zCmd.Disable("硬核规则：需要先让该宝可梦装备【Z 强力手环】。");
+                    PKC_UI.Disable(zCmd, "硬核规则：需要先让该宝可梦装备【Z 强力手环】。");
                 }
                 zCmd.action = delegate
                 {
@@ -3961,9 +3961,9 @@ namespace RimPoke
                 if (this.fusedPartnerId > 0)
                 {
                     Command_Action unfuseCmd = new Command_Action();
-                    unfuseCmd.defaultLabel = "解除合体";
-                    unfuseCmd.defaultDesc = string.Format("立即解除【{0}】的合体状态，将副体宝可梦完好无损地释放回身旁。",
-                        PokemonSpecialFormHelper.GetFormLabel(this.fusedFormId));
+                    unfuseCmd.defaultLabel = PKC_L10n.Display("解除合体");
+                    unfuseCmd.defaultDesc = PKC_L10n.Display(string.Format("立即解除【{0}】的合体状态，将副体宝可梦完好无损地释放回身旁。",
+                        PokemonSpecialFormHelper.GetFormLabel(this.fusedFormId)));
                     unfuseCmd.icon = ContentFinder<Texture2D>.Get("Things/Item/RimPoke/DNASplicers", false);
                     unfuseCmd.action = delegate
                     {
@@ -3974,17 +3974,17 @@ namespace RimPoke
 
                 // 2.1 全物种通用：太晶化爆发
                 Command_Action teraCmd = new Command_Action();
-                teraCmd.defaultLabel = string.Format("太晶化：{0}系", this.GetTeraType());
-                teraCmd.defaultDesc = string.Format("释放当前【{0}系】太晶爆发共鸣（全物种可用）！将防御属性暂时转为单太晶属性，同时施展同属性招式获得超级本系伤害加成（约半日）。", this.GetTeraType());
+                teraCmd.defaultLabel = PKC_L10n.Display(string.Format("太晶化：{0}系", this.GetTeraType()));
+                teraCmd.defaultDesc = PKC_L10n.Display(string.Format("释放当前【{0}系】太晶爆发共鸣（全物种可用）！将防御属性暂时转为单太晶属性，同时施展同属性招式获得超级本系伤害加成（约半日）。", this.GetTeraType()));
                 teraCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/TeraIcon", false);
                 if (now < this.nextTeraTick)
                 {
                     float hrsT = (this.nextTeraTick - now) / 2500f;
-                    teraCmd.Disable(string.Format("太晶能量积蓄中（{0:F1} 小时）。", hrsT));
+                    PKC_UI.Disable(teraCmd, string.Format("太晶能量积蓄中（{0:F1} 小时）。", hrsT));
                 }
                 else if (strictBlocked)
                 {
-                    teraCmd.Disable("已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
+                    PKC_UI.Disable(teraCmd, "已启用互斥规则：该宝可梦已处于另一历代爆发状态。");
                 }
                 teraCmd.action = delegate
                 {
@@ -3994,8 +3994,8 @@ namespace RimPoke
 
                 // 2.2 宝可梦编队管理器（支持多个编队）
                 Command_Action squadCmd = new Command_Action();
-                squadCmd.defaultLabel = "宝可梦编队";
-                squadCmd.defaultDesc = "打开宝可梦编队调度窗口：可创建多个编队，支持全队框选、一键收球/放球及全队姿态切换。";
+                squadCmd.defaultLabel = PKC_L10n.Display("宝可梦编队");
+                squadCmd.defaultDesc = PKC_L10n.Display("打开宝可梦编队调度窗口：可创建多个编队，支持全队框选、一键收球/放球及全队姿态切换。");
                 squadCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/SquadIcon", false);
                 squadCmd.action = delegate
                 {
@@ -4008,8 +4008,8 @@ namespace RimPoke
 
                 // 3. 营地自动工作开关
                 Command_Toggle workToggle = new Command_Toggle();
-                workToggle.defaultLabel = this.autoWorkEnabled ? "营地工作：开启" : "营地工作：暂停";
-                workToggle.defaultDesc = "开启后宝可梦空闲时会自动帮忙灭火、救治伤员、收获成熟作物、开采指定矿脉或砍伐指定树木。";
+                workToggle.defaultLabel = PKC_L10n.Display(this.autoWorkEnabled ? "营地工作：开启" : "营地工作：暂停");
+                workToggle.defaultDesc = PKC_L10n.Display("开启后宝可梦空闲时会自动帮忙灭火、救治伤员、收获成熟作物、开采指定矿脉或砍伐指定树木。");
                 workToggle.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/WorkIcon", false);
                 workToggle.isActive = delegate { return this.autoWorkEnabled; };
                 workToggle.toggleAction = delegate { this.autoWorkEnabled = !this.autoWorkEnabled; };
@@ -4017,8 +4017,8 @@ namespace RimPoke
 
                 // 3.1 训练家战术姿态切换
                 Command_Action stanceCmd = new Command_Action();
-                stanceCmd.defaultLabel = "姿态：" + this.GetCombatStanceLabel();
-                stanceCmd.defaultDesc = "点击循环切换战术姿态：【主动迎敌】自由索敌；【跟随主人】时刻贴身护卫训练家；【坚守阵地】守在选定阵位当作炮台远程支援！";
+                stanceCmd.defaultLabel = PKC_L10n.Display("姿态：" + this.GetCombatStanceLabel());
+                stanceCmd.defaultDesc = PKC_L10n.Display("点击循环切换战术姿态：【主动迎敌】自由索敌；【跟随主人】时刻贴身护卫训练家；【坚守阵地】守在选定阵位当作炮台远程支援！");
                 stanceCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/StanceIcon", false);
                 stanceCmd.action = delegate
                 {
@@ -4027,39 +4027,39 @@ namespace RimPoke
                     {
                         this.holdPosition = pawn.Position;
                     }
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "姿态·" + this.GetCombatStanceLabel(), new Color(0.75f, 0.90f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "姿态·" + this.GetCombatStanceLabel(), new Color(0.75f, 0.90f, 1.0f), 2.1f);
                 };
                 yield return stanceCmd;
 
                 // 3.1b 智能 AI 战术模板切换
                 Command_Action tacticCmd = new Command_Action();
-                tacticCmd.defaultLabel = "AI战术：" + PokemonAiTacticHelper.GetLabel(this.aiTacticPreset);
-                tacticCmd.defaultDesc = PokemonAiTacticHelper.GetDesc(this.aiTacticPreset) + "\n（点击依次切换：全力输出 → 强化起手 → 异常控场 → 团队辅助）";
+                tacticCmd.defaultLabel = PKC_L10n.Display("AI战术：" + PokemonAiTacticHelper.GetLabel(this.aiTacticPreset));
+                tacticCmd.defaultDesc = PKC_L10n.Display(PokemonAiTacticHelper.GetDesc(this.aiTacticPreset) + "\n（点击依次切换：全力输出 → 强化起手 → 异常控场 → 团队辅助）");
                 tacticCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/TeraIcon", false);
                 tacticCmd.action = delegate
                 {
                     this.aiTacticPreset = (this.aiTacticPreset + 1) % PokemonAiTacticHelper.TacticCount;
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "AI战术·" + PokemonAiTacticHelper.GetLabel(this.aiTacticPreset), new Color(0.88f, 0.78f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, "AI战术·" + PokemonAiTacticHelper.GetLabel(this.aiTacticPreset), new Color(0.88f, 0.78f, 1.0f), 2.1f);
                 };
                 yield return tacticCmd;
 
                 // 3.1c 肉盾铁壁援护姿态开关
                 Command_Toggle guardToggle = new Command_Toggle();
-                guardToggle.defaultLabel = this.tankGuardMode ? "铁壁援护：开启" : "铁壁援护：关闭";
-                guardToggle.defaultDesc = "开启后进入前排援护姿态：自动牵制 6 格内敌方仇恨，并为 6 格内己方宝可梦分担 35% 来袭伤害！";
+                guardToggle.defaultLabel = PKC_L10n.Display(this.tankGuardMode ? "铁壁援护：开启" : "铁壁援护：关闭");
+                guardToggle.defaultDesc = PKC_L10n.Display("开启后进入前排援护姿态：自动牵制 6 格内敌方仇恨，并为 6 格内己方宝可梦分担 35% 来袭伤害！");
                 guardToggle.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/GuardPostIcon", false);
                 guardToggle.isActive = delegate { return this.tankGuardMode; };
                 guardToggle.toggleAction = delegate
                 {
                     this.tankGuardMode = !this.tankGuardMode;
-                    MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, this.tankGuardMode ? "开启铁壁援护!" : "关闭铁壁援护", new Color(0.65f, 0.90f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, this.tankGuardMode ? "开启铁壁援护!" : "关闭铁壁援护", new Color(0.65f, 0.90f, 1.0f), 2.1f);
                 };
                 yield return guardToggle;
 
                 // 3.2 指令定点移动与驻守
                 Command_Action moveCmd = new Command_Action();
-                moveCmd.defaultLabel = "指令移动";
-                moveCmd.defaultDesc = "指挥这只宝可梦立即前往地图指定可通行坐标并切换为【坚守阵地】姿态卡位掩护！";
+                moveCmd.defaultLabel = PKC_L10n.Display("指令移动");
+                moveCmd.defaultDesc = PKC_L10n.Display("指挥这只宝可梦立即前往地图指定可通行坐标并切换为【坚守阵地】姿态卡位掩护！");
                 moveCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/MoveOrderIcon", false);
                 moveCmd.action = delegate
                 {
@@ -4082,7 +4082,7 @@ namespace RimPoke
                                 Job goJob = JobMaker.MakeJob(JobDefOf.Goto, chosen.Cell);
                                 pawn.jobs.TryTakeOrderedJob(goJob, JobTag.Misc, false);
                             }
-                            MoteMaker.ThrowText(chosen.Cell.ToVector3Shifted(), pawn.Map, "前往指定阵位!", new Color(0.65f, 1.0f, 0.72f), 2.2f);
+                            PKC_UI.ThrowText(chosen.Cell.ToVector3Shifted(), pawn.Map, "前往指定阵位!", new Color(0.65f, 1.0f, 0.72f), 2.2f);
                         }
                     }, null, null, null, false);
                 };
@@ -4090,8 +4090,8 @@ namespace RimPoke
 
                 // 3.45 原版宝可梦风格属性面板
                 Command_Action summaryCmd = new Command_Action();
-                summaryCmd.defaultLabel = "属性面板";
-                summaryCmd.defaultDesc = "以原版宝可梦风格查看名称、属性、六维、IV/EV、特性、性格与携带道具。";
+                summaryCmd.defaultLabel = PKC_L10n.Display("属性面板");
+                summaryCmd.defaultDesc = PKC_L10n.Display("以原版宝可梦风格查看名称、属性、六维、IV/EV、特性、性格与携带道具。");
                 summaryCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/PokedexIcon", false);
                 summaryCmd.action = delegate
                 {
@@ -4102,8 +4102,8 @@ namespace RimPoke
                 // 3.5 招式列表与升级表管理
                 int knownAbCount = pawn.abilities != null ? pawn.abilities.AllAbilitiesForReading.Count : 0;
                 Command_Action moveMgrCmd = new Command_Action();
-                moveMgrCmd.defaultLabel = string.Format("招式管理 ({0})", knownAbCount);
-                moveMgrCmd.defaultDesc = "查看全部已掌握的招式（无限保留绝不遗忘）、自由隐藏或恢复底部技能栏图标，并预览本物种官方逐级升级路线。";
+                moveMgrCmd.defaultLabel = PKC_L10n.Display(string.Format("招式管理 ({0})", knownAbCount));
+                moveMgrCmd.defaultDesc = PKC_L10n.Display("查看全部已掌握的招式（无限保留绝不遗忘）、自由隐藏或恢复底部技能栏图标，并预览本物种官方逐级升级路线。");
                 moveMgrCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/MoveIcon", false);
                 moveMgrCmd.action = delegate
                 {
@@ -4113,8 +4113,8 @@ namespace RimPoke
 
                 // 3.6 全营地宝可梦分工表
                 Command_Action workOverviewCmd = new Command_Action();
-                workOverviewCmd.defaultLabel = "营地分工表";
-                workOverviewCmd.defaultDesc = "打开全营地宝可梦工单总表（仿环世界 Work Tab），统一开关 13 项原生分工、查看双人共鸣、AI战术、肉盾援护、携带物与活动区管控！";
+                workOverviewCmd.defaultLabel = PKC_L10n.Display("营地分工表");
+                workOverviewCmd.defaultDesc = PKC_L10n.Display("打开全营地宝可梦工单总表（仿环世界 Work Tab），统一开关 13 项原生分工、查看双人共鸣、AI战术、肉盾援护、携带物与活动区管控！");
                 workOverviewCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/WorkTableIcon", false);
                 workOverviewCmd.action = delegate
                 {
@@ -4131,8 +4131,8 @@ namespace RimPoke
                     if (this.HasType("飞行") || this.HasType("龙"))
                     {
                         Command_Action flyCarCmd = new Command_Action();
-                        flyCarCmd.defaultLabel = "飞空术·商队补给";
-                        flyCarCmd.defaultDesc = "借用这只伙伴的高速飞行能力，从基地向大地图远征商队即时空投粮药或精灵球补给（冷却 12h）。";
+                        flyCarCmd.defaultLabel = PKC_L10n.Display("飞空术·商队补给");
+                        flyCarCmd.defaultDesc = PKC_L10n.Display("借用这只伙伴的高速飞行能力，从基地向大地图远征商队即时空投粮药或精灵球补给（冷却 12h）。");
                         flyCarCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ExpeditionIcon", false);
                         flyCarCmd.action = delegate
                         {
@@ -4143,8 +4143,8 @@ namespace RimPoke
                     if (this.HasType("超能力"))
                     {
                         Command_Action tpCarCmd = new Command_Action();
-                        tpCarCmd.defaultLabel = "瞬间移动·撤回商队";
-                        tpCarCmd.defaultDesc = "借用这只超能力伙伴的空间坐标共振，将危机中的野外远征商队全员瞬间撤回基地（冷却 24h）！";
+                        tpCarCmd.defaultLabel = PKC_L10n.Display("瞬间移动·撤回商队");
+                        tpCarCmd.defaultDesc = PKC_L10n.Display("借用这只超能力伙伴的空间坐标共振，将危机中的野外远征商队全员瞬间撤回基地（冷却 24h）！");
                         tpCarCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/RecallIcon", false);
                         tpCarCmd.action = delegate
                         {
@@ -4156,8 +4156,8 @@ namespace RimPoke
 
                 // 4. 收回精灵球
                 Command_Action recallCmd = new Command_Action();
-                recallCmd.defaultLabel = "收回精灵球";
-                recallCmd.defaultDesc = "将这只宝可梦完整收录进便携精灵球物品中，方便远征随身携带或安全避险！";
+                recallCmd.defaultLabel = PKC_L10n.Display("收回精灵球");
+                recallCmd.defaultDesc = PKC_L10n.Display("将这只宝可梦完整收录进便携精灵球物品中，方便远征随身携带或安全避险！");
                 recallCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/RecallIcon", false);
                 recallCmd.action = delegate
                 {
@@ -4171,8 +4171,8 @@ namespace RimPoke
                 if (PokemonRideCatalog.CanGroundRide(this.Props.speciesKey))
                 {
                     Command_Toggle rideCmd = new Command_Toggle();
-                    rideCmd.defaultLabel = PokemonRideHelper.HasRiding(pawn) ? "取消骑乘姿态" : "骑乘姿态";
-                    rideCmd.defaultDesc = "切换可骑乘姿态：移动速度 +1.20，近战闪避 +10%。";
+                    rideCmd.defaultLabel = PKC_L10n.Display(PokemonRideHelper.HasRiding(pawn) ? "取消骑乘姿态" : "骑乘姿态");
+                    rideCmd.defaultDesc = PKC_L10n.Display("切换可骑乘姿态：移动速度 +1.20，近战闪避 +10%。");
                     rideCmd.icon = ContentFinder<Texture2D>.Get("UI/Gizmos/Types/Ground_icon", false);
                     rideCmd.isActive = delegate { return PokemonRideHelper.HasRiding(pawn); };
                     rideCmd.toggleAction = delegate { PokemonRideHelper.ToggleRiding(pawn); };
@@ -4181,8 +4181,8 @@ namespace RimPoke
                 if (PokemonRideCatalog.CanFly(this.Props.speciesKey))
                 {
                     Command_Toggle flyCmd = new Command_Toggle();
-                    flyCmd.defaultLabel = PokemonRideHelper.HasFlying(pawn) ? "取消飞行姿态" : "飞行姿态";
-                    flyCmd.defaultDesc = "切换飞行/空战姿态：移动速度 +1.80，近战闪避 +15%。";
+                    flyCmd.defaultLabel = PKC_L10n.Display(PokemonRideHelper.HasFlying(pawn) ? "取消飞行姿态" : "飞行姿态");
+                    flyCmd.defaultDesc = PKC_L10n.Display("切换飞行/空战姿态：移动速度 +1.80，近战闪避 +15%。");
                     flyCmd.icon = ContentFinder<Texture2D>.Get("UI/Gizmos/Types/Flying_icon", false);
                     flyCmd.isActive = delegate { return PokemonRideHelper.HasFlying(pawn); };
                     flyCmd.toggleAction = delegate { PokemonRideHelper.ToggleFlying(pawn); };
@@ -4191,13 +4191,13 @@ namespace RimPoke
 
                 // 5. 放生回归自然（替代屠宰）
                 Command_Action releaseCmd = new Command_Action();
-                releaseCmd.defaultLabel = "放生宝可梦";
-                releaseCmd.defaultDesc = "温柔告别并将它放归岛屿大自然（退出己方队伍恢复野生状态）。";
+                releaseCmd.defaultLabel = PKC_L10n.Display("放生宝可梦");
+                releaseCmd.defaultDesc = PKC_L10n.Display("温柔告别并将它放归岛屿大自然（退出己方队伍恢复野生状态）。");
                 releaseCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ReleaseIcon", false);
                 releaseCmd.action = delegate
                 {
                     Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
-                        string.Format("确定要温柔放生【{0}】让它回归野外大自然吗？", pawn.LabelShortCap),
+                        PKC_L10n.Display(string.Format("确定要温柔放生【{0}】让它回归野外大自然吗？", pawn.LabelShortCap)),
                         delegate
                         {
                             if (!pawn.Dead && pawn.Spawned)
@@ -4205,7 +4205,7 @@ namespace RimPoke
                                 pawn.SetFaction(null, null);
                                 if (pawn.playerSettings != null) pawn.playerSettings.Master = null;
                                 FleckMaker.ThrowMetaPuff(pawn.Position.ToVector3Shifted(), pawn.Map);
-                                Messages.Message(string.Format("{0} 告别了营地，自由回到了大自然中。", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
+                                PKC_UI.Message(string.Format("{0} 告别了营地，自由回到了大自然中。", pawn.LabelShortCap), pawn, MessageTypeDefOf.NeutralEvent, false);
                             }
                         },
                         true,
@@ -4224,17 +4224,17 @@ namespace RimPoke
                 {
                     int nowWild = Find.TickManager.TicksGame;
                     Command_Action gatherCmd = new Command_Action();
-                    gatherCmd.defaultLabel = gLabel;
-                    gatherCmd.defaultDesc = "温和采集（绝不杀生或激怒）：需己方殖民者来到该野生宝可梦 10 格内，可友善获取毛绒、鲜奶、柔丝或营养蛋并增进训兽经验！";
+                    gatherCmd.defaultLabel = PKC_L10n.Display(gLabel);
+                    gatherCmd.defaultDesc = PKC_L10n.Display("温和采集（绝不杀生或激怒）：需己方殖民者来到该野生宝可梦 10 格内，可友善获取毛绒、鲜奶、柔丝或营养蛋并增进训兽经验！");
                     gatherCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/WorkIcon", false);
                     if (nowWild < this.nextGentleGatherTick)
                     {
                         float hrs = (this.nextGentleGatherTick - nowWild) / 2500f;
-                        gatherCmd.Disable(string.Format("副产物再生中（还需 {0:F1} 小时）。", hrs));
+                        PKC_UI.Disable(gatherCmd, string.Format("副产物再生中（还需 {0:F1} 小时）。", hrs));
                     }
                     else if (PokemonWildEcologyHelper.FindNearbyPlayerColonist(pawn, pawn.Map, 10.0f) == null)
                     {
-                        gatherCmd.Disable("请让任意一名己方殖民者走近至 10 格以内再进行温和采集。");
+                        PKC_UI.Disable(gatherCmd, "请让任意一名己方殖民者走近至 10 格以内再进行温和采集。");
                     }
                     gatherCmd.action = delegate
                     {
@@ -4260,7 +4260,7 @@ namespace RimPoke
             {
                 if (pawn.Spawned && pawn.Map != null)
                 {
-                    Messages.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("已启用互斥规则：该宝可梦已处于另一历代爆发状态，无法叠加激活。", pawn, MessageTypeDefOf.RejectInput, false);
                 }
                 return;
             }
@@ -4295,10 +4295,10 @@ namespace RimPoke
                 PokemonVfxFrames.SpawnAwakeningFrameVfx(pawn.Map, vp, tint, "mega");
                 FleckMaker.ThrowLightningGlow(vp, pawn.Map, 3.0f);
                 FleckMaker.ThrowDustPuffThick(vp, pawn.Map, 2.2f, tint);
-                MoteMaker.ThrowText(vp, pawn.Map, formLabel + "!", tint, 3.0f);
+                PKC_UI.ThrowText(vp, pawn.Map, formLabel + "!", tint, 3.0f);
                 PokemonAudio.PlaySfx("MegaAwaken", pawn.Map, pawn.Position);
                 PokemonAudio.PlayCry(pawn);
-                Messages.Message(string.Format("进化之辉闪耀！{0} 爆发了【{1}】！", pawn.LabelShortCap, formLabel), pawn, MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("进化之辉闪耀！{0} 爆发了【{1}】！", pawn.LabelShortCap, formLabel), pawn, MessageTypeDefOf.PositiveEvent, false);
                 if (this.GetRawEffectiveAbilityName(pawn) == "复制")
                 {
                     this.tracedAbilityName = "";
@@ -4489,7 +4489,7 @@ namespace RimPoke
                 }
                 sb.AppendFormat("道具进化：可使用对应进化道具进化为 {0}", string.Join(" / ", stoneParts.ToArray()));
             }
-            return sb.ToString();
+            return PKC_L10n.Display(sb.ToString());
         }
 
         public override void PostDestroy(DestroyMode mode, Map previousMap)
@@ -4764,7 +4764,7 @@ namespace RimPoke
                 }
                 if (evoLearnedLabels.Count > 0 && faction == Faction.OfPlayer)
                 {
-                    Messages.Message(
+                    PKC_UI.Message(
                         string.Format("进化领悟！{0} 领悟了进化专属招式【{1}】！",
                             string.IsNullOrEmpty(targetLabel) ? newPawn.KindLabel : targetLabel,
                             string.Join("、", evoLearnedLabels.ToArray())),
@@ -4850,7 +4850,7 @@ namespace RimPoke
                 }
             }
 
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("进化成功！{0} 进化成了 {1}（Lv.{2}）！",
                     oldNameLabel, shownTarget, newComp != null ? newComp.EffectiveLevel : oldLevel),
                 newPawn,

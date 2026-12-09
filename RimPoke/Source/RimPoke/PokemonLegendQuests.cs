@@ -45,22 +45,22 @@ namespace RimPoke
 
         public static bool Summon(Map map, LegendaryRoute route, out string reason)
         {
-            reason = "";
-            if (map == null || route == null) { reason = "没有有效地图。"; return false; }
+            reason = PKC_L10n.Display("");
+            if (map == null || route == null) { reason = PKC_L10n.Display("没有有效地图。"); return false; }
             IntVec3 entry;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entry, map, CellFinder.EdgeRoadChance_Animal, false, null))
             {
-                reason = "地图边缘没有可用的进入点。";
+                reason = PKC_L10n.Display("地图边缘没有可用的进入点。");
                 return false;
             }
             PawnKindDef kind = PawnKindDef.Named(route.kindDefName);
             if (kind == null)
             {
-                reason = "找不到传说宝可梦定义：" + route.kindDefName;
+                reason = PKC_L10n.Display("找不到传说宝可梦定义：" + route.kindDefName);
                 return false;
             }
             Pawn p = PawnGenerator.GeneratePawn(kind, null);
-            if (p == null) { reason = "传说宝可梦生成失败。"; return false; }
+            if (p == null) { reason = PKC_L10n.Display("传说宝可梦生成失败。"); return false; }
             IntVec3 loc = CellFinder.RandomClosewalkCellNear(entry, map, 6, null);
             GenSpawn.Spawn(p, loc, map, WipeMode.Vanish);
             FleckMaker.ThrowLightningGlow(loc.ToVector3Shifted(), map, 2.8f);
@@ -70,8 +70,8 @@ namespace RimPoke
                 if (wd != null) map.weatherManager.TransitionTo(wd);
             }
             Find.LetterStack.ReceiveLetter(
-                "传说远征：" + route.label,
-                route.desc + "\n\n目标已在本图边缘出现。击败或收服它，完成这次传说远征。",
+                PKC_L10n.Display("传说远征：" + route.label),
+                PKC_L10n.Display(route.desc + "\n\n目标已在本图边缘出现。击败或收服它，完成这次传说远征。"),
                 LetterDefOf.PositiveEvent,
                 new LookTargets(p)
             );
@@ -100,9 +100,9 @@ namespace RimPoke
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "传说远征（8 条路线）");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "传说远征（8 条路线）");
             Text.Font = GameFont.Small;
-            Widgets.Label(new Rect(inRect.x, inRect.y + 34f, inRect.width, 22f), "选择一条传说路线，目标会在地图边缘出现；击败或收服即可完成远征。");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y + 34f, inRect.width, 22f), "选择一条传说路线，目标会在地图边缘出现；击败或收服即可完成远征。");
 
             float y = inRect.y + 62f;
             float rowH = 56f;
@@ -114,22 +114,22 @@ namespace RimPoke
                 PokemonLegendQuestHelper.LegendaryRoute r = PokemonLegendQuestHelper.Routes[i];
                 Rect row = new Rect(0f, i * rowH, view.width, rowH - 4f);
                 Widgets.DrawBoxSolid(row, i % 2 == 0 ? new Color(1f, 1f, 1f, 0.04f) : new Color(1f, 1f, 1f, 0.08f));
-                Widgets.Label(new Rect(row.x + 8f, row.y + 5f, row.width - 140f, 22f), r.label);
+                PKC_UI.Label(new Rect(row.x + 8f, row.y + 5f, row.width - 140f, 22f), r.label);
                 GUI.color = new Color(0.74f, 0.86f, 0.96f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(row.x + 8f, row.y + 28f, row.width - 140f, 18f), r.desc);
+                PKC_UI.Label(new Rect(row.x + 8f, row.y + 28f, row.width - 140f, 18f), r.desc);
                 Text.Font = GameFont.Small;
                 GUI.color = Color.white;
-                if (Widgets.ButtonText(new Rect(row.xMax - 120f, row.y + 12f, 112f, 28f), "召唤目标", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(row.xMax - 120f, row.y + 12f, 112f, 28f), "召唤目标", true, true, true, null))
                 {
                     string reason;
                     if (PokemonLegendQuestHelper.Summon(this.map, r, out reason))
                     {
-                        Messages.Message("传说目标已出现：" + r.label, MessageTypeDefOf.PositiveEvent, false);
+                        PKC_UI.Message("传说目标已出现：" + r.label, MessageTypeDefOf.PositiveEvent, false);
                     }
                     else
                     {
-                        Messages.Message("召唤失败：" + reason, MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message("召唤失败：" + reason, MessageTypeDefOf.RejectInput, false);
                     }
                 }
             }

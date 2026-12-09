@@ -41,7 +41,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("目标必须是活着的宝可梦。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("目标必须是活着的宝可梦。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -49,7 +49,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("精灵球只能用于捕捉宝可梦。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("精灵球只能用于捕捉宝可梦。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -57,7 +57,7 @@ namespace RimPoke
             {
                 if (showMessages)
                 {
-                    Messages.Message("该宝可梦已经是你的营地伙伴了。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("该宝可梦已经是你的营地伙伴了。", MessageTypeDefOf.RejectInput, false);
                 }
                 return false;
             }
@@ -456,7 +456,7 @@ namespace RimPoke
                     PokemonVfxHelper.SpawnShinySparkleBurst(map, vpos);
                 }
                 FleckMaker.ThrowLightningGlow(vpos, map, 1.8f);
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("收服成功！野生的 {0} 加入了营地！（成功率 {1}% {2}）",
                         targetPawn.LabelShortCap, Mathf.RoundToInt(chance * 100f), statusTag),
                     targetPawn,
@@ -468,7 +468,7 @@ namespace RimPoke
             {
                 PokemonVfxHelper.SpawnCaptureSequence(map, throwFrom, vpos, false, ballDefName);
                 FleckMaker.ThrowDustPuff(targetPawn.Position, map, 1.3f);
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("{0} 从精灵球中挣脱了！（本次捕获率 {1}% {2}）",
                         targetPawn.LabelShortCap, Mathf.RoundToInt(chance * 100f), statusTag),
                     targetPawn,

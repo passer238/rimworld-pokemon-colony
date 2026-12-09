@@ -89,9 +89,9 @@ namespace RimPoke
             }
 
             base.SendStandardLetter(
-                "野生宝可梦迁徙",
-                string.Format("一群野生的 {0}（共 {1} 只）顺着海雾迁徙进入了你的领地！你可以使用精灵球收服它们作为营地伙伴。",
-                    chosen.LabelCap, count),
+                PKC_L10n.Display("野生宝可梦迁徙"),
+                PKC_L10n.Display(string.Format("一群野生的 {0}（共 {1} 只）顺着海雾迁徙进入了你的领地！你可以使用精灵球收服它们作为营地伙伴。",
+                    chosen.LabelCap, count)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 first

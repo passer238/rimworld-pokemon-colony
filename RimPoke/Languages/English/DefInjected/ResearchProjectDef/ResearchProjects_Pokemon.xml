@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_CampFoundations.label>Frontier Camp Foundations</PKC_CampFoundations.label>
+  <PKC_CampFoundations.description>Unlock the Camp Workshop, basic Poké Ball, Drying Rack, Camp Brazier, Camp Gravel Path and Partner Recovery Bed, and take the first step to coexist with Pokémon on the alien island.</PKC_CampFoundations.description>
+  <PKC_WoodworkBuilding.label>Camp Construction and Materials</PKC_WoodworkBuilding.label>
+  <PKC_WoodworkBuilding.description>Master the paving skills of slate tiles, terracotta floor tiles, and forest moss tiles, and unlock defensive wooden fences, supply storage boxes, battle board game tables, and commemorative ornaments.</PKC_WoodworkBuilding.description>
+  <PKC_OrchardCultivation.label>Orchard Cultivation and Juicing</PKC_OrchardCultivation.label>
+  <PKC_OrchardCultivation.description>Master the cultivation methods of Sitrus Berries trees, and build a Berry juicer to squeeze orange and Sitrus Berries into Berry Juice that is highly effective in restoring blood circulation and soothing the mood.</PKC_OrchardCultivation.description>
+  <PKC_LifeSensing.label>Life Sensing and Herbalism</PKC_LifeSensing.label>
+  <PKC_LifeSensing.description>Unlock the herbal mixing table and the Spore Sleep Lamp, which can prepare Potion, Super Potion and Full Restore in batches, and use hypnotic spores to guard the camp.</PKC_LifeSensing.description>
+  <PKC_BallCrafting.label>Advanced Poké Balls and Attractors</PKC_BallCrafting.label>
+  <PKC_BallCrafting.description>Master the craftsmanship of Great Balls, Ultra Balls and Pokémon attracting devices, and improve the capture rate and attracting efficiency of high-level Pokémon in the wild.</PKC_BallCrafting.description>
+  <PKC_IrrigationCraft.label>Irrigation and Agronomy</PKC_IrrigationCraft.label>
+  <PKC_IrrigationCraft.description>Build irrigation water trucks and clear spring water diversion piles to use continuous water flow to nourish the surrounding large areas of cultivated land and speed up the maturity of crops and fruits throughout the camp.</PKC_IrrigationCraft.description>
+  <PKC_CulinaryHearth.label>Cooking and Cold Storage</PKC_CulinaryHearth.label>
+  <PKC_CulinaryHearth.description>Unlock the camp stove, frost cooler, and fruit preservation shelf to prepare delicious water, refreshing soda, juice, milk, and sumptuous alliance lunches.</PKC_CulinaryHearth.description>
+  <PKC_StatusRemedies.label>Anomalous Berries and Revival Medicine</PKC_StatusRemedies.label>
+  <PKC_StatusRemedies.description>Extract and refine cherry fruit, lingyu fruit, peach fruit, muon fruit and apple fruit, and mix it with vitality fragments to quickly treat paralysis, coma, poisoning and dying companions.</PKC_StatusRemedies.description>
+  <PKC_PowerLinking.label>Power Linking and Everlight</PKC_PowerLinking.label>
+  <PKC_PowerLinking.description>Unlock bioelectric energy storage piles, camp batteries, everlasting lights and electromagnetic paralysis piles. Electric Pokémon can greatly increase power output by getting close to the energy storage piles.</PKC_PowerLinking.description>
+  <PKC_SpecialtyBalls.label>Specialty Poké Ball Engineering</PKC_SpecialtyBalls.label>
+  <PKC_SpecialtyBalls.description>Overcome complex capture algorithms and create commemorative balls, nest balls, catching balls, dark balls, initiative balls and healing balls in batches to deal with various wild encounter scenarios.</PKC_SpecialtyBalls.description>
+  <PKC_PartnerTraining.label>Camp Training and Evolution Studies</PKC_PartnerTraining.label>
+  <PKC_PartnerTraining.description>Unlock the partner training ground, Rare Candy synthesis, 10 attribute Evolution Stone and connecting rope manufacturing technology to help camp partners break through the boundaries and evolve.</PKC_PartnerTraining.description>
+  <PKC_IslandDefense.label>Island Defense and Watch Lines</PKC_IslandDefense.label>
+  <PKC_IslandDefense.description>Unlock invisible rock formations and island warning lookout posts, and combine electromagnetic paralysis posts and hypnotic spore lamps to build a solid three-dimensional defense line to resist attacks by Dark organizations.</PKC_IslandDefense.description>
+  <PKC_PoweredIndustry.label>Powered Sawmill and Greenhouse</PKC_PoweredIndustry.label>
+  <PKC_PoweredIndustry.description>Build a motorized sawmill and an ecological greenhouse dome equipped with a constant temperature water and fertilizer system to achieve high-speed mass production of building materials and round-the-clock agricultural production in cold winter.</PKC_PoweredIndustry.description>
+  <PKC_MedicalCapsuleTech.label>Recovery Pods and Advanced Revival</PKC_MedicalCapsuleTech.label>
+  <PKC_MedicalCapsuleTech.description>Combine modern microelectronic medical treatment with Pokémon recovery technology to unlock an advanced medical recovery cabin and a complete recovery drug &quot;Vitality Block&quot;.</PKC_MedicalCapsuleTech.description>
+  <PKC_HeldCharmsAndTMs.label>Held Charms and Move Tutors</PKC_HeldCharmsAndTMs.label>
+  <PKC_HeldCharmsAndTMs.description>Unlock crafting leftovers, lucky eggs, charcoal, mysterious water drops, magnets, miracle seeds, talisman gold coins, and the &quot;TM&quot; that can directly strengthen elemental moves.</PKC_HeldCharmsAndTMs.description>
+  <PKC_AppraisalTradeTech.label>Treasure Appraisal and Trade Exchange</PKC_AppraisalTradeTech.label>
+  <PKC_AppraisalTradeTech.description>Unlock the treasure appraisal station, and you can exchange the Big Nugget, star fragments, and gym badges obtained from adventures and battles for silver, heart scales, or rare Master Ball.</PKC_AppraisalTradeTech.description>
+  <PKC_IslandGymTech.label>Island Gym and the Nine Leagues</PKC_IslandGymTech.label>
+  <PKC_IslandGymTech.description>Unlock the &quot;Island Gym&quot; that symbolizes the highest glory of the camp, and you can open the third-level gym trial and access the 129-level Champion League battle channel in nine regions!</PKC_IslandGymTech.description>
+  <PKC_ShinyCharmMastery.label>Shiny Charm Resonance</PKC_ShinyCharmMastery.label>
+  <PKC_ShinyCharmMastery.description>Gather the power of the entire island alliance to condense the legendary item &quot;Shining Talisman&quot;. After activation, the appearance rate of all wild Shiny Pokémon in the entire game will be greatly increased according to the current settings (the default is increased from 1/256 to approximately 1/64; if the setting slider is adjusted to 1/50, it will be increased to 1/12)!</PKC_ShinyCharmMastery.description>
+</LanguageData>

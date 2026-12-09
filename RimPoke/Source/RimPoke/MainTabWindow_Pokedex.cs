@@ -379,12 +379,12 @@ namespace RimPoke
             int shinyCnt = gc != null ? gc.shinyCaughtSpecies.Count : 0;
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width - 684f, 34f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width - 684f, 34f),
                 string.Format("宝可梦全国图鉴（总共 {0} 种 | 已遭遇 {1} | 已收服 {2} | ★闪光 {3}）",
                     this.allEntries.Count, seenCnt, caughtCnt, shinyCnt));
             Text.Font = GameFont.Small;
 
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 674f, inRect.y + 2f, 128f, 30f), "宝可梦名单", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 674f, inRect.y + 2f, 128f, 30f), "宝可梦名单", true, true, true, null))
             {
                 if (Find.CurrentMap != null)
                 {
@@ -392,10 +392,10 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
                 }
             }
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 540f, inRect.y + 2f, 128f, 30f), "宝可梦编队", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 540f, inRect.y + 2f, 128f, 30f), "宝可梦编队", true, true, true, null))
             {
                 if (Find.CurrentMap != null)
                 {
@@ -403,10 +403,10 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
                 }
             }
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 406f, inRect.y + 2f, 128f, 30f), "联盟委托板", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 406f, inRect.y + 2f, 128f, 30f), "联盟委托板", true, true, true, null))
             {
                 if (Find.CurrentMap != null)
                 {
@@ -414,10 +414,10 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
                 }
             }
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 272f, inRect.y + 2f, 132f, 30f), "营地分工表", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 272f, inRect.y + 2f, 132f, 30f), "营地分工表", true, true, true, null))
             {
                 if (Find.CurrentMap != null)
                 {
@@ -425,15 +425,15 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
                 }
             }
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 136f, inRect.y + 2f, 136f, 30f), "远征派遣所", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 136f, inRect.y + 2f, 136f, 30f), "远征派遣所", true, true, true, null))
             {
                 Map curMap = Find.CurrentMap;
                 if (curMap == null)
                 {
-                    Messages.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前没有已加载的殖民地地图。", MessageTypeDefOf.RejectInput, false);
                 }
                 else
                 {
@@ -452,7 +452,7 @@ namespace RimPoke
                     }
                     else
                     {
-                        Messages.Message("当前地图尚未建造「宝可梦远征派遣所」，请先在「宝可梦设施」建造。", MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message("当前地图尚未建造「宝可梦远征派遣所」，请先在「宝可梦设施」建造。", MessageTypeDefOf.RejectInput, false);
                     }
                 }
             }
@@ -473,7 +473,7 @@ namespace RimPoke
                 string st = statuses[i];
                 Color oldC = GUI.color;
                 if (this.filterStatus == st) GUI.color = new Color(0.55f, 0.92f, 1.0f);
-                if (Widgets.ButtonText(new Rect(sx, y, 68f, 28f), st, true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(sx, y, 68f, 28f), st, true, true, true, null))
                 {
                     this.filterStatus = st;
                     this.RebuildFilter();
@@ -481,7 +481,7 @@ namespace RimPoke
                 GUI.color = oldC;
                 sx += 72f;
             }
-            if (Widgets.ButtonText(new Rect(sx + 4f, y, 120f, 28f), "属性:" + this.filterType, true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(sx + 4f, y, 120f, 28f), "属性:" + this.filterType, true, true, true, null))
             {
                 List<FloatMenuOption> typeOpts = new List<FloatMenuOption>();
                 for (int ti = 0; ti < AllFilterTypes.Length; ti++)
@@ -493,9 +493,9 @@ namespace RimPoke
                         this.RebuildFilter();
                     }));
                 }
-                Find.WindowStack.Add(new FloatMenu(typeOpts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(typeOpts));
             }
-            if (Widgets.ButtonText(new Rect(sx + 128f, y, 134f, 28f), "机制:" + this.filterGimmick, true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(sx + 128f, y, 134f, 28f), "机制:" + this.filterGimmick, true, true, true, null))
             {
                 List<FloatMenuOption> gOpts = new List<FloatMenuOption>();
                 for (int gi = 0; gi < AllFilterGimmicks.Length; gi++)
@@ -507,9 +507,9 @@ namespace RimPoke
                         this.RebuildFilter();
                     }));
                 }
-                Find.WindowStack.Add(new FloatMenu(gOpts));
+                Find.WindowStack.Add(PKC_UI.FloatMenu(gOpts));
             }
-            if (Widgets.ButtonText(new Rect(sx + 266f, y, 64f, 28f), "重置", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(sx + 266f, y, 64f, 28f), "重置", true, true, true, null))
             {
                 this.searchText = "";
                 this.filterStatus = "全部";
@@ -518,7 +518,7 @@ namespace RimPoke
                 this.filterGimmick = "全机制";
                 this.RebuildFilter();
             }
-            if (Widgets.ButtonText(new Rect(sx + 338f, y, 90f, 28f), "Wiki 百科", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(sx + 338f, y, 90f, 28f), "Wiki 百科", true, true, true, null))
             {
                 RimPokeMod.OpenWiki();
             }
@@ -531,7 +531,7 @@ namespace RimPoke
             {
                 Color oldC = GUI.color;
                 if (this.filterGen == g) GUI.color = new Color(1.0f, 0.88f, 0.45f);
-                if (Widgets.ButtonText(new Rect(gx, gy, 62f, 26f), genLabels[g], true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(gx, gy, 62f, 26f), genLabels[g], true, true, true, null))
                 {
                     this.filterGen = g;
                     this.RebuildFilter();
@@ -568,7 +568,7 @@ namespace RimPoke
                 string badge = isShiny ? "★捕" : (isCaught ? "●捕" : (isSeen ? "○见" : "—"));
                 string types = string.IsNullOrEmpty(e.props.secondaryType) ? e.props.primaryType : e.props.primaryType + "/" + e.props.secondaryType;
                 GUI.color = isCaught ? Color.white : (isSeen ? new Color(0.85f, 0.88f, 0.92f) : new Color(0.55f, 0.58f, 0.62f));
-                Widgets.Label(new Rect(row.x + 8f, row.y + 5f, row.width - 16f, 24f),
+                PKC_UI.Label(new Rect(row.x + 8f, row.y + 5f, row.width - 16f, 24f),
                     string.Format("#{0:000} {1}  [{2}]  {3}", e.props.speciesId, e.raceDef.label, types, badge));
                 GUI.color = Color.white;
 
@@ -611,14 +611,14 @@ namespace RimPoke
                 }
 
                 Text.Font = GameFont.Medium;
-                Widgets.Label(new Rect(rightArea.x + 146f, rightArea.y + 18f, rightArea.width - 236f, 34f),
+                PKC_UI.Label(new Rect(rightArea.x + 146f, rightArea.y + 18f, rightArea.width - 236f, 34f),
                     string.Format("#{0:000} {1}", e.props.speciesId, e.raceDef.label));
                 Text.Font = GameFont.Small;
 
                 // ★ 闪光预览开关按钮
                 Color oldSc = GUI.color;
                 if (this.previewShiny) GUI.color = new Color(1.0f, 0.88f, 0.42f);
-                if (Widgets.ButtonText(new Rect(rightArea.xMax - 82f, rightArea.y + 20f, 68f, 26f), this.previewShiny ? "★闪光" : "☆闪光", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(rightArea.xMax - 82f, rightArea.y + 20f, 68f, 26f), this.previewShiny ? "★闪光" : "☆闪光", true, true, true, null))
                 {
                     this.previewShiny = !this.previewShiny;
                 }
@@ -627,12 +627,12 @@ namespace RimPoke
                 string statusDesc = (gc != null && gc.IsCaught(e.raceDef.defName))
                     ? (gc.IsShinyCaught(e.raceDef.defName) ? "图鉴状态：★ 已收服（含闪光记录）" : "图鉴状态：● 已收服")
                     : ((gc != null && gc.IsSeen(e.raceDef.defName)) ? "图鉴状态：○ 已目击野生个体" : "图鉴状态：尚未发现");
-                Widgets.Label(new Rect(rightArea.x + 146f, rightArea.y + 54f, rightArea.width - 160f, 24f), statusDesc);
-                Widgets.Label(new Rect(rightArea.x + 146f, rightArea.y + 78f, rightArea.width - 160f, 24f),
+                PKC_UI.Label(new Rect(rightArea.x + 146f, rightArea.y + 54f, rightArea.width - 160f, 24f), statusDesc);
+                PKC_UI.Label(new Rect(rightArea.x + 146f, rightArea.y + 78f, rightArea.width - 160f, 24f),
                     string.Format("第 {0} 世代 | 属性：{1}{2}", e.gen, e.props.primaryType,
                         string.IsNullOrEmpty(e.props.secondaryType) ? "" : " / " + e.props.secondaryType));
                 PokemonUIHelpers.DrawTypeIcon(new Rect(rightArea.x + 118f, rightArea.y + 77f, 22f, 22f), e.props.primaryType);
-                Widgets.Label(new Rect(rightArea.x + 146f, rightArea.y + 102f, rightArea.width - 160f, 24f),
+                PKC_UI.Label(new Rect(rightArea.x + 146f, rightArea.y + 102f, rightArea.width - 160f, 24f),
                     string.Format("营地专精：{0} | 初始Lv.{1}",
                         string.IsNullOrEmpty(e.props.workSpecialty) ? "多能伙伴" : e.props.workSpecialty, e.props.baseLevel));
 
@@ -647,7 +647,7 @@ namespace RimPoke
                         {
                             Color fc = GUI.color;
                             if (this.selectedFormIdx == fi) GUI.color = new Color(0.55f, 0.90f, 1.0f);
-                            if (Widgets.ButtonText(new Rect(bx, dy, bw, 24f), e.formOptions[fi].label, true, true, true, null))
+                            if (PKC_UI.ButtonText(new Rect(bx, dy, bw, 24f), e.formOptions[fi].label, true, true, true, null))
                             {
                                 this.selectedFormIdx = fi;
                             }
@@ -657,13 +657,13 @@ namespace RimPoke
                     }
                     else
                     {
-                        if (Widgets.ButtonText(new Rect(rightArea.x + 18f, dy, 54f, 24f), "上一", true, true, true, null))
+                        if (PKC_UI.ButtonText(new Rect(rightArea.x + 18f, dy, 54f, 24f), "上一", true, true, true, null))
                         {
                             this.selectedFormIdx = (this.selectedFormIdx - 1 + fCount) % fCount;
                         }
                         string formDesc = string.Format("形态 ({0}/{1})：{2}", this.selectedFormIdx + 1, fCount, curForm != null ? curForm.label : "通常");
-                        Widgets.Label(new Rect(rightArea.x + 78f, dy + 2f, rightArea.width - 156f, 22f), formDesc);
-                        if (Widgets.ButtonText(new Rect(rightArea.xMax - 72f, dy, 54f, 24f), "下一", true, true, true, null))
+                        PKC_UI.Label(new Rect(rightArea.x + 78f, dy + 2f, rightArea.width - 156f, 22f), formDesc);
+                        if (PKC_UI.ButtonText(new Rect(rightArea.xMax - 72f, dy, 54f, 24f), "下一", true, true, true, null))
                         {
                             this.selectedFormIdx = (this.selectedFormIdx + 1) % fCount;
                         }
@@ -671,18 +671,18 @@ namespace RimPoke
                     dy += 30f;
                 }
 
-                Widgets.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 44f), e.raceDef.description);
+                PKC_UI.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 44f), e.raceDef.description);
                 dy += 50f;
 
                 string ab = PokemonAbilityHelper.AssignAbility(e.props.speciesKey, e.props.speciesId, e.props.primaryType, e.props.secondaryType, e.props.isLegendary);
-                Widgets.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 42f),
+                PKC_UI.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 42f),
                     string.Format("典型特性：【{0}】— {1}", ab, PokemonAbilityHelper.GetAbilityDesc(ab)));
                 dy += 46f;
 
                 if (PokemonTypeChart.CanMegaEvolve(e.props.speciesKey))
                 {
                     GUI.color = new Color(1.0f, 0.72f, 0.95f);
-                    Widgets.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 24f), "★ 该物种具备【超级进化（Mega Evolution）】潜能！");
+                    PKC_UI.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 24f), "★ 该物种具备【超级进化（Mega Evolution）】潜能！");
                     GUI.color = Color.white;
                     dy += 28f;
                 }
@@ -694,7 +694,7 @@ namespace RimPoke
                     {
                         p.Add(string.Format("{0}(Lv.{1})", e.props.levelEvolutions[i].targetLabel, e.props.levelEvolutions[i].requiredLevel));
                     }
-                    Widgets.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 36f), "等级进化：" + string.Join("、", p.ToArray()));
+                    PKC_UI.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 36f), "等级进化：" + string.Join("、", p.ToArray()));
                     dy += 40f;
                 }
                 if (e.props.stoneEvolutions != null && e.props.stoneEvolutions.Count > 0)
@@ -705,7 +705,7 @@ namespace RimPoke
                         ThingDef sd = DefDatabase<ThingDef>.GetNamed(e.props.stoneEvolutions[i].stoneDefName, false);
                         sp.Add(string.Format("{0}→{1}", sd != null ? sd.label : e.props.stoneEvolutions[i].stoneDefName, e.props.stoneEvolutions[i].targetLabel));
                     }
-                    Widgets.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 42f), "道具进化：" + string.Join("、", sp.ToArray()));
+                    PKC_UI.Label(new Rect(rightArea.x + 18f, dy, rightArea.width - 36f, 42f), "道具进化：" + string.Join("、", sp.ToArray()));
                 }
 
                 List<Pawn> ownedMatches = new List<Pawn>();
@@ -727,11 +727,11 @@ namespace RimPoke
                 }
                 float locY = rightArea.yMax - 40f;
                 GUI.color = ownedMatches.Count > 0 ? new Color(0.55f, 0.95f, 0.65f) : new Color(0.68f, 0.72f, 0.78f);
-                Widgets.Label(new Rect(rightArea.x + 18f, locY + 4f, 220f, 26f),
+                PKC_UI.Label(new Rect(rightArea.x + 18f, locY + 4f, 220f, 26f),
                     string.Format("当前地图已拥有：{0} 只", ownedMatches.Count));
                 GUI.color = Color.white;
                 if (ownedMatches.Count > 0
-                    && Widgets.ButtonText(new Rect(rightArea.x + 245f, locY, 150f, 30f), "定位已有伙伴", true, true, true, null))
+                    && PKC_UI.ButtonText(new Rect(rightArea.x + 245f, locY, 150f, 30f), "定位已有伙伴", true, true, true, null))
                 {
                     if (!string.Equals(this.lastLocateDefName, e.raceDef.defName, StringComparison.Ordinal))
                     {
@@ -746,7 +746,7 @@ namespace RimPoke
 
             // 底部图鉴里程碑领奖栏
             float my = inRect.yMax - 48f;
-            Widgets.Label(new Rect(inRect.x, my + 8f, 118f, 28f), "图鉴成就奖励：");
+            PKC_UI.Label(new Rect(inRect.x, my + 8f, 118f, 28f), "图鉴成就奖励：");
             float mx = inRect.x + 118f;
             for (int i = 0; i < GameComponent_RimPoke.PokedexMilestones.Length; i++)
             {
@@ -759,7 +759,7 @@ namespace RimPoke
                 else GUI.color = new Color(0.75f, 0.75f, 0.78f);
 
                 string lbl = claimed ? m + "✓" : (ready ? m + "领奖!" : m.ToString());
-                if (Widgets.ButtonText(new Rect(mx, my + 4f, 88f, 32f), lbl, true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(mx, my + 4f, 88f, 32f), lbl, true, true, true, null))
                 {
                     if (ready && gc != null) gc.TryClaimMilestone(m);
                 }

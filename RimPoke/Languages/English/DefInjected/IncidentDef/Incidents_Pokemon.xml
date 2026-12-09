@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_WildPokemonMigration.label>Wild Pokémon Migration</PKC_WildPokemonMigration.label>
+  <PKC_LegendaryPokemonArrival.label>Legendary Pokémon Arrival</PKC_LegendaryPokemonArrival.label>
+  <PKC_EvilTeamRaid.label>Evil Team Raid</PKC_EvilTeamRaid.label>
+  <PKC_PokemonMassOutbreak.label>Pokémon Mass Outbreak</PKC_PokemonMassOutbreak.label>
+  <PKC_AlphaPokemonEncounter.label>Alpha Pokémon Encounter</PKC_AlphaPokemonEncounter.label>
+  <PKC_LeagueCommission.label>Pokémon League Commission</PKC_LeagueCommission.label>
+  <PKC_RaidDenSpawn.label>Tera Dynamax Den Emerges</PKC_RaidDenSpawn.label>
+  <PKC_UltraWormhole.label>Ultra Wormhole</PKC_UltraWormhole.label>
+  <PKC_LegendaryWeatherEvent.label>Legendary Weather Event</PKC_LegendaryWeatherEvent.label>
+  <PKC_PokerusOutbreak.label>Pokérus Outbreak</PKC_PokerusOutbreak.label>
+  <PKC_InjuredPokemonRefuge.label>Injured Pokémon Seeks Help</PKC_InjuredPokemonRefuge.label>
+</LanguageData>

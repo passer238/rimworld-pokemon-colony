@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_ElementalMoveProjectile.label>Elemental energy bomb</PKC_ElementalMoveProjectile.label>
+  <PKC_Proj_Normal.label>Destroy light</PKC_Proj_Normal.label>
+  <PKC_Proj_Fire.label>Jet flame</PKC_Proj_Fire.label>
+  <PKC_Proj_Water.label>High pressure water cannon</PKC_Proj_Water.label>
+  <PKC_Proj_Electric.label>One hundred thousand volts</PKC_Proj_Electric.label>
+  <PKC_Proj_Grass.label>Flying leaf storm</PKC_Proj_Grass.label>
+  <PKC_Proj_Ice.label>Freeze Beam</PKC_Proj_Ice.label>
+  <PKC_Proj_Fighting.label>Aura Sphere</PKC_Proj_Fighting.label>
+  <PKC_Proj_Poison.label>Sludge bomb</PKC_Proj_Poison.label>
+  <PKC_Proj_Ground.label>Power of the Great Earth</PKC_Proj_Ground.label>
+  <PKC_Proj_Flying.label>Air slash</PKC_Proj_Flying.label>
+  <PKC_Proj_Psychic.label>Mental strong thoughts</PKC_Proj_Psychic.label>
+  <PKC_Proj_Bug.label>Bug sound waves</PKC_Proj_Bug.label>
+  <PKC_Proj_Rock.label>Sharp stone attack</PKC_Proj_Rock.label>
+  <PKC_Proj_Ghost.label>Shadow ball</PKC_Proj_Ghost.label>
+  <PKC_Proj_Dragon.label>Dragon Pulse</PKC_Proj_Dragon.label>
+  <PKC_Proj_Dark.label>Dark Pulse</PKC_Proj_Dark.label>
+  <PKC_Proj_Steel.label>Cannon</PKC_Proj_Steel.label>
+  <PKC_Proj_Fairy.label>Moon power</PKC_Proj_Fairy.label>
+</LanguageData>

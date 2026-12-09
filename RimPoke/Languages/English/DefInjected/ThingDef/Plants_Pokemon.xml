@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Plant_OranBerry.label>Oran Berries bush</PKC_Plant_OranBerry.label>
+  <PKC_Plant_OranBerry.description>Pokémon's favorite blue Berry shrub grows quickly and is highly adaptable. The harvested Oran Berries can be eaten directly to satisfy hunger, or used to squeeze Berry Juice, prepare Potion, or fill Pokémon attracting devices.</PKC_Plant_OranBerry.description>
+  <PKC_Plant_SitrusBerry.label>Sitrus Berries bush</PKC_Plant_SitrusBerry.label>
+  <PKC_Plant_SitrusBerry.description>The golden and plump advanced Berry is rich in natural essences needed to restore vitality. The planting cycle is slightly longer than that of oranges, and it is an important raw material for preparing high-end Potion and special Berry Juice.</PKC_Plant_SitrusBerry.description>
+  <PKC_Plant_LumBerry.label>Muzi fruit bush</PKC_Plant_LumBerry.label>
+  <PKC_Plant_LumBerry.description>The extremely precious emerald-colored miracle fruit bush, when mature, is harvested as the all-purpose abnormality-absorbing &quot;Muzi Fruit&quot;. Not only can it directly clear all negative statuses, it can also be automatically eaten to relieve control at critical moments in battle!</PKC_Plant_LumBerry.description>
+  <PKC_Plant_LeppaBerry.label>Apple bush</PKC_Plant_LeppaBerry.label>
+  <PKC_Plant_LeppaBerry.description>Special fruit bushes that produce charged red spiritual fruit &quot;Apple Wild Fruit&quot; can instantly refresh the cooldown of all Pokémon's moves or carry them as backup.</PKC_Plant_LeppaBerry.description>
+  <PKC_Plant_ResetBerry.label>Counting Secret Fruit Bushes</PKC_Plant_ResetBerry.label>
+  <PKC_Plant_ResetBerry.description>Harvest the &quot;Secret Counting Fruit&quot; Berry shrub used for cultivation. After harvesting, it can be used to gently cleanse and reset the EV of the Pokémon that has been trained incorrectly, while greatly increasing the affection level!</PKC_Plant_ResetBerry.description>
+  <PKC_Plant_CheriBerry.label>Cherry blossom bush</PKC_Plant_CheriBerry.label>
+  <PKC_Plant_CheriBerry.description>This cold-tolerant fruit shrub bears bright red cherry blossoms and can be cultivated in large quantities in the open air or hydroponically.</PKC_Plant_CheriBerry.description>
+  <PKC_Plant_ChestoBerry.label>Remaining fruit bushes</PKC_Plant_ChestoBerry.label>
+  <PKC_Plant_ChestoBerry.description>An elegant fruit shrub that bears sleep-relieving purple fruits called &quot;surplus fruits&quot; can instantly wake up your sleepy companions when harvested.</PKC_Plant_ChestoBerry.description>
+  <PKC_Plant_PechaBerry.label>Peach fruit bush</PKC_Plant_PechaBerry.label>
+  <PKC_Plant_PechaBerry.description>The detoxifying &quot;peach fruit&quot; shrub, which exudes the aroma of peach, can both remove toxins and can be used as a raw material for dispensing medicine.</PKC_Plant_PechaBerry.description>
+  <PKC_Plant_RawstBerry.label>Berry bush</PKC_Plant_RawstBerry.label>
+  <PKC_Plant_RawstBerry.description>Harvest the emerald green bush that relieves burns &quot;Berryberry&quot;. Wearing it will automatically turn off the flames when burned.</PKC_Plant_RawstBerry.description>
+  <PKC_Plant_AspearBerry.label>Lime fruit bush</PKC_Plant_AspearBerry.label>
+  <PKC_Plant_AspearBerry.description>Harvest the cold-resistant Berry bushes that thaw the frozen &quot;lime fruit&quot;, and carry it with you to instantly melt the ice.</PKC_Plant_AspearBerry.description>
+  <PKC_Plant_YacheBerry.label>Yatuoguocong</PKC_Plant_YacheBerry.label>
+  <PKC_Plant_YacheBerry.description>Ice attribute nemesis resistant fruit &quot;Yamagu&quot; fruit bushes can be planted in large quantities for the dragon/grass/flying main force to carry and wear.</PKC_Plant_YacheBerry.description>
+  <PKC_Plant_ShucaBerry.label>Cashew bush</PKC_Plant_ShucaBerry.label>
+  <PKC_Plant_ShucaBerry.description>The ground attribute nemesis resistance fruit &quot;cashew nut&quot; fruit bush is a must-have for the main force of fire/Electric/steel/rock before the battle.</PKC_Plant_ShucaBerry.description>
+  <PKC_Plant_RoseliBerry.label>Rose bush</PKC_Plant_RoseliBerry.label>
+  <PKC_Plant_RoseliBerry.description>The fairy attribute nemesis resistance fruit &quot;Luomei&quot; fruit bush can greatly alleviate the anxiety of the dragon/Dark/fighting type's weaknesses.</PKC_Plant_RoseliBerry.description>
+  <PKC_Plant_ChopleBerry.label>Lotus fruit bush</PKC_Plant_ChopleBerry.label>
+  <PKC_Plant_ChopleBerry.description>The fighting attribute nemesis resistance fruit &quot;Lotus Fruit&quot; fruit bush protects the front row of normal/rock/steel/Dark elements from heavy punches.</PKC_Plant_ChopleBerry.description>
+  <PKC_Plant_LiechiBerry.label>Lily fruit bush</PKC_Plant_LiechiBerry.label>
+  <PKC_Plant_LiechiBerry.description>The precious crisis-breaking fruit &quot;Zhili Fruit&quot; fruit bush, when the battle situation drops below 35% of the blood line, instantly triggers full attack speed and rampage enhancement!</PKC_Plant_LiechiBerry.description>
+</LanguageData>

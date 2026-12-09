@@ -71,10 +71,10 @@ namespace RimPoke
             string bossName = pk != null ? pk.LabelCap.ToString() : this.bossSpeciesDefName;
             if (this.activated)
             {
-                return string.Format("团战进行中！Boss：【{0}】（太晶：{1}）— 击败或收服即可领奖", bossName, this.denTeraType);
+                return PKC_L10n.Display(string.Format("团战进行中！Boss：【{0}】（太晶：{1}）— 击败或收服即可领奖", bossName, this.denTeraType));
             }
             float daysLeft = Math.Max(0f, (this.expireTick - Find.TickManager.TicksGame) / 60000f);
-            return string.Format("未激活结晶巢穴｜目标：【{0}】（太晶：{1}）｜剩余存续：{2:0.0} 天", bossName, this.denTeraType, daysLeft);
+            return PKC_L10n.Display(string.Format("未激活结晶巢穴｜目标：【{0}】（太晶：{1}）｜剩余存续：{2:0.0} 天", bossName, this.denTeraType, daysLeft));
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -89,8 +89,8 @@ namespace RimPoke
             }
 
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = "发起太晶/极巨团战！";
-            cmd.defaultDesc = "激活这处结晶巢穴！将会现身 1 只 Lv.42～52 的强力极巨化/太晶头目与 2 名护卫宝可梦，击败或当场收服头目后可收获太晶碎块与丰厚糖果宝藏！";
+            cmd.defaultLabel = PKC_L10n.Display("发起太晶/极巨团战！");
+            cmd.defaultDesc = PKC_L10n.Display("激活这处结晶巢穴！将会现身 1 只 Lv.42～52 的强力极巨化/太晶头目与 2 名护卫宝可梦，击败或当场收服头目后可收获太晶碎块与丰厚糖果宝藏！");
             cmd.icon = ContentFinder<Texture2D>.Get("Things/Building/RimPoke/RaidDen", false);
             cmd.action = delegate
             {
@@ -120,7 +120,7 @@ namespace RimPoke
             }
             if (hostileFac == null)
             {
-                Messages.Message("当前世界未找到可用的敌对势力生成团战头目。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前世界未找到可用的敌对势力生成团战头目。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
 
@@ -205,11 +205,11 @@ namespace RimPoke
             this.activated = true;
             this.bossPawnId = boss.thingIDNumber;
             FleckMaker.ThrowLightningGlow(this.parent.Position.ToVector3Shifted(), map, 3.6f);
-            MoteMaker.ThrowText(this.parent.Position.ToVector3Shifted(), map, "团战开启！极巨头目降临!", new Color(0.95f, 0.45f, 0.95f), 3.0f);
+            PKC_UI.ThrowText(this.parent.Position.ToVector3Shifted(), map, "团战开启！极巨头目降临!", new Color(0.95f, 0.45f, 0.95f), 3.0f);
             Find.LetterStack.ReceiveLetter(
-                string.Format("太晶极巨团战开启：{0}", boss.LabelShortCap),
-                string.Format("结晶巢穴爆发出强烈的极巨能量！Lv.{0} 太晶【{1}】霸主「{2}」正率领护卫驻守巢穴，请集结主力小队迎战（若趁其重伤时投球收服亦视作胜利）！",
-                    bComp != null ? bComp.EffectiveLevel : 45, this.denTeraType, boss.LabelShortCap),
+                PKC_L10n.Display(string.Format("太晶极巨团战开启：{0}", boss.LabelShortCap)),
+                PKC_L10n.Display(string.Format("结晶巢穴爆发出强烈的极巨能量！Lv.{0} 太晶【{1}】霸主「{2}」正率领护卫驻守巢穴，请集结主力小队迎战（若趁其重伤时投球收服亦视作胜利）！",
+                    bComp != null ? bComp.EffectiveLevel : 45, this.denTeraType, boss.LabelShortCap)),
                 LetterDefOf.ThreatSmall,
                 new TargetInfo(boss),
                 null, null, null, null
@@ -269,10 +269,10 @@ namespace RimPoke
             this.DropLoot(map, pos, "PKC_StarPiece", 2);
 
             FleckMaker.ThrowLightningGlow(pos.ToVector3Shifted(), map, 3.2f);
-            MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "团战大捷·宝藏涌现!", new Color(1.0f, 0.88f, 0.38f), 3.0f);
+            PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "团战大捷·宝藏涌现!", new Color(1.0f, 0.88f, 0.38f), 3.0f);
             Find.LetterStack.ReceiveLetter(
-                "太晶极巨团战胜利！",
-                "你成功击溃或收服了结晶巢穴的强敌，地脉迸发出太晶碎块、大量经验糖果 L/XL、神奇糖果与星星碎片！",
+                PKC_L10n.Display("太晶极巨团战胜利！"),
+                PKC_L10n.Display("你成功击溃或收服了结晶巢穴的强敌，地脉迸发出太晶碎块、大量经验糖果 L/XL、神奇糖果与星星碎片！"),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(pos, map, false),
                 null, null, null, null
@@ -332,9 +332,9 @@ namespace RimPoke
             }
             FleckMaker.ThrowLightningGlow(cell.ToVector3Shifted(), map, 3.0f);
             base.SendStandardLetter(
-                "发现太晶极巨能量巢穴",
-                string.Format("领地旷野中突然裂开一处闪烁粉紫光芒的太晶极巨巢穴（预设强敌太晶属性：{0}）！你随时可以集结 6 人小队前往点击并挑战强敌获取高额奖励，巢穴将在 3 天后自然消散。",
-                    comp != null ? comp.denTeraType : "随机"),
+                PKC_L10n.Display("发现太晶极巨能量巢穴"),
+                PKC_L10n.Display(string.Format("领地旷野中突然裂开一处闪烁粉紫光芒的太晶极巨巢穴（预设强敌太晶属性：{0}）！你随时可以集结 6 人小队前往点击并挑战强敌获取高额奖励，巢穴将在 3 天后自然消散。",
+                    comp != null ? comp.denTeraType : "随机")),
                 LetterDefOf.PositiveEvent,
                 parms,
                 den
@@ -412,8 +412,8 @@ namespace RimPoke
 
             FleckMaker.ThrowLightningGlow(first.Position.ToVector3Shifted(), map, 3.2f);
             base.SendStandardLetter(
-                "究极之洞异界裂隙开启！",
-                string.Format("空间在扭曲波纹中撕开一道时空裂隙，来自异次元的【究极异兽】现身于地图边缘（裂隙旁遗落了 2 颗异界特攻「究极球」可供捕获）！"),
+                PKC_L10n.Display("究极之洞异界裂隙开启！"),
+                PKC_L10n.Display(string.Format("空间在扭曲波纹中撕开一道时空裂隙，来自异次元的【究极异兽】现身于地图边缘（裂隙旁遗落了 2 颗异界特攻「究极球」可供捕获）！")),
                 LetterDefOf.PositiveEvent,
                 parms,
                 first
@@ -506,8 +506,8 @@ namespace RimPoke
 
             FleckMaker.ThrowLightningGlow(loc.ToVector3Shifted(), map, 3.8f);
             base.SendStandardLetter(
-                string.Format("超古代神兽过境：{0}", pk.LabelCap),
-                string.Format("天地能量产生剧烈异变，传说宝可梦【{0}】随天象一同降临地图！\n\n{1}", pk.LabelCap, weatherDesc),
+                PKC_L10n.Display(string.Format("超古代神兽过境：{0}", pk.LabelCap)),
+                PKC_L10n.Display(string.Format("天地能量产生剧烈异变，传说宝可梦【{0}】随天象一同降临地图！\n\n{1}", pk.LabelCap, weatherDesc)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 legend
@@ -554,11 +554,11 @@ namespace RimPoke
 
             lucky.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_Pokerus, lucky, null), null, null, null);
             FleckMaker.ThrowLightningGlow(lucky.Position.ToVector3Shifted(), map, 2.4f);
-            MoteMaker.ThrowText(lucky.Position.ToVector3Shifted(), map, "★ 宝可梦病毒觉醒!", new Color(0.95f, 0.45f, 0.92f), 2.8f);
+            PKC_UI.ThrowText(lucky.Position.ToVector3Shifted(), map, "★ 宝可梦病毒觉醒!", new Color(0.95f, 0.45f, 0.92f), 2.8f);
             base.SendStandardLetter(
-                "极其罕见的惊喜：宝可梦病毒（Pokérus）！",
-                string.Format("你的伙伴【{0}】身上觉醒了万中无一的良性「宝可梦病毒」！携带此状态的宝可梦战斗所获努力值（EV）直接翻倍，且在营地近距离相处时还会逐渐传染给其他宝可梦伙伴。",
-                    lucky.LabelShortCap),
+                PKC_L10n.Display("极其罕见的惊喜：宝可梦病毒（Pokérus）！"),
+                PKC_L10n.Display(string.Format("你的伙伴【{0}】身上觉醒了万中无一的良性「宝可梦病毒」！携带此状态的宝可梦战斗所获努力值（EV）直接翻倍，且在营地近距离相处时还会逐渐传染给其他宝可梦伙伴。",
+                    lucky.LabelShortCap)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 lucky
@@ -690,9 +690,9 @@ namespace RimPoke
             }
 
             base.SendStandardLetter(
-                string.Format("受伤求援：{0} 加入营地", refuge.LabelShortCap),
-                string.Format("一只身上带着擦伤却眼神坚定的【{0}】逃进你的边缘营地寻求庇护，并主动亲近训练家成为了新伙伴！快为它处理伤口吧。{1}",
-                    refuge.LabelShortCap, pursuerText),
+                PKC_L10n.Display(string.Format("受伤求援：{0} 加入营地", refuge.LabelShortCap)),
+                PKC_L10n.Display(string.Format("一只身上带着擦伤却眼神坚定的【{0}】逃进你的边缘营地寻求庇护，并主动亲近训练家成为了新伙伴！快为它处理伤口吧。{1}",
+                    refuge.LabelShortCap, pursuerText)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 refuge

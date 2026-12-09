@@ -544,7 +544,7 @@ namespace RimPoke
             if (!string.IsNullOrEmpty(statusBlock))
             {
                 if (p.Spawned && p.Map != null)
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, statusBlock, new Color(0.92f, 0.90f, 0.55f), 2.0f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, statusBlock, new Color(0.92f, 0.90f, 0.55f), 2.0f);
                 return;
             }
             bool ignoreDefStatus = PokemonTraitRuntime.IsMoldBreaker(atkAbCheck);
@@ -565,7 +565,7 @@ namespace RimPoke
                 }
                 if (p.Spawned && p.Map != null)
                 {
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "唱反调·逆转强化!", new Color(0.95f, 0.65f, 1.0f), 2.1f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "唱反调·逆转强化!", new Color(0.95f, 0.65f, 1.0f), 2.1f);
                 }
                 return;
             }
@@ -574,7 +574,7 @@ namespace RimPoke
             {
                 if (!string.IsNullOrEmpty(blockReason) && p.Spawned && p.Map != null)
                 {
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, blockReason, new Color(0.92f, 0.90f, 0.55f), 2.0f);
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, blockReason, new Color(0.92f, 0.90f, 0.55f), 2.0f);
                 }
                 return;
             }
@@ -616,7 +616,7 @@ namespace RimPoke
                 }
                 if (p.Spawned && p.Map != null)
                 {
-                    MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map,
+                    PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map,
                         targetAb == "不服输" ? "不服输·斗志爆发!" : "好胜·特攻爆发!",
                         new Color(1.0f, 0.58f, 0.35f), 2.1f);
                 }
@@ -1133,7 +1133,7 @@ namespace RimPoke
                 float empAmt = Mathf.Clamp(power * 0.25f, 4f, 18f);
                 DamageInfo empDinfo = new DamageInfo(DamageDefOf.EMP, empAmt, 0f, -1f, attacker, null, null, DamageInfo.SourceCategory.ThingOrUnknown, targetPawn, false, false, QualityCategory.Normal, false, false);
                 targetPawn.TakeDamage(empDinfo);
-                MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "电弧EMP·克制机械!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
+                PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "电弧EMP·克制机械!", new Color(0.55f, 0.92f, 1.0f), 2.1f);
             }
             if ((moveType == "火" || moveType == "飞行" || moveType == "岩石")
                 && targetPawn != null && !targetPawn.Dead
@@ -1153,7 +1153,7 @@ namespace RimPoke
                     {
                         targetPawn.health.AddHediff(HediffMaker.MakeHediff(PokemonDefOf.PKC_ElementBurn, targetPawn, null), null, null, null);
                     }
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "烈焰焚虫·克制虫族!", new Color(1.0f, 0.56f, 0.26f), 2.1f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "烈焰焚虫·克制虫族!", new Color(1.0f, 0.56f, 0.26f), 2.1f);
                 }
             }
             if (moveType == "火" || moveType == "飞行" || moveType == "岩石")
@@ -1178,7 +1178,7 @@ namespace RimPoke
                                     Thing jelly = ThingMaker.MakeThing(jellyDef, null);
                                     jelly.stackCount = Rand.RangeInclusive(6, 12);
                                     GenPlace.TryPlaceThing(jelly, hc, map, ThingPlaceMode.Near);
-                                    MoteMaker.ThrowText(hc.ToVector3Shifted(), map, "清剿虫巢·额外虫胶!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
+                                    PKC_UI.ThrowText(hc.ToVector3Shifted(), map, "清剿虫巢·额外虫胶!", new Color(0.98f, 0.85f, 0.35f), 2.3f);
                                 }
                             }
                         }
@@ -1214,7 +1214,7 @@ namespace RimPoke
                 if (extCount > 0)
                 {
                     FleckMaker.ThrowMetaPuff(pos.ToVector3Shifted(), map);
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "元素扑灭火焰!", new Color(0.45f, 0.85f, 1.0f), 2.0f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "元素扑灭火焰!", new Color(0.45f, 0.85f, 1.0f), 2.0f);
                 }
             }
             if (moveType == "火" && RimPokeMod.Settings.allowFireMoveIgnition)
@@ -1284,7 +1284,7 @@ namespace RimPoke
             {
                 if (map != null && pos.InBounds(map))
                 {
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·未命中!", new Color(0.80f, 0.80f, 0.85f), 2.1f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·未命中!", new Color(0.80f, 0.80f, 0.85f), 2.1f);
                 }
                 base.Impact(hitThing, blockedByShield);
                 return;
@@ -1297,7 +1297,7 @@ namespace RimPoke
                 if (evasion.Length > 0)
                 {
                     if (map != null && pos.InBounds(map))
-                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, evasion + "·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
+                        PKC_UI.ThrowText(pos.ToVector3Shifted(), map, evasion + "·闪避!", new Color(0.82f, 0.94f, 1.0f), 2.1f);
                     base.Impact(hitThing, blockedByShield);
                     return;
                 }
@@ -1321,7 +1321,7 @@ namespace RimPoke
                 if (map != null && pos.InBounds(map))
                 {
                     PokemonTypeChart.SpawnElementalImpactEffects(map, pos, info);
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·" + note + "!", info.textColor, 2.3f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·" + note + "!", info.textColor, 2.3f);
                 }
                 base.Impact(hitThing, blockedByShield);
                 return;
@@ -1360,7 +1360,7 @@ namespace RimPoke
                     }
                     if (map != null && pos.InBounds(map))
                     {
-                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "点到为止·安全击晕!", new Color(0.95f, 0.90f, 0.45f), 2.3f);
+                        PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "点到为止·安全击晕!", new Color(0.95f, 0.90f, 0.45f), 2.3f);
                     }
                 }
                 else
@@ -1394,7 +1394,7 @@ namespace RimPoke
                     CompAbilityEffect_PokemonMove.ClearPositiveBuffsOnly(targetPawn);
                     if (map != null && pos.InBounds(map))
                     {
-                        MoteMaker.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·清除增益!", info.textColor, 2.0f);
+                        PKC_UI.ThrowText(pos.ToVector3Shifted(), map, shownMoveName + "·清除增益!", info.textColor, 2.0f);
                     }
                 }
                 if (string.Equals(this.overrideAbilityDefName, "PKC_Ab_RapidSpin", StringComparison.Ordinal)
@@ -1431,7 +1431,7 @@ namespace RimPoke
                     }
                     if (clearedHz > 0 && attacker.Position.InBounds(map))
                     {
-                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), map, "高速旋转·清障脱困!", new Color(0.75f, 0.95f, 1.0f), 2.0f);
+                        PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), map, "高速旋转·清障脱困!", new Color(0.75f, 0.95f, 1.0f), 2.0f);
                     }
                 }
             }
@@ -1450,7 +1450,7 @@ namespace RimPoke
                 ApplyStatusByDefNameStatic(targetPawn, "PKC_SpAtkUp");
                 if (map != null && pos.InBounds(map))
                 {
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, "弱点保险爆发!", new Color(1.0f, 0.45f, 0.35f), 2.4f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, "弱点保险爆发!", new Color(1.0f, 0.45f, 0.35f), 2.4f);
                 }
             }
             if (hitSummary.TargetEffectHits > 0 && atkComp != null && targetPawn != null && !targetPawn.Dead && !targetPawn.Downed)
@@ -1477,7 +1477,7 @@ namespace RimPoke
                     attacker.TakeDamage(oozeDmg);
                     if (attacker.Spawned && attacker.Map != null)
                     {
-                        MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "污泥浆·反噬吸血!", new Color(0.75f, 0.35f, 0.85f), 2.1f);
+                        PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "污泥浆·反噬吸血!", new Color(0.75f, 0.35f, 0.85f), 2.1f);
                     }
                 }
                 else
@@ -1560,7 +1560,7 @@ namespace RimPoke
                     Thing silver = ThingMaker.MakeThing(ThingDefOf.Silver, null);
                     silver.stackCount = coins;
                     GenPlace.TryPlaceThing(silver, pos, map, ThingPlaceMode.Near, null, null, default(Rot4));
-                    MoteMaker.ThrowText(pos.ToVector3Shifted(), map, string.Format("聚宝功·掉落白银×{0}!", coins), new Color(1.0f, 0.92f, 0.40f), 2.3f);
+                    PKC_UI.ThrowText(pos.ToVector3Shifted(), map, string.Format("聚宝功·掉落白银×{0}!", coins), new Color(1.0f, 0.92f, 0.40f), 2.3f);
                 }
             }
 
@@ -1586,7 +1586,7 @@ namespace RimPoke
                 if (effectiveness >= 1.9f) tag += "·效果绝佳!";
                 else if (effectiveness <= 0.01f) tag += "·没有效果";
                 else if (effectiveness <= 0.55f) tag += "·效果微弱";
-                MoteMaker.ThrowText(pos.ToVector3Shifted(), map, tag, info.textColor, 2.2f);
+                PKC_UI.ThrowText(pos.ToVector3Shifted(), map, tag, info.textColor, 2.2f);
             }
 
             if (atkComp != null && attacker != null && !attacker.Dead)
@@ -1622,7 +1622,7 @@ namespace RimPoke
                         ApplyStatusByDefNameStatic(attacker, boostDef);
                         if (attacker.Spawned && attacker.Map != null)
                         {
-                            MoteMaker.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "异兽提升!", new Color(0.85f, 0.55f, 1.0f), 2.1f);
+                            PKC_UI.ThrowText(attacker.Position.ToVector3Shifted(), attacker.Map, "异兽提升!", new Color(0.85f, 0.55f, 1.0f), 2.1f);
                         }
                     }
                     atkComp.TryAutoAwakenBattleBondOnKill(attacker);

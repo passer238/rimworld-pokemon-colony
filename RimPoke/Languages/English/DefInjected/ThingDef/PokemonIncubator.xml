@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_PokemonIncubator.label>Pokémon Egg Incubator</PKC_PokemonIncubator.label>
+  <PKC_PokemonIncubator.description>After being powered on, it will continuously keep the Pokémon eggs within 8 blocks warm, and additionally advance the hatching progress every 250 ticks. Suitable for use with nursery houses.</PKC_PokemonIncubator.description>
+</LanguageData>

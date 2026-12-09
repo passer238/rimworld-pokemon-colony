@@ -27,14 +27,14 @@ namespace RimPoke
             Color oldColor = GUI.color;
             Text.Font = font;
             GUI.color = textColor.HasValue ? textColor.Value : new Color(0.62f, 0.86f, 1.0f);
-            Widgets.Label(rect, text);
+            PKC_UI.Label(rect, text);
             GUI.color = oldColor;
             Text.Font = oldFont;
 
             string tip = string.IsNullOrEmpty(tooltip)
                 ? string.Format("点击查看【{0}】的宝可梦信息页面", pawn.LabelShortCap)
                 : tooltip;
-            TooltipHandler.TipRegion(rect, tip);
+            PKC_UI.TipRegion(rect, tip);
 
             if (Widgets.ButtonInvisible(rect, false))
             {

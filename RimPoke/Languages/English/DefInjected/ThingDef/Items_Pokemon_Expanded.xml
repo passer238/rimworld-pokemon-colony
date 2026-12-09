@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_HeavyDutyBoots.label>Heavy Duty Boots</PKC_HeavyDutyBoots.label>
+  <PKC_HeavyDutyBoots.description>Special anti-slip insulated thick-soled boots! While being carried, it is completely immune to the trampling damage and deceleration poison of all field traps such as &quot;Invisible Rock&quot;, &quot;Sa Ling&quot;, &quot;Poison Ling&quot; and &quot;Sticky Web&quot;.</PKC_HeavyDutyBoots.description>
+  <PKC_RockyHelmet.label>Convex helmet</PKC_RockyHelmet.label>
+  <PKC_RockyHelmet.description>A hard-shell armor covered with sharp rock barbs! When an enemy attacks you at close range, it will automatically reflect 11 points of shock damage to the attacker.</PKC_RockyHelmet.description>
+  <PKC_Eviolite.label>Evolution Stone</PKC_Eviolite.label>
+  <PKC_Eviolite.description>A mysterious pyroxene that contains unfinished evolutionary potential! When carried by a Pokémon that can still evolve, its Defense and Sp. Def both increase to 1.45 times!</PKC_Eviolite.description>
+  <PKC_AirBalloon.label>Balloon</PKC_AirBalloon.label>
+  <PKC_AirBalloon.description>A light balloon that uses buoyancy to levitate Pokémon off the ground! While it is not damaged, it is completely immune to ground-based moves and surface water chestnuts/poison chestnuts/sticky webs; after being hit and damaged, it will enter a short inflatable cooling period to recover.</PKC_AirBalloon.description>
+  <PKC_SafetyGoggles.label>Dust goggles</PKC_SafetyGoggles.label>
+  <PKC_SafetyGoggles.description>Fully enclosed industrial filter goggles! While being carried, it is immune to the erosion of poisonous dust storms, and is immune to &quot;hypnotic powder/spore powder&quot; dust abnormal conditions.</PKC_SafetyGoggles.description>
+  <PKC_WeaknessPolicy.label>Vulnerability insurance</PKC_WeaknessPolicy.label>
+  <PKC_WeaknessPolicy.description>The core single-frame jewelry that can counterattack in adversity! When a Pokémon is hit by a move with the attribute &quot;Excellent Effect&quot;, it will immediately burst into sword dance with Attack and Sp. Atk double enhancement (with a 2-hour trigger cooldown).</PKC_WeaknessPolicy.description>
+  <PKC_ExpertBelt.label>Master belt</PKC_ExpertBelt.label>
+  <PKC_ExpertBelt.description>The black training belt worn by the fighting master! When casting an attribute move with &quot;Excellent Effect (Restraint)&quot;, the final damage will be increased by an additional ×1.25.</PKC_ExpertBelt.description>
+  <PKC_ShellBell.label>Shell Bell</PKC_ShellBell.label>
+  <PKC_ShellBell.description>Ocean shell bells that reverberate healing sounds! After each attack hits and causes damage, 22% of the damage value is automatically extracted to heal the wound (2~18 points).</PKC_ShellBell.description>
+  <PKC_BlackSludge.label>Black Sludge</PKC_BlackSludge.label>
+  <PKC_BlackSludge.description>An exclusive restoration artifact for the poisonous system! When carried by a poison-type Pokémon, it can efficiently heal 7 points of damage every 250 ticks; if it is carried by a non-poison-type Pokémon by mistake, it will suffer a slight loss of health.</PKC_BlackSludge.description>
+  <PKC_WideLens.label>Wide angle lens</PKC_WideLens.label>
+  <PKC_WideLens.description>High-magnification precision aiming optical lens! During the period of carrying, the final stability and power of all active attack moves are increased by ×1.10, making long-distance strikes more accurate.</PKC_WideLens.description>
+  <PKC_ScopeLens.label>Focus lens</PKC_ScopeLens.label>
+  <PKC_ScopeLens.description>A special optical sight that can discern the key points of weakness! During the period of carrying, the critical hit rate of all attack moves will be greatly increased by 18%, which is perfect for critical strike configurations such as snipers.</PKC_ScopeLens.description>
+  <PKC_KingsRock.label>Proof of the King</PKC_KingsRock.label>
+  <PKC_KingsRock.description>The dual-purpose holy crown that combines evolution treasures with fear in battle! When carried, there is a 15% chance of making the enemy cower when attacking; it can also cause Slowpoke to evolve into Slow King, and Mosquito King to evolve into Mosquito King.</PKC_KingsRock.description>
+  <PKC_FlameOrb.label>Fire Orb</PKC_FlameOrb.label>
+  <PKC_FlameOrb.description>When entering a battle, it will automatically ignite the scorching thermal energy orb for the wearer! Specially built for the characteristics of &quot;Perseverance&quot;, &quot;Magical Scales&quot; and &quot;Heat Resistance&quot; to counter abnormality, it can exert 1.40×Perseverance output burst.</PKC_FlameOrb.description>
+  <PKC_ToxicOrb.label>Poison Orb</PKC_ToxicOrb.label>
+  <PKC_ToxicOrb.description>When entering a battle, it automatically mounts a purple poison core that can control mild toxins! Combined with the &quot;Poison Healing&quot; feature, it can automatically restore 9 powerful blood points every 250 ticks and be immune to deterioration; it can also be used to increase damage with &quot;Perseverance&quot;.</PKC_ToxicOrb.description>
+  <PKC_MetronomeItem.label>Metronome</PKC_MetronomeItem.label>
+  <PKC_MetronomeItem.description>A battle metronome that resonates with the rhythm of consecutive attacks! When the same move is used repeatedly, the power of each hit stacks up to +12% (up to a maximum of +60%).</PKC_MetronomeItem.description>
+  <PKC_LightClay.label>Light Clay</PKC_LightClay.label>
+  <PKC_LightClay.description>Rare fluorescent clay that amplifies the protective force fields of &quot;Reflective Wall&quot;, &quot;Light Wall&quot; and &quot;Aurora Curtain&quot;! During the period of carrying, the damage reduction ability of the camp defense wall and light wall is greatly enhanced by another 10%.</PKC_LightClay.description>
+  <PKC_HeatRock.label>Hot rock</PKC_HeatRock.label>
+  <PKC_HeatRock.description>A blazing red volcanic stone that resonates with the power of the clear sun! When using fire attribute moves in clear daylight, the power will be increased by an additional ×1.15.</PKC_HeatRock.description>
+  <PKC_DampRock.label>Wet rock</PKC_DampRock.label>
+  <PKC_DampRock.description>Sky-blue water rocks that collect rainstorm Damp! When using water-type moves in rainy, snowy, or humid weather, the power will be increased by an additional ×1.15.</PKC_DampRock.description>
+  <PKC_IcyRock.label>Icy Rock</PKC_IcyRock.label>
+  <PKC_IcyRock.description>The crystal blue ice rock exudes the atmosphere of extreme cold and blizzard! When using ice attribute moves in snowy or cold weather, the power will be increased by an additional ×1.15.</PKC_IcyRock.description>
+  <PKC_SmoothRock.label>Smooth Rock</PKC_SmoothRock.label>
+  <PKC_SmoothRock.description>A sand gold rock block that contains the essence of the sandstorm vortex! When using rock/ground/steel attribute moves in windy and gravelly weather, the power will be increased by an additional ×1.15.</PKC_SmoothRock.description>
+  <PKC_LightBall.label>Electric ball</PKC_LightBall.label>
+  <PKC_LightBall.description>A super exclusive electric ball specially created for [Pikachu]! When Pikachu is carried, both Attack and Sp. Atk soar to 1.85 times, and the power of electric light rivals that of a fantasy beast!</PKC_LightBall.description>
+  <PKC_SoulDew.label>Soul Dew</PKC_SoulDew.label>
+  <PKC_SoulDew.description>The legendary crystal tears that contain infinite water veins! When carrying [Latias] or [Latios], the damage of Psychic/dragon-type moves ×1.35 and the Sp. Def ×1.25.</PKC_SoulDew.description>
+  <PKC_ThickClub.label>Thick bones</PKC_ThickClub.label>
+  <PKC_ThickClub.description>A heavy bone rod specially forged for [Caracalla/Gala Gala]! When carried, the Attack power increases to 1.80 times!</PKC_ThickClub.description>
+  <PKC_RustedRelic.label>Decayed Sword and Shield</PKC_RustedRelic.label>
+  <PKC_RustedRelic.description>The crystallization of the ancient weapons of Galar heroes Cang Xiang and Zangmarant! [Cang Xiang] Attack ×1.45 when carried; [Zangmarant] Double Defense ×1.45 when carried, and both steel skills are enhanced by ×1.25!</PKC_RustedRelic.description>
+  <PKC_OriginOrb.label>Time reversal orb</PKC_OriginOrb.label>
+  <PKC_OriginOrb.description>Integrating the power of the three jewels of diamond, white jade and platinum! [Dialga / Palkia / Giratina] When carried, both defenses are ×1.15, and the damage of this type of dragon/steel/water/ghost moves is ×1.35!</PKC_OriginOrb.description>
+  <PKC_SilkScarf.label>Silk scarf</PKC_SilkScarf.label>
+  <PKC_SilkScarf.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [normal] attribute moves will be increased by an additional ×1.25.</PKC_SilkScarf.description>
+  <PKC_NeverMeltIce.label>Never Melt Ice</PKC_NeverMeltIce.label>
+  <PKC_NeverMeltIce.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Ice] attribute moves will be increased by an additional ×1.25.</PKC_NeverMeltIce.description>
+  <PKC_BlackBelt.label>Black belt</PKC_BlackBelt.label>
+  <PKC_BlackBelt.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Fighting] attribute moves will be increased by an additional ×1.25.</PKC_BlackBelt.description>
+  <PKC_PoisonBarb.label>Poison needle</PKC_PoisonBarb.label>
+  <PKC_PoisonBarb.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Poison] attribute moves will be increased by an additional ×1.25.</PKC_PoisonBarb.description>
+  <PKC_SoftSand.label>Soft sand</PKC_SoftSand.label>
+  <PKC_SoftSand.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Ground] attribute moves will be increased by an additional ×1.25.</PKC_SoftSand.description>
+  <PKC_SharpBeak.label>Sharp beak</PKC_SharpBeak.label>
+  <PKC_SharpBeak.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Flying] attribute moves will be increased by an additional ×1.25</PKC_SharpBeak.description>
+  <PKC_TwistedSpoon.label>Curved spoon</PKC_TwistedSpoon.label>
+  <PKC_TwistedSpoon.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [superpower] attribute moves will be increased by an additional ×1.25</PKC_TwistedSpoon.description>
+  <PKC_SilverPowder.label>Silver powder</PKC_SilverPowder.label>
+  <PKC_SilverPowder.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Bug] attribute moves will be increased by an additional ×1.25.</PKC_SilverPowder.description>
+  <PKC_HardStone.label>Hard stone</PKC_HardStone.label>
+  <PKC_HardStone.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Rock] attribute moves will be increased by an additional ×1.25.</PKC_HardStone.description>
+  <PKC_SpellTag.label>Spell Talisman</PKC_SpellTag.label>
+  <PKC_SpellTag.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Ghost] attribute moves will be increased by an additional ×1.25.</PKC_SpellTag.description>
+  <PKC_DragonFang.label>Dragon's Teeth</PKC_DragonFang.label>
+  <PKC_DragonFang.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Dragon] attribute moves will be increased by an additional ×1.25</PKC_DragonFang.description>
+  <PKC_BlackGlasses.label>Black glasses</PKC_BlackGlasses.label>
+  <PKC_BlackGlasses.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Dark] attribute moves will be increased by an additional ×1.25.</PKC_BlackGlasses.description>
+  <PKC_MetalCoat.label>Metal film</PKC_MetalCoat.label>
+  <PKC_MetalCoat.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Steel] attribute moves will be increased by an additional ×1.25; it can also be used as an evolution treasure to evolve the Flying Mantis into the Giant Pincer Mantis, and the Big Rock Snake into the Big Steel Snake!</PKC_MetalCoat.description>
+  <PKC_FairyFeather.label>Fairy Feather</PKC_FairyFeather.label>
+  <PKC_FairyFeather.description>Classic single-cell attribute enhancement secret treasure! While the Pokémon is being carried, the power of all [Fairy] attribute moves will be increased by an additional ×1.25.</PKC_FairyFeather.description>
+  <PKC_LuxuryBall.label>Luxury ball</PKC_LuxuryBall.label>
+  <PKC_LuxuryBall.description>A luxurious obsidian ball decorated with gorgeous gold patterns! The initial affection of the Pokémon tamed by it is greatly increased, and all subsequent affection growth is permanently accelerated by 1.8 times!</PKC_LuxuryBall.description>
+  <PKC_HeavyBall.label>Heavy Ball</PKC_HeavyBall.label>
+  <PKC_HeavyBall.description>Capture ball made of heavy cast iron! The capture rate is significantly increased (up to 2.5 times) when targeting behemoths such as those with high blood volume, final evolution stages, overlords or mythical beasts!</PKC_HeavyBall.description>
+  <PKC_DiveBall.label>Diving ball</PKC_DiveBall.label>
+  <PKC_DiveBall.description>An ocean capsule specially designed for waterside and rainy nights! When facing water Pokémon, wading targets, or rainy days, the capture success rate soars to 2.4 times!</PKC_DiveBall.description>
+  <PKC_FastBall.label>Fast Ball</PKC_FastBall.label>
+  <PKC_FastBall.description>A lightning-type Poké Ball specialized in intercepting agile prey! When facing high-speed Pokémon with a base speed Base Stat Total ≥ 95, the capture multiplier is increased to 2.5 times!</PKC_FastBall.description>
+  <PKC_MoonBall.label>Moon Ball</PKC_MoonBall.label>
+  <PKC_MoonBall.description>Release Silverglow at night or when encountering Moonlight-blooded Pokémon! The capture multiplier is up to 2.5x when facing wild targets that are active at night, evolutionary lines, or moonstone related genealogies!</PKC_MoonBall.description>
+  <PKC_LoveBall.label>Love Ball</PKC_LoveBall.label>
+  <PKC_LoveBall.description>A mating ball filled with pink hearts! As long as you are in battle or there is a Pokémon of the opposite sex of the same species nearby, the capture rate increases to 2.8 times!</PKC_LoveBall.description>
+  <PKC_DreamBall.label>Dream ball</PKC_DreamBall.label>
+  <PKC_DreamBall.description>The dreamy pink ball connecting the dream slit! When the target falls into any sleep state (hypnosis/sleep), the capture multiplier increases to 3.0 times!</PKC_DreamBall.description>
+  <PKC_BeastBall.label>Ultimate ball</PKC_BeastBall.label>
+  <PKC_BeastBall.description>The ultimate capsule developed by the Aether Foundation to capture alien threats! It has an exclusive high multiplier of up to 3.2x for [Ultra Beast/Paradox Pokémon] (only 0.9x for regular Pokémon).</PKC_BeastBall.description>
+  <PKC_HPUp.label>HP Booster</PKC_HPUp.label>
+  <PKC_HPUp.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to the Pokémon's [Life (HP)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_HPUp.description>
+  <PKC_Protein.label>Attack enhancer</PKC_Protein.label>
+  <PKC_Protein.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to Pokémon's [Attack (Atk)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_Protein.description>
+  <PKC_Iron.label>Defense enhancer</PKC_Iron.label>
+  <PKC_Iron.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to the Pokémon's [Defense (Def)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_Iron.description>
+  <PKC_Calcium.label>Sp. Atk enhancer</PKC_Calcium.label>
+  <PKC_Calcium.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to Pokémon's [Sp. Atk (SpA)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_Calcium.description>
+  <PKC_Zinc.label>Sp. Def enhancer</PKC_Zinc.label>
+  <PKC_Zinc.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to the Pokémon's [Sp. Def (SpD)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_Zinc.description>
+  <PKC_Carbos.label>Speed enhancer</PKC_Carbos.label>
+  <PKC_Carbos.description>Official high-purity EV nutritional supplement! After use, it directly adds +10 EV (EV) to the Pokémon's [Agility Speed ​​(Spe)], subject to the upper limit of 252 per item / 510 in total, and improves affection.</PKC_Carbos.description>
+  <PKC_AbilityCapsule.label>Feature capsule</PKC_AbilityCapsule.label>
+  <PKC_AbilityCapsule.description>Red and blue two-color bio-regulatory capsules! If a Pokémon has dual normal abilities and is currently in regular ability, it can freely switch between its official first and second abilities immediately after use!</PKC_AbilityCapsule.description>
+  <PKC_ExpCandyS.label>Experience Candy S</PKC_ExpCandyS.label>
+  <PKC_ExpCandyS.description>Highly formulated crystallized experience candy! Feeding your own Pokémon can immediately inject +120 combat experience points, effectively achieving accurate level breeding and evolution.</PKC_ExpCandyS.description>
+  <PKC_ExpCandyM.label>Experience Candy M</PKC_ExpCandyM.label>
+  <PKC_ExpCandyM.description>Highly formulated crystallized experience candy! Feeding your own Pokémon can instantly inject +380 combat experience points, effectively achieving accurate level breeding and evolution.</PKC_ExpCandyM.description>
+  <PKC_ExpCandyL.label>Experience Candy L</PKC_ExpCandyL.label>
+  <PKC_ExpCandyL.description>Highly formulated crystallized experience candy! Feeding your own Pokémon can instantly inject +950 combat experience points, effectively achieving accurate level breeding and evolution.</PKC_ExpCandyL.description>
+  <PKC_ExpCandyXL.label>Experience Candy XL</PKC_ExpCandyXL.label>
+  <PKC_ExpCandyXL.description>Highly formulated crystallized experience candy! Feeding your own Pokémon can immediately inject +2400 points of actual combat experience points, effectively achieving accurate level breeding and evolution.</PKC_ExpCandyXL.description>
+  <PKC_MaxElixir.label>PP complete supplement</PKC_MaxElixir.label>
+  <PKC_MaxElixir.description>Purple-gold powerful spiritual drink! After using it on your own Pokémon, it immediately refreshes the cooldown of all moves, fills the energy rest gauge, and heals 20 points of injuries!</PKC_MaxElixir.description>
+  <PKC_Antidote.label>Antidote</PKC_Antidote.label>
+  <PKC_Antidote.description>A portable spray that specifically decomposes nerve and blood toxins! Immediately remove toxin deposits and highly toxic conditions after use, and slightly restore HP.</PKC_Antidote.description>
+  <PKC_ParalyzeHeal.label>Antianaesthetic</PKC_ParalyzeHeal.label>
+  <PKC_ParalyzeHeal.description>Quickly relieve nerve stiffness caused by high voltage current! Release paralysis immediately after use.</PKC_ParalyzeHeal.description>
+  <PKC_BurnHeal.label>Burn medicine</PKC_BurnHeal.label>
+  <PKC_BurnHeal.description>A cooling and soothing topical spray for fire pain! Immediately extinguishes elemental burns after use and gently heals the affected area.</PKC_BurnHeal.description>
+  <PKC_FullHeal.label>Panacea</PKC_FullHeal.label>
+  <PKC_FullHeal.description>The Pokémon League standard universal antidote to abnormalities! Completely cure paralysis, lethargy, poison, burn, freeze, Taunt and song of death with one click.</PKC_FullHeal.description>
+  <PKC_RawstBerry.label>Rawst Berry</PKC_RawstBerry.label>
+  <PKC_RawstBerry.description>Green Berry that is refreshing and antipyretic! If you are burned while carrying it, it will be swallowed automatically to relieve the burn state. You can also equip it directly at any time.</PKC_RawstBerry.description>
+  <PKC_AspearBerry.label>Aspear Berry</PKC_AspearBerry.label>
+  <PKC_AspearBerry.description>Sweet and sour golden fruit with a warm melting effect! If it falls into extreme cold while being carried, it will be swallowed automatically to break the ice.</PKC_AspearBerry.description>
+  <PKC_YacheBerry.label>Yatuo Guo</PKC_YacheBerry.label>
+  <PKC_YacheBerry.description>Ice nemesis resistant Berry! If you are hit by a [very effective ice attribute] move while carrying it, it will be automatically swallowed and the damage of the hit will be halved (one-time)!</PKC_YacheBerry.description>
+  <PKC_ShucaBerry.label>Shuca Berry</PKC_ShucaBerry.label>
+  <PKC_ShucaBerry.description>Ground nemesis resistant Berry! If you are hit by a [ground attribute] move with excellent effect while carrying it, it will be automatically swallowed and the damage of the hit will be directly halved (one-time)!</PKC_ShucaBerry.description>
+  <PKC_RoseliBerry.label>Roseli Berry</PKC_RoseliBerry.label>
+  <PKC_RoseliBerry.description>Fairy Bane Resistance Berry! If you are hit by an [Elf attribute with excellent effect] move while carrying it, it will be automatically swallowed and the damage of the hit will be directly halved (one-time)!</PKC_RoseliBerry.description>
+  <PKC_ChopleBerry.label>Lotus fruit</PKC_ChopleBerry.label>
+  <PKC_ChopleBerry.description>Fighting nemesis resistance Berry! If you are hit by an [Excellent Fighting Attribute] move while carrying it, it will be automatically swallowed and the damage of the hit will be halved (one-time)!</PKC_ChopleBerry.description>
+  <PKC_LiechiBerry.label>Liechi Berry</PKC_LiechiBerry.label>
+  <PKC_LiechiBerry.description>The miracle of crisis reversal! When the wearer's health drops below 35%, it will be automatically devoured, instantly triggering triple enhancements of Attack, Sp. Atk, and speed (one-time)!</PKC_LiechiBerry.description>
+  <PKC_SacredAsh.label>Holy ash</PKC_SacredAsh.label>
+  <PKC_SacredAsh.description>The ultimate secret treasure condensed by the Phoenix King's rainbow light! After activation and use, it will immediately rescue all the dying/comatose Pokémon of your own on the whole map, clear all abnormalities and fully heal all injuries!</PKC_SacredAsh.description>
+  <PKC_MaxRepel.label>Gold spray</PKC_MaxRepel.label>
+  <PKC_MaxRepel.description>A long-lasting fragrance spray that repels weak wild Pokémon! It lasts for 12 hours after activation to keep wild Pokémon below level 25 that are close to your camp to stay docile and away (does not drive away overlords or tamed targets).</PKC_MaxRepel.description>
+  <PKC_HelixFossil.label>Fossilized shells</PKC_HelixFossil.label>
+  <PKC_HelixFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Ammonite Beast] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 full points of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_HelixFossil.description>
+  <PKC_DomeFossil.label>Fossilized carapace</PKC_DomeFossil.label>
+  <PKC_DomeFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [fossil helmet] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_DomeFossil.description>
+  <PKC_OldAmber.label>Old Amber</PKC_OldAmber.label>
+  <PKC_OldAmber.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Fossil Pterosaur] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_OldAmber.description>
+  <PKC_RootFossil.label>Root fossil</PKC_RootFossil.label>
+  <PKC_RootFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Tentacle Lily] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_RootFossil.description>
+  <PKC_ClawFossil.label>Claw Fossil</PKC_ClawFossil.label>
+  <PKC_ClawFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Ancient Feather Bug] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_ClawFossil.description>
+  <PKC_SkullFossil.label>Skull fossil</PKC_SkullFossil.label>
+  <PKC_SkullFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear in the camp and join the team directly (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_SkullFossil.description>
+  <PKC_ArmorFossil.label>Armor Fossil</PKC_ArmorFossil.label>
+  <PKC_ArmorFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear in the camp and join the team directly (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_ArmorFossil.description>
+  <PKC_PlumeFossil.label>Plume Fossil</PKC_PlumeFossil.label>
+  <PKC_PlumeFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Ancestor Bird] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_PlumeFossil.description>
+  <PKC_JawFossil.label>Jaw fossil</PKC_JawFossil.label>
+  <PKC_JawFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Baby Tyrannosaurus] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_JawFossil.description>
+  <PKC_SailFossil.label>Fin Fossil</PKC_SailFossil.label>
+  <PKC_SailFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can activate the resurrection sequence to reappear the ancient [Ice and Snow Dragon] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 full points of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_SailFossil.description>
+  <PKC_GalarFossil.label>Galar Composite Fossil</PKC_GalarFossil.label>
+  <PKC_GalarFossil.description>Rare fossils that bury the genes of ancient Pokémon! The colonist can start the resurrection sequence to reappear the ancient [Thunderbird/Thunderbird Sea Beast/Branchial Ichthyosaurus (randomly)] in the camp and directly join the team (if the map has a built-in recovery machine/workshop/computer box, it will be born with Lv.15 and 3 items with a full score of 31 individual values!). Obtained through mining, expedition dispatch, or caravans.</PKC_GalarFossil.description>
+  <PKC_Protector.label>Protective gear</PKC_Protector.label>
+  <PKC_Protector.description>Extremely hard orange and black heavy armor! Use it on the Diamond Rhinoceros to evolve into [Super Armored Rhinoceros].</PKC_Protector.description>
+  <PKC_Electirizer.label>Power amplifier</PKC_Electirizer.label>
+  <PKC_Electirizer.description>An energy storage box that stores high-energy capacitor groups inside! Use it on Electric Shock Beast to evolve into [Electric Shock Beast].</PKC_Electirizer.description>
+  <PKC_Magmarizer.label>Magmarizer</PKC_Magmarizer.label>
+  <PKC_Magmarizer.description>The core catalytic box that seals geothermal magma! Use it on Platypus to evolve into [Platypus].</PKC_Magmarizer.description>
+  <PKC_ReaperCloth.label>Cloth of the spirit world</PKC_ReaperCloth.label>
+  <PKC_ReaperCloth.description>An ancient wrapping wrapped in netherworldly phosphorous fire! Use it on the Wandering Night Spirit to evolve into [Dark Night Spirit].</PKC_ReaperCloth.description>
+  <PKC_RazorClaw.label>Sharp claw</PKC_RazorClaw.label>
+  <PKC_RazorClaw.description>The cold dual-purpose claws! During the period of carrying, the critical hit rate of all moves will be an additional +12%; using it on Xuan La can also trigger the evolution into [Ma Xuan La]!</PKC_RazorClaw.description>
+  <PKC_RazorFang.label>Sharp teeth</PKC_RazorFang.label>
+  <PKC_RazorFang.description>Jagged sharp dual-purpose fangs! While being carried, attacks have a 12% chance of making the enemy cower and stiffen; using it on Scorpion can also trigger evolution into [Scorpion King]!</PKC_RazorFang.description>
+  <PKC_PrismScale.label>Beautiful scales</PKC_PrismScale.label>
+  <PKC_PrismScale.description>Colorful fish scales that reflect iridescence! Use it on the Chou Chou Fish to make it bloom with peerless splendor and evolve into [Meinas]!</PKC_PrismScale.description>
+  <PKC_SweetApple.label>Sweet apple</PKC_SweetApple.label>
+  <PKC_SweetApple.description>The sweet and rosy core! Use it on fruit-gnawing insects to evolve into [Fengmi Dragon].</PKC_SweetApple.description>
+  <PKC_TartApple.label>Sour apple</PKC_TartApple.label>
+  <PKC_TartApple.description>Green and crisp fruit that is sour and chewy! Use it on fruit-gnawing insects to evolve into [Apple-Wrapped Dragon].</PKC_TartApple.description>
+  <PKC_SyrupyApple.label>Honey apple</PKC_SyrupyApple.label>
+  <PKC_SyrupyApple.description>Sweet fruits covered in golden amber syrup! It can make the fruit-gnawing bug evolve into the [honey-wrapped bug], or further catalyze the evolution of the honey-wrapped bug into the [honey-gathering snake].</PKC_SyrupyApple.description>
+  <PKC_AuspiciousArmor.label>Armor of Celebration</PKC_AuspiciousArmor.label>
+  <PKC_AuspiciousArmor.description>The ancient blazing red glory armor of Padia! Use it on Tan Xiaoshi to evolve into [Red Lotus Armor Rider].</PKC_AuspiciousArmor.description>
+  <PKC_MaliciousArmor.label>Armor of Spells</PKC_MaliciousArmor.label>
+  <PKC_MaliciousArmor.description>The battle soul armor haunted by the purple flames of resentment! Use it on Tan Xiaoshi to evolve into [Blue Flame Blade Demon].</PKC_MaliciousArmor.description>
+  <PKC_BlackAugurite.label>Black Augurite</PKC_BlackAugurite.label>
+  <PKC_BlackAugurite.description>Glassy luster obsidian sharp stone unearthed from the Xicui area! Use it on the Flying Mantis to evolve into the [Axe-Splitting Mantis].</PKC_BlackAugurite.description>
+  <PKC_PeatBlock.label>Peat blocks</PKC_PeatBlock.label>
+  <PKC_PeatBlock.description>Black mud rich in wetland minerals and moonlight aura! Use it on the Circle Bear to awaken the Xicui bloodline and evolve into [Yueyue Bear].</PKC_PeatBlock.description>
+</LanguageData>

@@ -45,7 +45,7 @@ namespace RimPoke
             }
             if (this.storedPawns.Count >= MaxCapacity)
             {
-                Messages.Message(string.Format("宝可梦电脑箱已达到 {0} 只存储上限！", MaxCapacity), this, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(string.Format("宝可梦电脑箱已达到 {0} 只存储上限！", MaxCapacity), this, MessageTypeDefOf.RejectInput, false);
                 return false;
             }
             if (p.Spawned)
@@ -105,7 +105,7 @@ namespace RimPoke
             string s = base.GetInspectString();
             string extra = string.Format("电脑箱已寄存宝可梦：{0} / {1} 只（寄存后零食耗、零帧率占用）",
                 this.storedPawns != null ? this.storedPawns.Count : 0, MaxCapacity);
-            return string.IsNullOrEmpty(s) ? extra : s + "\n" + extra;
+            return PKC_L10n.Display(string.IsNullOrEmpty(s) ? extra : s + "\n" + extra);
         }
 
         public override IEnumerable<Gizmo> GetGizmos()
@@ -122,12 +122,12 @@ namespace RimPoke
             bool powered = power == null || power.PowerOn;
 
             Command_Action openCmd = new Command_Action();
-            openCmd.defaultLabel = "打开宝可梦电脑箱";
-            openCmd.defaultDesc = "存取与管理营地所有己方宝可梦。寄存在电脑内的宝可梦不消耗口粮且随时可点击治愈！";
+            openCmd.defaultLabel = PKC_L10n.Display("打开宝可梦电脑箱");
+            openCmd.defaultDesc = PKC_L10n.Display("存取与管理营地所有己方宝可梦。寄存在电脑内的宝可梦不消耗口粮且随时可点击治愈！");
             openCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/PokedexIcon", false);
             if (!powered)
             {
-                openCmd.Disable("电脑终端需要接通电力才能访问储存盒。");
+                PKC_UI.Disable(openCmd, "电脑终端需要接通电力才能访问储存盒。");
             }
             openCmd.action = delegate
             {
@@ -140,12 +140,12 @@ namespace RimPoke
             yield return openCmd;
 
             Command_Action healCmd = new Command_Action();
-            healCmd.defaultLabel = "一键治愈箱内宝可梦";
-            healCmd.defaultDesc = "利用宝可梦电脑网络立刻满血恢复盒子里全部寄放伙伴的伤势、解除异常并刷新招式冷却。";
+            healCmd.defaultLabel = PKC_L10n.Display("一键治愈箱内宝可梦");
+            healCmd.defaultDesc = PKC_L10n.Display("利用宝可梦电脑网络立刻满血恢复盒子里全部寄放伙伴的伤势、解除异常并刷新招式冷却。");
             healCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/HealMachineIcon", false);
             if (!powered)
             {
-                healCmd.Disable("需要先接通电力。");
+                PKC_UI.Disable(healCmd, "需要先接通电力。");
             }
             healCmd.action = delegate
             {
@@ -155,13 +155,13 @@ namespace RimPoke
                     PokemonAudio.PlaySfx("HealJingle", this.Map, this.Position);
                     PokemonVfxHelper.SpawnShockwaveRing(this.Map, this.Position.ToVector3Shifted(), new Color(0.55f, 0.92f, 1.0f), 1.6f, 22);
                 }
-                Messages.Message(string.Format("电脑箱休养完成：共治愈 {0} 只寄存宝可梦！", n), this, MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("电脑箱休养完成：共治愈 {0} 只寄存宝可梦！", n), this, MessageTypeDefOf.PositiveEvent, false);
             };
             yield return healCmd;
 
             Command_Action workOverviewCmd = new Command_Action();
-            workOverviewCmd.defaultLabel = "营地分工表";
-            workOverviewCmd.defaultDesc = "打开全殖民地宝可梦 10 项原生分工总览表，批量调整每只宝可梦的工作开关、自动打工状态并查看活动区域限制与特性词条。";
+            workOverviewCmd.defaultLabel = PKC_L10n.Display("营地分工表");
+            workOverviewCmd.defaultDesc = PKC_L10n.Display("打开全殖民地宝可梦 10 项原生分工总览表，批量调整每只宝可梦的工作开关、自动打工状态并查看活动区域限制与特性词条。");
             workOverviewCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/WorkTableIcon", false);
             workOverviewCmd.action = delegate
             {
@@ -173,8 +173,8 @@ namespace RimPoke
             yield return workOverviewCmd;
 
             Command_Action expeditionCmd = new Command_Action();
-            expeditionCmd.defaultLabel = "跳转远征派遣";
-            expeditionCmd.defaultDesc = "快速打开当前地图「宝可梦远征派遣所」的调度界面，可从电脑箱内直接派遣待命宝可梦前往远征。";
+            expeditionCmd.defaultLabel = PKC_L10n.Display("跳转远征派遣");
+            expeditionCmd.defaultDesc = PKC_L10n.Display("快速打开当前地图「宝可梦远征派遣所」的调度界面，可从电脑箱内直接派遣待命宝可梦前往远征。");
             expeditionCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ExpeditionIcon", false);
             expeditionCmd.action = delegate
             {
@@ -197,14 +197,14 @@ namespace RimPoke
                 }
                 else
                 {
-                    Messages.Message("当前地图尚未建造「宝可梦远征派遣所」，请先在「宝可梦设施」建筑分类中建造。", this, MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前地图尚未建造「宝可梦远征派遣所」，请先在「宝可梦设施」建筑分类中建造。", this, MessageTypeDefOf.RejectInput, false);
                 }
             };
             yield return expeditionCmd;
 
             Command_Action squadCmd = new Command_Action();
-            squadCmd.defaultLabel = "宝可梦编队";
-            squadCmd.defaultDesc = "打开宝可梦编队面板：可创建多个编队，可将电脑箱与地图中的成员一键调出、收球或切换战斗姿态。";
+            squadCmd.defaultLabel = PKC_L10n.Display("宝可梦编队");
+            squadCmd.defaultDesc = PKC_L10n.Display("打开宝可梦编队面板：可创建多个编队，可将电脑箱与地图中的成员一键调出、收球或切换战斗姿态。");
             squadCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/SquadIcon", false);
             squadCmd.action = delegate
             {
@@ -241,13 +241,13 @@ namespace RimPoke
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width - 140f, 36f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width - 140f, 36f),
                 string.Format("正辉的宝可梦电脑终端（已存 {0} / {1}）", this.pc.storedPawns.Count, Building_PokemonPC.MaxCapacity));
             Text.Font = GameFont.Small;
 
             Rect searchRect = new Rect(inRect.x, inRect.y + 42f, 260f, 28f);
             this.searchFilter = Widgets.TextField(searchRect, this.searchFilter);
-            Widgets.Label(new Rect(inRect.x + 272f, inRect.y + 45f, 400f, 24f), "输入宝可梦名/属性/特性关键词过滤");
+            PKC_UI.Label(new Rect(inRect.x + 272f, inRect.y + 45f, 400f, 24f), "输入宝可梦名/属性/特性关键词过滤");
 
             float topY = inRect.y + 80f;
             float panelH = inRect.height - 135f;
@@ -257,7 +257,7 @@ namespace RimPoke
             Rect leftOuter = new Rect(inRect.x, topY, halfW, panelH);
             Widgets.DrawBoxSolid(leftOuter, new Color(0.11f, 0.13f, 0.18f, 0.92f));
             Widgets.DrawBox(leftOuter, 1);
-            Widgets.Label(new Rect(leftOuter.x + 10f, leftOuter.y + 8f, leftOuter.width - 20f, 24f),
+            PKC_UI.Label(new Rect(leftOuter.x + 10f, leftOuter.y + 8f, leftOuter.width - 20f, 24f),
                 "【箱内宝可梦】（点击取出至电脑旁）");
 
             List<Pawn> storedList = new List<Pawn>();
@@ -281,7 +281,7 @@ namespace RimPoke
             Rect rightOuter = new Rect(inRect.x + halfW + 20f, topY, halfW, panelH);
             Widgets.DrawBoxSolid(rightOuter, new Color(0.11f, 0.15f, 0.14f, 0.92f));
             Widgets.DrawBox(rightOuter, 1);
-            Widgets.Label(new Rect(rightOuter.x + 10f, rightOuter.y + 8f, rightOuter.width - 20f, 24f),
+            PKC_UI.Label(new Rect(rightOuter.x + 10f, rightOuter.y + 8f, rightOuter.width - 20f, 24f),
                 "【地图己方伙伴】（点击传送入电脑箱）");
 
             List<Pawn> mapPawnsList = new List<Pawn>();
@@ -358,10 +358,10 @@ namespace RimPoke
                 PokemonUIHelpers.PawnNameLink(new Rect(row.x + 8f, row.y + 4f, row.width - 88f, 22f), p, top,
                     GameFont.Small, null, null);
                 GUI.color = new Color(0.8f, 0.86f, 0.94f);
-                Widgets.Label(new Rect(row.x + 8f, row.y + 26f, row.width - 88f, 22f), sub);
+                PKC_UI.Label(new Rect(row.x + 8f, row.y + 26f, row.width - 88f, 22f), sub);
                 GUI.color = Color.white;
 
-                if (Widgets.ButtonText(new Rect(row.xMax - 74f, row.y + 10f, 66f, 30f), btnText, true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(row.xMax - 74f, row.y + 10f, 66f, 30f), btnText, true, true, true, null))
                 {
                     onClick(p);
                     break;

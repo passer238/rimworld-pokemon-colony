@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Craft_TrainerCap.label>Sewing a &quot;Pokémon Trainer Cap&quot;</PKC_Craft_TrainerCap.label>
+  <PKC_Craft_TrainerCap.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_TrainerCap.description>
+  <PKC_Craft_TrainerCap.jobString>The &quot;Pokémon Trainer Cap&quot; is being made and sewn.</PKC_Craft_TrainerCap.jobString>
+  <PKC_Craft_RangerCoat.label>Sew a &quot;Ranger Adventure Windbreaker&quot;</PKC_Craft_RangerCoat.label>
+  <PKC_Craft_RangerCoat.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_RangerCoat.description>
+  <PKC_Craft_RangerCoat.jobString>The &quot;Ranger Adventure Windbreaker&quot; is being made and sewn.</PKC_Craft_RangerCoat.jobString>
+  <PKC_Craft_ResearcherCoat.label>Sewing &quot;Oak Research Institute White Coat&quot;</PKC_Craft_ResearcherCoat.label>
+  <PKC_Craft_ResearcherCoat.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_ResearcherCoat.description>
+  <PKC_Craft_ResearcherCoat.jobString>The &quot;Oak Research Institute White Coat&quot; is being made and sewn.</PKC_Craft_ResearcherCoat.jobString>
+  <PKC_Craft_SynergyBracelet.label>Create a &quot;Trainer Resonance Wristband&quot;</PKC_Craft_SynergyBracelet.label>
+  <PKC_Craft_SynergyBracelet.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_SynergyBracelet.description>
+  <PKC_Craft_SynergyBracelet.jobString>The &quot;Trainer Resonance Wristband&quot; is being produced.</PKC_Craft_SynergyBracelet.jobString>
+  <PKC_Craft_PokeBallLauncher.label>Equipped with &quot;Remote Poké Ball Launcher&quot;</PKC_Craft_PokeBallLauncher.label>
+  <PKC_Craft_PokeBallLauncher.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_PokeBallLauncher.description>
+  <PKC_Craft_PokeBallLauncher.jobString>The &quot;Remote Poké Ball Launcher&quot; is being produced and assembled.</PKC_Craft_PokeBallLauncher.jobString>
+  <PKC_Craft_AuraCommandWhistle.label>Precision forged &quot;Waveguide Trainer Command Post&quot;</PKC_Craft_AuraCommandWhistle.label>
+  <PKC_Craft_AuraCommandWhistle.description>Craft exclusive trainer equipment for colonists in the Camp Workshop.</PKC_Craft_AuraCommandWhistle.description>
+  <PKC_Craft_AuraCommandWhistle.jobString>The exquisitely forged &quot;Waveguide Trainer Command Post&quot; is being made.</PKC_Craft_AuraCommandWhistle.jobString>
+  <PKC_Cook_SandwichSparkling.label>Making &quot;Padiya's Secret Glitter Sandwich&quot;</PKC_Cook_SandwichSparkling.label>
+  <PKC_Cook_SandwichSparkling.description>Cook a sandwich at the camp stove that activates the aura across the map of Padea.</PKC_Cook_SandwichSparkling.description>
+  <PKC_Cook_SandwichSparkling.jobString>Making Padiya Glitter Sandwiches.</PKC_Cook_SandwichSparkling.jobString>
+  <PKC_Cook_SandwichCatching.label>Making &quot;Padiya Catch Sandwich&quot;</PKC_Cook_SandwichCatching.label>
+  <PKC_Cook_SandwichCatching.description>Cook a sandwich at the camp stove that activates the aura across the map of Padea.</PKC_Cook_SandwichCatching.description>
+  <PKC_Cook_SandwichCatching.jobString>Making Padiya Capture Sandwiches.</PKC_Cook_SandwichCatching.jobString>
+  <PKC_Cook_SandwichExp.label>Making &quot;Padia High Energy·Experience Sandwich&quot;</PKC_Cook_SandwichExp.label>
+  <PKC_Cook_SandwichExp.description>Cook a sandwich at the camp stove that activates the aura across the map of Padea.</PKC_Cook_SandwichExp.description>
+  <PKC_Cook_SandwichExp.jobString>Making Padiya High Energy·Experience Sandwich.</PKC_Cook_SandwichExp.jobString>
+  <PKC_Cook_SandwichItemDrop.label>Make &quot;Padia Quest·Treasure Drop Sandwich&quot;</PKC_Cook_SandwichItemDrop.label>
+  <PKC_Cook_SandwichItemDrop.description>Cook a sandwich at the camp stove that activates the aura across the map of Padea.</PKC_Cook_SandwichItemDrop.description>
+  <PKC_Cook_SandwichItemDrop.jobString>Making Padiya Quest Treasure Drop Sandwiches.</PKC_Cook_SandwichItemDrop.jobString>
+  <PKC_Cook_SandwichEncounter.label>Making &quot;Padiya Incense·Encounter Sandwich&quot;</PKC_Cook_SandwichEncounter.label>
+  <PKC_Cook_SandwichEncounter.description>Cook a sandwich at the camp stove that activates the aura across the map of Padea.</PKC_Cook_SandwichEncounter.description>
+  <PKC_Cook_SandwichEncounter.jobString>Making the Padiya Encounter Sandwich.</PKC_Cook_SandwichEncounter.jobString>
+  <PKC_Craft_BerryVitalityDrink.label>Brewing &quot;Berry Energy Drink&quot;</PKC_Craft_BerryVitalityDrink.label>
+  <PKC_Craft_BerryVitalityDrink.description>Use large milk cans of fresh milk and fresh Berries to brew non-addictive, high-value glycol drinks.</PKC_Craft_BerryVitalityDrink.description>
+  <PKC_Craft_BerryVitalityDrink.jobString>Brewing Berry energy drink.</PKC_Craft_BerryVitalityDrink.jobString>
+  <PKC_Craft_AntidoteSerum.label>Purification of &quot;anti-venom serotonin&quot;</PKC_Craft_AntidoteSerum.label>
+  <PKC_Craft_AntidoteSerum.description>Purification of non-biocidal biologics that significantly accelerate disease immunity and eliminate toxin accumulation.</PKC_Craft_AntidoteSerum.description>
+  <PKC_Craft_AntidoteSerum.jobString>The anti-venom serotonin is being purified.</PKC_Craft_AntidoteSerum.jobString>
+  <PKC_Craft_CalmingPollen.label>Preparation of &quot;Anshen Pollen&quot;</PKC_Craft_CalmingPollen.label>
+  <PKC_Craft_CalmingPollen.description>Grind an herbal powder that gently relieves stress and can be used to soothe your mood and heal your partner's mild combat strain.</PKC_Craft_CalmingPollen.description>
+  <PKC_Craft_CalmingPollen.jobString>Soothing pollen is being prepared.</PKC_Craft_CalmingPollen.jobString>
+  <PKC_Craft_SilkTrainerCoat.label>Weaving &quot;Pokémon Silk Protective Coat&quot;</PKC_Craft_SilkTrainerCoat.label>
+  <PKC_Craft_SilkTrainerCoat.description>A high-end windbreaker made of Pokémon Silk with excellent element isolation, anti-virus and comprehensive protective properties.</PKC_Craft_SilkTrainerCoat.description>
+  <PKC_Craft_SilkTrainerCoat.jobString>Weaving a Pokémon silk protective coat.</PKC_Craft_SilkTrainerCoat.jobString>
+</LanguageData>

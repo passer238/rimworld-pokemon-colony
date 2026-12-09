@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Craft_PokeBall.label>Craft Poké Ball x2</PKC_Craft_PokeBall.label>
+  <PKC_Craft_PokeBall.description>Bulk assemble 2 Poké Balls in the Camp Workshop using Steel and Oran Berries Shells.</PKC_Craft_PokeBall.description>
+  <PKC_Craft_PokeBall.jobString>Making a Poké Ball.</PKC_Craft_PokeBall.jobString>
+  <PKC_Craft_GreatBall.label>Craft Great Ball x2</PKC_Craft_GreatBall.label>
+  <PKC_Craft_GreatBall.description>Craft 2 Great Balls using Steel, Components and Fruit Paint.</PKC_Craft_GreatBall.description>
+  <PKC_Craft_GreatBall.jobString>Making a Great Ball.</PKC_Craft_GreatBall.jobString>
+  <PKC_Craft_UltraBall.label>Craft Ultra Ball x2</PKC_Craft_UltraBall.label>
+  <PKC_Craft_UltraBall.description>Craft 2 high-quality balls using steel, gold, parts and Sitrus Berry essence.</PKC_Craft_UltraBall.description>
+  <PKC_Craft_UltraBall.jobString>Ultra Ball are being made.</PKC_Craft_UltraBall.jobString>
+  <PKC_Craft_RareCandy.label>Craft Rare Candy</PKC_Craft_RareCandy.label>
+  <PKC_Craft_RareCandy.description>Use Berry essence and high-energy raw materials to prepare Rare Candy.</PKC_Craft_RareCandy.description>
+  <PKC_Craft_RareCandy.jobString>Rare Candy is being synthesized.</PKC_Craft_RareCandy.jobString>
+  <PKC_Craft_FireStone.label>Refine Fire Stone</PKC_Craft_FireStone.label>
+  <PKC_Craft_FireStone.description>Refining steel, gold and chemical fuels and condensing them into fire stones.</PKC_Craft_FireStone.description>
+  <PKC_Craft_WaterStone.label>Refine Water Stone</PKC_Craft_WaterStone.label>
+  <PKC_Craft_WaterStone.description>Condensate jadeite and plasteel fragments and refine them into water stones.</PKC_Craft_WaterStone.description>
+  <PKC_Craft_ThunderStone.label>Refine Thunder Stone</PKC_Craft_ThunderStone.label>
+  <PKC_Craft_ThunderStone.description>Use steel, gold and spare parts to gather energy to extract the Thunder Stone.</PKC_Craft_ThunderStone.description>
+  <PKC_Craft_LeafStone.label>Refining Leaf Stone</PKC_Craft_LeafStone.label>
+  <PKC_Craft_LeafStone.description>The leaf stone is condensed and extracted from steel, jade and Berry essence.</PKC_Craft_LeafStone.description>
+  <PKC_Craft_MoonStone.label>Refine Moon Stone</PKC_Craft_MoonStone.label>
+  <PKC_Craft_MoonStone.description>Moonstone is extracted by condensing steel, silver and neutral amines.</PKC_Craft_MoonStone.description>
+  <PKC_Craft_SunStone.label>Refine Sun Stone</PKC_Craft_SunStone.label>
+  <PKC_Craft_SunStone.description>Use gold, chemical fuel and tree berries to refine the Sunstone.</PKC_Craft_SunStone.description>
+  <PKC_Craft_IceStone.label>Refine Ice Stone</PKC_Craft_IceStone.label>
+  <PKC_Craft_IceStone.description>Use steel, silver and herbal essence to condense into an ice stone that will never melt.</PKC_Craft_IceStone.description>
+  <PKC_Craft_ShinyStone.label>Refine Shiny Stone</PKC_Craft_ShinyStone.label>
+  <PKC_Craft_ShinyStone.description>Use gold, silver and parts to gather energy to extract the Stone of Light.</PKC_Craft_ShinyStone.description>
+  <PKC_Craft_DuskStone.label>Refine Dusk Stone</PKC_Craft_DuskStone.label>
+  <PKC_Craft_DuskStone.description>Use plasteel, steel and chemical fuel to extract the Dark Stone.</PKC_Craft_DuskStone.description>
+  <PKC_Craft_DawnStone.label>Refining the Stone of Awakening</PKC_Craft_DawnStone.label>
+  <PKC_Craft_DawnStone.description>The Stone of Awakening is precisely synthesized from gold, jade and spare parts.</PKC_Craft_DawnStone.description>
+  <PKC_Craft_LinkingCord.label>Craft Link Cable</PKC_Craft_LinkingCord.label>
+  <PKC_Craft_LinkingCord.description>Using steel, cloth and components to assemble a connecting rope that inspires the evolution of communication.</PKC_Craft_LinkingCord.description>
+  <PKC_Mix_Potion.label>Mix Potion x2</PKC_Mix_Potion.label>
+  <PKC_Mix_Potion.description>Use herbs and Oran Berries to prepare 2 bottles of basic Potion at the herbal mixing table.</PKC_Mix_Potion.description>
+  <PKC_Mix_Potion.jobString>Injury medicine is being prepared.</PKC_Mix_Potion.jobString>
+  <PKC_Mix_SuperPotion.label>Prepare Potion ×2</PKC_Mix_SuperPotion.label>
+  <PKC_Mix_SuperPotion.description>Combine medicine, neutral amines and Oran Berries to prepare 2 bottles of Super Potion.</PKC_Mix_SuperPotion.description>
+  <PKC_Mix_SuperPotion.jobString>The medicine is being prepared.</PKC_Mix_SuperPotion.jobString>
+  <PKC_Mix_HyperPotion.label>Preparing a powerful medicine for wounding</PKC_Mix_HyperPotion.label>
+  <PKC_Mix_HyperPotion.description>Use Super Potion, Sitrus Berries and neutral amines to refine the severe Potion.</PKC_Mix_HyperPotion.description>
+  <PKC_Mix_HyperPotion.jobString>A serious Potion is being prepared.</PKC_Mix_HyperPotion.jobString>
+  <PKC_Mix_FullRestore.label>Mix Full Restore</PKC_Mix_FullRestore.label>
+  <PKC_Mix_FullRestore.description>Combining severe Potion with high-concentration herbs and Sitrus Berries, a universal and comprehensive medicine that can eliminate abnormal conditions is prepared.</PKC_Mix_FullRestore.description>
+  <PKC_Mix_FullRestore.jobString>The full compound medicine is being prepared.</PKC_Mix_FullRestore.jobString>
+  <PKC_Press_BerryJuice.label>Press Berry Juice x2</PKC_Press_BerryJuice.label>
+  <PKC_Press_BerryJuice.description>Squeeze fresh oranges to make 2 servings of cool, delicious Berry Juice.</PKC_Press_BerryJuice.description>
+  <PKC_Press_BerryJuice.jobString>Squeezing the juice from the tree.</PKC_Press_BerryJuice.jobString>
+  <PKC_Dry_BerryRation.label>Dry Dried Berry Rations x4</PKC_Dry_BerryRation.label>
+  <PKC_Dry_BerryRation.description>No fuel required, dry tangerines, pomeloes, or original berries to make 4 servings of long-lasting dry camp food.</PKC_Dry_BerryRation.description>
+  <PKC_Dry_BerryRation.jobString>Dry food is being dried.</PKC_Dry_BerryRation.jobString>
+  <PKC_Craft_PremierBall.label>Craft Premier Ball x2</PKC_Craft_PremierBall.label>
+  <PKC_Craft_PremierBall.description>Create 2 pure white commemorative balls using steel, silver and citrus fruit.</PKC_Craft_PremierBall.description>
+  <PKC_Craft_PremierBall.jobString>A memorial ball is being made.</PKC_Craft_PremierBall.jobString>
+  <PKC_Craft_NestBall.label>Craft Nest Ball x2</PKC_Craft_NestBall.label>
+  <PKC_Craft_NestBall.description>Combining steel and emerald green Berry coating to create 2 nest balls specifically for low-level cubs.</PKC_Craft_NestBall.description>
+  <PKC_Craft_NestBall.jobString>Nest balls are being made.</PKC_Craft_NestBall.jobString>
+  <PKC_Craft_NetBall.label>Craft Net Ball x2</PKC_Craft_NetBall.label>
+  <PKC_Craft_NetBall.description>Combining cloth mesh and steel casing to create 2 catching balls that specialize in water-type and Bug-type Pokémon.</PKC_Craft_NetBall.description>
+  <PKC_Craft_NetBall.jobString>Catching balls are being made.</PKC_Craft_NetBall.jobString>
+  <PKC_Craft_DuskBall.label>Craft Dusk Ball x2</PKC_Craft_DuskBall.label>
+  <PKC_Craft_DuskBall.description>Use steel, chemical fuel and parts to create 2 dark balls suitable for nighttime and indoor use.</PKC_Craft_DuskBall.description>
+  <PKC_Craft_DuskBall.jobString>Dark balls are being made.</PKC_Craft_DuskBall.jobString>
+  <PKC_Craft_QuickBall.label>Make an initiative ball ×2</PKC_Craft_QuickBall.label>
+  <PKC_Craft_QuickBall.description>Precisely assemble high-efficiency quick-throw sensing components to create 2 first-throw balls (the multiplier of the first throw at full health is up to 2.4 times).</PKC_Craft_QuickBall.description>
+  <PKC_Craft_QuickBall.jobString>Preemption balls are being made.</PKC_Craft_QuickBall.jobString>
+  <PKC_Craft_HealBall.label>Make Healing Ball ×2</PKC_Craft_HealBall.label>
+  <PKC_Craft_HealBall.description>2 pieces of healing balls blended with Sitrus Berries herbal microcapsules to create gentle treatment.</PKC_Craft_HealBall.description>
+  <PKC_Craft_HealBall.jobString>Making a healing ball.</PKC_Craft_HealBall.jobString>
+  <PKC_Mix_CheriBerry.label>Refined Sakura Fruit ×3</PKC_Mix_CheriBerry.label>
+  <PKC_Mix_CheriBerry.description>Purify Oran Berries and herbs at the mixing station into cherry fruits that are specially designed to treat paralysis x 3.</PKC_Mix_CheriBerry.description>
+  <PKC_Mix_CheriBerry.jobString>Abnormal Berry is being purified.</PKC_Mix_CheriBerry.jobString>
+  <PKC_Mix_ChestoBerry.label>Refined leftover fruit ×3</PKC_Mix_ChestoBerry.label>
+  <PKC_Mix_ChestoBerry.description>Extract the leftover fruit used to awaken the &quot;Hypnosis Spore&quot; from its comatose state ×3.</PKC_Mix_ChestoBerry.description>
+  <PKC_Mix_ChestoBerry.jobString>Abnormal Berry is being purified.</PKC_Mix_ChestoBerry.jobString>
+  <PKC_Mix_PechaBerry.label>Refined peach fruit ×3</PKC_Mix_PechaBerry.label>
+  <PKC_Mix_PechaBerry.description>Formulated with 3 sweet and detoxifying peach fruits to resolve toxin accumulation.</PKC_Mix_PechaBerry.description>
+  <PKC_Mix_PechaBerry.jobString>Abnormal Berry is being purified.</PKC_Mix_PechaBerry.jobString>
+  <PKC_Mix_LumBerry.label>Refine Lum Berry x2</PKC_Mix_LumBerry.label>
+  <PKC_Mix_LumBerry.description>Use Sitrus Berries and three pharmacological essences to extract the all-abnormal purification fruit &quot;Muziguo&quot; ×2.</PKC_Mix_LumBerry.description>
+  <PKC_Mix_LumBerry.jobString>Muzi fruit is being extracted.</PKC_Mix_LumBerry.jobString>
+  <PKC_Mix_LeppaBerry.label>Prepare Apple Wild Fruit ×2</PKC_Mix_LeppaBerry.label>
+  <PKC_Mix_LeppaBerry.description>Refined Apple Wild Fruit ×2 that activates the spiritual power of moves and immediately refreshes the cooldown of Pokémon's moves.</PKC_Mix_LeppaBerry.description>
+  <PKC_Mix_LeppaBerry.jobString>Preparing apples and wild fruits.</PKC_Mix_LeppaBerry.jobString>
+  <PKC_Mix_Revive.label>Craft Revive x2</PKC_Mix_Revive.label>
+  <PKC_Mix_Revive.description>Combine herbs, neutral amines and Sitrus Berries to synthesize Vitality Fragments ×2 to first aid the wounded and Pokémon.</PKC_Mix_Revive.description>
+  <PKC_Mix_Revive.jobString>Synthesizing vitality fragments.</PKC_Mix_Revive.jobString>
+  <PKC_Mix_MaxRevive.label>Refined Vitality Block</PKC_Mix_MaxRevive.label>
+  <PKC_Mix_MaxRevive.description>Use vitality fragments, original medicine and sparkling particles to prepare the holy medicine &quot;Vitality Block&quot; that instantly restores full health.</PKC_Mix_MaxRevive.description>
+  <PKC_Mix_MaxRevive.jobString>Refining Vitality Block.</PKC_Mix_MaxRevive.jobString>
+  <PKC_Brew_FreshWater.label>Filter delicious water ×4</PKC_Brew_FreshWater.label>
+  <PKC_Brew_FreshWater.description>Filter and purify Oran Berries and sweet spring essence to create refreshing and thirst-quenching delicious water ×4.</PKC_Brew_FreshWater.description>
+  <PKC_Brew_FreshWater.jobString>Tasty water is being prepared.</PKC_Brew_FreshWater.jobString>
+  <PKC_Brew_SodaPop.label>Mix refreshing soda ×3</PKC_Brew_SodaPop.label>
+  <PKC_Brew_SodaPop.description>Use delicious water and Sitrus Berries squeeze to create a fizzy, sweet and refreshing soda ×3.</PKC_Brew_SodaPop.description>
+  <PKC_Brew_SodaPop.jobString>Making refreshing soda.</PKC_Brew_SodaPop.jobString>
+  <PKC_Brew_Lemonade.label>Special juice milk ×2</PKC_Brew_Lemonade.label>
+  <PKC_Brew_Lemonade.description>Mix fresh milk (moo milk or cow's milk) and Sitrus Berries and shake well to make a large serving of juice milk ×2.</PKC_Brew_Lemonade.description>
+  <PKC_Brew_Lemonade.jobString>Special juice and milk are being prepared.</PKC_Brew_Lemonade.jobString>
+  <PKC_Cook_LeagueBento.label>Cook Champions League Bento ×2</PKC_Cook_LeagueBento.label>
+  <PKC_Cook_LeagueBento.description>Cook 2 delicious and delicious Champions League lunches on the camp stove, which combines delicious food, healing, eliminating abnormalities and strengthening deep bonds!</PKC_Cook_LeagueBento.description>
+  <PKC_Cook_LeagueBento.jobString>The Champions League bento is being cooked.</PKC_Cook_LeagueBento.jobString>
+  <PKC_Craft_Leftovers.label>Refining &quot;leftovers&quot;</PKC_Craft_Leftovers.label>
+  <PKC_Craft_Leftovers.description>Use a large amount of Sitrus Berries, dry food and antiseptic silver shells to create a portable secret treasure that can slowly restore your partner's health for a long time.</PKC_Craft_Leftovers.description>
+  <PKC_Craft_Leftovers.jobString>A secret treasure to carry is being made.</PKC_Craft_Leftovers.jobString>
+  <PKC_Craft_LuckyEggCharm.label>Casting the &quot;Lucky Egg&quot; Talisman</PKC_Craft_LuckyEggCharm.label>
+  <PKC_Craft_LuckyEggCharm.description>Gold, silver and Berry essence are combined to create an experience bonus amulet that contains the power of blessing.</PKC_Craft_LuckyEggCharm.description>
+  <PKC_Craft_LuckyEggCharm.jobString>Making a lucky egg charm.</PKC_Craft_LuckyEggCharm.jobString>
+  <PKC_Craft_Charcoal.label>Refining the finest charcoal</PKC_Craft_Charcoal.label>
+  <PKC_Craft_Charcoal.description>Use high-heat carbonization of logs and chemical fuels to refine the best charcoal that enhances the power of elemental moves.</PKC_Craft_Charcoal.description>
+  <PKC_Craft_Charcoal.jobString>Refining attribute treasures.</PKC_Craft_Charcoal.jobString>
+  <PKC_Craft_MysticWater.label>Condensed mysterious water droplets</PKC_Craft_MysticWater.label>
+  <PKC_Craft_MysticWater.description>Use jade and water stone fragments to crystallize to create mysterious water droplets that enhance the damage of moves.</PKC_Craft_MysticWater.description>
+  <PKC_Craft_MysticWater.jobString>The attribute secret treasures are being condensed.</PKC_Craft_MysticWater.jobString>
+  <PKC_Craft_Magnet.label>Magnetized powerful magnet</PKC_Craft_Magnet.label>
+  <PKC_Craft_Magnet.description>Use steel, platinum steel and precision parts to create powerful magnets that resonate with moves.</PKC_Craft_Magnet.description>
+  <PKC_Craft_Magnet.jobString>Magnetizing a powerful magnet.</PKC_Craft_Magnet.jobString>
+  <PKC_Craft_MiracleSeed.label>Cultivate Miracle Seeds</PKC_Craft_MiracleSeed.label>
+  <PKC_Craft_MiracleSeed.description>Fusion of multiple high-grade Berries and emerald spiritual stones creates miracle seeds containing attribute resonance.</PKC_Craft_MiracleSeed.description>
+  <PKC_Craft_MiracleSeed.jobString>Miracle seeds are being cultivated.</PKC_Craft_MiracleSeed.jobString>
+  <PKC_Craft_AmuletCoin.label>Casting Talisman Gold Coins</PKC_Craft_AmuletCoin.label>
+  <PKC_Craft_AmuletCoin.description>This talisman gold coin is crafted from high-purity gold and silver to symbolize luck and encouragement.</PKC_Craft_AmuletCoin.description>
+  <PKC_Craft_AmuletCoin.jobString>Amulet gold coins are being minted.</PKC_Craft_AmuletCoin.jobString>
+  <PKC_Craft_MoveTM.label>Burning TM</PKC_Craft_MoveTM.label>
+  <PKC_Craft_MoveTM.description>Use plasteel, high-grade parts and Berry crystals to burn a high-powered TM (which can strengthen Pokémon's elemental moves by +1 level, up to +5 levels).</PKC_Craft_MoveTM.description>
+  <PKC_Craft_MoveTM.jobString>Burning TM.</PKC_Craft_MoveTM.jobString>
+  <PKC_Craft_ShinyCharm.label>Gather &quot;Shining Talisman&quot;</PKC_Craft_ShinyCharm.label>
+  <PKC_Craft_ShinyCharm.description>Use high-grade parts, plasteel, gold and gym badges to condense the Shining Talisman! After use, the appearance rate of wild and summoned shiny Pokémon in the entire map will be permanently increased to 1/12!</PKC_Craft_ShinyCharm.description>
+  <PKC_Craft_ShinyCharm.jobString>The shining talisman is being condensed.</PKC_Craft_ShinyCharm.jobString>
+  <PKC_Sawmill_Chemfuel.label>Muguo Biorefinery ×15</PKC_Sawmill_Chemfuel.label>
+  <PKC_Sawmill_Chemfuel.description>A large amount of logs and Berries are efficiently distilled into 15 parts of compound fuel at the motorized sawmill.</PKC_Sawmill_Chemfuel.description>
+  <PKC_Sawmill_Chemfuel.jobString>Refractory distillation is being carried out to refine chemical fuels.</PKC_Sawmill_Chemfuel.jobString>
+  <PKC_Sawmill_UltraBallBulk.label>Assembly line mass production of high-end balls ×4</PKC_Sawmill_UltraBallBulk.label>
+  <PKC_Sawmill_UltraBallBulk.description>A motorized sawmill is used to efficiently stamp and assemble 4 high-grade balls in batches.</PKC_Sawmill_UltraBallBulk.description>
+  <PKC_Sawmill_UltraBallBulk.jobString>High-end balls are being assembled in batches.</PKC_Sawmill_UltraBallBulk.jobString>
+  <PKC_Appraise_NuggetToSilver.label>Appraisal Cash: Big Nugget → Silver ×340</PKC_Appraise_NuggetToSilver.label>
+  <PKC_Appraise_NuggetToSilver.description>The Big Nugget will be graded and stored at the appraisal station and converted into 340 silver universal currency.</PKC_Appraise_NuggetToSilver.description>
+  <PKC_Appraise_NuggetToSilver.jobString>A Big Nugget is being identified.</PKC_Appraise_NuggetToSilver.jobString>
+  <PKC_Appraise_StarPieceToSilver.label>Appraisal redemption: Star fragment → Silver ×500</PKC_Appraise_StarPieceToSilver.label>
+  <PKC_Appraise_StarPieceToSilver.description>Acquire and settle rare star fragments for 500 silver.</PKC_Appraise_StarPieceToSilver.description>
+  <PKC_Appraise_StarPieceToSilver.jobString>Star fragments are being identified.</PKC_Appraise_StarPieceToSilver.jobString>
+  <PKC_Appraise_MasterBall.label>Alliance Secret Treasure Replacement: Special Master Ball</PKC_Appraise_MasterBall.label>
+  <PKC_Appraise_MasterBall.description>Submit 2 Big Nugget, 1 star fragment and 1 high-level ball to the appraisal table, and exchange it for a 100% sure-hit Master Ball through alliance channels!</PKC_Appraise_MasterBall.description>
+  <PKC_Appraise_MasterBall.jobString>The Master Ball is being replaced.</PKC_Appraise_MasterBall.jobString>
+  <PKC_Appraise_MoveTM.label>Treasure Exchange: Heart Scale &amp; TM</PKC_Appraise_MoveTM.label>
+  <PKC_Appraise_MoveTM.description>Submit 1 Lonely Island Gym Badge and 1 Star Fragment to the appraisal table to exchange for 1 TM and 2 Heart Scales.</PKC_Appraise_MoveTM.description>
+  <PKC_Appraise_MoveTM.jobString>Exchanging the move book.</PKC_Appraise_MoveTM.jobString>
+  <PKC_Craft_Everstone.label>Polishing the Everstone</PKC_Craft_Everstone.label>
+  <PKC_Craft_Everstone.description>An Everstone that can suppress level evolution is polished from steel and silver.</PKC_Craft_Everstone.description>
+  <PKC_Craft_Everstone.jobString>The stone of immutability is being polished.</PKC_Craft_Everstone.jobString>
+  <PKC_Craft_MegaStone.label>Condensed Mega Evolution Keystone</PKC_Craft_MegaStone.label>
+  <PKC_Craft_MegaStone.description>Use advanced materials and stardust crystals in the Camp Workshop to condense the super evolution keystone that breaks through the boundaries.</PKC_Craft_MegaStone.description>
+  <PKC_Craft_MegaStone.jobString>The super evolution keystone is being condensed.</PKC_Craft_MegaStone.jobString>
+  <PKC_Craft_RepeatBall.label>Make Repeat Ball ×2</PKC_Craft_RepeatBall.label>
+  <PKC_Craft_RepeatBall.description>Use steel, gold and parts to install the Pokédex memory module to make 2 repeating balls specializing in the captured Pokédex types.</PKC_Craft_RepeatBall.description>
+  <PKC_Craft_RepeatBall.jobString>Repeat balls are being made.</PKC_Craft_RepeatBall.jobString>
+  <PKC_Craft_TimerBall.label>Make a timing ball ×2</PKC_Craft_TimerBall.label>
+  <PKC_Craft_TimerBall.description>Equipped with a stable timer and a strong casing to create 2 timing balls that will become more powerful in battle.</PKC_Craft_TimerBall.description>
+  <PKC_Craft_TimerBall.jobString>The timing ball is being made.</PKC_Craft_TimerBall.jobString>
+  <PKC_Craft_LevelBall.label>Make level ball ×2</PKC_Craft_LevelBall.label>
+  <PKC_Craft_LevelBall.description>Use steel, copper, gold and Oran Berries to assemble 2 high-level suppression capture balls.</PKC_Craft_LevelBall.description>
+  <PKC_Craft_LevelBall.jobString>Level balls are being made.</PKC_Craft_LevelBall.jobString>
+  <PKC_Craft_FriendBall.label>Craft Friend Ball x2</PKC_Craft_FriendBall.label>
+  <PKC_Craft_FriendBall.description>Combined with the soothing lining of jade and Sitrus Berries, you will receive 2 high-intimate friend balls as a gift.</PKC_Craft_FriendBall.description>
+  <PKC_Craft_FriendBall.jobString>Friends balls are being made.</PKC_Craft_FriendBall.jobString>
+  <PKC_Craft_LifeOrb.label>Condensing the &quot;Orb of Life&quot;</PKC_Craft_LifeOrb.label>
+  <PKC_Craft_LifeOrb.description>Use plasteel, jade, gold and parts to condense a life orb that increases the power of attack moves by 30%.</PKC_Craft_LifeOrb.description>
+  <PKC_Craft_LifeOrb.jobString>Condensing the life orb.</PKC_Craft_LifeOrb.jobString>
+  <PKC_Craft_ChoiceBand.label>Weaving &quot;Detailed Headbands&quot;</PKC_Craft_ChoiceBand.label>
+  <PKC_Craft_ChoiceBand.description>Use high-quality cloth, devil cloth or leather with silver buckles to weave a sophisticated headband to increase physical and offensive power ×1.35.</PKC_Craft_ChoiceBand.description>
+  <PKC_Craft_ChoiceBand.jobString>Weaving a dressy headband.</PKC_Craft_ChoiceBand.jobString>
+  <PKC_Craft_ChoiceSpecs.label>Refined &quot;Special Eyeglasses&quot;</PKC_Craft_ChoiceSpecs.label>
+  <PKC_Craft_ChoiceSpecs.description>Made of exquisite glasses with platinum steel frames and crystal lenses, the Sp. Atk power is increased by ×1.35.</PKC_Craft_ChoiceSpecs.description>
+  <PKC_Craft_ChoiceSpecs.jobString>We are making exquisite glasses.</PKC_Craft_ChoiceSpecs.jobString>
+  <PKC_Craft_ChoiceScarf.label>Knitting a &quot;stylish scarf&quot;</PKC_Craft_ChoiceScarf.label>
+  <PKC_Craft_ChoiceScarf.description>Sew an agile and elegant scarf to greatly increase movement speed, dodge and move cooldown reduction.</PKC_Craft_ChoiceScarf.description>
+  <PKC_Craft_ChoiceScarf.jobString>Knitting a dressy scarf.</PKC_Craft_ChoiceScarf.jobString>
+  <PKC_Craft_FocusSash.label>Weaving a &quot;powerful belt&quot;</PKC_Craft_FocusSash.label>
+  <PKC_Craft_FocusSash.description>Make a momentum belt that can withstand a fatal blow when full health is encountered.</PKC_Craft_FocusSash.description>
+  <PKC_Craft_FocusSash.jobString>Weaving a shawl of momentum.</PKC_Craft_FocusSash.jobString>
+  <PKC_Craft_AssaultVest.label>Forging &quot;Assault Vest&quot;</PKC_Craft_AssaultVest.label>
+  <PKC_Craft_AssaultVest.description>Combining platinum steel armor and cushioning fabric to forge an assault vest, which greatly improves Sp. Def.</PKC_Craft_AssaultVest.description>
+  <PKC_Craft_AssaultVest.jobString>Assault vests being forged.</PKC_Craft_AssaultVest.jobString>
+  <PKC_Craft_DestinyKnot.label>Braiding &quot;red thread&quot;</PKC_Craft_DestinyKnot.label>
+  <PKC_Craft_DestinyKnot.description>Use delicate red fabric and silver buckles to cultivate the genetic essential &quot;red thread&quot; to ensure the inheritance of the 5 individual values ​​of the parents!</PKC_Craft_DestinyKnot.description>
+  <PKC_Craft_DestinyKnot.jobString>The red thread is being braided.</PKC_Craft_DestinyKnot.jobString>
+  <PKC_Craft_PowerTrainingBand.label>Make a &quot;Strength Exerciser&quot;</PKC_Craft_PowerTrainingBand.label>
+  <PKC_Craft_PowerTrainingBand.description>Use high-density steel blocks and components to create a &quot;strength exerciser&quot; with a 3x EV acceleration bracelet.</PKC_Craft_PowerTrainingBand.description>
+  <PKC_Craft_PowerTrainingBand.jobString>Strength training machine is being made.</PKC_Craft_PowerTrainingBand.jobString>
+  <PKC_Mix_NatureMint.label>Refining &quot;Nature Mint&quot;</PKC_Mix_NatureMint.label>
+  <PKC_Mix_NatureMint.description>The Berry essence and selected herbs are cultivated into Nature Mint in the herbal mixing station.</PKC_Mix_NatureMint.description>
+  <PKC_Mix_NatureMint.jobString>Refining Nature Mint.</PKC_Mix_NatureMint.jobString>
+  <PKC_Appraise_BottleCap.label>Alliance Exchange: Silver Bottle Cap</PKC_Appraise_BottleCap.label>
+  <PKC_Appraise_BottleCap.description>Submit 1 Lonely Island Gym badge and silver to the appraisal desk to exchange for a Silver Bottle Cap that can be used for a single IV extreme training!</PKC_Appraise_BottleCap.description>
+  <PKC_Appraise_BottleCap.jobString>Redeeming the Silver Bottle Cap.</PKC_Appraise_BottleCap.jobString>
+  <PKC_Appraise_GoldBottleCap.label>Alliance Exchange: Gold Bottle Cap</PKC_Appraise_GoldBottleCap.label>
+  <PKC_Appraise_GoldBottleCap.description>Submit 2 gym badges, 1 star fragment and gold in exchange for a Gold Bottle Cap with direct 6 perfect IVs full individual training!</PKC_Appraise_GoldBottleCap.description>
+  <PKC_Appraise_GoldBottleCap.jobString>Redeeming the Gold Bottle Cap.</PKC_Appraise_GoldBottleCap.jobString>
+  <PKC_Appraise_AbilityPatch.label>Alliance Exchange: Ability Plaster</PKC_Appraise_AbilityPatch.label>
+  <PKC_Appraise_AbilityPatch.description>Use gym badges, neutral amines and Big Nugget to exchange for &quot;Ability plasters&quot; that can freely switch hidden characteristics.</PKC_Appraise_AbilityPatch.description>
+  <PKC_Appraise_AbilityPatch.jobString>Exchanging Ability plaster.</PKC_Appraise_AbilityPatch.jobString>
+  <PKC_Cook_PokeCurry.label>Cook camp Berry curry ×2</PKC_Cook_PokeCurry.label>
+  <PKC_Cook_PokeCurry.description>Cook fragrant and delicious Berry curry ×2 on the camp stove to restore life and greatly increase the affection of your partners!</PKC_Cook_PokeCurry.description>
+  <PKC_Cook_PokeCurry.jobString>Cooking fruit curry.</PKC_Cook_PokeCurry.jobString>
+  <PKC_Cook_PokeBlock.label>Harmonize high-energy energy cubes ×4</PKC_Cook_PokeBlock.label>
+  <PKC_Cook_PokeBlock.description>Use a variety of delicious Berries to prepare snacks &quot;Energy Cubes&quot; x 4 on the warm stove, and feed them to increase affection and experience!</PKC_Cook_PokeBlock.description>
+  <PKC_Cook_PokeBlock.jobString>Reconciling energy cubes.</PKC_Cook_PokeBlock.jobString>
+  <PKC_Make_TeraOrb.label>Seiko synthetic Tera blending beads</PKC_Make_TeraOrb.label>
+  <PKC_Make_TeraOrb.description>Use steel, emerald and gold/star fragments to polish &quot;Tai Jing Beads&quot; that can change the properties of Tai Jing in the Camp Workshop.</PKC_Make_TeraOrb.description>
+  <PKC_Make_TeraOrb.jobString>Tera blending beads are being synthesized.</PKC_Make_TeraOrb.jobString>
+  <PKC_Make_ZRing.label>Seiko Forged Z Power Bracelet</PKC_Make_ZRing.label>
+  <PKC_Make_ZRing.description>Use steel, gold, jade and industrial parts to create the &quot;Z Power Bracelet&quot; inlaid with pure crystals in the Camp Workshop to fully enhance the power and rotation of Z moves!</PKC_Make_ZRing.description>
+  <PKC_Make_ZRing.jobString>The Z Power Band is being forged.</PKC_Make_ZRing.jobString>
+</LanguageData>

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Trait_Adaptability.description>Increases the same-type attack bonus from 1.5× to 2×.</PKC_Trait_Adaptability.description>
+  <PKC_Trait_Aerilate.description>Turns the bearer's Normal moves into Flying moves and strengthens them to 1.3× their power.</PKC_Trait_Aerilate.description>
+  <PKC_Trait_Aftermath.description>Damages the attacker for 1/4 its max HP when knocked out by a contact move.</PKC_Trait_Aftermath.description>
+  <PKC_Trait_AirLock.description>Negates all effects of weather, but does not prevent the weather itself.</PKC_Trait_AirLock.description>
+  <PKC_Trait_Analytic.description>Strengthens moves to 1.3× their power when moving last.</PKC_Trait_Analytic.description>
+  <PKC_Trait_AngerPoint.description>Raises Attack to the maximum of six stages upon receiving a critical hit.</PKC_Trait_AngerPoint.description>
+  <PKC_Trait_AngerShell.description>When the Pokémon's HP drops below half, Anger Shell lowers its Defense and Special Defense but its Attack, Special Attack and Speed are raised.</PKC_Trait_AngerShell.description>
+  <PKC_Trait_Anticipation.description>Notifies all trainers upon entering battle if an opponent has a super-effective move, Self-Destruct, Explosion, or a one-hit KO move.</PKC_Trait_Anticipation.description>
+  <PKC_Trait_ArenaTrap.description>Prevents opponents from fleeing or switching out.  Eluded by Flying-types and Pokémon in the air.</PKC_Trait_ArenaTrap.description>
+  <PKC_Trait_ArmorTail.description>Prevents the opponent from using any moves that have priority, such as Quick Attack.</PKC_Trait_ArmorTail.description>
+  <PKC_Trait_AromaVeil.description>Protects allies against moves that affect their mental state.</PKC_Trait_AromaVeil.description>
+  <PKC_Trait_AsOneGlastrier.description>Combines the effects of Unnerve and Chilling Neigh.</PKC_Trait_AsOneGlastrier.description>
+  <PKC_Trait_AsOneSpectrier.description>Combines the effects of Unnerve and Grim Neigh.</PKC_Trait_AsOneSpectrier.description>
+  <PKC_Trait_AuraBreak.description>Makes Dark Aura and Fairy Aura weaken moves of their respective types.</PKC_Trait_AuraBreak.description>
+  <PKC_Trait_AuraGuard.description>A Pokémon with Aura Guard takes half damage from moves that make contact.</PKC_Trait_AuraGuard.description>
+  <PKC_Trait_BadDreams.description>Damages sleeping opponents for 1/8 their max HP after each turn.</PKC_Trait_BadDreams.description>
+  <PKC_Trait_BallFetch.description>If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle.</PKC_Trait_BallFetch.description>
+  <PKC_Trait_Battery.description>Ally Pokémon's moves have their power increased to 1.3×.</PKC_Trait_Battery.description>
+  <PKC_Trait_BattleArmor.description>Protects against critical hits.</PKC_Trait_BattleArmor.description>
+  <PKC_Trait_BattleBond.description>Transforms this Pokémon into Ash-Greninja after fainting an opponent.  Water Shuriken's power is 20 and always hits three times.</PKC_Trait_BattleBond.description>
+  <PKC_Trait_BeadsOfRuin.description>Lowers Special Defense of all Pokémon except itself.</PKC_Trait_BeadsOfRuin.description>
+  <PKC_Trait_BeastBoost.description>Raises this Pokémon's highest stat by one stage when it faints another Pokémon.</PKC_Trait_BeastBoost.description>
+  <PKC_Trait_Berserk.description>Raises this Pokémon's Special Attack by one stage every time its HP drops below half.</PKC_Trait_Berserk.description>
+  <PKC_Trait_BigPecks.description>Protects against Defense drops.</PKC_Trait_BigPecks.description>
+  <PKC_Trait_Blaze.description>Strengthens Fire moves to inflict 1.5× damage at 1/3 max HP or less.</PKC_Trait_Blaze.description>
+  <PKC_Trait_Bulletproof.description>Protects against bullet, ball, and bomb-based moves.</PKC_Trait_Bulletproof.description>
+  <PKC_Trait_CheekPouch.description>Restores HP upon eating a Berry, in addition to the Berry's effect.</PKC_Trait_CheekPouch.description>
+  <PKC_Trait_ChillingNeigh.description>Boosts Attack after knocking out a Pokémon.</PKC_Trait_ChillingNeigh.description>
+  <PKC_Trait_Chlorophyll.description>Doubles Speed during strong sunlight.</PKC_Trait_Chlorophyll.description>
+  <PKC_Trait_ClearBody.description>Prevents stats from being lowered by other Pokémon.</PKC_Trait_ClearBody.description>
+  <PKC_Trait_CloudNine.description>Negates all effects of weather, but does not prevent the weather itself.</PKC_Trait_CloudNine.description>
+  <PKC_Trait_ColorChange.description>Changes type to match when hit by a damaging move.</PKC_Trait_ColorChange.description>
+  <PKC_Trait_Comatose.description>This Pokémon always  acts as though it were Asleep.</PKC_Trait_Comatose.description>
+  <PKC_Trait_Commander.description>Goes inside the mouth of an ally Dondozo if one is on the field.</PKC_Trait_Commander.description>
+  <PKC_Trait_Competitive.description>Raises Special Attack by two stages upon having any stat lowered.</PKC_Trait_Competitive.description>
+  <PKC_Trait_CompoundEyes.description>Increases moves' accuracy to 1.3×.</PKC_Trait_CompoundEyes.description>
+  <PKC_Trait_Contrary.description>Inverts stat changes.</PKC_Trait_Contrary.description>
+  <PKC_Trait_Corrosion.description>This Pokémon can inflict poison on Poison and Steel Pokémon.</PKC_Trait_Corrosion.description>
+  <PKC_Trait_Costar.description>Copies ally's stat changes on entering battle.</PKC_Trait_Costar.description>
+  <PKC_Trait_CottonDown.description>When Ignores moves and abilities that draw in moves.</PKC_Trait_CottonDown.description>
+  <PKC_Trait_CudChew.description>Causes the Pokémon to reuse an already consumed Berry at the end of the next turn.</PKC_Trait_CudChew.description>
+  <PKC_Trait_CuriousMedicine.description>Resets all stat changes upon entering battlefield.</PKC_Trait_CuriousMedicine.description>
+  <PKC_Trait_CursedBody.description>Has a 30% chance of Disabling any move that hits the Pokémon.</PKC_Trait_CursedBody.description>
+  <PKC_Trait_CuteCharm.description>Has a 30% chance of infatuating attacking Pokémon on contact.</PKC_Trait_CuteCharm.description>
+  <PKC_Trait_Damp.description>Prevents Self-Destruct, Explosion, and Aftermath from working while the Pokémon is in battle.</PKC_Trait_Damp.description>
+  <PKC_Trait_Dancer.description>Whenever another Pokémon uses a dance move, this Pokémon will use the same move immediately afterwards.</PKC_Trait_Dancer.description>
+  <PKC_Trait_DarkAura.description>Strengthens Dark moves to 1.33× their power for all friendly and opposing Pokémon.</PKC_Trait_DarkAura.description>
+  <PKC_Trait_DauntlessShield.description>Boosts Defense in battle.</PKC_Trait_DauntlessShield.description>
+  <PKC_Trait_Dazzling.description>Opposing Pokémon cannot use priority attacks.</PKC_Trait_Dazzling.description>
+  <PKC_Trait_Defeatist.description>Halves Attack and Special Attack at 50% max HP or less.</PKC_Trait_Defeatist.description>
+  <PKC_Trait_Defiant.description>Raises Attack two stages upon having any stat lowered.</PKC_Trait_Defiant.description>
+  <PKC_Trait_DeltaStream.description>Creates a mysterious air current, which cannot be replaced and causes moves to never be super effective against Flying Pokémon.</PKC_Trait_DeltaStream.description>
+  <PKC_Trait_DesolateLand.description>Creates extremely harsh sunlight, which has all the properties of Sunny Day, cannot be replaced, and causes damaging Water moves to fail.</PKC_Trait_DesolateLand.description>
+  <PKC_Trait_Disguise.description>Prevents the first instance of battle damage.</PKC_Trait_Disguise.description>
+  <PKC_Trait_Download.description>Raises the attack stat corresponding to the opponents' weaker defense one stage upon entering battle.</PKC_Trait_Download.description>
+  <PKC_Trait_Dragonize.description>The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.</PKC_Trait_Dragonize.description>
+  <PKC_Trait_DragonSMaw.description>Powers up Dragon-type moves.</PKC_Trait_DragonSMaw.description>
+  <PKC_Trait_Drizzle.description>Summons rain that lasts indefinitely upon entering battle.</PKC_Trait_Drizzle.description>
+  <PKC_Trait_Drought.description>Summons strong sunlight that lasts indefinitely upon entering battle.</PKC_Trait_Drought.description>
+  <PKC_Trait_DrySkin.description>Causes 1/8 max HP in damage each turn during strong sunlight, but heals for 1/8 max HP during rain.  Increases damage from Fire moves to 1.25×, but absorbs Water moves, healing for 1/4 max HP.</PKC_Trait_DrySkin.description>
+  <PKC_Trait_EarlyBird.description>Makes sleep pass twice as quickly.</PKC_Trait_EarlyBird.description>
+  <PKC_Trait_EarthEater.description>Restores HP when hit by a Ground-type move.</PKC_Trait_EarthEater.description>
+  <PKC_Trait_Eelevate.description>The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.</PKC_Trait_Eelevate.description>
+  <PKC_Trait_EffectSpore.description>Has a 30% chance of inflcting either paralysis, poison, or sleep on attacking Pokémon on contact.</PKC_Trait_EffectSpore.description>
+  <PKC_Trait_ElectricSurge.description>When this Pokémon enters battle, it changes the terrain to Electric Terrain.</PKC_Trait_ElectricSurge.description>
+  <PKC_Trait_Electromorphosis.description>When hit by an attack, the power of the next Electric-type move it uses is doubled.</PKC_Trait_Electromorphosis.description>
+  <PKC_Trait_EmbodyAspect.description>Embody Aspect boosts a particular stat, depending on the form of a Terastallized Ogerpon</PKC_Trait_EmbodyAspect.description>
+  <PKC_Trait_EmergencyExit.description>This Pokémon automatically switches out when its HP drops below half.</PKC_Trait_EmergencyExit.description>
+  <PKC_Trait_FairyAura.description>Strengthens Fairy moves to 1.33× their power for all friendly and opposing Pokémon.</PKC_Trait_FairyAura.description>
+  <PKC_Trait_Filter.description>Decreases damage taken from super-effective moves by 1/4.</PKC_Trait_Filter.description>
+  <PKC_Trait_FireMane.description>Boosts the power of the Pokémon's Fire-type moves by 50%.</PKC_Trait_FireMane.description>
+  <PKC_Trait_FlameBody.description>Has a 30% chance of burning attacking Pokémon on contact.</PKC_Trait_FlameBody.description>
+  <PKC_Trait_FlareBoost.description>Increases Special Attack to 1.5× when burned.</PKC_Trait_FlareBoost.description>
+  <PKC_Trait_FlashFire.description>Protects against Fire moves.  Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.</PKC_Trait_FlashFire.description>
+  <PKC_Trait_FlowerGift.description>Increases friendly Pokémon's Attack and Special Defense to 1.5× during strong sunlight.</PKC_Trait_FlowerGift.description>
+  <PKC_Trait_FlowerVeil.description>Protects friendly Grass Pokémon from having their stats lowered by other Pokémon.</PKC_Trait_FlowerVeil.description>
+  <PKC_Trait_Fluffy.description>Damage from contact moves is halved.  Damage from Fire moves is doubled.</PKC_Trait_Fluffy.description>
+  <PKC_Trait_Forecast.description>Changes Castform's type and form to match the weather.</PKC_Trait_Forecast.description>
+  <PKC_Trait_Forewarn.description>Reveals the opponents' strongest move upon entering battle.</PKC_Trait_Forewarn.description>
+  <PKC_Trait_FriendGuard.description>Decreases all direct damage taken by friendly Pokémon to 0.75×.</PKC_Trait_FriendGuard.description>
+  <PKC_Trait_Frisk.description>Reveals an opponent's held item upon entering battle.</PKC_Trait_Frisk.description>
+  <PKC_Trait_FullMetalBody.description>Other Pokémon cannot lower this Pokémon's stats.</PKC_Trait_FullMetalBody.description>
+  <PKC_Trait_FurCoat.description>Halves damage from physical attacks.</PKC_Trait_FurCoat.description>
+  <PKC_Trait_GaleWings.description>Raises Flying moves' priority by one stage.</PKC_Trait_GaleWings.description>
+  <PKC_Trait_Galvanize.description>This Pokémon's Normal moves are Electric and have their power increased to 1.2×.</PKC_Trait_Galvanize.description>
+  <PKC_Trait_Gluttony.description>Makes the Pokémon eat any held Berry triggered by low HP below 1/2 its max HP.</PKC_Trait_Gluttony.description>
+  <PKC_Trait_GoodAsGold.description>Gives immunity to status moves.</PKC_Trait_GoodAsGold.description>
+  <PKC_Trait_Gooey.description>Lowers attacking Pokémon's Speed by one stage on contact.</PKC_Trait_Gooey.description>
+  <PKC_Trait_GorillaTactics.description>Boosts the Pokémon's Attack stat but only allows the use of the first selected move.</PKC_Trait_GorillaTactics.description>
+  <PKC_Trait_GrassPelt.description>Boosts Defense while Grassy Terrain is in effect.</PKC_Trait_GrassPelt.description>
+  <PKC_Trait_GrassySurge.description>When this Pokémon enters battle, it changes the terrain to Grassy Terrain.</PKC_Trait_GrassySurge.description>
+  <PKC_Trait_GrimNeigh.description>Boosts Special Attack after knocking out a Pokémon.</PKC_Trait_GrimNeigh.description>
+  <PKC_Trait_GuardDog.description>Boosts Attack if intimidated, and prevents being forced to switch out.</PKC_Trait_GuardDog.description>
+  <PKC_Trait_GulpMissile.description>If a Cramorant with Gulp Missile uses Surf or Dive, it catches prey and changes its form depending on its remaining HP.</PKC_Trait_GulpMissile.description>
+  <PKC_Trait_Guts.description>Increases Attack to 1.5× with a major status ailment.</PKC_Trait_Guts.description>
+  <PKC_Trait_HadronEngine.description>Creates an Electric Terrain when entering battle, and boosts Special Attack while active.</PKC_Trait_HadronEngine.description>
+  <PKC_Trait_Harvest.description>Has a 50% chance of restoring a used Berry after each turn if the Pokémon has held no items in the meantime.</PKC_Trait_Harvest.description>
+  <PKC_Trait_Healer.description>Has a 30% chance of curing each adjacent ally of any major status ailment after each turn.</PKC_Trait_Healer.description>
+  <PKC_Trait_Heatproof.description>Halves damage from Fire moves and burns.</PKC_Trait_Heatproof.description>
+  <PKC_Trait_HeavyMetal.description>Doubles the Pokémon's weight.</PKC_Trait_HeavyMetal.description>
+  <PKC_Trait_HoneyGather.description>The Pokémon may pick up Honey after battle.</PKC_Trait_HoneyGather.description>
+  <PKC_Trait_Hospitality.description>When a Pokémon with Hospitality enters a battle, it restores HP for an ally by 25%.</PKC_Trait_Hospitality.description>
+  <PKC_Trait_HugePower.description>Doubles Attack in battle.</PKC_Trait_HugePower.description>
+  <PKC_Trait_HungerSwitch.description>Causes Morpeko to change its form each turn, alternating between Full Belly Mode and Hangry Mode</PKC_Trait_HungerSwitch.description>
+  <PKC_Trait_Hustle.description>Strengthens physical moves to inflict 1.5× damage, but decreases their accuracy to 0.8×.</PKC_Trait_Hustle.description>
+  <PKC_Trait_Hydration.description>Cures any major status ailment after each turn during rain.</PKC_Trait_Hydration.description>
+  <PKC_Trait_HyperCutter.description>Prevents Attack from being lowered by other Pokémon.</PKC_Trait_HyperCutter.description>
+  <PKC_Trait_IceBody.description>Heals for 1/16 max HP after each turn during hail.  Protects against hail damage.</PKC_Trait_IceBody.description>
+  <PKC_Trait_IceFace.description>The Pokémon’s ice head can take a physical attack as a substitute, but the attack also changes the Pokémon’s appearance. The ice will be restored when it snows.</PKC_Trait_IceFace.description>
+  <PKC_Trait_IceScales.description>Halves damage from Special moves.</PKC_Trait_IceScales.description>
+  <PKC_Trait_Illuminate.description>Doubles the wild encounter rate.</PKC_Trait_Illuminate.description>
+  <PKC_Trait_Illusion.description>Takes the appearance of the last conscious party Pokémon upon being sent out until hit by a damaging move.</PKC_Trait_Illusion.description>
+  <PKC_Trait_Immunity.description>Prevents poison.</PKC_Trait_Immunity.description>
+  <PKC_Trait_Imposter.description>Transforms upon entering battle.</PKC_Trait_Imposter.description>
+  <PKC_Trait_Infiltrator.description>Bypasses Light Screen, Reflect, and Safeguard.</PKC_Trait_Infiltrator.description>
+  <PKC_Trait_InnardsOut.description>When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining.</PKC_Trait_InnardsOut.description>
+  <PKC_Trait_InnerFocus.description>Prevents flinching.</PKC_Trait_InnerFocus.description>
+  <PKC_Trait_Insomnia.description>Prevents sleep.</PKC_Trait_Insomnia.description>
+  <PKC_Trait_Intimidate.description>Lowers opponents' Attack one stage upon entering battle.</PKC_Trait_Intimidate.description>
+  <PKC_Trait_IntrepidSword.description>Boosts Attack in battle.</PKC_Trait_IntrepidSword.description>
+  <PKC_Trait_IronBarbs.description>Damages attacking Pokémon for 1/8 their max HP on contact.</PKC_Trait_IronBarbs.description>
+  <PKC_Trait_IronFist.description>Strengthens punch-based moves to 1.2× their power.</PKC_Trait_IronFist.description>
+  <PKC_Trait_Justified.description>Raises Attack one stage upon taking damage from a Dark move.</PKC_Trait_Justified.description>
+  <PKC_Trait_KeenEye.description>Prevents accuracy from being lowered.</PKC_Trait_KeenEye.description>
+  <PKC_Trait_Klutz.description>Prevents the Pokémon from using its held item in battle.</PKC_Trait_Klutz.description>
+  <PKC_Trait_LeafGuard.description>Protects against major status ailments during strong sunlight.</PKC_Trait_LeafGuard.description>
+  <PKC_Trait_Levitate.description>Evades Ground moves.</PKC_Trait_Levitate.description>
+  <PKC_Trait_Libero.description>Libero changes the Pokémon's type to that of its previously used attack.</PKC_Trait_Libero.description>
+  <PKC_Trait_LightMetal.description>Halves the Pokémon's weight.</PKC_Trait_LightMetal.description>
+  <PKC_Trait_LightningRod.description>Redirects single-target Electric moves to this Pokémon where possible.  Absorbs Electric moves, raising Special Attack one stage.</PKC_Trait_LightningRod.description>
+  <PKC_Trait_Limber.description>Prevents paralysis.</PKC_Trait_Limber.description>
+  <PKC_Trait_LingeringAroma.description>Contact changes the attacker's Ability to Lingering Aroma.</PKC_Trait_LingeringAroma.description>
+  <PKC_Trait_LiquidOoze.description>Damages opponents using leeching moves for as much as they would heal.</PKC_Trait_LiquidOoze.description>
+  <PKC_Trait_LiquidVoice.description>Sound-based moves become Water-type.</PKC_Trait_LiquidVoice.description>
+  <PKC_Trait_LongReach.description>This Pokémon's moves do not make contact.</PKC_Trait_LongReach.description>
+  <PKC_Trait_MagicBounce.description>Reflects most non-damaging moves back at their user.</PKC_Trait_MagicBounce.description>
+  <PKC_Trait_MagicGuard.description>Protects against damage not directly caused by a move.</PKC_Trait_MagicGuard.description>
+  <PKC_Trait_Magician.description>Steals the target's held item when the bearer uses a damaging move.</PKC_Trait_Magician.description>
+  <PKC_Trait_MagmaArmor.description>Prevents freezing.</PKC_Trait_MagmaArmor.description>
+  <PKC_Trait_MagnetPull.description>Prevents Steel opponents from fleeing or switching out.</PKC_Trait_MagnetPull.description>
+  <PKC_Trait_MarvelScale.description>Increases Defense to 1.5× with a major status ailment.</PKC_Trait_MarvelScale.description>
+  <PKC_Trait_MegaLauncher.description>Strengthens aura and pulse moves to 1.5× their power.</PKC_Trait_MegaLauncher.description>
+  <PKC_Trait_MegaSol.description>The Pokémon can use its moves as if the weather were harsh sunlight.</PKC_Trait_MegaSol.description>
+  <PKC_Trait_Merciless.description>This Pokémon's moves critical hit against poisoned targets.</PKC_Trait_Merciless.description>
+  <PKC_Trait_Mimicry.description>Changes type depending on the terrain.</PKC_Trait_Mimicry.description>
+  <PKC_Trait_MindSEye.description>The Pokémon ignores changes to opponents' evasiveness, its accuracy can't be lowered, and it can hit Ghost types with Normal- and Fighting-type moves.</PKC_Trait_MindSEye.description>
+  <PKC_Trait_Minus.description>Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus.</PKC_Trait_Minus.description>
+  <PKC_Trait_MirrorArmor.description>Reflects any stat-lowering effects.</PKC_Trait_MirrorArmor.description>
+  <PKC_Trait_MistySurge.description>When this Pokémon enters battle, it changes the terrain to Misty Terrain.</PKC_Trait_MistySurge.description>
+  <PKC_Trait_MoldBreaker.description>Bypasses targets' abilities if they could hinder or prevent a move.</PKC_Trait_MoldBreaker.description>
+  <PKC_Trait_Moody.description>Raises a random stat two stages and lowers another one stage after each turn.</PKC_Trait_Moody.description>
+  <PKC_Trait_MotorDrive.description>Absorbs Electric moves, raising Speed one stage.</PKC_Trait_MotorDrive.description>
+  <PKC_Trait_Moxie.description>Raises Attack one stage upon KOing a Pokémon.</PKC_Trait_Moxie.description>
+  <PKC_Trait_Multiscale.description>Halves damage taken from full HP.</PKC_Trait_Multiscale.description>
+  <PKC_Trait_Multitype.description>Changes Arceus's type and form to match its held Plate.</PKC_Trait_Multitype.description>
+  <PKC_Trait_Mummy.description>Changes attacking Pokémon's abilities to Mummy on contact.</PKC_Trait_Mummy.description>
+  <PKC_Trait_MyceliumMight.description>Status moves go last, but are not affected by the opponent's ability.</PKC_Trait_MyceliumMight.description>
+  <PKC_Trait_NaturalCure.description>Cures any major status ailment upon switching out.</PKC_Trait_NaturalCure.description>
+  <PKC_Trait_Neuroforce.description>Increases super-effective damage dealt to 1.25×.</PKC_Trait_Neuroforce.description>
+  <PKC_Trait_NeutralizingGas.description>Neutralizes abilities of all Pokémon in battle.</PKC_Trait_NeutralizingGas.description>
+  <PKC_Trait_NoGuard.description>Ensures all moves used by and against the Pokémon hit.</PKC_Trait_NoGuard.description>
+  <PKC_Trait_Normalize.description>Makes the Pokémon's moves all act Normal-type.</PKC_Trait_Normalize.description>
+  <PKC_Trait_Oblivious.description>Prevents infatuation and protects against Captivate.</PKC_Trait_Oblivious.description>
+  <PKC_Trait_Opportunist.description>Copies stat boosts by the opponent.</PKC_Trait_Opportunist.description>
+  <PKC_Trait_OrichalcumPulse.description>Turns the sunlight harsh when entering battle, and boosts Attack while active.</PKC_Trait_OrichalcumPulse.description>
+  <PKC_Trait_Overcoat.description>Protects against damage from weather.</PKC_Trait_Overcoat.description>
+  <PKC_Trait_Overgrow.description>Strengthens Grass moves to inflict 1.5× damage at 1/3 max HP or less.</PKC_Trait_Overgrow.description>
+  <PKC_Trait_OwnTempo.description>Prevents confusion.</PKC_Trait_OwnTempo.description>
+  <PKC_Trait_ParentalBond.description>Lets the bearer hit twice with damaging moves.  The second hit has half power.</PKC_Trait_ParentalBond.description>
+  <PKC_Trait_PastelVeil.description>Prevents the Pokémon and its allies from being poisoned.</PKC_Trait_PastelVeil.description>
+  <PKC_Trait_PerishBody.description>When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle.</PKC_Trait_PerishBody.description>
+  <PKC_Trait_Pickpocket.description>Steals attacking Pokémon's held items on contact.</PKC_Trait_Pickpocket.description>
+  <PKC_Trait_Pickup.description>Picks up other Pokémon's used and Flung held items.  May also pick up an item after battle.</PKC_Trait_Pickup.description>
+  <PKC_Trait_PiercingDrill.description>When the Pokémon uses contact moves, it can hit even targets that are protecting themselves.</PKC_Trait_PiercingDrill.description>
+  <PKC_Trait_Pixilate.description>Turns the bearer's Normal moves into Fairy moves and strengthens them to 1.3× their power.</PKC_Trait_Pixilate.description>
+  <PKC_Trait_Plus.description>Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus.</PKC_Trait_Plus.description>
+  <PKC_Trait_PoisonHeal.description>Heals for 1/8 max HP after each turn when poisoned in place of damage.</PKC_Trait_PoisonHeal.description>
+  <PKC_Trait_PoisonPoint.description>Has a 30% chance of poisoning attacking Pokémon on contact.</PKC_Trait_PoisonPoint.description>
+  <PKC_Trait_PoisonPuppeteer.description>Pokémon poisoned by Pecharunt's moves will also become confused.</PKC_Trait_PoisonPuppeteer.description>
+  <PKC_Trait_PoisonTouch.description>Has a 30% chance of poisoning target Pokémon upon contact.</PKC_Trait_PoisonTouch.description>
+  <PKC_Trait_PowerConstruct.description>Transforms 10% or 50% Zygarde into Complete Forme when its HP is below 50%.</PKC_Trait_PowerConstruct.description>
+  <PKC_Trait_PowerOfAlchemy.description>When an ally faints, this Pokémon gains its Ability.</PKC_Trait_PowerOfAlchemy.description>
+  <PKC_Trait_PowerSpot.description>Just being next to the Pokémon powers up moves.</PKC_Trait_PowerSpot.description>
+  <PKC_Trait_Prankster.description>Raises non-damaging moves' priority by one stage.</PKC_Trait_Prankster.description>
+  <PKC_Trait_Pressure.description>Increases the PP cost of moves targetting the Pokémon by one.</PKC_Trait_Pressure.description>
+  <PKC_Trait_PrimordialSea.description>Creates heavy rain, which has all the properties of Rain Dance, cannot be replaced, and causes damaging Fire moves to fail.</PKC_Trait_PrimordialSea.description>
+  <PKC_Trait_PrismArmor.description>Reduces super-effective damage to 0.75×.</PKC_Trait_PrismArmor.description>
+  <PKC_Trait_PropellerTail.description>Ignores moves and abilities that draw in moves.</PKC_Trait_PropellerTail.description>
+  <PKC_Trait_Protean.description>Changes the bearer's type to match each move it uses.</PKC_Trait_Protean.description>
+  <PKC_Trait_Protosynthesis.description>Raises highest stat in harsh sunlight, or if holding Booster Energy.</PKC_Trait_Protosynthesis.description>
+  <PKC_Trait_PsychicSurge.description>When this Pokémon enters battle, it changes the terrain to Psychic Terrain.</PKC_Trait_PsychicSurge.description>
+  <PKC_Trait_PunkRock.description>Boosts sound-based moves and halves damage from the same moves.</PKC_Trait_PunkRock.description>
+  <PKC_Trait_PurePower.description>Doubles Attack in battle.</PKC_Trait_PurePower.description>
+  <PKC_Trait_PurifyingSalt.description>Protects from status conditions and halves damage from Ghost-type moves.</PKC_Trait_PurifyingSalt.description>
+  <PKC_Trait_QuarkDrive.description>Raises highest stat on Electric Terrain, or if holding Booster Energy.</PKC_Trait_QuarkDrive.description>
+  <PKC_Trait_QueenlyMajesty.description>Opposing Pokémon cannot use priority attacks.</PKC_Trait_QueenlyMajesty.description>
+  <PKC_Trait_QuickDraw.description>Enables the Pokémon to move first occasionally.</PKC_Trait_QuickDraw.description>
+  <PKC_Trait_QuickFeet.description>Increases Speed to 1.5× with a major status ailment.</PKC_Trait_QuickFeet.description>
+  <PKC_Trait_RainDish.description>Heals for 1/16 max HP after each turn during rain.</PKC_Trait_RainDish.description>
+  <PKC_Trait_Rattled.description>Raises Speed one stage upon being hit by a Dark, Ghost, or Bug move.</PKC_Trait_Rattled.description>
+  <PKC_Trait_Receiver.description>When an ally faints, this Pokémon gains its Ability.</PKC_Trait_Receiver.description>
+  <PKC_Trait_Reckless.description>Strengthens recoil moves to 1.2× their power.</PKC_Trait_Reckless.description>
+  <PKC_Trait_Refrigerate.description>Turns the bearer's Normal moves into Ice moves and strengthens them to 1.3× their power.</PKC_Trait_Refrigerate.description>
+  <PKC_Trait_Regenerator.description>Heals for 1/3 max HP upon switching out.</PKC_Trait_Regenerator.description>
+  <PKC_Trait_Ripen.description>Doubles the effect of berries.</PKC_Trait_Ripen.description>
+  <PKC_Trait_Rivalry.description>Increases damage inflicted to 1.25× against Pokémon of the same gender, but decreases damage to 0.75× against the opposite gender.</PKC_Trait_Rivalry.description>
+  <PKC_Trait_RKSSystem.description>Changes this Pokémon's type to match its held Memory.</PKC_Trait_RKSSystem.description>
+  <PKC_Trait_RockHead.description>Protects against recoil damage.</PKC_Trait_RockHead.description>
+  <PKC_Trait_RockyPayload.description>Powers up Rock-type moves.</PKC_Trait_RockyPayload.description>
+  <PKC_Trait_RoughSkin.description>Damages attacking Pokémon for 1/8 their max HP on contact.</PKC_Trait_RoughSkin.description>
+  <PKC_Trait_RunAway.description>Ensures success fleeing from wild battles.</PKC_Trait_RunAway.description>
+  <PKC_Trait_SandForce.description>Strengthens Rock, Ground, and Steel moves to 1.3× their power during a sandstorm.  Protects against sandstorm damage.</PKC_Trait_SandForce.description>
+  <PKC_Trait_SandRush.description>Doubles Speed during a sandstorm.  Protects against sandstorm damage.</PKC_Trait_SandRush.description>
+  <PKC_Trait_SandSpit.description>Creates a sandstorm when hit by an attack.</PKC_Trait_SandSpit.description>
+  <PKC_Trait_SandStream.description>Summons a sandstorm that lasts indefinitely upon entering battle.</PKC_Trait_SandStream.description>
+  <PKC_Trait_SandVeil.description>Increases evasion to 1.25× during a sandstorm.  Protects against sandstorm damage.</PKC_Trait_SandVeil.description>
+  <PKC_Trait_SapSipper.description>Absorbs Grass moves, raising Attack one stage.</PKC_Trait_SapSipper.description>
+  <PKC_Trait_Schooling.description>Wishiwashi becomes Schooling Form when its HP is 25% or higher.</PKC_Trait_Schooling.description>
+  <PKC_Trait_Scrappy.description>Lets the Pokémon's Normal and Fighting moves hit Ghost Pokémon.</PKC_Trait_Scrappy.description>
+  <PKC_Trait_ScreenCleaner.description>Nullifies effects of Light Screen, Reflect, and Aurora Veil.</PKC_Trait_ScreenCleaner.description>
+  <PKC_Trait_SeedSower.description>Turns the ground into Grassy Terrain when the Pokémon is hit by an attack.</PKC_Trait_SeedSower.description>
+  <PKC_Trait_SereneGrace.description>Doubles the chance of moves' extra effects occurring.</PKC_Trait_SereneGrace.description>
+  <PKC_Trait_ShadowShield.description>When this Pokémon has full HP, regular damage from moves is halved.</PKC_Trait_ShadowShield.description>
+  <PKC_Trait_ShadowTag.description>Prevents opponents from fleeing or switching out.</PKC_Trait_ShadowTag.description>
+  <PKC_Trait_Sharpness.description>Powers up slicing moves.</PKC_Trait_Sharpness.description>
+  <PKC_Trait_ShedSkin.description>Has a 33% chance of curing any major status ailment after each turn.</PKC_Trait_ShedSkin.description>
+  <PKC_Trait_SheerForce.description>Strengthens moves with extra effects to 1.3× their power, but prevents their extra effects.</PKC_Trait_SheerForce.description>
+  <PKC_Trait_ShellArmor.description>Protects against critical hits.</PKC_Trait_ShellArmor.description>
+  <PKC_Trait_ShieldDust.description>Protects against incoming moves' extra effects.</PKC_Trait_ShieldDust.description>
+  <PKC_Trait_ShieldsDown.description>Transforms this Minior between Core Form and Meteor Form.  Prevents major status ailments and drowsiness while in Meteor Form.</PKC_Trait_ShieldsDown.description>
+  <PKC_Trait_Simple.description>Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages.</PKC_Trait_Simple.description>
+  <PKC_Trait_SkillLink.description>Extends two-to-five-hit moves and Triple Kick to their full length every time.</PKC_Trait_SkillLink.description>
+  <PKC_Trait_SlowStart.description>Halves Attack and Speed for five turns upon entering battle.</PKC_Trait_SlowStart.description>
+  <PKC_Trait_SlushRush.description>During Hail, this Pokémon has double Speed.</PKC_Trait_SlushRush.description>
+  <PKC_Trait_Sniper.description>Strengthens critical hits to inflict 3× damage rather than 2×.</PKC_Trait_Sniper.description>
+  <PKC_Trait_SnowCloak.description>Increases evasion to 1.25× during hail.  Protects against hail damage.</PKC_Trait_SnowCloak.description>
+  <PKC_Trait_SnowWarning.description>Summons hail that lasts indefinitely upon entering battle.</PKC_Trait_SnowWarning.description>
+  <PKC_Trait_SolarPower.description>Increases Special Attack to 1.5× but costs 1/8 max HP after each turn during strong sunlight.</PKC_Trait_SolarPower.description>
+  <PKC_Trait_SolidRock.description>Decreases damage taken from super-effective moves by 1/4.</PKC_Trait_SolidRock.description>
+  <PKC_Trait_SoulHeart.description>This Pokémon's Special Attack rises by one stage every time any Pokémon faints.</PKC_Trait_SoulHeart.description>
+  <PKC_Trait_Soundproof.description>Protects against sound-based moves.</PKC_Trait_Soundproof.description>
+  <PKC_Trait_SpeedBoost.description>Raises Speed one stage after each turn.</PKC_Trait_SpeedBoost.description>
+  <PKC_Trait_SpicySpray.description>When the Pokémon takes damage from a move, it burns the attacker.</PKC_Trait_SpicySpray.description>
+  <PKC_Trait_Stakeout.description>This Pokémon's moves have double power against Pokémon that switched in this turn.</PKC_Trait_Stakeout.description>
+  <PKC_Trait_Stall.description>Makes the Pokémon move last within its move's priority bracket.</PKC_Trait_Stall.description>
+  <PKC_Trait_Stalwart.description>Ignores moves and abilities that draw in moves.</PKC_Trait_Stalwart.description>
+  <PKC_Trait_Stamina.description>Raises this Pokémon's Defense by one stage when it takes damage from a move.</PKC_Trait_Stamina.description>
+  <PKC_Trait_StanceChange.description>Changes Aegislash to Blade Forme before using a damaging move, or Shield Forme before using King’s Shield.</PKC_Trait_StanceChange.description>
+  <PKC_Trait_Static.description>Has a 30% chance of paralyzing attacking Pokémon on contact.</PKC_Trait_Static.description>
+  <PKC_Trait_Steadfast.description>Raises Speed one stage upon flinching.</PKC_Trait_Steadfast.description>
+  <PKC_Trait_SteamEngine.description>Boosts the Speed stat drastically when the Pokémon is hit by a Fire- or Water-type move.</PKC_Trait_SteamEngine.description>
+  <PKC_Trait_Steelworker.description>This Pokémon's Steel moves have 1.5× power.</PKC_Trait_Steelworker.description>
+  <PKC_Trait_SteelySpirit.description>Powers up ally Pokémon's Steel-type moves.</PKC_Trait_SteelySpirit.description>
+  <PKC_Trait_Stench.description>Has a 10% chance of making target Pokémon flinch with each hit.</PKC_Trait_Stench.description>
+  <PKC_Trait_StickyHold.description>Prevents a held item from being removed by other Pokémon.</PKC_Trait_StickyHold.description>
+  <PKC_Trait_StormDrain.description>Redirects single-target Water moves to this Pokémon where possible.  Absorbs Water moves, raising Special Attack one stage.</PKC_Trait_StormDrain.description>
+  <PKC_Trait_StrongJaw.description>Strengthens biting moves to 1.5× their power.</PKC_Trait_StrongJaw.description>
+  <PKC_Trait_Sturdy.description>Prevents being KOed from full HP, leaving 1 HP instead.  Protects against the one-hit KO moves regardless of HP.</PKC_Trait_Sturdy.description>
+  <PKC_Trait_SuctionCups.description>Prevents being forced out of battle by other Pokémon's moves.</PKC_Trait_SuctionCups.description>
+  <PKC_Trait_SuperLuck.description>Raises moves' critical hit rates one stage.</PKC_Trait_SuperLuck.description>
+  <PKC_Trait_SupersweetSyrup.description>Once per battle, when a Pokémon with Supersweet Syrup enters the battle, it lowers the evasion stat of all adjacent opponents by one stage.</PKC_Trait_SupersweetSyrup.description>
+  <PKC_Trait_SupremeOverlord.description>Attack and Special Attack are boosted for each party Pokémon that has been defeated.</PKC_Trait_SupremeOverlord.description>
+  <PKC_Trait_SurgeSurfer.description>Doubles this Pokémon's Speed on Electric Terrain.</PKC_Trait_SurgeSurfer.description>
+  <PKC_Trait_Swarm.description>Strengthens Bug moves to inflict 1.5× damage at 1/3 max HP or less.</PKC_Trait_Swarm.description>
+  <PKC_Trait_SweetVeil.description>Prevents friendly Pokémon from sleeping.</PKC_Trait_SweetVeil.description>
+  <PKC_Trait_SwiftSwim.description>Doubles Speed during rain.</PKC_Trait_SwiftSwim.description>
+  <PKC_Trait_SwordOfRuin.description>Lowers Defense of all Pokémon except itself.</PKC_Trait_SwordOfRuin.description>
+  <PKC_Trait_Symbiosis.description>Passes the bearer's held item to an ally when the ally uses up its item.</PKC_Trait_Symbiosis.description>
+  <PKC_Trait_Synchronize.description>Copies burns, paralysis, and poison received onto the Pokémon that inflicted them.</PKC_Trait_Synchronize.description>
+  <PKC_Trait_TabletsOfRuin.description>Lowers Attack of all Pokémon except itself.</PKC_Trait_TabletsOfRuin.description>
+  <PKC_Trait_TangledFeet.description>Doubles evasion when confused.</PKC_Trait_TangledFeet.description>
+  <PKC_Trait_TanglingHair.description>When this Pokémon takes regular damage from a contact move, the attacking Pokémon's Speed lowers by one stage.</PKC_Trait_TanglingHair.description>
+  <PKC_Trait_Technician.description>Strengthens moves of 60 base power or less to 1.5× their power.</PKC_Trait_Technician.description>
+  <PKC_Trait_Telepathy.description>Protects against friendly Pokémon's damaging moves.</PKC_Trait_Telepathy.description>
+  <PKC_Trait_TeraformZero.description>As soon as Terapagos assumes its Stellar Form, it will immediately neutralize weather and terrain effects.</PKC_Trait_TeraformZero.description>
+  <PKC_Trait_TeraShell.description>All damage-dealing moves that hit the Pokémon when its HP is full will not be very effective.</PKC_Trait_TeraShell.description>
+  <PKC_Trait_TeraShift.description>When Terapagos enters the battle, it turns into its Terastal Form until the end of the battle.</PKC_Trait_TeraShift.description>
+  <PKC_Trait_Teravolt.description>Bypasses targets' abilities if they could hinder or prevent moves.</PKC_Trait_Teravolt.description>
+  <PKC_Trait_ThermalExchange.description>Raises Attack when hit by a Fire-type move. Cannot be burned.</PKC_Trait_ThermalExchange.description>
+  <PKC_Trait_ThickFat.description>Halves damage from Fire and Ice moves.</PKC_Trait_ThickFat.description>
+  <PKC_Trait_TintedLens.description>Doubles damage inflicted with not-very-effective moves.</PKC_Trait_TintedLens.description>
+  <PKC_Trait_Torrent.description>Strengthens Water moves to inflict 1.5× damage at 1/3 max HP or less.</PKC_Trait_Torrent.description>
+  <PKC_Trait_ToughClaws.description>Strengthens moves that make contact to 1.33× their power.</PKC_Trait_ToughClaws.description>
+  <PKC_Trait_ToxicBoost.description>Increases Attack to 1.5× when poisoned.</PKC_Trait_ToxicBoost.description>
+  <PKC_Trait_ToxicChain.description>May cause bad poisoning when the Pokémon hits an opponent with a move.</PKC_Trait_ToxicChain.description>
+  <PKC_Trait_ToxicDebris.description>Scatters poison spikes at the feet of the opposing team when the Pokémon takes damage from physical moves.</PKC_Trait_ToxicDebris.description>
+  <PKC_Trait_Trace.description>Copies an opponent's ability upon entering battle.</PKC_Trait_Trace.description>
+  <PKC_Trait_Transistor.description>Powers up Electric-type moves.</PKC_Trait_Transistor.description>
+  <PKC_Trait_Triage.description>This Pokémon's healing moves have their priority increased by 3.</PKC_Trait_Triage.description>
+  <PKC_Trait_Truant.description>Skips every second turn.</PKC_Trait_Truant.description>
+  <PKC_Trait_Turboblaze.description>Bypasses targets' abilities if they could hinder or prevent moves.</PKC_Trait_Turboblaze.description>
+  <PKC_Trait_Unaware.description>Ignores other Pokémon's stat modifiers for damage and accuracy calculation.</PKC_Trait_Unaware.description>
+  <PKC_Trait_Unburden.description>Doubles Speed upon using or losing a held item.</PKC_Trait_Unburden.description>
+  <PKC_Trait_Unnerve.description>Prevents opposing Pokémon from eating held Berries.</PKC_Trait_Unnerve.description>
+  <PKC_Trait_UnseenFist.description>Contact moves can strike through Protect/Detect.</PKC_Trait_UnseenFist.description>
+  <PKC_Trait_VesselOfRuin.description>Lowers Special Attack of all Pokémon except itself.</PKC_Trait_VesselOfRuin.description>
+  <PKC_Trait_VictoryStar.description>Increases moves' accuracy to 1.1× for friendly Pokémon.</PKC_Trait_VictoryStar.description>
+  <PKC_Trait_VitalSpirit.description>Prevents sleep.</PKC_Trait_VitalSpirit.description>
+  <PKC_Trait_VoltAbsorb.description>Absorbs Electric moves, healing for 1/4 max HP.</PKC_Trait_VoltAbsorb.description>
+  <PKC_Trait_WanderingSpirit.description>Swaps abilities with opponents on contact.</PKC_Trait_WanderingSpirit.description>
+  <PKC_Trait_WaterAbsorb.description>Absorbs Water moves, healing for 1/4 max HP.</PKC_Trait_WaterAbsorb.description>
+  <PKC_Trait_WaterBubble.description>Halves damage from Fire moves, doubles damage of Water moves, and prevents burns.</PKC_Trait_WaterBubble.description>
+  <PKC_Trait_WaterCompaction.description>Raises this Pokémon's Defense by two stages when it's hit by a Water move.</PKC_Trait_WaterCompaction.description>
+  <PKC_Trait_WaterVeil.description>Prevents burns.</PKC_Trait_WaterVeil.description>
+  <PKC_Trait_WeakArmor.description>Raises Speed and lowers Defense by one stage each upon being hit by a physical move.</PKC_Trait_WeakArmor.description>
+  <PKC_Trait_WellBakedBody.description>Immune to Fire-type moves, and Defense is sharply boosted.</PKC_Trait_WellBakedBody.description>
+  <PKC_Trait_WhiteSmoke.description>Prevents stats from being lowered by other Pokémon.</PKC_Trait_WhiteSmoke.description>
+  <PKC_Trait_WimpOut.description>This Pokémon automatically switches out when its HP drops below half.</PKC_Trait_WimpOut.description>
+  <PKC_Trait_WindPower.description>When hit by a wind move, the power of the next Electric-type move it uses is doubled.</PKC_Trait_WindPower.description>
+  <PKC_Trait_WindRider.description>Gives immunity to wind moves, and causes the Pokémon's Attack to increase by one stage when hit by one.</PKC_Trait_WindRider.description>
+  <PKC_Trait_WonderGuard.description>Protects against damaging moves that are not super effective.</PKC_Trait_WonderGuard.description>
+  <PKC_Trait_WonderSkin.description>Lowers incoming non-damaging moves' base accuracy to exactly 50%.</PKC_Trait_WonderSkin.description>
+  <PKC_Trait_ZenMode.description>Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise.</PKC_Trait_ZenMode.description>
+  <PKC_Trait_ZeroToHero.description>Transforms into its Hero Form when switching out.</PKC_Trait_ZeroToHero.description>
+</LanguageData>

@@ -274,7 +274,7 @@ namespace RimPoke
                         eggMoveText = string.Format("，继承遗传蛋招式【{0}】", string.Join("、", emLabels.ToArray()));
                     }
                 }
-                Messages.Message(
+                PKC_UI.Message(
                     string.Format("蛋孵化了！可爱的 {0}{1} 破壳而出{2}！（潜力评级：{3}）",
                         (cp != null && cp.isShiny) ? "★闪光 " : "",
                         child.LabelShortCap,
@@ -319,7 +319,7 @@ namespace RimPoke
                 : "";
             string extra = string.Format("即将孵化：{0} | 遗传潜力：{1} ({2}/31){3}\n孵化进度：{4}% {5}{6}",
                 this.TargetLabel, PokemonNatureHelper.GetPotentialGrade(this.inheritedIv), this.inheritedIv, ivDetail, pct, warm, eggMoveLine);
-            return string.IsNullOrEmpty(s) ? extra : s + "\n" + extra;
+            return PKC_L10n.Display(string.IsNullOrEmpty(s) ? extra : s + "\n" + extra);
         }
     }
 }

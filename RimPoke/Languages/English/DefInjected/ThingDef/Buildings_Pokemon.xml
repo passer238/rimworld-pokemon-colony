@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_PokeWorkbench.label>Camp Workshop</PKC_PokeWorkbench.label>
+  <PKC_PokeWorkbench.description>A wooden workshop workbench modeled after the Pokémon management game on the fan website. Can handcraft various types of Poké Ball, Rare Candy, and refine fire/water/thunder Evolution Stone.</PKC_PokeWorkbench.description>
+  <PKC_HerbalistBench.label>Herbalist Bench</PKC_HerbalistBench.label>
+  <PKC_HerbalistBench.description>On the clean and hygienic camp pharmacy countertop, Berries, medicinal herbs and neutral amines can be mixed into various grades of camp Potion and full compound medicine.</PKC_HerbalistBench.description>
+  <PKC_BerryPress.label>Berry Juicer</PKC_BerryPress.label>
+  <PKC_BerryPress.description>Using a wooden screw press and a filter, fresh orange or Sitrus Berries are cold-pressed into delicious, blood-replenishing Berry Juice.</PKC_BerryPress.description>
+  <PKC_DryingRack.label>Drying Rack</PKC_DryingRack.label>
+  <PKC_DryingRack.description>There is no need for firewood or Electric, and the sea breeze and sunshine are directly used to dry the Berries to make durable and storable camp Berry dry food.</PKC_DryingRack.description>
+  <PKC_TrainingFacility.label>Partner Training Ground</PKC_TrainingFacility.label>
+  <PKC_TrainingFacility.description>Wooden sandbag target practice range. After selecting, click &quot;Carry out Camp Special Training&quot; to batch increase experience, +4 designated EV, and add &quot;Special Training Excitement&quot; combat status to all your Pokémon within 6.5 blocks around.</PKC_TrainingFacility.description>
+  <PKC_WildLure.label>Pokémon Attractor</PKC_WildLure.label>
+  <PKC_WildLure.description>Camp equipment using orange or Sitrus Berries as scent-inducing fuel. When there is fuel, it will regularly attract wild Pokémon to move into the territory, and you can also actively trigger the &quot;Fragrance of Berries&quot; to summon Pokémon at any time.</PKC_WildLure.description>
+  <PKC_IslandGym.label>Island Gym</PKC_IslandGym.label>
+  <PKC_IslandGym.description>The highest-standard iconic gymnasium in Edge Camp. Grant &quot;Island Gym Glory&quot; encouragement to your own members in the surrounding 10 squares, and you can actively open the junior/intermediate/high-level gym trial challenges. Defeat the incoming trial teams to win gym badges, magic candies, Evolution Stone and Master Ball through airdrops!</PKC_IslandGym.description>
+  <PKC_PokeGenerator.label>Bioelectric Charging Post</PKC_PokeGenerator.label>
+  <PKC_PokeGenerator.description>Bio-power generation equipment with the characteristics of &quot;Edge Camp&quot;. The basic stable power generation is 400 W; for every conscious electric Pokémon of your own within 6.5 blocks (such as Pikachu, Pikachu, Magnemite, etc.), the power generation will be increased by an additional +400 W, up to a maximum of 1600 W!</PKC_PokeGenerator.description>
+  <PKC_PokeBattery.label>Camp Battery</PKC_PokeBattery.label>
+  <PKC_PokeBattery.description>High-efficiency camp energy storage device (maximum capacity 900 Wd, conversion efficiency 65%), used to store excess power provided by power partners.</PKC_PokeBattery.description>
+  <PKC_CampBrazier.label>Camp Brazier</PKC_CampBrazier.label>
+  <PKC_CampBrazier.description>The warm and elegant wood and stone fire pit can continuously illuminate the room by adding wood and provide constant heating at 25℃, protecting the camp from the cold winter wind and snow.</PKC_CampBrazier.description>
+  <PKC_EverlightLamp.label>Everlight Lamp</PKC_EverlightLamp.label>
+  <PKC_EverlightLamp.description>Permanent lighting fixtures that incorporate electrical crystal technology can emit soft, warm, wide-area lighting around the clock without needing to be plugged in or filled with fuel, while beautifying the campsite.</PKC_EverlightLamp.description>
+  <PKC_CampMedBed.label>Partner Recovery Bed</PKC_CampMedBed.label>
+  <PKC_CampMedBed.description>A comfortable hospital bed specially prepared for injured or exhausted Pokémon partners, which can significantly speed up injury healing and energy recovery.</PKC_CampMedBed.description>
+  <PKC_AdvancedBed.label>Camp Luxury Bed</PKC_AdvancedBed.label>
+  <PKC_AdvancedBed.description>The exquisite single bed made from the handcrafted wood of &quot;Edge Camp&quot; allows the colonists who work hard to manage the camp to have a deeper and more comfortable rest.</PKC_AdvancedBed.description>
+  <PKC_ThunderPost.label>Paralysis Post</PKC_ThunderPost.label>
+  <PKC_ThunderPost.description>The core lightning defense line of defending the island! When the enemy touches it, it will release a high-voltage electric shock (causing 24 points of electric shock damage and a brief stun), and a continuous &quot;electromagnetic paralysis&quot; will be added to greatly reduce the movement speed and combat ability.</PKC_ThunderPost.description>
+  <PKC_StealthRocks.label>Stealth Rock Field</PKC_StealthRocks.label>
+  <PKC_StealthRocks.description>A sharp rock formation trap set up at the camp's strategic point. After the enemy steps in, sharp rock spikes burst out (causing 42 points of high armor-piercing cutting damage), severely damaging incoming predators and wild behemoths.</PKC_StealthRocks.description>
+  <PKC_SporeLantern.label>Spore Sleep Lamp</PKC_SporeLantern.label>
+  <PKC_SporeLantern.description>Grass defense beacon. After the enemy is close to the trigger, it will spray dense hypnotic spores into the surrounding 2.8 cells, directly causing the enemies within the range to fall to the ground and fall asleep. Cooperate with your own team to capture or defeat them one by one.</PKC_SporeLantern.description>
+  <PKC_IrrigationWheel.label>Irrigation Waterwheel</PKC_IrrigationWheel.label>
+  <PKC_IrrigationWheel.description>The slowly rotating island wooden waterwheel spreads clear fresh water to the surrounding 6.5 blocks, greatly accelerating the natural growth of nearby farmland crops and fruit trees.</PKC_IrrigationWheel.description>
+  <PKC_WaterPost.label>Spring Water Post</PKC_WaterPost.label>
+  <PKC_WaterPost.description>The compact field automatic irrigation spring pile continuously moistens the surrounding 3.8 blocks of land and accelerates crop growth. It can also decorate the orchard yard.</PKC_WaterPost.description>
+  <PKC_PoweredSawmill.label>Powered Sawmill</PKC_PoweredSawmill.label>
+  <PKC_PoweredSawmill.description>The efficient camp wood and stone processing table powered by Electric can cut stones at high speed and process refined wood, Berry fuel blocks and Poké Ball shell parts in batches.</PKC_PoweredSawmill.description>
+  <PKC_AppraisalStand.label>Treasure Appraisal Bench</PKC_AppraisalStand.label>
+  <PKC_AppraisalStand.description>Equipped with a precision scale and magnifying glass set, the Alliance Chamber of Commerce counter can exchange Big Nugget, star fragments or gym badge appraisals for large amounts of silver, heart scales or rare Master Ball.</PKC_AppraisalStand.description>
+  <PKC_AdvancedMedBed.label>Advanced Medical Pod</PKC_AdvancedMedBed.label>
+  <PKC_AdvancedMedBed.description>A high-end medical bed built based on the principles of the Pokémon Center’s treatment chamber! It provides a very high surgical success rate and nursing quality bonus, and the daily recovery speed is significantly faster than that of ordinary medical beds.</PKC_AdvancedMedBed.description>
+  <PKC_WallHanging.label>Camp Commemorative Charm</PKC_WallHanging.label>
+  <PKC_WallHanging.description>The exquisite hand-woven tapestry decoration embellished with the Poké Ball emblem can greatly enhance the beauty and mood of the camp when placed in the room.</PKC_WallHanging.description>
+  <PKC_Greenhouse.label>Ecological Greenhouse Dome</PKC_Greenhouse.label>
+  <PKC_Greenhouse.description>The modern plant cultivation dome made of transparent polycrystalline can continuously provide 24℃ warm supplementary light after being powered on, and use micro mist water fertilizer to catalyze the rapid growth of all trees and crops in the surrounding 5.5 grids.</PKC_Greenhouse.description>
+  <PKC_FoodShelf.label>Berry Preservation Shelf</PKC_FoodShelf.label>
+  <PKC_FoodShelf.description>Multi-layer wooden rack specially designed to store Oran Berries, Sitrus Berries, Berry Juice and various camp meals (each grid can be stacked in 3 groups and prevent outdoor aging).</PKC_FoodShelf.description>
+  <PKC_StorageCrate.label>Camp Supply Chest</PKC_StorageCrate.label>
+  <PKC_StorageCrate.description>High-density reinforced edge camp storage wooden box, which can neatly store up to 4 groups of items in a single compartment, and is completely isolated from damage caused by outdoor sun and rain.</PKC_StorageCrate.description>
+  <PKC_CampHearth.label>Camp Heating Stove</PKC_CampHearth.label>
+  <PKC_CampHearth.description>Multifunctional warm fireplace made of brick and wood. When burning wood, it takes into account indoor heating and lighting, and can cook steaming Champions League lunch boxes and daily simple meals.</PKC_CampHearth.description>
+  <PKC_CampRecreation.label>Pokémon Battle Table</PKC_CampRecreation.label>
+  <PKC_CampRecreation.description>Camp entertainment square table with attribute restraint chessboard and mini elf model! Colonists can play chess and study tactics in their spare time, which can greatly restore their entertainment value and exercise their intellectual skills.</PKC_CampRecreation.description>
+  <PKC_CampCooler.label>Camp Frost Cooler</PKC_CampCooler.label>
+  <PKC_CampCooler.description>The ice-based refrigeration unit can be placed directly inside the warehouse without cutting the wall. After being powered on and running, it can steadily release cold air and can easily cool the refrigerator room to below zero to preserve fruits and food for a long time.</PKC_CampCooler.description>
+  <PKC_WatchPost.label>Island Watchtower Post</PKC_WatchPost.label>
+  <PKC_WatchPost.description>A sturdy watchtower that combines highly reliable shooting cover (75% cover rate) with night vision lighting! When assigning flying, dragon or super-powered Pokémon to garrison, you can also press cooldown to intercept enemy mortar shells and discover and warn enemy airdrop locations in advance.</PKC_WatchPost.description>
+  <PKC_CampBarricade.label>Camp Defense Fence</PKC_CampBarricade.label>
+  <PKC_CampBarricade.description>Quickly constructed wood and stone combined with defensive low wall barricades can serve as standard bunkers to reduce enemy long-range fire and delay predators from penetrating the defense line.</PKC_CampBarricade.description>
+  <PKC_PokemonPC.label>Pokémon Storage Box</PKC_PokemonPC.label>
+  <PKC_PokemonPC.description>A campground-connected Pokémon storage terminal developed by Zhenghui! Up to 1,200 of your own Pokémon can be safely transferred and stored in the computer box (zero food consumption, zero map performance usage), and support retrieval and one-click full health recovery of the entire box.</PKC_PokemonPC.description>
+  <PKC_HealingMachine.label>Pokémon Center Healing Machine</PKC_HealingMachine.label>
+  <PKC_HealingMachine.description>The Pokémon Center’s iconic six-slot one-touch healing machine! Clicking the button with power on will instantly heal all friendly Pokémon within 9 blocks around you (including those in the dying state and those inside the Poké Ball), and purify paralysis/sleep/burn/freeze/poison/Taunt/death curse/dying/intimidation/poisoning/blood loss and other abnormal and refreshing move cooldowns!</PKC_HealingMachine.description>
+  <PKC_PokemonDayCare.label>Pokémon Day Care</PKC_PokemonDayCare.label>
+  <PKC_PokemonDayCare.description>Warm and comfortable Pokémon breeding base! You can put 2 eggs of the same species and attributes, or your own regular Pokémon including &quot;Dictator&quot;, to lay Pokémon eggs regularly, inheriting the high potential value (IV) and higher flash birth rate from both parents!</PKC_PokemonDayCare.description>
+  <PKC_ExpeditionBoard.label>Pokémon Expedition Board</PKC_ExpeditionBoard.label>
+  <PKC_ExpeditionBoard.description>Deeply linked to the tactical expedition bulletin board of the 1200-cell computer box! You can directly dispatch 1 to 6 idle Pokémon from the computer box or map to form an exploration team, and go to the five major expedition areas such as mine ruins, ancient ruins, and fruit secret realms to bring back massive ores, power-ups, Evolution Stone, mints, and crowns!</PKC_ExpeditionBoard.description>
+  <PKC_FieldHazard.label>Battlefield Trap</PKC_FieldHazard.label>
+  <PKC_FieldHazard.description>Pokémon battle moves (Invisible Rock, Throwing Water, Poisoned Water, and Sticky Web) are tactical traps laid on the battlefield. When the enemy gets close to the trap, it triggers damage, poison, or significant deceleration effects.</PKC_FieldHazard.description>
+  <PKC_BallAssemblyBench.label>Poké Ball Assembly Bench</PKC_BallAssemblyBench.label>
+  <PKC_BallAssemblyBench.description>A precision assembly line workbench specially built for high-speed mass production of captured props (production speed 125%)! Fully taken over the production of 18 advanced and special Poké Ball and golden sprays, completely reducing the burden on the &quot;Camp Workshop&quot; work order column.</PKC_BallAssemblyBench.description>
+  <PKC_FossilReviver.label>Fossil Revival Machine</PKC_FossilReviver.label>
+  <PKC_FossilReviver.description>Devon manufacturing style genetic remodeling analysis cabin! Can directly read and restore any [Paleontological Fossils] in the whole map, stably awakens Level 18, and comes with 4 random ancient elite Pokémon with a perfect 31 individual value and double the chance of shiny (an additional promotion to 5 perfect IVs when there is a scholar wearing a &quot;White Coat from Oak Research Institute&quot; within 12 squares nearby)!</PKC_FossilReviver.description>
+  <PKC_RaidDen.label>Tera Dynamax Energy Den</PKC_RaidDen.label>
+  <PKC_RaidDen.description>An underground crystal lair that exudes a strange pink-purple light! After selecting, you can actively &quot;launch a Tera/Dynamax team battle&quot;. After defeating or subduing the overlord boss guarding it, you can harvest Tera fragments and gems, a large amount of experience candy L/XL and treasure bounty (if not challenged within 3 days, it will naturally dissipate).</PKC_RaidDen.description>
+  <PKC_BadgeCabinet.label>League Badge Display Case</PKC_BadgeCabinet.label>
+  <PKC_BadgeCabinet.description>Elegant and luxurious walnut gold-edged badge display cabinet! Record the number of national illustrations collected by the colony and the progress of the alliance campaign. The colonists passing by will gain a positive mood when they stop to watch, and the friends around them will also feel warm.</PKC_BadgeCabinet.description>
+  <PKC_PikachuStatue.label>Golden Pikachu Statue</PKC_PikachuStatue.label>
+  <PKC_PikachuStatue.description>The classic Pikachu commemorative statue, made of fine steel and pure gold with a well-polished base, not only has a very high aesthetics in the room, but also brings friendly vitality and a sense of affinity with electric-type companions to the camp.</PKC_PikachuStatue.description>
+  <PKC_LegendaryMonument.label>Creation Beast Monument</PKC_LegendaryMonument.label>
+  <PKC_LegendaryMonument.description>A majestic obelisk to commemorate mythical beasts built with jasper pillars and a thousand golden halo wheels! Symbolizing the ultimate bond between humans and legendary Pokémon, it can greatly beautify the hall and inspire every colonist and psychic/dragon Pokémon that passes by.</PKC_LegendaryMonument.description>
+  <PKC_PokemonPlayground.label>Pokémon Park Swing Set</PKC_PokemonPlayground.label>
+  <PKC_PokemonPlayground.description>Happy swing set for two with Poké Ball themed paint! It can not only provide colonists with daily entertainment, but also regularly initiate &quot;Partner Play Time&quot; to simultaneously improve the affection of surrounding Pokémon and the trainer's mood.</PKC_PokemonPlayground.description>
+  <PKC_RotomApplianceRack.label>Rotom appliance conversion cabinet</PKC_RotomApplianceRack.label>
+  <PKC_RotomApplianceRack.description>A secret home appliance display stand (with built-in microwave, washing machine, refrigerator, electric fan and lawn mower modules) specially designed for [Rotom] possession switching! It allows your Rotom to freely switch between 6 attributes and combat power forms, and instantly realize superheat/water cannon/blizzard/air blade/flying leaf storm!</PKC_RotomApplianceRack.description>
+  <PKC_MythicFormAltar.label>Mythical Pokémon meteorite form altar</PKC_MythicFormAltar.label>
+  <PKC_MythicFormAltar.description>A mysterious altar that combines the energy of cosmic meteorite star crystals, Grasidia garlands, platinum gems, and the Pot of Punishment! Select it and you can freely adjust the official exclusive form and signature ultimate move for your own [Deoxys], [Semi], [Giratina], [Hopa], and [Meloetta]!</PKC_MythicFormAltar.description>
+  <PKC_TempBarrier.label>Elemental Crystal Bunker</PKC_TempBarrier.label>
+  <PKC_TempBarrier.description>Temporary tactical crystalline bunkers formed by light walls, reflective walls, aurora curtains or rock blockades can temporarily block enemy bullets and artillery fire (dissipate naturally after about 25 seconds).</PKC_TempBarrier.description>
+  <PKC_WeatherConsole.label>Base weather station</PKC_WeatherConsole.label>
+  <PKC_WeatherConsole.description>A base weather device that resonates with camp partners who have mastered &quot;Rain, Sunny Day, Blizzard, Sandstorm&quot; or the corresponding attribute power (Water/Fire/Ice/Rock)! After being powered on, you can press the cooling button to actively reverse the weather and forcibly dispel deadly heat waves, extreme cold waves, or dense fog and haze.</PKC_WeatherConsole.description>
+  <PKC_CompostBin.label>Pokémon Ecological Compost Pool</PKC_CompostBin.label>
+  <PKC_CompostBin.description>The camp organic fertilizer tank collects Berry pomace and fallen leaves! As long as there are grass-type or Bug-type Pokémon of your own taking care of it within 10 blocks, the growth of surrounding crops will continue to accelerate, and the nearby ordinary soil/gravel will gradually be nourished and improved into high-yield fertile soil.</PKC_CompostBin.description>
+</LanguageData>

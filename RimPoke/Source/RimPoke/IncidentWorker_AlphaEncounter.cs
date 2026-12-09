@@ -70,9 +70,9 @@ namespace RimPoke
 
             string traitText = cp != null ? PokemonRimTraitHelper.FormatTraitsLine(cp.rimTraits) : "";
             base.SendStandardLetter(
-                "霸主宝可梦现身！",
-                string.Format("领地边缘传出沉重震颤——一头体型巨大（1.35×）的野生◆霸主【{0} Lv.{1}】现身了！\n\n携带词条：{2}\n保底 4V 高潜力并带有「霸主威压」！击败它会掉落银色王冠、巨大金珠、性格薄荷等稀有战利品；收服后将永久保留霸主形态与全套强力词条！",
-                    chosen.LabelCap, cp != null ? cp.EffectiveLevel : 25, traitText),
+                PKC_L10n.Display("霸主宝可梦现身！"),
+                PKC_L10n.Display(string.Format("领地边缘传出沉重震颤——一头体型巨大（1.35×）的野生◆霸主【{0} Lv.{1}】现身了！\n\n携带词条：{2}\n保底 4V 高潜力并带有「霸主威压」！击败它会掉落银色王冠、巨大金珠、性格薄荷等稀有战利品；收服后将永久保留霸主形态与全套强力词条！",
+                    chosen.LabelCap, cp != null ? cp.EffectiveLevel : 25, traitText)),
                 LetterDefOf.PositiveEvent,
                 parms,
                 p

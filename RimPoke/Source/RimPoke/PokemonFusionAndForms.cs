@@ -526,12 +526,12 @@ namespace RimPoke
 
             if (hostComp.fusedPartnerId > 0 || gc.HasFusedPartner(host.thingIDNumber))
             {
-                Messages.Message("该主体宝可梦当前已处于合体状态，请先解除合体后再重新融合。", host, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("该主体宝可梦当前已处于合体状态，请先解除合体后再重新融合。", host, MessageTypeDefOf.RejectInput, false);
                 return false;
             }
             if (partnerComp.fusedPartnerId > 0 || gc.HasFusedPartner(partner.thingIDNumber))
             {
-                Messages.Message("副体宝可梦当前正处于另一合体状态，无法作为融合材料。", partner, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("副体宝可梦当前正处于另一合体状态，无法作为融合材料。", partner, MessageTypeDefOf.RejectInput, false);
                 return false;
             }
 
@@ -567,11 +567,11 @@ namespace RimPoke
                 PokemonVfxFrames.SpawnAwakeningFrameVfx(map, vp, new Color(0.75f, 0.95f, 1.0f), "mega");
                 FleckMaker.ThrowLightningGlow(vp, map, 3.2f);
                 FleckMaker.ThrowMetaPuff(vp, map);
-                MoteMaker.ThrowText(vp, map, "★合体完成·" + PokemonSpecialFormHelper.GetFormLabel(fusionFormId) + "!", new Color(0.75f, 0.95f, 1.0f), 3.0f);
+                PKC_UI.ThrowText(vp, map, "★合体完成·" + PokemonSpecialFormHelper.GetFormLabel(fusionFormId) + "!", new Color(0.75f, 0.95f, 1.0f), 3.0f);
                 PokemonAudio.PlaySfx("MegaAwaken", map, pos);
                 PokemonAudio.PlayCry(host);
             }
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("基因共鸣爆发！{0} 与 {1} 成功无损合体为【{2}】{3}！（副体已完好收纳，随时可一键分离）",
                     host.LabelShortCap, partner.LabelShortCap, PokemonSpecialFormHelper.GetFormLabel(fusionFormId), learnedMsg),
                 host, MessageTypeDefOf.PositiveEvent, true);
@@ -634,8 +634,8 @@ namespace RimPoke
                 FleckMaker.ThrowMetaPuff(vp, targetMap);
                 if (!silent)
                 {
-                    MoteMaker.ThrowText(vp, targetMap, "合体解除·" + partner.LabelShortCap + " 归队!", new Color(0.82f, 0.96f, 0.85f), 2.5f);
-                    Messages.Message(
+                    PKC_UI.ThrowText(vp, targetMap, "合体解除·" + partner.LabelShortCap + " 归队!", new Color(0.82f, 0.96f, 0.85f), 2.5f);
+                    PKC_UI.Message(
                         string.Format("【{0}】已平稳解除合体！{1} 与 {2} 均完好无损地回到了营地。",
                             oldFormLabel, host.LabelShortCap, partner.LabelShortCap),
                         partner, MessageTypeDefOf.PositiveEvent, true);
@@ -707,10 +707,10 @@ namespace RimPoke
 
             if (opts.Count == 0)
             {
-                Messages.Message("当前地图缺少可匹配合体的己方传说宝可梦（需将主体与副体均释放到地图上）。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前地图缺少可匹配合体的己方传说宝可梦（需将主体与副体均释放到地图上）。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         // ==================== 方案 B/C/D：实时自动形态同步与战斗动态变形 ====================
@@ -751,7 +751,7 @@ namespace RimPoke
                 cp.TriggerChargeAnim(0.45f);
                 PokemonVfxHelper.SpawnShockwaveRing(pawn.Map, pawn.DrawPos, color, 1.4f, 22);
                 PokemonAudio.PlaySfx("TeraBurst", pawn.Map, pawn.Position);
-                MoteMaker.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, toast, color, 2.2f);
+                PKC_UI.ThrowText(pawn.Position.ToVector3Shifted(), pawn.Map, toast, color, 2.2f);
             }
         }
 
@@ -1283,7 +1283,7 @@ namespace RimPoke
             Map map = this.ResolveMap(usedBy);
             if (map == null)
             {
-                Messages.Message(this.RelicLabel + "需要在殖民地地图上使用。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message(this.RelicLabel + "需要在殖民地地图上使用。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             PokemonFusionAndFormsHelper.OpenFusionMenu(map, this.Props.fusionGroup);
@@ -1307,8 +1307,8 @@ namespace RimPoke
                 yield break;
             }
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = this.RelicLabel + "：合体 / 分离";
-            cmd.defaultDesc = "直接打开" + this.TargetLabel + "合体/分离菜单，不需要小人走到物品旁。";
+            cmd.defaultLabel = PKC_L10n.Display(this.RelicLabel + "：合体 / 分离");
+            cmd.defaultDesc = PKC_L10n.Display("直接打开" + this.TargetLabel + "合体/分离菜单，不需要小人走到物品旁。");
             cmd.icon = this.parent.def.uiIcon;
             cmd.action = delegate { this.OpenFusionMenu(null); };
             yield return cmd;
@@ -1381,12 +1381,12 @@ namespace RimPoke
                             PokemonSpecialFormHelper.ApplyFormChange(b, b.TryGetComp<CompPokemon>(), targetForm);
                         }));
                     }
-                    Find.WindowStack.Add(new FloatMenu(bOpts));
+                    Find.WindowStack.Add(PKC_UI.FloatMenu(bOpts));
                     return;
                 }
                 if (kind != "nectar_red")
                 {
-                    Messages.Message("当前地图没有已释放的己方【花舞鸟】。", MessageTypeDefOf.RejectInput, false);
+                    PKC_UI.Message("当前地图没有已释放的己方【花舞鸟】。", MessageTypeDefOf.RejectInput, false);
                 }
                 return;
             }
@@ -1424,16 +1424,16 @@ namespace RimPoke
                             PokemonSpecialFormHelper.ApplyFormChange(captured, capturedComp, fid);
                         }));
                     }
-                    if (sub.Count > 0) Find.WindowStack.Add(new FloatMenu(sub));
+                    if (sub.Count > 0) Find.WindowStack.Add(PKC_UI.FloatMenu(sub));
                 }));
             }
 
             if (opts.Count == 0)
             {
-                Messages.Message("当前地图未找到可响应此宝物的己方对应宝可梦。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前地图未找到可响应此宝物的己方对应宝可梦。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
     }
 }

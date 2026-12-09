@@ -990,7 +990,7 @@ namespace RimPoke
                             comp.AddExperience(16, true);
                             comp.AddFriendship(4);
                         }
-                        Messages.Message(string.Format("{0} 已将受伤的 {1} 平安救回病床并紧急包扎！", this.pawn.LabelShortCap, patient.LabelShortCap),
+                        PKC_UI.Message(string.Format("{0} 已将受伤的 {1} 平安救回病床并紧急包扎！", this.pawn.LabelShortCap, patient.LabelShortCap),
                             patient, MessageTypeDefOf.PositiveEvent, false);
                     }
                 };
@@ -1100,7 +1100,7 @@ namespace RimPoke
                 {
                     IntVec3 firePos = target.Position;
                     target.Destroy(DestroyMode.Vanish);
-                    MoteMaker.ThrowText(firePos.ToVector3Shifted(), map, "扑灭火情", new Color(0.4f, 0.85f, 1f), 1.6f);
+                    PKC_UI.ThrowText(firePos.ToVector3Shifted(), map, "扑灭火情", new Color(0.4f, 0.85f, 1f), 1.6f);
                     done = true;
                 }
                 else if (kind == JobGiver_PokemonCampWork.TaskHeal && target is Pawn)
@@ -1138,7 +1138,7 @@ namespace RimPoke
                     Plant blighted = (Plant)target;
                     if (!blighted.Destroyed)
                     {
-                        MoteMaker.ThrowText(blighted.Position.ToVector3Shifted(), map, "铲除枯萎病!", new Color(0.75f, 0.95f, 0.45f), 1.7f);
+                        PKC_UI.ThrowText(blighted.Position.ToVector3Shifted(), map, "铲除枯萎病!", new Color(0.75f, 0.95f, 0.45f), 1.7f);
                         blighted.Destroy(DestroyMode.Vanish);
                         done = true;
                     }
@@ -1164,7 +1164,7 @@ namespace RimPoke
                             GenPlace.TryPlaceThing(prod, pPos, map, ThingPlaceMode.Near, null, null, default(Rot4));
                             if (kind == JobGiver_PokemonCampWork.TaskForage)
                             {
-                                MoteMaker.ThrowText(pPos.ToVector3Shifted(), map, string.Format("采摘 +{0}", yield), new Color(0.58f, 0.96f, 0.58f), 1.7f);
+                                PKC_UI.ThrowText(pPos.ToVector3Shifted(), map, string.Format("采摘 +{0}", yield), new Color(0.58f, 0.96f, 0.58f), 1.7f);
                             }
                         }
                         plant.PlantCollected(this.pawn, PlantDestructionMode.Cut);
@@ -1230,7 +1230,7 @@ namespace RimPoke
                         if (cb != null && cb.BrokenDown)
                         {
                             cb.Notify_Repaired();
-                            MoteMaker.ThrowText(target.Position.ToVector3Shifted(), map, "抢修完成!", new Color(0.65f, 0.95f, 1.0f), 1.8f);
+                            PKC_UI.ThrowText(target.Position.ToVector3Shifted(), map, "抢修完成!", new Color(0.65f, 0.95f, 1.0f), 1.8f);
                             done = true;
                         }
                         else if (target.HitPoints < target.MaxHitPoints)
@@ -1243,7 +1243,7 @@ namespace RimPoke
                                 if (target.HitPoints >= target.MaxHitPoints * 0.85f) target.HitPoints = target.MaxHitPoints;
                                 Fire fireAt = target.Position.GetFirstThing<Fire>(map);
                                 if (fireAt != null && !fireAt.Destroyed) fireAt.Destroy(DestroyMode.Vanish);
-                                MoteMaker.ThrowText(target.Position.ToVector3Shifted(), map, "岩石加固·稳如磐石!", new Color(0.88f, 0.78f, 0.56f), 1.7f);
+                                PKC_UI.ThrowText(target.Position.ToVector3Shifted(), map, "岩石加固·稳如磐石!", new Color(0.88f, 0.78f, 0.56f), 1.7f);
                             }
                             done = true;
                         }
@@ -1256,7 +1256,7 @@ namespace RimPoke
                     if (uft != null && uft.workLeft > 100f)
                     {
                         uft.workLeft = Math.Max(90f, uft.workLeft - 240f * totalSpeed);
-                        MoteMaker.ThrowText(wt.Position.ToVector3Shifted(), map, "协助赶工!", new Color(0.95f, 0.85f, 0.50f), 1.6f);
+                        PKC_UI.ThrowText(wt.Position.ToVector3Shifted(), map, "协助赶工!", new Color(0.95f, 0.85f, 0.50f), 1.6f);
                         done = true;
                     }
                     else
@@ -1274,7 +1274,7 @@ namespace RimPoke
                     if (cr != null && cr.FuelPercentOfMax < 0.95f)
                     {
                         cr.Refuel(Math.Min(12f, cr.GetFuelCountToFullyRefuel()));
-                        MoteMaker.ThrowText(target.Position.ToVector3Shifted(), map, "火系免柴充能!", new Color(1.0f, 0.60f, 0.35f), 1.8f);
+                        PKC_UI.ThrowText(target.Position.ToVector3Shifted(), map, "火系免柴充能!", new Color(1.0f, 0.60f, 0.35f), 1.8f);
                         done = true;
                     }
                 }
@@ -1286,7 +1286,7 @@ namespace RimPoke
                         float pts = 18f * totalSpeed * Math.Max(0.75f, benchFactor);
                         Find.ResearchManager.ResearchPerformed(pts, this.pawn);
                         bool isQRes = RimPokeMechanics.HasSynergy(this.pawn, comp, "量子科研");
-                        MoteMaker.ThrowText(target.Position.ToVector3Shifted(), map,
+                        PKC_UI.ThrowText(target.Position.ToVector3Shifted(), map,
                             string.Format(isQRes ? "量子科研 +{0:F0}" : "科研 +{0:F0}", pts),
                             isQRes ? new Color(0.55f, 0.95f, 1.0f) : new Color(0.65f, 0.88f, 1.0f), 1.6f);
                         done = true;
@@ -1310,8 +1310,8 @@ namespace RimPoke
                         {
                             Thing bonusThing = ThingMaker.MakeThing(bDef, null);
                             GenPlace.TryPlaceThing(bonusThing, dropAt, map, ThingPlaceMode.Near, null, null, default(Rot4));
-                            MoteMaker.ThrowText(dropAt.ToVector3Shifted(), map, "采掘发现·" + bonusThing.LabelCap + "!", new Color(1.0f, 0.85f, 0.42f), 2.4f);
-                            Messages.Message(string.Format("{0} 采矿时从岩层深处发掘出了【{1}】！", this.pawn.LabelShortCap, bonusThing.LabelCap),
+                            PKC_UI.ThrowText(dropAt.ToVector3Shifted(), map, "采掘发现·" + bonusThing.LabelCap + "!", new Color(1.0f, 0.85f, 0.42f), 2.4f);
+                            PKC_UI.Message(string.Format("{0} 采矿时从岩层深处发掘出了【{1}】！", this.pawn.LabelShortCap, bonusThing.LabelCap),
                                 bonusThing, MessageTypeDefOf.PositiveEvent, false);
                         }
                     }
@@ -1418,7 +1418,7 @@ namespace RimPoke
             bp.Notify_IterationCompleted(worker, new List<Thing>());
             if (products.Count > 0)
             {
-                MoteMaker.ThrowText(dropPos.ToVector3Shifted(), map, string.Format("助工产出【{0}】", products[0].LabelCap), new Color(0.70f, 1.0f, 0.72f), 1.9f);
+                PKC_UI.ThrowText(dropPos.ToVector3Shifted(), map, string.Format("助工产出【{0}】", products[0].LabelCap), new Color(0.70f, 1.0f, 0.72f), 1.9f);
             }
             return true;
         }

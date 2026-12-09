@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_RidingMount.label>Riding posture</PKC_RidingMount.label>
+  <PKC_RidingMount.description>The Pokémon enters a rideable state: its movement speed increases and it becomes easier to dodge melee attacks. Unlocked by Ride Species Table.</PKC_RidingMount.description>
+  <PKC_Airborne.label>Flight Stance</PKC_Airborne.label>
+  <PKC_Airborne.description>The Pokémon enters a flying/air combat stance: its movement speed is greatly increased and it gains additional dodge. Unlocked by flying species table.</PKC_Airborne.description>
+</LanguageData>

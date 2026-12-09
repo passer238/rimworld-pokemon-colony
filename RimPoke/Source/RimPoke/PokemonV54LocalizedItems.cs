@@ -51,11 +51,11 @@ namespace RimPoke
                     woke++;
                     if (p.Spawned)
                     {
-                        MoteMaker.ThrowText(p.Position.ToVector3Shifted(), map, "笛声清唤醒神!", new Color(0.75f, 0.96f, 1.0f), 2.0f);
+                        PKC_UI.ThrowText(p.Position.ToVector3Shifted(), map, "笛声清唤醒神!", new Color(0.75f, 0.96f, 1.0f), 2.0f);
                     }
                 }
             }
-            Messages.Message(string.Format("吹响【宝可梦笛】！清澈笛声唤醒并提振了营地内 {0} 名伙伴与殖民者的精神。", woke),
+            PKC_UI.Message(string.Format("吹响【宝可梦笛】！清澈笛声唤醒并提振了营地内 {0} 名伙伴与殖民者的精神。", woke),
                 usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, false);
         }
     }
@@ -105,7 +105,7 @@ namespace RimPoke
                     moved++;
                 }
             }
-            Messages.Message(string.Format("【离洞绳】启动紧急牵引！已将 {0} 名成员安全撤回基地集结点。", moved),
+            PKC_UI.Message(string.Format("【离洞绳】启动紧急牵引！已将 {0} 名成员安全撤回基地集结点。", moved),
                 new TargetInfo(dest, map, false), MessageTypeDefOf.PositiveEvent, false);
         }
     }
@@ -142,7 +142,7 @@ namespace RimPoke
             t.stackCount = Mathf.Min(cnt, td.stackLimit);
             GenPlace.TryPlaceThing(t, pos, map, ThingPlaceMode.Near);
             FleckMaker.ThrowLightningGlow(pos.ToVector3Shifted(), map, 1.8f);
-            Messages.Message(string.Format("【探宝器】发出清脆提示音！从地下发掘出了 {0} ×{1}！", td.label, t.stackCount),
+            PKC_UI.Message(string.Format("【探宝器】发出清脆提示音！从地下发掘出了 {0} ×{1}！", td.label, t.stackCount),
                 new TargetInfo(pos, map, false), MessageTypeDefOf.PositiveEvent, false);
         }
     }
@@ -188,7 +188,7 @@ namespace RimPoke
                 {
                     GenSpawn.Spawn(wild, spawnCell, map, WipeMode.Vanish);
                     FleckMaker.ThrowMetaPuff(spawnCell.ToVector3Shifted(), map);
-                    Messages.Message(string.Format("上钩了！垂钓引来了一只野生【{0}】，快准备好精灵球收服它！", pk.label),
+                    PKC_UI.Message(string.Format("上钩了！垂钓引来了一只野生【{0}】，快准备好精灵球收服它！", pk.label),
                         new TargetInfo(wild), MessageTypeDefOf.PositiveEvent, false);
                 }
             }
@@ -246,7 +246,7 @@ namespace RimPoke
                 : (Props.charmKind == "catching"
                     ? string.Format("【捕捉护符】完成校准！全营地 {0} 只伙伴获得协同鼓舞，野外收服与实战配合更加默契！", affected)
                     : string.Format("【对战记录仪/徽章盒】复盘完成！全营地 {0} 只宝可梦获得了宝贵战术经验与士气提升！", affected));
-            Messages.Message(msg, usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, false);
+            PKC_UI.Message(msg, usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, false);
         }
     }
 
@@ -286,7 +286,7 @@ namespace RimPoke
                 else if (idx == 4) cp.evSpD = Mathf.Min(252, cp.evSpD + add);
                 else cp.evSpe = Mathf.Min(252, cp.evSpe + add);
                 cp.AddFriendship(4);
-                Messages.Message(string.Format("为 {0} 使用了努力值羽毛，精准微调了基础努力值！", p.LabelShortCap), new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("为 {0} 使用了努力值羽毛，精准微调了基础努力值！", p.LabelShortCap), new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
             }
             else if (Props.careMode == "clear_ev")
             {
@@ -298,7 +298,7 @@ namespace RimPoke
                 else if (idx == 4) cp.evSpD = Mathf.Max(0, cp.evSpD - Props.amount);
                 else cp.evSpe = Mathf.Max(0, cp.evSpe - Props.amount);
                 cp.AddFriendship(20);
-                Messages.Message(string.Format("{0} 吃下了清点树果：对应单项努力值已降低，亲密度大幅上升 +20！", p.LabelShortCap), new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message(string.Format("{0} 吃下了清点树果：对应单项努力值已降低，亲密度大幅上升 +20！", p.LabelShortCap), new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
             }
             else if (Props.careMode == "pp_restore" || Props.careMode == "pp_boost")
             {
@@ -318,7 +318,7 @@ namespace RimPoke
                     cp.movePowerTier = Mathf.Min(5, cp.movePowerTier + (Props.amount >= 3 ? 2 : 1));
                     cp.AddExperience(Props.amount >= 3 ? 350 : 140, true);
                 }
-                Messages.Message(string.Format("{0} 服用了招式灵力补剂，招式冷却立即刷新{1}！",
+                PKC_UI.Message(string.Format("{0} 服用了招式灵力补剂，招式冷却立即刷新{1}！",
                     p.LabelShortCap, Props.careMode == "pp_boost" ? "且招式熟练度获得强化" : ""), new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
             }
             else if (Props.careMode == "bitter_heal" || Props.careMode == "bitter_revive" || Props.careMode == "bitter_cure")
@@ -351,7 +351,7 @@ namespace RimPoke
                     }
                 }
                 cp.AddFriendship(-6); // 中药良药苦口，高性价比但略降亲密度
-                Messages.Message(string.Format("{0} 服用了良药苦口的古法草药，伤势/异常迅速恢复（因味道极苦亲密度略降）。", p.LabelShortCap),
+                PKC_UI.Message(string.Format("{0} 服用了良药苦口的古法草药，伤势/异常迅速恢复（因味道极苦亲密度略降）。", p.LabelShortCap),
                     new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
             }
         }
@@ -379,9 +379,9 @@ namespace RimPoke
             if (p.Map != null && p.Spawned)
             {
                 FleckMaker.ThrowMetaPuff(p.Position.ToVector3Shifted(), p.Map);
-                MoteMaker.ThrowText(p.Position.ToVector3Shifted(), p.Map, "被玩偶吸引·平静下来!", new Color(1.0f, 0.85f, 0.92f), 2.2f);
+                PKC_UI.ThrowText(p.Position.ToVector3Shifted(), p.Map, "被玩偶吸引·平静下来!", new Color(1.0f, 0.85f, 0.92f), 2.2f);
             }
-            Messages.Message(string.Format("丢出【宝可梦玩偶】成功吸引了 {0} 的注意力，化解了冲突！", p.LabelShortCap),
+            PKC_UI.Message(string.Format("丢出【宝可梦玩偶】成功吸引了 {0} 的注意力，化解了冲突！", p.LabelShortCap),
                 new TargetInfo(p), MessageTypeDefOf.PositiveEvent, false);
         }
     }

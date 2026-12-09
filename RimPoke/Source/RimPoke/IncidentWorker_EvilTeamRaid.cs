@@ -142,9 +142,9 @@ namespace RimPoke
                 ? string.Format("\n\n警报！首领「{0}」及其王牌宝可梦亲自压阵！", team.leaderName)
                 : "";
             base.SendStandardLetter(
-                string.Format("{0}来袭！", team.teamName),
-                string.Format("邪恶势力【{0}】派出 {1} 名袭击者与伴随宝可梦从海岸边缘登陆，企图强夺你的营地物资与伙伴！{2}",
-                    team.teamName, gruntCount, leaderMsg),
+                PKC_L10n.Display(string.Format("{0}来袭！", team.teamName)),
+                PKC_L10n.Display(string.Format("邪恶势力【{0}】派出 {1} 名袭击者与伴随宝可梦从海岸边缘登陆，企图强夺你的营地物资与伙伴！{2}",
+                    team.teamName, gruntCount, leaderMsg)),
                 LetterDefOf.ThreatBig,
                 parms,
                 squad[0]

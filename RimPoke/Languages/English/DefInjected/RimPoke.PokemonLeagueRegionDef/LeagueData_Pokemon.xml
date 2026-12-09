@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_League_Kanto.label>Kanto</PKC_League_Kanto.label>
+  <PKC_League_Johto.label>Johto</PKC_League_Johto.label>
+  <PKC_League_Hoenn.label>Hoenn</PKC_League_Hoenn.label>
+  <PKC_League_Sinnoh.label>Sinnoh</PKC_League_Sinnoh.label>
+  <PKC_League_Unova.label>Unova</PKC_League_Unova.label>
+  <PKC_League_Kalos.label>Kalos</PKC_League_Kalos.label>
+  <PKC_League_Alola.label>Alola</PKC_League_Alola.label>
+  <PKC_League_Galar.label>Galar</PKC_League_Galar.label>
+  <PKC_League_Paldea.label>Paldea</PKC_League_Paldea.label>
+</LanguageData>

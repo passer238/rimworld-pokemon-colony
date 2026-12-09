@@ -47,7 +47,7 @@ namespace RimPoke
 
             Text.Font = GameFont.Medium;
             GUI.color = Color.white;
-            Widgets.Label(new Rect(header.x + 16f, header.y + 8f, header.width - 230f, 32f),
+            PKC_UI.Label(new Rect(header.x + 16f, header.y + 8f, header.width - 230f, 32f),
                 string.Format("#{0:000}  {1}", this.comp.Props.speciesId, this.pawn.def.label));
 
             string nick = this.pawn.LabelShortCap;
@@ -55,13 +55,13 @@ namespace RimPoke
             {
                 Text.Font = GameFont.Small;
                 GUI.color = new Color(1f, 1f, 1f, 0.78f);
-                Widgets.Label(new Rect(header.x + 16f, header.y + 40f, header.width - 230f, 22f), "昵称：" + nick);
+                PKC_UI.Label(new Rect(header.x + 16f, header.y + 40f, header.width - 230f, 22f), "昵称：" + nick);
             }
 
             // 等级 + 性别 + 闪光/霸主
             Text.Font = GameFont.Medium;
             GUI.color = new Color(1f, 0.94f, 0.72f);
-            Widgets.Label(new Rect(header.xMax - 208f, header.y + 8f, 96f, 30f),
+            PKC_UI.Label(new Rect(header.xMax - 208f, header.y + 8f, 96f, 30f),
                 "Lv." + this.comp.EffectiveLevel);
 
             string gender = this.pawn.gender == Gender.Male ? "♂" : (this.pawn.gender == Gender.Female ? "♀" : "");
@@ -69,7 +69,7 @@ namespace RimPoke
             {
                 GUI.color = this.pawn.gender == Gender.Male ? new Color(0.62f, 0.82f, 1f) : new Color(1f, 0.68f, 0.86f);
                 Text.Font = GameFont.Medium;
-                Widgets.Label(new Rect(header.xMax - 112f, header.y + 8f, 30f, 30f), gender);
+                PKC_UI.Label(new Rect(header.xMax - 112f, header.y + 8f, 30f, 30f), gender);
             }
 
             Text.Font = GameFont.Tiny;
@@ -77,13 +77,13 @@ namespace RimPoke
             if (this.comp.isShiny)
             {
                 GUI.color = new Color(1f, 0.86f, 0.32f);
-                Widgets.Label(new Rect(tagX, header.y + 12f, 70f, 18f), "★闪光");
+                PKC_UI.Label(new Rect(tagX, header.y + 12f, 70f, 18f), "★闪光");
                 tagX -= 0f;
             }
             if (this.comp.isAlpha)
             {
                 GUI.color = new Color(1f, 0.62f, 0.30f);
-                Widgets.Label(new Rect(tagX, header.y + 30f, 70f, 18f), "★霸主");
+                PKC_UI.Label(new Rect(tagX, header.y + 30f, 70f, 18f), "★霸主");
             }
 
             // 属性徽章
@@ -99,13 +99,13 @@ namespace RimPoke
             {
                 GUI.color = new Color(1f, 0.82f, 0.45f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(header.x + 246f, badgeY + 1f, 120f, 18f), "传说 / 幻之宝可梦");
+                PKC_UI.Label(new Rect(header.x + 246f, badgeY + 1f, 120f, 18f), "传说 / 幻之宝可梦");
             }
             else if (this.comp.Props.isRareSpecial)
             {
                 GUI.color = new Color(0.78f, 0.72f, 1f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(header.x + 246f, badgeY + 1f, 140f, 18f), "究极异兽 / 悖谬宝可梦");
+                PKC_UI.Label(new Rect(header.x + 246f, badgeY + 1f, 140f, 18f), "究极异兽 / 悖谬宝可梦");
             }
             GUI.color = Color.white;
 
@@ -123,7 +123,7 @@ namespace RimPoke
             {
                 Text.Anchor = TextAnchor.MiddleCenter;
                 GUI.color = new Color(0.62f, 0.66f, 0.74f);
-                Widgets.Label(portraitBox, "无立绘");
+                PKC_UI.Label(portraitBox, "无立绘");
                 Text.Anchor = TextAnchor.UpperLeft;
                 GUI.color = Color.white;
             }
@@ -149,7 +149,7 @@ namespace RimPoke
             float ry = inRect.y + 112f;
             Text.Font = GameFont.Small;
             GUI.color = new Color(0.82f, 0.88f, 0.96f);
-            Widgets.Label(new Rect(rx, ry - 2f, rw, 20f), "六维能力（种族值 / 个体值 IV / 努力值 EV / 实战值）");
+            PKC_UI.Label(new Rect(rx, ry - 2f, rw, 20f), "六维能力（种族值 / 个体值 IV / 努力值 EV / 实战值）");
             ry += 22f;
 
             string[] labels = new string[] { "HP 生命", "物攻 Atk", "物防 Def", "特攻 SpA", "特防 SpD", "速度 Spe" };
@@ -171,13 +171,13 @@ namespace RimPoke
 
                 GUI.color = colors[i];
                 Text.Font = GameFont.Medium;
-                Widgets.Label(new Rect(row.x + 8f, row.y + 2f, 62f, 26f), labels[i]);
-                Widgets.Label(new Rect(row.x + 70f, row.y + 2f, 76f, 26f), Mathf.RoundToInt(battle).ToString());
+                PKC_UI.Label(new Rect(row.x + 8f, row.y + 2f, 62f, 26f), labels[i]);
+                PKC_UI.Label(new Rect(row.x + 70f, row.y + 2f, 76f, 26f), Mathf.RoundToInt(battle).ToString());
 
                 Text.Font = GameFont.Tiny;
                 GUI.color = new Color(0.82f, 0.86f, 0.94f);
                 string detail = string.Format("种族 {0}   IV {1}/31   EV {2}/252", bases[i], ivs[i], evs[i]);
-                Widgets.Label(new Rect(row.x + 148f, row.y + 7f, row.width - 156f, 18f), detail);
+                PKC_UI.Label(new Rect(row.x + 148f, row.y + 7f, row.width - 156f, 18f), detail);
 
                 Rect barBg = new Rect(row.x + 8f, row.y + 32f, row.width - 16f, 11f);
                 Widgets.DrawBoxSolid(barBg, new Color(0.08f, 0.09f, 0.12f, 0.95f));
@@ -188,7 +188,7 @@ namespace RimPoke
                 {
                     GUI.color = new Color(1f, 0.88f, 0.36f);
                     Text.Font = GameFont.Tiny;
-                    Widgets.Label(new Rect(row.xMax - 54f, row.y + 26f, 48f, 18f), "V!");
+                    PKC_UI.Label(new Rect(row.xMax - 54f, row.y + 26f, 48f, 18f), "V!");
                 }
                 ry += 54f;
             }
@@ -211,29 +211,29 @@ namespace RimPoke
 
             Text.Font = GameFont.Small;
             GUI.color = new Color(0.86f, 0.92f, 1f);
-            Widgets.Label(new Rect(summary.x + 10f, summary.y + 6f, summary.width - 20f, 20f),
+            PKC_UI.Label(new Rect(summary.x + 10f, summary.y + 6f, summary.width - 20f, 20f),
                 string.Format("种族值总和 {0}    个体值总和 {1}/186    努力值 {2}/510",
                     baseSum, ivSum, this.comp.GetTotalEv()));
             GUI.color = new Color(1f, 0.84f, 0.62f);
-            Widgets.Label(new Rect(summary.x + 10f, summary.y + 27f, summary.width - 20f, 20f),
+            PKC_UI.Label(new Rect(summary.x + 10f, summary.y + 27f, summary.width - 20f, 20f),
                 string.Format("实战物攻 {0:F1}    实战特攻 {1:F1}",
                     this.comp.GetEffectiveAttackPowerScore(true), this.comp.GetEffectiveAttackPowerScore(false)));
             GUI.color = new Color(0.70f, 0.94f, 0.78f);
-            Widgets.Label(new Rect(summary.x + 10f, summary.y + 47f, summary.width - 20f, 20f),
+            PKC_UI.Label(new Rect(summary.x + 10f, summary.y + 47f, summary.width - 20f, 20f),
                 string.Format("当前生命 {0:F0}%    携带：{1}", hpPct * 100f, held));
             GUI.color = Color.white;
 
             // 底部按钮
             float btnY = inRect.yMax - 40f;
-            if (Widgets.ButtonText(new Rect(inRect.x + 16f, btnY, 138f, 30f), "打开招式管理", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + 16f, btnY, 138f, 30f), "打开招式管理", true, true, true, null))
             {
                 Find.WindowStack.Add(new Dialog_PokemonMoveManager(this.pawn));
             }
-            if (Widgets.ButtonText(new Rect(inRect.x + 162f, btnY, 138f, 30f), "查看特性说明", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.x + 162f, btnY, 138f, 30f), "查看特性说明", true, true, true, null))
             {
-                Messages.Message("特性：" + ability + " —— " + PokemonTraitCatalog.GetDescription(ability), this.pawn, MessageTypeDefOf.NeutralEvent, false);
+                PKC_UI.Message("特性：" + ability + " —— " + PokemonTraitCatalog.GetDescription(ability), this.pawn, MessageTypeDefOf.NeutralEvent, false);
             }
-            if (Widgets.ButtonText(new Rect(inRect.xMax - 154f, btnY, 138f, 30f), "关闭", true, true, true, null))
+            if (PKC_UI.ButtonText(new Rect(inRect.xMax - 154f, btnY, 138f, 30f), "关闭", true, true, true, null))
             {
                 this.Close(true);
             }
@@ -248,7 +248,7 @@ namespace RimPoke
             GUI.color = Color.white;
             PokemonUIHelpers.DrawTypeIcon(new Rect(badge.x + 3f, badge.y + 2f, 20f, 20f), type);
             Text.Font = GameFont.Tiny;
-            Widgets.Label(new Rect(badge.x + 27f, badge.y + 4f, 66f, 18f), type);
+            PKC_UI.Label(new Rect(badge.x + 27f, badge.y + 4f, 66f, 18f), type);
             return badge.xMax;
         }
 
@@ -256,9 +256,9 @@ namespace RimPoke
         {
             Text.Font = GameFont.Tiny;
             GUI.color = new Color(0.62f, 0.68f, 0.78f);
-            Widgets.Label(new Rect(x, y, 52f, 18f), label);
+            PKC_UI.Label(new Rect(x, y, 52f, 18f), label);
             GUI.color = valueColor;
-            Widgets.Label(new Rect(x + 52f, y, width - 52f, 18f), value);
+            PKC_UI.Label(new Rect(x + 52f, y, width - 52f, 18f), value);
             GUI.color = Color.white;
             y += 21f;
         }

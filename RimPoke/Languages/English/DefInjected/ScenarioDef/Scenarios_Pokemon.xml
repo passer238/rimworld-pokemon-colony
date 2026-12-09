@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Scenario_RimPoke.label>Island in the Fog: RimPoke Frontier Camp</PKC_Scenario_RimPoke.label>
+  <PKC_Scenario_RimPoke.description>Three veteran trainers sail across the foggy sea with their first four Pokémon partners — Pikachu, Bulbasaur, Charmander, and Squirtle — and land on an unknown island.
+
+Grow your team with Poké Balls, assign partners to farming, power, firefighting, medicine, and construction, then build the Island Gym and face challengers from every direction!</PKC_Scenario_RimPoke.description>
+  <PKC_Scenario_RimPoke.scenario.summary>3 trainers + 4 starting partners (Pikachu / the three starters) + Poké Balls and camp supplies.</PKC_Scenario_RimPoke.scenario.summary>
+  <PKC_Scenario_ProfessorExpedition.label>Professor Oak's Ecology Expedition (Research)</PKC_Scenario_ProfessorExpedition.label>
+  <PKC_Scenario_ProfessorExpedition.description>Three field ecology researchers sent by the Oak Research Institute arrive on the frontier world with the classic Kanto Grass/Fire/Water starters, lab coats, and anti-toxin and calming field medicines to study the archipelago.</PKC_Scenario_ProfessorExpedition.description>
+  <PKC_Scenario_ProfessorExpedition.scenario.summary>3 trainers + the three starters (Bulbasaur / Charmander / Squirtle) + a lab coat and ecological medicine supplies.</PKC_Scenario_ProfessorExpedition.scenario.summary>
+  <PKC_Scenario_SoloAceTrainer.label>Island Ace Trainer (Solo Hardcore)</PKC_Scenario_SoloAceTrainer.label>
+  <PKC_Scenario_SoloAceTrainer.description>An elite ace trainer takes on the unknown archipelago alone, wearing a ranger coat and carrying a ranged Poké Ball launcher, with an Eevee and Riolu as trusted partners.</PKC_Scenario_SoloAceTrainer.description>
+  <PKC_Scenario_SoloAceTrainer.scenario.summary>1 ace trainer + Eevee / Riolu + a ranger coat and a ranged Poké Ball launcher.</PKC_Scenario_SoloAceTrainer.scenario.summary>
+  <PKC_Scenario_BerryRancher.label>Berry Ranch and Pasture (Farming / Relaxed)</PKC_Scenario_BerryRancher.label>
+  <PKC_Scenario_BerryRancher.description>Two retired ranchers settle on a fertile overseas island with Miltank, Mareep, Chansey, and Bulbasaur. They specialize in Berry drinks, partner care, and peaceful ranch life.</PKC_Scenario_BerryRancher.description>
+  <PKC_Scenario_BerryRancher.scenario.summary>2 rancher trainers + Miltank / Mareep / Chansey / Bulbasaur + Berry drinks and ranch supplies.</PKC_Scenario_BerryRancher.scenario.summary>
+</LanguageData>

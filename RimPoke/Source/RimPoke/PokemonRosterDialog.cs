@@ -83,12 +83,12 @@ namespace RimPoke
             });
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f),
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f),
                 string.Format("宝可梦训练家名单（共 {0} 只）", list.Count));
             Text.Font = GameFont.Small;
 
             this.search = Widgets.TextField(new Rect(inRect.x, inRect.y + 40f, 260f, 28f), this.search ?? "");
-            Widgets.Label(new Rect(inRect.x + 272f, inRect.y + 43f, 500f, 24f), "搜索名字 / 属性；点击宝可梦名字打开信息页面");
+            PKC_UI.Label(new Rect(inRect.x + 272f, inRect.y + 43f, 500f, 24f), "搜索名字 / 属性；点击宝可梦名字打开信息页面");
 
             Rect listRect = new Rect(inRect.x, inRect.y + 76f, inRect.width, inRect.height - 120f);
             float rowH = 48f;
@@ -111,17 +111,17 @@ namespace RimPoke
 
                 GUI.color = new Color(0.76f, 0.86f, 0.96f);
                 Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(r.x + 8f, r.y + 27f, r.width - 160f, 18f),
+                PKC_UI.Label(new Rect(r.x + 8f, r.y + 27f, r.width - 160f, 18f),
                     cp != null ? string.Format("性格:{0} | 特性:{1} | 亲密:{2} | 太晶:{3}",
                         PokemonNatureHelper.GetNatureTag(cp.natureName), cp.abilityName, cp.friendship, cp.GetTeraType()) : "");
                 Text.Font = GameFont.Small;
                 GUI.color = Color.white;
 
-                if (p.Spawned && Widgets.ButtonText(new Rect(r.xMax - 120f, r.y + 10f, 54f, 26f), "定位", true, true, true, null))
+                if (p.Spawned && PKC_UI.ButtonText(new Rect(r.xMax - 120f, r.y + 10f, 54f, 26f), "定位", true, true, true, null))
                 {
                     CameraJumper.TryJumpAndSelect(p);
                 }
-                if (Widgets.ButtonText(new Rect(r.xMax - 62f, r.y + 10f, 54f, 26f), "资料", true, true, true, null))
+                if (PKC_UI.ButtonText(new Rect(r.xMax - 62f, r.y + 10f, 54f, 26f), "资料", true, true, true, null))
                 {
                     PokemonUIHelpers.OpenPawnInfoCard(p);
                 }

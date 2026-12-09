@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Craft_DNASplicers.label>Craft Dna Splicers</PKC_Craft_DNASplicers.label>
+  <PKC_Craft_DNASplicers.description>Craft Gene Wedge at the Pokémon Workbench.</PKC_Craft_DNASplicers.description>
+  <PKC_Craft_DNASplicers.jobString>&quot;Genetic Wedge&quot; is being produced.</PKC_Craft_DNASplicers.jobString>
+  <PKC_Craft_NecroFuser.label>Make &quot;Necro Combination Device&quot;</PKC_Craft_NecroFuser.label>
+  <PKC_Craft_NecroFuser.description>Craft the Necro Combination Device at the Pokémon Workbench.</PKC_Craft_NecroFuser.description>
+  <PKC_Craft_NecroFuser.jobString>The &quot;Necro Combination Device&quot; is being made.</PKC_Craft_NecroFuser.jobString>
+  <PKC_Craft_ReinsOfUnity.label>Make &quot;Trapping Reins&quot;</PKC_Craft_ReinsOfUnity.label>
+  <PKC_Craft_ReinsOfUnity.description>Craft the Trapping Reins at the Pokémon Workbench.</PKC_Craft_ReinsOfUnity.description>
+  <PKC_Craft_ReinsOfUnity.jobString>The &quot;Trapping Reins&quot; are being made.</PKC_Craft_ReinsOfUnity.jobString>
+  <PKC_Craft_RevealGlass.label>Make a &quot;Revelation Mirror&quot;</PKC_Craft_RevealGlass.label>
+  <PKC_Craft_RevealGlass.description>Craft the Revealing Mirror at the Pokémon Workbench.</PKC_Craft_RevealGlass.description>
+  <PKC_Craft_RevealGlass.jobString>The &quot;revelation mirror&quot; is being made.</PKC_Craft_RevealGlass.jobString>
+  <PKC_Craft_ArceusPlateMatrix.label>Making the &quot;Creation Slate Matrix&quot;</PKC_Craft_ArceusPlateMatrix.label>
+  <PKC_Craft_ArceusPlateMatrix.description>Craft the Creation Tablet Matrix at the Pokémon Workbench.</PKC_Craft_ArceusPlateMatrix.description>
+  <PKC_Craft_ArceusPlateMatrix.jobString>The &quot;Creation Slate Matrix&quot; is being produced.</PKC_Craft_ArceusPlateMatrix.jobString>
+  <PKC_Craft_SilvallyMemoryHub.label>Create a &quot;memory storage center&quot;</PKC_Craft_SilvallyMemoryHub.label>
+  <PKC_Craft_SilvallyMemoryHub.description>Create a Memory Center at the Pokémon Workbench.</PKC_Craft_SilvallyMemoryHub.description>
+  <PKC_Craft_SilvallyMemoryHub.jobString>The &quot;Memory Storage Center&quot; is being created.</PKC_Craft_SilvallyMemoryHub.jobString>
+  <PKC_Craft_YellowNectar.label>Making &quot;Crackling Yellow Nectar&quot;</PKC_Craft_YellowNectar.label>
+  <PKC_Craft_YellowNectar.description>Craft Crackling Yellow Nectar at the Pokémon Workbench.</PKC_Craft_YellowNectar.description>
+  <PKC_Craft_YellowNectar.jobString>Making &quot;Crackling Yellow Nectar&quot;.</PKC_Craft_YellowNectar.jobString>
+  <PKC_Craft_PinkNectar.label>Making &quot;Hula Pink Nectar&quot;</PKC_Craft_PinkNectar.label>
+  <PKC_Craft_PinkNectar.description>Craft Hula Pink Nectar at the Pokémon Workbench.</PKC_Craft_PinkNectar.description>
+  <PKC_Craft_PinkNectar.jobString>Making &quot;Hula Pink Nectar&quot;.</PKC_Craft_PinkNectar.jobString>
+  <PKC_Craft_PurpleNectar.label>Making &quot;Light Purple Nectar&quot;</PKC_Craft_PurpleNectar.label>
+  <PKC_Craft_PurpleNectar.description>Craft Light Purple Nectar at the Pokémon Workbench.</PKC_Craft_PurpleNectar.description>
+  <PKC_Craft_PurpleNectar.jobString>Making &quot;Light Purple Nectar&quot;.</PKC_Craft_PurpleNectar.jobString>
+  <PKC_Craft_FurfrouShears.label>Make &quot;Miare style scissors&quot;</PKC_Craft_FurfrouShears.label>
+  <PKC_Craft_FurfrouShears.description>Craft the Miare Style Scissors at the Pokémon Workbench.</PKC_Craft_FurfrouShears.description>
+  <PKC_Craft_FurfrouShears.jobString>&quot;Miare style scissors&quot; are being produced.</PKC_Craft_FurfrouShears.jobString>
+  <PKC_Craft_CosplayPikachuTrunk.label>Make a &quot;Pikachu Dress Up Gift Box&quot;</PKC_Craft_CosplayPikachuTrunk.label>
+  <PKC_Craft_CosplayPikachuTrunk.description>Craft the Pikachu Dressup Gift Box at the Pokémon Workbench.</PKC_Craft_CosplayPikachuTrunk.description>
+  <PKC_Craft_CosplayPikachuTrunk.jobString>The &quot;Pikachu Dress Up Gift Box&quot; is being produced.</PKC_Craft_CosplayPikachuTrunk.jobString>
+</LanguageData>

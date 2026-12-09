@@ -172,7 +172,7 @@ namespace RimPoke
                     cp.abilityName,
                     cp.friendship)
                 : p.LabelShortCap;
-            return string.IsNullOrEmpty(baseStr) ? info : baseStr + "\n" + info;
+            return PKC_L10n.Display(string.IsNullOrEmpty(baseStr) ? info : baseStr + "\n" + info);
         }
 
         public override IEnumerable<Gizmo> GetGizmos()
@@ -184,8 +184,8 @@ namespace RimPoke
             if (this.Spawned && this.Map != null && this.ContainedPawn != null)
             {
                 Command_Action cmd = new Command_Action();
-                cmd.defaultLabel = "放出：" + this.ContainedPawn.LabelShortCap;
-                cmd.defaultDesc = "打开精灵球并在指定地点释放内部的宝可梦伙伴出战或协助营地。";
+                cmd.defaultLabel = PKC_L10n.Display("放出：" + this.ContainedPawn.LabelShortCap);
+                cmd.defaultDesc = PKC_L10n.Display("打开精灵球并在指定地点释放内部的宝可梦伙伴出战或协助营地。");
                 cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/ReleaseIcon", false);
                 cmd.action = delegate
                 {

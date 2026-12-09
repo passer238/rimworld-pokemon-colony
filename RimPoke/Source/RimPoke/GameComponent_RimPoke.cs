@@ -206,9 +206,9 @@ namespace RimPoke
             DropPodUtility.DropThingsNear(dropSpot, map, rewards, 110, false, false, true, false, false, Faction.OfPlayer);
 
             Find.LetterStack.ReceiveLetter(
-                string.Format("图鉴里程碑达成：{0} 种！", threshold),
-                string.Format("大木博士庆贺你的图鉴已登录 {0} 种宝可梦（当前共收服 {1} 种）！联盟已向营地空投了图鉴成就大礼包！",
-                    threshold, this.caughtSpecies.Count),
+                PKC_L10n.Display(string.Format("图鉴里程碑达成：{0} 种！", threshold)),
+                PKC_L10n.Display(string.Format("大木博士庆贺你的图鉴已登录 {0} 种宝可梦（当前共收服 {1} 种）！联盟已向营地空投了图鉴成就大礼包！",
+                    threshold, this.caughtSpecies.Count)),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, map, false),
                 null, null, null, null
@@ -772,7 +772,7 @@ namespace RimPoke
         {
             if (this.commissionAccepted)
             {
-                Messages.Message("当前已有正在进行中的联盟委托，无法覆盖刷新。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前已有正在进行中的联盟委托，无法覆盖刷新。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             this.hasAvailableCommission = true;
@@ -822,14 +822,14 @@ namespace RimPoke
             {
                 this.commissionAccepted = true;
                 this.commissionTargetMapId = map.uniqueID;
-                Messages.Message("已接取生态采样订单！筹齐物资后点击交付即可领奖。", MessageTypeDefOf.PositiveEvent, false);
+                PKC_UI.Message("已接取生态采样订单！筹齐物资后点击交付即可领奖。", MessageTypeDefOf.PositiveEvent, false);
                 return true;
             }
 
             IntVec3 entryCell;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Hostile, false, null))
             {
-                Messages.Message("找不到安全的地图边缘入口以开展委托行动。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("找不到安全的地图边缘入口以开展委托行动。", MessageTypeDefOf.RejectInput, false);
                 return false;
             }
 
@@ -941,9 +941,9 @@ namespace RimPoke
             this.commissionAccepted = true;
             this.commissionTargetMapId = map.uniqueID;
             Find.LetterStack.ReceiveLetter(
-                "联盟委托已展开！",
-                string.Format("委托目标【{0}】已经抵达领地边缘（共 {1} 名盗猎敌人）！立即出击击溃盗猎团即可结算奖励！",
-                    this.commissionTitle, raiders.Count),
+                PKC_L10n.Display("联盟委托已展开！"),
+                PKC_L10n.Display(string.Format("委托目标【{0}】已经抵达领地边缘（共 {1} 名盗猎敌人）！立即出击击溃盗猎团即可结算奖励！",
+                    this.commissionTitle, raiders.Count)),
                 LetterDefOf.ThreatBig,
                 rescueTarget != null ? new TargetInfo(rescueTarget) : new TargetInfo(raiders[0]),
                 null, null, null, null
@@ -1000,7 +1000,7 @@ namespace RimPoke
             this.commissionAccepted = false;
             this.commissionEnemyIds.Clear();
             this.commissionRescuePawnId = -1;
-            Messages.Message("已放弃当前联盟委托，可随时在委托板重新接取。", MessageTypeDefOf.NeutralEvent, false);
+            PKC_UI.Message("已放弃当前联盟委托，可随时在委托板重新接取。", MessageTypeDefOf.NeutralEvent, false);
         }
 
         private void UpdateCommissionProgress()
@@ -1112,8 +1112,8 @@ namespace RimPoke
                 : "";
 
             Find.LetterStack.ReceiveLetter(
-                "联盟委托圆满完成！",
-                string.Format("恭喜完成宝可梦联盟委托【{0}】！{1}{2}\n\n联盟空投赏金已精准投送至贸易信标/基地安全点。", cTitle, rescueNote, gwNote),
+                PKC_L10n.Display("联盟委托圆满完成！"),
+                PKC_L10n.Display(string.Format("恭喜完成宝可梦联盟委托【{0}】！{1}{2}\n\n联盟空投赏金已精准投送至贸易信标/基地安全点。", cTitle, rescueNote, gwNote)),
                 LetterDefOf.PositiveEvent,
                 rescued != null ? new TargetInfo(rescued) : new TargetInfo(dropSpot, map, false),
                 null, null, null, null
@@ -1128,14 +1128,14 @@ namespace RimPoke
             }
             if (!string.IsNullOrEmpty(this.activeStageId))
             {
-                Messages.Message("当前已有正在进行的地区道馆/联盟挑战，请先击退对手。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前已有正在进行的地区道馆/联盟挑战，请先击退对手。", MessageTypeDefOf.RejectInput, false);
                 return false;
             }
 
             IntVec3 entryCell;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Hostile, false, null))
             {
-                Messages.Message("找不到安全的地图入口来生成远征挑战队伍。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("找不到安全的地图入口来生成远征挑战队伍。", MessageTypeDefOf.RejectInput, false);
                 return false;
             }
 
@@ -1203,9 +1203,9 @@ namespace RimPoke
             this.activeMapId = map.uniqueID;
 
             Find.LetterStack.ReceiveLetter(
-                "地区道馆战开启！",
-                string.Format("来自 {0} 的【{1} {2}】已率领 {3} 只宝可梦正式向你的孤岛道馆发起对战！\n\n击倒全部对战宝可梦即可赢取徽章与豪华战利品。",
-                    region.label, stage.stageTypeLabel, stage.trainerName, spawned.Count),
+                PKC_L10n.Display("地区道馆战开启！"),
+                PKC_L10n.Display(string.Format("来自 {0} 的【{1} {2}】已率领 {3} 只宝可梦正式向你的孤岛道馆发起对战！\n\n击倒全部对战宝可梦即可赢取徽章与豪华战利品。",
+                    region.label, stage.stageTypeLabel, stage.trainerName, spawned.Count)),
                 LetterDefOf.ThreatSmall,
                 new TargetInfo(entryCell, map, false),
                 null, null, null, null
@@ -1271,9 +1271,9 @@ namespace RimPoke
             DropPodUtility.DropThingsNear(dropSpot, map, rewards, 110, false, false, true, false, false, Faction.OfPlayer);
 
             Find.LetterStack.ReceiveLetter(
-                "地区道馆挑战获胜！",
-                string.Format("恭喜击败【{0}】！\n\n当前九大地区总通关进度：{1} / 129 场。\n联盟空投补给（道馆徽章、神奇糖果、高级球与珍稀进化石{2}）已送达营地！",
-                    title, this.clearedLeagueStages.Count, isLeague && firstClear ? "及首通大师球" : ""),
+                PKC_L10n.Display("地区道馆挑战获胜！"),
+                PKC_L10n.Display(string.Format("恭喜击败【{0}】！\n\n当前九大地区总通关进度：{1} / 129 场。\n联盟空投补给（道馆徽章、神奇糖果、高级球与珍稀进化石{2}）已送达营地！",
+                    title, this.clearedLeagueStages.Count, isLeague && firstClear ? "及首通大师球" : "")),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, map, false),
                 null, null, null, null
@@ -1285,13 +1285,13 @@ namespace RimPoke
             if (map == null) return false;
             if (!string.IsNullOrEmpty(this.activeStageId))
             {
-                Messages.Message("当前已有正在进行的道馆或对战塔挑战，请先击退对手。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前已有正在进行的道馆或对战塔挑战，请先击退对手。", MessageTypeDefOf.RejectInput, false);
                 return false;
             }
             IntVec3 entryCell;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Hostile, false, null))
             {
-                Messages.Message("找不到安全的地图入口以开启无限对战塔挑战。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("找不到安全的地图入口以开启无限对战塔挑战。", MessageTypeDefOf.RejectInput, false);
                 return false;
             }
 
@@ -1365,9 +1365,9 @@ namespace RimPoke
             this.activeMapId = map.uniqueID;
 
             Find.LetterStack.ReceiveLetter(
-                this.activeStageTitle,
-                string.Format("第 {0} 层挑战战团（平均 Lv.{1}，共 {2} 只强敌{3}）已抵达基地边缘，全力迎战并登顶更高层吧！",
-                    floor, targetLv, spawned.Count, isBossFloor ? "，含 1 只★霸主头目" : ""),
+                PKC_L10n.Display(this.activeStageTitle),
+                PKC_L10n.Display(string.Format("第 {0} 层挑战战团（平均 Lv.{1}，共 {2} 只强敌{3}）已抵达基地边缘，全力迎战并登顶更高层吧！",
+                    floor, targetLv, spawned.Count, isBossFloor ? "，含 1 只★霸主头目" : "")),
                 LetterDefOf.ThreatSmall,
                 new TargetInfo(entryCell, map, false),
                 null, null, null, null
@@ -1418,10 +1418,10 @@ namespace RimPoke
             DropPodUtility.DropThingsNear(dropSpot, map, rewards, 110, false, false, true, false, false, Faction.OfPlayer);
 
             Find.LetterStack.ReceiveLetter(
-                string.Format("无限对战塔 第 {0} 层攻克！", clearedFloor),
-                string.Format("干得漂亮！你的战队突破了【无限对战塔 第 {0} 层】（历史最高突破：{1} 层），现已解锁挑战第 {2} 层！\n\n对战塔丰厚赏金{3}已空投送达基地信标处。",
+                PKC_L10n.Display(string.Format("无限对战塔 第 {0} 层攻克！", clearedFloor)),
+                PKC_L10n.Display(string.Format("干得漂亮！你的战队突破了【无限对战塔 第 {0} 层】（历史最高突破：{1} 层），现已解锁挑战第 {2} 层！\n\n对战塔丰厚赏金{3}已空投送达基地信标处。",
                     clearedFloor, this.battleTowerBestCleared, this.battleTowerFloor,
-                    isBossFloor ? "（含 Boss 逢五保底：金色王冠 + 大师球！）" : ""),
+                    isBossFloor ? "（含 Boss 逢五保底：金色王冠 + 大师球！）" : "")),
                 LetterDefOf.PositiveEvent,
                 new TargetInfo(dropSpot, map, false),
                 null, null, null, null

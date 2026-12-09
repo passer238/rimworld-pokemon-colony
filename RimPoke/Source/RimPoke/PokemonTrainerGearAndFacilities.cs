@@ -108,8 +108,8 @@ namespace RimPoke
             if (gk == "launcher")
             {
                 Command_Action fireBallCmd = new Command_Action();
-                fireBallCmd.defaultLabel = "远程发射精灵球";
-                fireBallCmd.defaultDesc = "从背包或营地库存选取一颗精灵球，直接远距离瞄准 24 格内任意野生宝可梦进行高速捕捉（不占用武器栏）！";
+                fireBallCmd.defaultLabel = PKC_L10n.Display("远程发射精灵球");
+                fireBallCmd.defaultDesc = PKC_L10n.Display("从背包或营地库存选取一颗精灵球，直接远距离瞄准 24 格内任意野生宝可梦进行高速捕捉（不占用武器栏）！");
                 fireBallCmd.icon = ContentFinder<Texture2D>.Get("Things/Item/RimPoke/PokeBallLauncher", false);
                 fireBallCmd.action = delegate
                 {
@@ -120,8 +120,8 @@ namespace RimPoke
             else if (gk == "whistle")
             {
                 Command_Action rallyCmd = new Command_Action();
-                rallyCmd.defaultLabel = "波导集结";
-                rallyCmd.defaultDesc = "吹响训练家指挥哨，将全地图非倒地的己方宝可梦全部切换为「跟随主人」护卫状态并奔向佩戴者身边！";
+                rallyCmd.defaultLabel = PKC_L10n.Display("波导集结");
+                rallyCmd.defaultDesc = PKC_L10n.Display("吹响训练家指挥哨，将全地图非倒地的己方宝可梦全部切换为「跟随主人」护卫状态并奔向佩戴者身边！");
                 rallyCmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/SquadIcon", false);
                 rallyCmd.action = delegate
                 {
@@ -150,15 +150,15 @@ namespace RimPoke
                     }
                     SoundDef sd = DefDatabase<SoundDef>.GetNamed("TinyBell", false);
                     if (sd != null) sd.PlayOneShot(SoundInfo.InMap(new TargetInfo(wearer.Position, map, false), MaintenanceType.None));
-                    MoteMaker.ThrowText(wearer.Position.ToVector3Shifted(), map, string.Format("波导集结·{0}名伙伴!", rallied), new Color(0.55f, 0.88f, 1.0f), 2.5f);
+                    PKC_UI.ThrowText(wearer.Position.ToVector3Shifted(), map, string.Format("波导集结·{0}名伙伴!", rallied), new Color(0.55f, 0.88f, 1.0f), 2.5f);
                 };
                 yield return rallyCmd;
 
                 int now = Find.TickManager.TicksGame;
                 bool healReady = now >= this.nextWhistleHealTick;
                 Command_Action healCmd = new Command_Action();
-                healCmd.defaultLabel = healReady ? "波导振奋治愈" : string.Format("振奋冷却({0:0.0}h)", (this.nextWhistleHealTick - now) / 2500f);
-                healCmd.defaultDesc = "全地图所有己方存活宝可梦瞬间恢复 25 点伤势、补满精力并获得特训攻击鼓舞（冷却 6 小时）！";
+                healCmd.defaultLabel = PKC_L10n.Display(healReady ? "波导振奋治愈" : string.Format("振奋冷却({0:0.0}h)", (this.nextWhistleHealTick - now) / 2500f));
+                healCmd.defaultDesc = PKC_L10n.Display("全地图所有己方存活宝可梦瞬间恢复 25 点伤势、补满精力并获得特训攻击鼓舞（冷却 6 小时）！");
                 healCmd.icon = ContentFinder<Texture2D>.Get("Things/Item/RimPoke/AuraCommandWhistle", false);
                 healCmd.Disabled = !healReady;
                 healCmd.action = delegate
@@ -183,7 +183,7 @@ namespace RimPoke
                         FleckMaker.ThrowLightningGlow(p.Position.ToVector3Shifted(), map, 1.2f);
                         boosted++;
                     }
-                    MoteMaker.ThrowText(wearer.Position.ToVector3Shifted(), map, string.Format("波导振奋·治愈 {0} 名!", boosted), new Color(1.0f, 0.88f, 0.42f), 2.6f);
+                    PKC_UI.ThrowText(wearer.Position.ToVector3Shifted(), map, string.Format("波导振奋·治愈 {0} 名!", boosted), new Color(1.0f, 0.88f, 0.42f), 2.6f);
                 };
                 yield return healCmd;
             }
@@ -237,12 +237,12 @@ namespace RimPoke
                         }
                         if (!ConsumeOneBall(wearer, wearer.Map, chosenDef))
                         {
-                            Messages.Message(string.Format("找不到可用的【{0}】！", chosenDef.LabelCap), MessageTypeDefOf.RejectInput, false);
+                            PKC_UI.Message(string.Format("找不到可用的【{0}】！", chosenDef.LabelCap), MessageTypeDefOf.RejectInput, false);
                             return;
                         }
                         FleckMaker.ThrowLightningGlow(wearer.Position.ToVector3Shifted(), wearer.Map, 1.3f);
                         FleckMaker.ThrowMetaPuff(wearer.Position.ToVector3Shifted(), wearer.Map);
-                        MoteMaker.ThrowText(wearer.Position.ToVector3Shifted(), wearer.Map, "发射·" + chosenDef.LabelCap + "!", new Color(1.0f, 0.82f, 0.42f), 2.1f);
+                        PKC_UI.ThrowText(wearer.Position.ToVector3Shifted(), wearer.Map, "发射·" + chosenDef.LabelCap + "!", new Color(1.0f, 0.82f, 0.42f), 2.1f);
                         CompTargetEffect_CapturePokemon.ExecuteCaptureAttempt(
                             wearer, targetPawn, chosenProps.ballMultiplier, chosenProps.guaranteedCapture, chosenProps.ballRule ?? string.Empty, chosenDef
                         );
@@ -252,10 +252,10 @@ namespace RimPoke
 
             if (opts.Count == 0)
             {
-                Messages.Message("当前背包及营地内均没有可用的精灵球。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前背包及营地内均没有可用的精灵球。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
 
         private static int CountAvailableBalls(Pawn wearer, Map map, ThingDef td)
@@ -337,8 +337,8 @@ namespace RimPoke
             }
 
             Command_Action cmd = new Command_Action();
-            cmd.defaultLabel = "复原营地古化石（高配 4V/5V）";
-            cmd.defaultDesc = "扫描并消耗 1 块全地图可用古生物化石，利用精密基因分析舱唤醒 Lv.18、保底 4 项 31 个体且闪光率翻倍的精锐远古宝可梦（12格内有穿「大木研究所白大褂」的学者时晋升为 5V！）。";
+            cmd.defaultLabel = PKC_L10n.Display("复原营地古化石（高配 4V/5V）");
+            cmd.defaultDesc = PKC_L10n.Display("扫描并消耗 1 块全地图可用古生物化石，利用精密基因分析舱唤醒 Lv.18、保底 4 项 31 个体且闪光率翻倍的精锐远古宝可梦（12格内有穿「大木研究所白大褂」的学者时晋升为 5V！）。");
             cmd.icon = ContentFinder<Texture2D>.Get("Things/Building/RimPoke/FossilReviver", false);
             cmd.action = delegate
             {
@@ -380,7 +380,7 @@ namespace RimPoke
                 {
                     if (pickedPile.Destroyed || pickedPile.stackCount <= 0)
                     {
-                        Messages.Message("目标化石已消耗或不可用。", MessageTypeDefOf.RejectInput, false);
+                        PKC_UI.Message("目标化石已消耗或不可用。", MessageTypeDefOf.RejectInput, false);
                         return;
                     }
                     List<string> spList = rProps != null ? rProps.fossilSpeciesDefs : null;
@@ -452,11 +452,11 @@ namespace RimPoke
 
                     Vector3 vp = spawned.Position.ToVector3Shifted();
                     FleckMaker.ThrowLightningGlow(vp, map, 3.0f);
-                    MoteMaker.ThrowText(vp, map, string.Format("高配复活·{0}V {1}!", vCount, spawned.LabelShortCap), new Color(0.55f, 0.95f, 1.0f), 2.8f);
+                    PKC_UI.ThrowText(vp, map, string.Format("高配复活·{0}V {1}!", vCount, spawned.LabelShortCap), new Color(0.55f, 0.95f, 1.0f), 2.8f);
                     Find.LetterStack.ReceiveLetter(
-                        "精密化石复活完成：" + spawned.LabelShortCap,
-                        string.Format("古生物化石复活机成功重塑出精锐【{0}】（Lv.18 · 随机 {1} 项满 31 个体值 · 闪光判定已双倍强化{2}）！",
-                            spawned.LabelShortCap, vCount, hasScholar ? " · 大木研究所白大褂加成晋升至 5V!" : ""),
+                        PKC_L10n.Display("精密化石复活完成：" + spawned.LabelShortCap),
+                        PKC_L10n.Display(string.Format("古生物化石复活机成功重塑出精锐【{0}】（Lv.18 · 随机 {1} 项满 31 个体值 · 闪光判定已双倍强化{2}）！",
+                            spawned.LabelShortCap, vCount, hasScholar ? " · 大木研究所白大褂加成晋升至 5V!" : "")),
                         LetterDefOf.PositiveEvent,
                         new TargetInfo(spawned),
                         null, null, null, null
@@ -466,10 +466,10 @@ namespace RimPoke
 
             if (opts.Count == 0)
             {
-                Messages.Message("当前地图没有可用于复活的古生物化石（可通过采矿、岩石/地面系牧场、远征或商队获取）。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("当前地图没有可用于复活的古生物化石（可通过采矿、岩石/地面系牧场、远征或商队获取）。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
-            Find.WindowStack.Add(new FloatMenu(opts));
+            Find.WindowStack.Add(PKC_UI.FloatMenu(opts));
         }
     }
 
@@ -545,11 +545,11 @@ namespace RimPoke
             if (usedBy != null && usedBy.Spawned && map != null)
             {
                 FleckMaker.ThrowLightningGlow(usedBy.Position.ToVector3Shifted(), map, 2.2f);
-                MoteMaker.ThrowText(usedBy.Position.ToVector3Shifted(), map, title, new Color(1.0f, 0.88f, 0.42f), 2.8f);
+                PKC_UI.ThrowText(usedBy.Position.ToVector3Shifted(), map, title, new Color(1.0f, 0.88f, 0.42f), 2.8f);
             }
             if (!string.IsNullOrEmpty(msg))
             {
-                Messages.Message(msg, usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, true);
+                PKC_UI.Message(msg, usedBy != null ? new TargetInfo(usedBy) : TargetInfo.Invalid, MessageTypeDefOf.PositiveEvent, true);
             }
         }
 
@@ -558,7 +558,7 @@ namespace RimPoke
             IntVec3 entryCell;
             if (!RCellFinder.TryFindRandomPawnEntryCell(out entryCell, map, CellFinder.EdgeRoadChance_Animal, false, null))
             {
-                Messages.Message("找不到安全的地图边缘来吸引野生宝可梦。", MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("找不到安全的地图边缘来吸引野生宝可梦。", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             List<PawnKindDef> allKinds = PokemonCatalogHelper.GetAllPokemonKinds();
@@ -610,9 +610,9 @@ namespace RimPoke
             if (first != null)
             {
                 Find.LetterStack.ReceiveLetter(
-                    "帕底亚诱香·野生宝可梦来访！",
-                    string.Format("诱香三明治散发出了令野生宝可梦无法抗拒的醇香！{0} 只多样野生宝可梦顺着风向加入了地图{1}，快装备发射器或携带精灵球出发收服吧！",
-                        count, shinyNum > 0 ? string.Format("（其中闪烁着 {0} 只★闪光个体！）", shinyNum) : ""),
+                    PKC_L10n.Display("帕底亚诱香·野生宝可梦来访！"),
+                    PKC_L10n.Display(string.Format("诱香三明治散发出了令野生宝可梦无法抗拒的醇香！{0} 只多样野生宝可梦顺着风向加入了地图{1}，快装备发射器或携带精灵球出发收服吧！",
+                        count, shinyNum > 0 ? string.Format("（其中闪烁着 {0} 只★闪光个体！）", shinyNum) : "")),
                     LetterDefOf.PositiveEvent,
                     new TargetInfo(first),
                     null, null, null, null

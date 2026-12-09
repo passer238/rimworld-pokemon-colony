@@ -388,7 +388,7 @@ namespace RimPoke
 
             if (gmax != null && string.Equals(gmax.triggerType, moveType, StringComparison.Ordinal))
             {
-                MoteMaker.ThrowText(impactPos.ToVector3Shifted(), map, gmax.maxMoveName + "!", gmax.color, 2.7f);
+                PKC_UI.ThrowText(impactPos.ToVector3Shifted(), map, gmax.maxMoveName + "!", gmax.color, 2.7f);
                 if (gmax.effectKind == "resonance_veil" && PokemonDefOf.PKC_AuroraVeilWall != null)
                 {
                     ApplyBuffToAlliesAround(caster, map, 7.5f, PokemonDefOf.PKC_AuroraVeilWall.defName);
@@ -446,7 +446,7 @@ namespace RimPoke
 
             // 标准 18 属性极巨招式效果
             string mt = string.IsNullOrEmpty(moveType) ? "一般" : moveType;
-            MoteMaker.ThrowText(impactPos.ToVector3Shifted(), map, string.Format("极巨{0}·场域共振!", mt), new Color(1.0f, 0.55f, 0.72f), 2.3f);
+            PKC_UI.ThrowText(impactPos.ToVector3Shifted(), map, string.Format("极巨{0}·场域共振!", mt), new Color(1.0f, 0.55f, 0.72f), 2.3f);
             if (mt == "火") TransitionWeatherIfPresent(map, "Clear");
             else if (mt == "水") TransitionWeatherIfPresent(map, "Rain");
             else if (mt == "冰") TransitionWeatherIfPresent(map, "SnowGentle");
@@ -494,7 +494,7 @@ namespace RimPoke
             PokemonVfxHelper.SpawnBeam(map, caster.DrawPos, cVec, spec.color, 0.95f, 26);
             PokemonVfxHelper.SpawnAwakeningBurst(map, cVec, spec.color, Mathf.Clamp(spec.radius * 0.42f, 1.35f, 2.3f));
             PokemonVfxFrames.SpawnAwakeningFrameVfx(map, cVec, spec.color, "zmove");
-            MoteMaker.ThrowText(cVec, map, string.Format("Z必杀·{0}!", spec.moveName), spec.color, 3.0f);
+            PKC_UI.ThrowText(cVec, map, string.Format("Z必杀·{0}!", spec.moveName), spec.color, 3.0f);
             PokemonAudio.PlaySfx("ZMove", map, center);
             PokemonAudio.PlayCry(caster);
 
@@ -506,7 +506,7 @@ namespace RimPoke
                 ApplyBuffToAlliesAround(caster, map, 6.0f, "PKC_SpDefUp");
                 ApplyBuffToAlliesAround(caster, map, 6.0f, "PKC_SpeedUp");
                 HealAlliesAround(caster, map, 6.0f, 30f);
-                Messages.Message(string.Format("{0} 施展专属Z招式【{1}】！自身与周围伙伴全能力极致飞跃！", caster.LabelShortCap, spec.moveName),
+                PKC_UI.Message(string.Format("{0} 施展专属Z招式【{1}】！自身与周围伙伴全能力极致飞跃！", caster.LabelShortCap, spec.moveName),
                     caster, MessageTypeDefOf.PositiveEvent, false);
                 return;
             }
@@ -563,7 +563,7 @@ namespace RimPoke
                     if (immunity != PokemonMoveImmunity.None)
                     {
                         string note = PokemonTraitRuntime.ApplyImmunityReaction(victim, immunity);
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, spec.moveName + "·" + note + "!", typeInfo.textColor, 2.2f);
+                        PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, spec.moveName + "·" + note + "!", typeInfo.textColor, 2.2f);
                         continue;
                     }
 
@@ -586,7 +586,7 @@ namespace RimPoke
                     if (hit.ReachedTarget || hit.Outcome == PokemonHitOutcome.SubstituteAbsorbed) hits++;
                     if (hit.ProtectionReduced && victim.Spawned)
                     {
-                        MoteMaker.ThrowText(victim.Position.ToVector3Shifted(), map, "Z招式·穿透防护!", new Color(1.0f, 0.85f, 0.35f), 2.1f);
+                        PKC_UI.ThrowText(victim.Position.ToVector3Shifted(), map, "Z招式·穿透防护!", new Color(1.0f, 0.85f, 0.35f), 2.1f);
                     }
                     if (defComp != null && hit.HealthDamage > 0f)
                     {
@@ -611,7 +611,7 @@ namespace RimPoke
             {
                 comp.AddExperience(18, true);
             }
-            Messages.Message(string.Format("{0} 全力解放 Z 招式【{1}】，命中了 {2} 名敌方目标！", caster.LabelShortCap, spec.moveName, hits),
+            PKC_UI.Message(string.Format("{0} 全力解放 Z 招式【{1}】，命中了 {2} 名敌方目标！", caster.LabelShortCap, spec.moveName, hits),
                 caster, MessageTypeDefOf.PositiveEvent, false);
         }
 

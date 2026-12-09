@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Faction_League.label>Pokémon League Rangers</PKC_Faction_League.label>
+  <PKC_Faction_League.description>A formal Pokémon protection and research organization active among the isolated islands on edge planets. They sent caravans to purchase agricultural and animal husbandry specialties, and issued commissioned rewards to combat illegal poaching.</PKC_Faction_League.description>
+  <PKC_Faction_Rocket.label>Rocket Poacher Alliance</PKC_Faction_Rocket.label>
+  <PKC_Faction_Rocket.description>A hostile alliance of ambitious Pokémon poachers and gray mercenaries has long attempted to plunder wild and domesticated Pokémon.</PKC_Faction_Rocket.description>
+  <PKC_Faction_Magma.label>Team Magma</PKC_Faction_Magma.label>
+  <PKC_Faction_Magma.description>An extreme faction that advocates the expansion of the earth and lava energy, they often lead fire and ground Pokémon to raid edge settlements and search for hot mineral deposits.</PKC_Faction_Magma.description>
+  <PKC_Faction_Aqua.label>Team Aqua</PKC_Faction_Aqua.label>
+  <PKC_Faction_Aqua.description>An extreme pirate organization that dreams of expanding its ocean territory, drives water and Dark Pokémon to land and plunder along the coastline.</PKC_Faction_Aqua.description>
+  <PKC_Faction_Galactic.label>Team Galactic</PKC_Faction_Galactic.label>
+  <PKC_Faction_Galactic.description>A futuristic villain organization with ruthless scientific research intentions. It is good at controlling time and space treasures and Dark/poisonous/super/steel elite battle groups.</PKC_Faction_Galactic.description>
+</LanguageData>

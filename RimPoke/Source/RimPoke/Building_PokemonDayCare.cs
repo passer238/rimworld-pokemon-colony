@@ -287,7 +287,7 @@ namespace RimPoke
             string eggMoveSuffix = egg.inheritedEggMoves.Count > 0
                 ? string.Format("（已遗传 {0} 项蛋招式！）", egg.inheritedEggMoves.Count)
                 : "";
-            Messages.Message(
+            PKC_UI.Message(
                 string.Format("培育屋喜讯！发现了一枚【{0}】的宝可梦蛋{1}！保持在温暖处即可快速孵化。", egg.TargetLabel, eggMoveSuffix),
                 egg,
                 MessageTypeDefOf.PositiveEvent,
@@ -302,12 +302,12 @@ namespace RimPoke
             if (cp == null) return false;
             if (cp.Props.isLegendary || cp.Props.isRareSpecial)
             {
-                Messages.Message("传说、幻之及悖谬宝可梦属于未发现蛋群，无法进入培育屋繁殖。", this, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("传说、幻之及悖谬宝可梦属于未发现蛋群，无法进入培育屋繁殖。", this, MessageTypeDefOf.RejectInput, false);
                 return false;
             }
             if (this.parents.Count >= 2)
             {
-                Messages.Message("培育屋最多同时寄放 2 只宝可梦。", this, MessageTypeDefOf.RejectInput, false);
+                PKC_UI.Message("培育屋最多同时寄放 2 只宝可梦。", this, MessageTypeDefOf.RejectInput, false);
                 return false;
             }
             if (p.Spawned) p.DeSpawn(DestroyMode.Vanish);
@@ -365,7 +365,7 @@ namespace RimPoke
                 status = string.Format("培育中：{0} × {1} | 产蛋进度 {2}%{3}",
                     this.parents[0].LabelShortCap, this.parents[1].LabelShortCap, pct, breedNote);
             }
-            return string.IsNullOrEmpty(s) ? status : s + "\n" + status;
+            return PKC_L10n.Display(string.IsNullOrEmpty(s) ? status : s + "\n" + status);
         }
 
         public override IEnumerable<Gizmo> GetGizmos()
@@ -377,8 +377,8 @@ namespace RimPoke
             if (this.Spawned && this.Faction == Faction.OfPlayer)
             {
                 Command_Action cmd = new Command_Action();
-                cmd.defaultLabel = "管理培育屋配对";
-                cmd.defaultDesc = "打开宝可梦培育屋，放入同物种、同属性伙伴或万能「百变怪」培育高潜力后代宝可梦蛋！";
+                cmd.defaultLabel = PKC_L10n.Display("管理培育屋配对");
+                cmd.defaultDesc = PKC_L10n.Display("打开宝可梦培育屋，放入同物种、同属性伙伴或万能「百变怪」培育高潜力后代宝可梦蛋！");
                 cmd.icon = ContentFinder<Texture2D>.Get("UI/RimPoke/DayCareIcon", false);
                 cmd.action = delegate
                 {
@@ -410,7 +410,7 @@ namespace RimPoke
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "宝可梦培育屋（最多寄放 2 只配对产蛋）");
+            PKC_UI.Label(new Rect(inRect.x, inRect.y, inRect.width, 34f), "宝可梦培育屋（最多寄放 2 只配对产蛋）");
             Text.Font = GameFont.Small;
 
             float y = inRect.y + 42f;
@@ -435,7 +435,7 @@ namespace RimPoke
                         heldNote);
                     PokemonUIHelpers.PawnNameLink(new Rect(slot.x, slot.y + 6f, slot.width - 90f, 24f), p, info,
                         GameFont.Small, null, null);
-                    if (Widgets.ButtonText(new Rect(slot.xMax - 80f, slot.y + 2f, 75f, 30f), "领回", true, true, true, null))
+                    if (PKC_UI.ButtonText(new Rect(slot.xMax - 80f, slot.y + 2f, 75f, 30f), "领回", true, true, true, null))
                     {
                         this.dayCare.RemoveParent(p);
                         break;
@@ -443,12 +443,12 @@ namespace RimPoke
                 }
                 else
                 {
-                    Widgets.Label(new Rect(slot.x, slot.y + 6f, slot.width, 24f), string.Format("槽位 {0}：空闲（可从下方选择己方常规宝可梦放入）", i + 1));
+                    PKC_UI.Label(new Rect(slot.x, slot.y + 6f, slot.width, 24f), string.Format("槽位 {0}：空闲（可从下方选择己方常规宝可梦放入）", i + 1));
                 }
             }
 
             y += 108f;
-            Widgets.Label(new Rect(inRect.x, y, inRect.width, 24f), "【地图上可寄放的己方宝可梦（传说/幻兽不可繁殖）】");
+            PKC_UI.Label(new Rect(inRect.x, y, inRect.width, 24f), "【地图上可寄放的己方宝可梦（传说/幻兽不可繁殖）】");
             y += 28f;
 
             List<Pawn> candidates = new List<Pawn>();
@@ -486,7 +486,7 @@ namespace RimPoke
                     cp.abilityName);
                 PokemonUIHelpers.PawnNameLink(new Rect(r.x + 8f, r.y + 6f, r.width - 96f, 24f), c, txt,
                     GameFont.Small, null, null);
-                if (this.dayCare.parents.Count < 2 && Widgets.ButtonText(new Rect(r.xMax - 82f, r.y + 3f, 74f, 28f), "放入", true, true, true, null))
+                if (this.dayCare.parents.Count < 2 && PKC_UI.ButtonText(new Rect(r.xMax - 82f, r.y + 3f, 74f, 28f), "放入", true, true, true, null))
                 {
                     this.dayCare.TryAddParent(c);
                     break;

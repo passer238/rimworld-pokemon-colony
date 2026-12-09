@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Craft_HeavyDutyBoots.label>Craft Heavy Duty Boots</PKC_Craft_HeavyDutyBoots.label>
+  <PKC_Craft_HeavyDutyBoots.description>Craft the single-frame carrying item &quot;thick-soled boots&quot; at the workbench.</PKC_Craft_HeavyDutyBoots.description>
+  <PKC_Craft_HeavyDutyBoots.jobString>Platform boots are being made.</PKC_Craft_HeavyDutyBoots.jobString>
+  <PKC_Craft_RockyHelmet.label>Make a &quot;convex helmet&quot;</PKC_Craft_RockyHelmet.label>
+  <PKC_Craft_RockyHelmet.description>Craft the single-frame carrying item &quot;Protruding Helmet&quot; at the workbench.</PKC_Craft_RockyHelmet.description>
+  <PKC_Craft_RockyHelmet.jobString>The bump helmet is being made.</PKC_Craft_RockyHelmet.jobString>
+  <PKC_Craft_Eviolite.label>Make &quot;Evolution Stone&quot;</PKC_Craft_Eviolite.label>
+  <PKC_Craft_Eviolite.description>Craft the single-frame carrying item &quot;Evolution Stone&quot; at the workbench.</PKC_Craft_Eviolite.description>
+  <PKC_Craft_Eviolite.jobString>Evolution Stone are being made.</PKC_Craft_Eviolite.jobString>
+  <PKC_Craft_AirBalloon.label>Make a &quot;balloon&quot;</PKC_Craft_AirBalloon.label>
+  <PKC_Craft_AirBalloon.description>Craft the single-frame carrying item &quot;balloon&quot; at the workbench.</PKC_Craft_AirBalloon.description>
+  <PKC_Craft_AirBalloon.jobString>Balloons are being made.</PKC_Craft_AirBalloon.jobString>
+  <PKC_Craft_SafetyGoggles.label>Make &quot;dust-proof goggles&quot;</PKC_Craft_SafetyGoggles.label>
+  <PKC_Craft_SafetyGoggles.description>Craft the single-frame carrying item &quot;dust-proof goggles&quot; on the workbench.</PKC_Craft_SafetyGoggles.description>
+  <PKC_Craft_SafetyGoggles.jobString>Dust goggles are being made.</PKC_Craft_SafetyGoggles.jobString>
+  <PKC_Craft_WeaknessPolicy.label>Create &quot;vulnerability insurance&quot;</PKC_Craft_WeaknessPolicy.label>
+  <PKC_Craft_WeaknessPolicy.description>Craft the single-frame carrying item &quot;Weakness Insurance&quot; at the workbench.</PKC_Craft_WeaknessPolicy.description>
+  <PKC_Craft_WeaknessPolicy.jobString>Weakness insurance is being made.</PKC_Craft_WeaknessPolicy.jobString>
+  <PKC_Craft_ExpertBelt.label>Make a &quot;Master Belt&quot;</PKC_Craft_ExpertBelt.label>
+  <PKC_Craft_ExpertBelt.description>Craft the single-frame carrying item &quot;Master Belt&quot; at the workbench.</PKC_Craft_ExpertBelt.description>
+  <PKC_Craft_ExpertBelt.jobString>A master tape is being produced.</PKC_Craft_ExpertBelt.jobString>
+  <PKC_Craft_ShellBell.label>Make &quot;Shell Bell&quot;</PKC_Craft_ShellBell.label>
+  <PKC_Craft_ShellBell.description>Craft the single-frame portable item &quot;Shell Bell&quot; at the workbench.</PKC_Craft_ShellBell.description>
+  <PKC_Craft_ShellBell.jobString>Making the Shell Bell.</PKC_Craft_ShellBell.jobString>
+  <PKC_Craft_BlackSludge.label>Craft Black Sludge</PKC_Craft_BlackSludge.label>
+  <PKC_Craft_BlackSludge.description>Craft the single-frame portable item &quot;Black Sludge&quot; at the workbench.</PKC_Craft_BlackSludge.description>
+  <PKC_Craft_BlackSludge.jobString>Making black sludge.</PKC_Craft_BlackSludge.jobString>
+  <PKC_Craft_WideLens.label>Making a &quot;wide-angle lens&quot;</PKC_Craft_WideLens.label>
+  <PKC_Craft_WideLens.description>Craft the single-frame portable item &quot;Wide-Angle Lens&quot; at the workbench.</PKC_Craft_WideLens.description>
+  <PKC_Craft_WideLens.jobString>Working on a wide angle lens.</PKC_Craft_WideLens.jobString>
+  <PKC_Craft_ScopeLens.label>Make a &quot;focal lens&quot;</PKC_Craft_ScopeLens.label>
+  <PKC_Craft_ScopeLens.description>Craft the single-frame portable item &quot;Focus Mirror&quot; on the workbench.</PKC_Craft_ScopeLens.description>
+  <PKC_Craft_ScopeLens.jobString>Focus mirror being made.</PKC_Craft_ScopeLens.jobString>
+  <PKC_Craft_KingsRock.label>Create the &quot;Certificate of the King&quot;</PKC_Craft_KingsRock.label>
+  <PKC_Craft_KingsRock.description>Craft the single-frame carrying item &quot;Certificate of the King&quot; at the workbench.</PKC_Craft_KingsRock.description>
+  <PKC_Craft_KingsRock.jobString>The certificate of king is being produced.</PKC_Craft_KingsRock.jobString>
+  <PKC_Craft_FlameOrb.label>Make &quot;Fire Orb&quot;</PKC_Craft_FlameOrb.label>
+  <PKC_Craft_FlameOrb.description>Craft the single-frame carrying item &quot;Fire Orb&quot; at the workbench.</PKC_Craft_FlameOrb.description>
+  <PKC_Craft_FlameOrb.jobString>The Fire Orb is being made.</PKC_Craft_FlameOrb.jobString>
+  <PKC_Craft_ToxicOrb.label>Make &quot;Poison Orb&quot;</PKC_Craft_ToxicOrb.label>
+  <PKC_Craft_ToxicOrb.description>Craft the single-frame carrying item &quot;Poison Orb&quot; at the workbench.</PKC_Craft_ToxicOrb.description>
+  <PKC_Craft_ToxicOrb.jobString>Poison Orb is being made.</PKC_Craft_ToxicOrb.jobString>
+  <PKC_Craft_MetronomeItem.label>Make a &quot;Metronome&quot;</PKC_Craft_MetronomeItem.label>
+  <PKC_Craft_MetronomeItem.description>Craft the single-frame portable item &quot;Metronome&quot; at the workbench.</PKC_Craft_MetronomeItem.description>
+  <PKC_Craft_MetronomeItem.jobString>Making a metronome.</PKC_Craft_MetronomeItem.jobString>
+  <PKC_Craft_LightClay.label>Craft Light Clay</PKC_Craft_LightClay.label>
+  <PKC_Craft_LightClay.description>Craft the single-frame portable item &quot;Clay of Light&quot; at the workbench.</PKC_Craft_LightClay.description>
+  <PKC_Craft_LightClay.jobString>Making light clay.</PKC_Craft_LightClay.jobString>
+  <PKC_Craft_HeatRock.label>Make &quot;Hot Rock&quot;</PKC_Craft_HeatRock.label>
+  <PKC_Craft_HeatRock.description>Craft the single-frame portable item &quot;Hot Rock&quot; at the workbench.</PKC_Craft_HeatRock.description>
+  <PKC_Craft_HeatRock.jobString>Fiery Rock is being crafted.</PKC_Craft_HeatRock.jobString>
+  <PKC_Craft_DampRock.label>Make &quot;Wet Rock&quot;</PKC_Craft_DampRock.label>
+  <PKC_Craft_DampRock.description>Craft the single-frame carrying item &quot;Wet Rock&quot; at the workbench.</PKC_Craft_DampRock.description>
+  <PKC_Craft_DampRock.jobString>Making wet rock.</PKC_Craft_DampRock.jobString>
+  <PKC_Craft_IcyRock.label>Craft Icy Rock</PKC_Craft_IcyRock.label>
+  <PKC_Craft_IcyRock.description>Craft the single-frame carrying item &quot;Icy Rock&quot; at the workbench.</PKC_Craft_IcyRock.description>
+  <PKC_Craft_IcyRock.jobString>Making icy rocks.</PKC_Craft_IcyRock.jobString>
+  <PKC_Craft_SmoothRock.label>Craft Smooth Rock</PKC_Craft_SmoothRock.label>
+  <PKC_Craft_SmoothRock.description>Craft the single-frame carrying item &quot;Sandstone&quot; at the workbench.</PKC_Craft_SmoothRock.description>
+  <PKC_Craft_SmoothRock.jobString>Making sandy rocks.</PKC_Craft_SmoothRock.jobString>
+  <PKC_Craft_LightBall.label>Make an &quot;Electric Ball&quot;</PKC_Craft_LightBall.label>
+  <PKC_Craft_LightBall.description>Craft the single-frame portable item &quot;Electric Ball&quot; at the workbench.</PKC_Craft_LightBall.description>
+  <PKC_Craft_LightBall.jobString>Making an electric ball.</PKC_Craft_LightBall.jobString>
+  <PKC_Craft_SoulDew.label>Craft Soul Dew</PKC_Craft_SoulDew.label>
+  <PKC_Craft_SoulDew.description>Craft the single-frame portable item &quot;Heart Drop&quot; at the workbench.</PKC_Craft_SoulDew.description>
+  <PKC_Craft_SoulDew.jobString>Making Heart Drops.</PKC_Craft_SoulDew.jobString>
+  <PKC_Craft_ThickClub.label>Make &quot;thick bones&quot;</PKC_Craft_ThickClub.label>
+  <PKC_Craft_ThickClub.description>Craft the single-frame carrying item &quot;Thick Bones&quot; at the workbench.</PKC_Craft_ThickClub.description>
+  <PKC_Craft_ThickClub.jobString>Making thick bones.</PKC_Craft_ThickClub.jobString>
+  <PKC_Craft_RustedRelic.label>Make &quot;Corrupted Sword and Shield&quot;</PKC_Craft_RustedRelic.label>
+  <PKC_Craft_RustedRelic.description>Craft the single-frame carrying item &quot;Corrupted Sword and Shield Sacred Artifact&quot; at the workbench.</PKC_Craft_RustedRelic.description>
+  <PKC_Craft_RustedRelic.jobString>The Decayed Sword and Shield artifact is being crafted.</PKC_Craft_RustedRelic.jobString>
+  <PKC_Craft_OriginOrb.label>Make &quot;Time Reversal Orb&quot;</PKC_Craft_OriginOrb.label>
+  <PKC_Craft_OriginOrb.description>Craft the single-frame carrying item &quot;Time and Space Reversal Orb&quot; at the workbench.</PKC_Craft_OriginOrb.description>
+  <PKC_Craft_OriginOrb.jobString>The time-space reversal orb is being made.</PKC_Craft_OriginOrb.jobString>
+  <PKC_Craft_SilkScarf.label>Making a &quot;silk scarf&quot;</PKC_Craft_SilkScarf.label>
+  <PKC_Craft_SilkScarf.description>Make a [Normal] attribute-enhanced carrying outfit &quot;Silk Scarf&quot;.</PKC_Craft_SilkScarf.description>
+  <PKC_Craft_SilkScarf.jobString>Making a silk scarf.</PKC_Craft_SilkScarf.jobString>
+  <PKC_Craft_NeverMeltIce.label>Craft Never Melt Ice</PKC_Craft_NeverMeltIce.label>
+  <PKC_Craft_NeverMeltIce.description>Make the [Ice] attribute-enhanced carrying outfit &quot;Ice-Free&quot;.</PKC_Craft_NeverMeltIce.description>
+  <PKC_Craft_NeverMeltIce.jobString>Making non-melting ice.</PKC_Craft_NeverMeltIce.jobString>
+  <PKC_Craft_BlackBelt.label>Making a &quot;Black Belt&quot;</PKC_Craft_BlackBelt.label>
+  <PKC_Craft_BlackBelt.description>Make the [Fighting] attribute-enhanced carrying outfit &quot;Black Belt&quot;.</PKC_Craft_BlackBelt.description>
+  <PKC_Craft_BlackBelt.jobString>Black belt in the making.</PKC_Craft_BlackBelt.jobString>
+  <PKC_Craft_PoisonBarb.label>Make &quot;Poison Needle&quot;</PKC_Craft_PoisonBarb.label>
+  <PKC_Craft_PoisonBarb.description>Make the [Poison] attribute-enhanced carrying outfit &quot;Poison Needle&quot;.</PKC_Craft_PoisonBarb.description>
+  <PKC_Craft_PoisonBarb.jobString>Poison needles are being made.</PKC_Craft_PoisonBarb.jobString>
+  <PKC_Craft_SoftSand.label>Make &quot;soft sand&quot;</PKC_Craft_SoftSand.label>
+  <PKC_Craft_SoftSand.description>Make the [Ground] attribute-enhanced carrying outfit &quot;Soft Sand&quot;.</PKC_Craft_SoftSand.description>
+  <PKC_Craft_SoftSand.jobString>Soft sand is being made.</PKC_Craft_SoftSand.jobString>
+  <PKC_Craft_SharpBeak.label>Make a &quot;sharp beak&quot;</PKC_Craft_SharpBeak.label>
+  <PKC_Craft_SharpBeak.description>Make the [Flying] attribute-enhanced carrying outfit &quot;Sharp Beak&quot;.</PKC_Craft_SharpBeak.description>
+  <PKC_Craft_SharpBeak.jobString>Making a sharp beak.</PKC_Craft_SharpBeak.jobString>
+  <PKC_Craft_TwistedSpoon.label>Make a &quot;curved spoon&quot;</PKC_Craft_TwistedSpoon.label>
+  <PKC_Craft_TwistedSpoon.description>Make the [Psychic] attribute-enhanced carrying outfit &quot;Curved Spoon&quot;.</PKC_Craft_TwistedSpoon.description>
+  <PKC_Craft_TwistedSpoon.jobString>Making a curved spoon.</PKC_Craft_TwistedSpoon.jobString>
+  <PKC_Craft_SilverPowder.label>Making &quot;Silver Powder&quot;</PKC_Craft_SilverPowder.label>
+  <PKC_Craft_SilverPowder.description>Make [Bug] attribute-enhanced carrying outfit &quot;Silver Powder&quot;.</PKC_Craft_SilverPowder.description>
+  <PKC_Craft_SilverPowder.jobString>Silver powder is being made.</PKC_Craft_SilverPowder.jobString>
+  <PKC_Craft_HardStone.label>Making &quot;Hard Stone&quot;</PKC_Craft_HardStone.label>
+  <PKC_Craft_HardStone.description>Make the [Rock] attribute-enhanced carrying outfit &quot;Hard Stone&quot;.</PKC_Craft_HardStone.description>
+  <PKC_Craft_HardStone.jobString>Hard stone is being made.</PKC_Craft_HardStone.jobString>
+  <PKC_Craft_SpellTag.label>Make &quot;Spell Talisman&quot;</PKC_Craft_SpellTag.label>
+  <PKC_Craft_SpellTag.description>Make the [Ghost] attribute-enhanced carrying outfit &quot;Spell Talisman&quot;.</PKC_Craft_SpellTag.description>
+  <PKC_Craft_SpellTag.jobString>Making a spell spell.</PKC_Craft_SpellTag.jobString>
+  <PKC_Craft_DragonFang.label>Make &quot;Dragon's Teeth&quot;</PKC_Craft_DragonFang.label>
+  <PKC_Craft_DragonFang.description>Make the [Dragon] attribute-enhanced carrying outfit &quot;Dragon Fang&quot;.</PKC_Craft_DragonFang.description>
+  <PKC_Craft_DragonFang.jobString>Dragon's Teeth are being made.</PKC_Craft_DragonFang.jobString>
+  <PKC_Craft_BlackGlasses.label>Making &quot;Black Glasses&quot;</PKC_Craft_BlackGlasses.label>
+  <PKC_Craft_BlackGlasses.description>Make the [Dark] attribute-enhanced carrying outfit &quot;Black Glasses&quot;.</PKC_Craft_BlackGlasses.description>
+  <PKC_Craft_BlackGlasses.jobString>Making black glasses.</PKC_Craft_BlackGlasses.jobString>
+  <PKC_Craft_MetalCoat.label>Making &quot;Metal Film&quot;</PKC_Craft_MetalCoat.label>
+  <PKC_Craft_MetalCoat.description>Make the [Steel] attribute-enhanced carrying garment &quot;Metal Film&quot;.</PKC_Craft_MetalCoat.description>
+  <PKC_Craft_MetalCoat.jobString>Metal film is being made.</PKC_Craft_MetalCoat.jobString>
+  <PKC_Craft_FairyFeather.label>Craft Fairy Feather</PKC_Craft_FairyFeather.label>
+  <PKC_Craft_FairyFeather.description>Make the [Fairy] attribute-enhanced carrying outfit &quot;Fairy Feather&quot;.</PKC_Craft_FairyFeather.description>
+  <PKC_Craft_FairyFeather.jobString>Fairy Feather is being made.</PKC_Craft_FairyFeather.jobString>
+  <PKC_Craft_LuxuryBall_Pair.label>Make luxury ball ×2</PKC_Craft_LuxuryBall_Pair.label>
+  <PKC_Craft_LuxuryBall_Pair.description>Assemble 2 special capture balls &quot;Deluxe Balls&quot; in the Camp Workshop.</PKC_Craft_LuxuryBall_Pair.description>
+  <PKC_Craft_LuxuryBall_Pair.jobString>Deluxe balls are being made.</PKC_Craft_LuxuryBall_Pair.jobString>
+  <PKC_Craft_HeavyBall_Pair.label>Craft Heavy Ball x2</PKC_Craft_HeavyBall_Pair.label>
+  <PKC_Craft_HeavyBall_Pair.description>Assemble 2 unique capture balls &quot;Heavy Balls&quot; in the Camp Workshop.</PKC_Craft_HeavyBall_Pair.description>
+  <PKC_Craft_HeavyBall_Pair.jobString>Making heavy balls.</PKC_Craft_HeavyBall_Pair.jobString>
+  <PKC_Craft_DiveBall_Pair.label>Make a diving ball ×2</PKC_Craft_DiveBall_Pair.label>
+  <PKC_Craft_DiveBall_Pair.description>Assemble 2 special capture balls &quot;Diving Balls&quot; in the Camp Workshop.</PKC_Craft_DiveBall_Pair.description>
+  <PKC_Craft_DiveBall_Pair.jobString>Making a diving ball.</PKC_Craft_DiveBall_Pair.jobString>
+  <PKC_Craft_FastBall_Pair.label>Craft Fast Ball x2</PKC_Craft_FastBall_Pair.label>
+  <PKC_Craft_FastBall_Pair.description>Assemble 2 special catch balls &quot;Speed ​​Balls&quot; in the Camp Workshop.</PKC_Craft_FastBall_Pair.description>
+  <PKC_Craft_FastBall_Pair.jobString>Speedball is being made.</PKC_Craft_FastBall_Pair.jobString>
+  <PKC_Craft_MoonBall_Pair.label>Craft Moon Ball x2</PKC_Craft_MoonBall_Pair.label>
+  <PKC_Craft_MoonBall_Pair.description>Assemble 2 special catching balls &quot;Moon Balls&quot; in the Camp Workshop.</PKC_Craft_MoonBall_Pair.description>
+  <PKC_Craft_MoonBall_Pair.jobString>Making a moon ball.</PKC_Craft_MoonBall_Pair.jobString>
+  <PKC_Craft_LoveBall_Pair.label>Craft Love Ball x2</PKC_Craft_LoveBall_Pair.label>
+  <PKC_Craft_LoveBall_Pair.description>Assemble 2 special capture balls &quot;Sweet Balls&quot; in the Camp Workshop.</PKC_Craft_LoveBall_Pair.description>
+  <PKC_Craft_LoveBall_Pair.jobString>Making sweet balls.</PKC_Craft_LoveBall_Pair.jobString>
+  <PKC_Craft_DreamBall_Pair.label>Make a dream ball ×2</PKC_Craft_DreamBall_Pair.label>
+  <PKC_Craft_DreamBall_Pair.description>Assemble 2 special capture balls &quot;Dream Balls&quot; in the Camp Workshop.</PKC_Craft_DreamBall_Pair.description>
+  <PKC_Craft_DreamBall_Pair.jobString>Dream balls are being made.</PKC_Craft_DreamBall_Pair.jobString>
+  <PKC_Craft_BeastBall_Pair.label>Make the ultimate ball ×2</PKC_Craft_BeastBall_Pair.label>
+  <PKC_Craft_BeastBall_Pair.description>Assemble 2 unique capture balls &quot;Ultimate Balls&quot; in the Camp Workshop.</PKC_Craft_BeastBall_Pair.description>
+  <PKC_Craft_BeastBall_Pair.jobString>The ultimate ball is being made.</PKC_Craft_BeastBall_Pair.jobString>
+  <PKC_Mix_HPUp.label>Prepare &quot;HP Enhancer&quot; x 2</PKC_Mix_HPUp.label>
+  <PKC_Mix_HPUp.description>Extract 2 bottles of directional cultivation nutrient solution &quot;HP Enhancer&quot; at the herbal preparation table.</PKC_Mix_HPUp.description>
+  <PKC_Mix_HPUp.jobString>HP enhancer is being prepared.</PKC_Mix_HPUp.jobString>
+  <PKC_Mix_Protein.label>Prepare &quot;Attack Enhancer&quot; x 2</PKC_Mix_Protein.label>
+  <PKC_Mix_Protein.description>Extract 2 bottles of directional cultivation nutrient solution &quot;Attack Enhancer&quot; at the herbal mixing station.</PKC_Mix_Protein.description>
+  <PKC_Mix_Protein.jobString>Attack enhancer is being prepared.</PKC_Mix_Protein.jobString>
+  <PKC_Mix_Iron.label>Prepare &quot;Defense Enhancer&quot; x 2</PKC_Mix_Iron.label>
+  <PKC_Mix_Iron.description>Extract 2 bottles of directional cultivation nutrient solution &quot;Defense Enhancer&quot; at the herbal mixing station.</PKC_Mix_Iron.description>
+  <PKC_Mix_Iron.jobString>Defense enhancer is being prepared.</PKC_Mix_Iron.jobString>
+  <PKC_Mix_Calcium.label>Prepare &quot;Sp. Atk Enhancer&quot; x 2</PKC_Mix_Calcium.label>
+  <PKC_Mix_Calcium.description>Extract 2 bottles of directional cultivation nutrient solution &quot;Sp. Atk Enhancer&quot; at the herbal mixing station.</PKC_Mix_Calcium.description>
+  <PKC_Mix_Calcium.jobString>Sp. Atk enhancer is being prepared.</PKC_Mix_Calcium.jobString>
+  <PKC_Mix_Zinc.label>Prepare &quot;Sp. Def Enhancer&quot; x 2</PKC_Mix_Zinc.label>
+  <PKC_Mix_Zinc.description>Extract 2 bottles of directional cultivation nutrient solution &quot;Sp. Def Enhancer&quot; at the herbal mixing station.</PKC_Mix_Zinc.description>
+  <PKC_Mix_Zinc.jobString>Sp. Def enhancer is being prepared.</PKC_Mix_Zinc.jobString>
+  <PKC_Mix_Carbos.label>Prepare &quot;Speed ​​Enhancer&quot; x 2</PKC_Mix_Carbos.label>
+  <PKC_Mix_Carbos.description>Extract 2 bottles of directional cultivation nutrient solution &quot;Speed ​​Enhancer&quot; at the herbal mixing station.</PKC_Mix_Carbos.description>
+  <PKC_Mix_Carbos.jobString>Speed ​​enhancer is being prepared.</PKC_Mix_Carbos.jobString>
+  <PKC_Craft_AbilityCapsule.label>Refined &quot;Ability capsule&quot;</PKC_Craft_AbilityCapsule.label>
+  <PKC_Craft_AbilityCapsule.description>Neutral amines, parts and Berry extracts are used to synthesize &quot;Ability capsules&quot; that can switch regular characteristics.</PKC_Craft_AbilityCapsule.description>
+  <PKC_Craft_AbilityCapsule.jobString>Ability capsules are being made.</PKC_Craft_AbilityCapsule.jobString>
+  <PKC_Mix_ExpCandyS.label>Prepare &quot;Experience Candy S&quot; × 2</PKC_Mix_ExpCandyS.label>
+  <PKC_Mix_ExpCandyS.description>Crystallize and prepare 2 &quot;Experience Candies S&quot; at the herbal mixing station (+120 XP each).</PKC_Mix_ExpCandyS.description>
+  <PKC_Mix_ExpCandyS.jobString>The experience candy S is being prepared.</PKC_Mix_ExpCandyS.jobString>
+  <PKC_Mix_ExpCandyM.label>Prepare &quot;Experience Candy M&quot; x 2</PKC_Mix_ExpCandyM.label>
+  <PKC_Mix_ExpCandyM.description>Crystallize and prepare 2 &quot;Experience Candy M&quot; at the herbal mixing station (+380 XP each).</PKC_Mix_ExpCandyM.description>
+  <PKC_Mix_ExpCandyM.jobString>The experience candy M is being prepared.</PKC_Mix_ExpCandyM.jobString>
+  <PKC_Mix_ExpCandyL.label>Prepare &quot;Experience Candy L&quot; x 2</PKC_Mix_ExpCandyL.label>
+  <PKC_Mix_ExpCandyL.description>Crystallize and prepare 2 &quot;Experience Candy L&quot; at the herbal mixing station (+950 XP each).</PKC_Mix_ExpCandyL.description>
+  <PKC_Mix_ExpCandyL.jobString>The experience candy L is being prepared.</PKC_Mix_ExpCandyL.jobString>
+  <PKC_Mix_ExpCandyXL.label>Prepare &quot;Experience Candy XL&quot; x 2</PKC_Mix_ExpCandyXL.label>
+  <PKC_Mix_ExpCandyXL.description>Crystallize and prepare 2 &quot;Experience Candies XL&quot; at the herbal mixing station (+2400 XP each).</PKC_Mix_ExpCandyXL.description>
+  <PKC_Mix_ExpCandyXL.jobString>Preparing experience candy XL.</PKC_Mix_ExpCandyXL.jobString>
+  <PKC_Mix_MaxElixir.label>Prepare &quot;PP Complete Supplement&quot; x 2</PKC_Mix_MaxElixir.label>
+  <PKC_Mix_MaxElixir.description>Use apple berries and neutral amines to extract 2 bottles of &quot;PP Complete Supplement&quot; at the herbal preparation table.</PKC_Mix_MaxElixir.description>
+  <PKC_Mix_MaxElixir.jobString>PP complete supplement is being prepared.</PKC_Mix_MaxElixir.jobString>
+  <PKC_Mix_Antidote.label>Prepare &quot;Antidote&quot; x 2</PKC_Mix_Antidote.label>
+  <PKC_Mix_Antidote.description>Prepare 2 Abnormal First Aid Sprays &quot;Antidote&quot; at the herbal mixing station.</PKC_Mix_Antidote.description>
+  <PKC_Mix_Antidote.jobString>An antidote is being prepared.</PKC_Mix_Antidote.jobString>
+  <PKC_Mix_ParalyzeHeal.label>Prepare &quot;Anti-Anesthetic&quot; x 2</PKC_Mix_ParalyzeHeal.label>
+  <PKC_Mix_ParalyzeHeal.description>Prepare 2 abnormal first aid sprays &quot;Anti-Anesthetic&quot; at the herbal mixing station.</PKC_Mix_ParalyzeHeal.description>
+  <PKC_Mix_ParalyzeHeal.jobString>An anti-anesthetic is being prepared.</PKC_Mix_ParalyzeHeal.jobString>
+  <PKC_Mix_BurnHeal.label>Prepare &quot;Burning Potion&quot; x 2</PKC_Mix_BurnHeal.label>
+  <PKC_Mix_BurnHeal.description>Prepare 2 abnormal first aid sprays &quot;Burn Medicine&quot; at the herbal mixing station.</PKC_Mix_BurnHeal.description>
+  <PKC_Mix_BurnHeal.jobString>Burn medicine is being prepared.</PKC_Mix_BurnHeal.jobString>
+  <PKC_Mix_FullHeal.label>Prepare &quot;Planacea&quot; x 2</PKC_Mix_FullHeal.label>
+  <PKC_Mix_FullHeal.description>Prepare 2 abnormal first-aid sprays &quot;Panax&quot; at the herbal mixing station.</PKC_Mix_FullHeal.description>
+  <PKC_Mix_FullHeal.jobString>A panacea is being prepared.</PKC_Mix_FullHeal.jobString>
+  <PKC_Appraise_SacredAsh.label>Redeem the sacred treasure &quot;Holy Ash&quot;</PKC_Appraise_SacredAsh.label>
+  <PKC_Appraise_SacredAsh.description>Exchange the Island Gym Badge, Vitality Blocks, Star Fragments and Gold for Ho-oh's &quot;Holy Ash&quot; to save the entire team in desperate situations with one click!</PKC_Appraise_SacredAsh.description>
+  <PKC_Appraise_SacredAsh.jobString>Exchanging holy ash.</PKC_Appraise_SacredAsh.jobString>
+  <PKC_Craft_MaxRepel.label>Create &quot;Golden Spray&quot; x2</PKC_Craft_MaxRepel.label>
+  <PKC_Craft_MaxRepel.description>Fill 2 cans of &quot;Golden Spray&quot; that lasts for 12 hours at the Camp Workshop.</PKC_Craft_MaxRepel.description>
+  <PKC_Craft_MaxRepel.jobString>Gold spray is being made.</PKC_Craft_MaxRepel.jobString>
+  <PKC_Craft_Protector.label>Make &quot;Protective Gear&quot;</PKC_Craft_Protector.label>
+  <PKC_Craft_Protector.description>Refining the independent special evolution secret treasure &quot;Protective Gear&quot; in the Camp Workshop.</PKC_Craft_Protector.description>
+  <PKC_Craft_Protector.jobString>Protective gear is being made.</PKC_Craft_Protector.jobString>
+  <PKC_Craft_Electirizer.label>Make a &quot;power amplifier&quot;</PKC_Craft_Electirizer.label>
+  <PKC_Craft_Electirizer.description>Refine the independent special evolution secret treasure &quot;Power Amplifier&quot; in the Camp Workshop.</PKC_Craft_Electirizer.description>
+  <PKC_Craft_Electirizer.jobString>A power amplifier is being made.</PKC_Craft_Electirizer.jobString>
+  <PKC_Craft_Magmarizer.label>Craft Magmarizer</PKC_Craft_Magmarizer.label>
+  <PKC_Craft_Magmarizer.description>Refine the independent special evolution secret treasure &quot;Lava Amplifier&quot; in the Camp Workshop.</PKC_Craft_Magmarizer.description>
+  <PKC_Craft_Magmarizer.jobString>Lava Amplifier is being crafted.</PKC_Craft_Magmarizer.jobString>
+  <PKC_Craft_ReaperCloth.label>Making &quot;Cloth of the Spirit World&quot;</PKC_Craft_ReaperCloth.label>
+  <PKC_Craft_ReaperCloth.description>Refining the independent special evolution secret treasure &quot;Spirit World Cloth&quot; in the Camp Workshop.</PKC_Craft_ReaperCloth.description>
+  <PKC_Craft_ReaperCloth.jobString>The cloth of the spirit world is being made.</PKC_Craft_ReaperCloth.jobString>
+  <PKC_Craft_RazorClaw.label>Make &quot;Sharp Claw&quot;</PKC_Craft_RazorClaw.label>
+  <PKC_Craft_RazorClaw.description>Refine the independent special evolution secret treasure &quot;Sharp Claw&quot; in the Camp Workshop.</PKC_Craft_RazorClaw.description>
+  <PKC_Craft_RazorClaw.jobString>The Sharp Claw is being crafted.</PKC_Craft_RazorClaw.jobString>
+  <PKC_Craft_RazorFang.label>Make &quot;Sharp Fang&quot;</PKC_Craft_RazorFang.label>
+  <PKC_Craft_RazorFang.description>Refine the independent special evolution secret treasure &quot;Sharp Fang&quot; in the Camp Workshop.</PKC_Craft_RazorFang.description>
+  <PKC_Craft_RazorFang.jobString>Sharp Fang is being crafted.</PKC_Craft_RazorFang.jobString>
+  <PKC_Craft_PrismScale.label>Make &quot;Beautiful Scales&quot;</PKC_Craft_PrismScale.label>
+  <PKC_Craft_PrismScale.description>Refining the independent special evolution secret treasure &quot;Beautiful Scales&quot; in the Camp Workshop.</PKC_Craft_PrismScale.description>
+  <PKC_Craft_PrismScale.jobString>Beautiful scales are being made.</PKC_Craft_PrismScale.jobString>
+  <PKC_Craft_SweetApple.label>Make &quot;Sweet Apple&quot;</PKC_Craft_SweetApple.label>
+  <PKC_Craft_SweetApple.description>Refining the independent special evolution secret treasure &quot;Sweet Apple&quot; in the Camp Workshop.</PKC_Craft_SweetApple.description>
+  <PKC_Craft_SweetApple.jobString>Making sweet apples.</PKC_Craft_SweetApple.jobString>
+  <PKC_Craft_TartApple.label>Make &quot;Sour Apple&quot;</PKC_Craft_TartApple.label>
+  <PKC_Craft_TartApple.description>Refining the independent special evolution secret treasure &quot;Sour Apple&quot; in the Camp Workshop.</PKC_Craft_TartApple.description>
+  <PKC_Craft_TartApple.jobString>Making sour apples.</PKC_Craft_TartApple.jobString>
+  <PKC_Craft_SyrupyApple.label>Make &quot;Honey Apple&quot;</PKC_Craft_SyrupyApple.label>
+  <PKC_Craft_SyrupyApple.description>Craft the independent special evolution secret treasure &quot;Honey Apple&quot; in the Camp Workshop.</PKC_Craft_SyrupyApple.description>
+  <PKC_Craft_SyrupyApple.jobString>Making honey apples.</PKC_Craft_SyrupyApple.jobString>
+  <PKC_Craft_AuspiciousArmor.label>Make &quot;Armor of Celebration&quot;</PKC_Craft_AuspiciousArmor.label>
+  <PKC_Craft_AuspiciousArmor.description>Refining the independent special evolutionary secret treasure &quot;Armor of Celebration&quot; in the Camp Workshop.</PKC_Craft_AuspiciousArmor.description>
+  <PKC_Craft_AuspiciousArmor.jobString>The Celebration Armor is being made.</PKC_Craft_AuspiciousArmor.jobString>
+  <PKC_Craft_MaliciousArmor.label>Make &quot;Armor of Spells&quot;</PKC_Craft_MaliciousArmor.label>
+  <PKC_Craft_MaliciousArmor.description>Refine the independent special evolutionary secret treasure &quot;Armor of Spells&quot; in the Camp Workshop.</PKC_Craft_MaliciousArmor.description>
+  <PKC_Craft_MaliciousArmor.jobString>The spell armor is being made.</PKC_Craft_MaliciousArmor.jobString>
+  <PKC_Craft_BlackAugurite.label>Craft Black Augurite</PKC_Craft_BlackAugurite.label>
+  <PKC_Craft_BlackAugurite.description>Refining the independent special evolutionary secret treasure &quot;Black Strange Stone&quot; in the Camp Workshop.</PKC_Craft_BlackAugurite.description>
+  <PKC_Craft_BlackAugurite.jobString>Black stone is being made.</PKC_Craft_BlackAugurite.jobString>
+  <PKC_Craft_PeatBlock.label>Make &quot;peat blocks&quot;</PKC_Craft_PeatBlock.label>
+  <PKC_Craft_PeatBlock.description>Refining the independent special evolution secret treasure &quot;Peat Block&quot; in the Camp Workshop.</PKC_Craft_PeatBlock.description>
+  <PKC_Craft_PeatBlock.jobString>Making peat blocks.</PKC_Craft_PeatBlock.jobString>
+</LanguageData>

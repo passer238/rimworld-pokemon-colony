@@ -1,0 +1,1760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_Bulbasaur.label>Bulbasaur</PKC_Bulbasaur.label>
+  <PKC_Bulbasaur.description>[Grass/Poison-type | National Pokédex #1] Bulbasaur (Base Stat Total 318). Camp specialty: farming catalyst.</PKC_Bulbasaur.description>
+  <PKC_Bulbasaur.tools.0.label>Left Claw</PKC_Bulbasaur.tools.0.label>
+  <PKC_Bulbasaur.tools.0.labelNoLocation>Sharp Claw</PKC_Bulbasaur.tools.0.labelNoLocation>
+  <PKC_Bulbasaur.tools.1.label>Right Claw</PKC_Bulbasaur.tools.1.label>
+  <PKC_Bulbasaur.tools.1.labelNoLocation>Sharp Claw</PKC_Bulbasaur.tools.1.labelNoLocation>
+  <PKC_Bulbasaur.tools.2.label>Elemental Strike</PKC_Bulbasaur.tools.2.label>
+  <PKC_Ivysaur.label>Ivysaur</PKC_Ivysaur.label>
+  <PKC_Ivysaur.description>[Grass/Poison-type | National Pokédex #2] Ivysaur (Base Stat Total 405). Camp specialty: farming catalyst.</PKC_Ivysaur.description>
+  <PKC_Ivysaur.tools.0.label>Left Claw</PKC_Ivysaur.tools.0.label>
+  <PKC_Ivysaur.tools.0.labelNoLocation>Sharp Claw</PKC_Ivysaur.tools.0.labelNoLocation>
+  <PKC_Ivysaur.tools.1.label>Right Claw</PKC_Ivysaur.tools.1.label>
+  <PKC_Ivysaur.tools.1.labelNoLocation>Sharp Claw</PKC_Ivysaur.tools.1.labelNoLocation>
+  <PKC_Ivysaur.tools.2.label>Elemental Strike</PKC_Ivysaur.tools.2.label>
+  <PKC_Venusaur.label>Venusaur</PKC_Venusaur.label>
+  <PKC_Venusaur.description>[Grass/Poison-type | National Pokédex #3] Venusaur (Base Stat Total 525). Camp specialty: farming catalyst.</PKC_Venusaur.description>
+  <PKC_Venusaur.tools.0.label>Left Claw</PKC_Venusaur.tools.0.label>
+  <PKC_Venusaur.tools.0.labelNoLocation>Sharp Claw</PKC_Venusaur.tools.0.labelNoLocation>
+  <PKC_Venusaur.tools.1.label>Right Claw</PKC_Venusaur.tools.1.label>
+  <PKC_Venusaur.tools.1.labelNoLocation>Sharp Claw</PKC_Venusaur.tools.1.labelNoLocation>
+  <PKC_Venusaur.tools.2.label>Elemental Strike</PKC_Venusaur.tools.2.label>
+  <PKC_Charmander.label>Charmander</PKC_Charmander.label>
+  <PKC_Charmander.description>[Fire-type | National Pokédex #4] Charmander (Base Stat Total 309). Camp specialty: indoor heating.</PKC_Charmander.description>
+  <PKC_Charmander.tools.0.label>Left Claw</PKC_Charmander.tools.0.label>
+  <PKC_Charmander.tools.0.labelNoLocation>Sharp Claw</PKC_Charmander.tools.0.labelNoLocation>
+  <PKC_Charmander.tools.1.label>Right Claw</PKC_Charmander.tools.1.label>
+  <PKC_Charmander.tools.1.labelNoLocation>Sharp Claw</PKC_Charmander.tools.1.labelNoLocation>
+  <PKC_Charmander.tools.2.label>Elemental Strike</PKC_Charmander.tools.2.label>
+  <PKC_Charmeleon.label>Charmeleon</PKC_Charmeleon.label>
+  <PKC_Charmeleon.description>[Fire-type | National Pokédex #5] Charmeleon (Base Stat Total 405). Camp specialty: indoor heating.</PKC_Charmeleon.description>
+  <PKC_Charmeleon.tools.0.label>Left Claw</PKC_Charmeleon.tools.0.label>
+  <PKC_Charmeleon.tools.0.labelNoLocation>Sharp Claw</PKC_Charmeleon.tools.0.labelNoLocation>
+  <PKC_Charmeleon.tools.1.label>Right Claw</PKC_Charmeleon.tools.1.label>
+  <PKC_Charmeleon.tools.1.labelNoLocation>Sharp Claw</PKC_Charmeleon.tools.1.labelNoLocation>
+  <PKC_Charmeleon.tools.2.label>Elemental Strike</PKC_Charmeleon.tools.2.label>
+  <PKC_Charizard.label>Charizard</PKC_Charizard.label>
+  <PKC_Charizard.description>[Fire/Flying-type | National Pokédex #6] Charizard (Base Stat Total 534). Camp specialty: indoor heating.</PKC_Charizard.description>
+  <PKC_Charizard.tools.0.label>Left Claw</PKC_Charizard.tools.0.label>
+  <PKC_Charizard.tools.0.labelNoLocation>Sharp Claw</PKC_Charizard.tools.0.labelNoLocation>
+  <PKC_Charizard.tools.1.label>Right Claw</PKC_Charizard.tools.1.label>
+  <PKC_Charizard.tools.1.labelNoLocation>Sharp Claw</PKC_Charizard.tools.1.labelNoLocation>
+  <PKC_Charizard.tools.2.label>Elemental Strike</PKC_Charizard.tools.2.label>
+  <PKC_Squirtle.label>Squirtle</PKC_Squirtle.label>
+  <PKC_Squirtle.description>[Water-type | National Pokédex #7] Squirtle (Base Stat Total 314). Camp specialty: water suppression and firefighting.</PKC_Squirtle.description>
+  <PKC_Squirtle.tools.0.label>Left Claw</PKC_Squirtle.tools.0.label>
+  <PKC_Squirtle.tools.0.labelNoLocation>Sharp Claw</PKC_Squirtle.tools.0.labelNoLocation>
+  <PKC_Squirtle.tools.1.label>Right Claw</PKC_Squirtle.tools.1.label>
+  <PKC_Squirtle.tools.1.labelNoLocation>Sharp Claw</PKC_Squirtle.tools.1.labelNoLocation>
+  <PKC_Squirtle.tools.2.label>Elemental Strike</PKC_Squirtle.tools.2.label>
+  <PKC_Wartortle.label>Wartortle</PKC_Wartortle.label>
+  <PKC_Wartortle.description>[Water-type | National Pokédex #8] Wartortle (Base Stat Total 405). Camp specialty: water suppression and firefighting.</PKC_Wartortle.description>
+  <PKC_Wartortle.tools.0.label>Left Claw</PKC_Wartortle.tools.0.label>
+  <PKC_Wartortle.tools.0.labelNoLocation>Sharp Claw</PKC_Wartortle.tools.0.labelNoLocation>
+  <PKC_Wartortle.tools.1.label>Right Claw</PKC_Wartortle.tools.1.label>
+  <PKC_Wartortle.tools.1.labelNoLocation>Sharp Claw</PKC_Wartortle.tools.1.labelNoLocation>
+  <PKC_Wartortle.tools.2.label>Elemental Strike</PKC_Wartortle.tools.2.label>
+  <PKC_Blastoise.label>Blastoise</PKC_Blastoise.label>
+  <PKC_Blastoise.description>[Water-type | National Pokédex #9] Blastoise (Base Stat Total 530). Camp specialty: water suppression and firefighting.</PKC_Blastoise.description>
+  <PKC_Blastoise.tools.0.label>Left Claw</PKC_Blastoise.tools.0.label>
+  <PKC_Blastoise.tools.0.labelNoLocation>Sharp Claw</PKC_Blastoise.tools.0.labelNoLocation>
+  <PKC_Blastoise.tools.1.label>Right Claw</PKC_Blastoise.tools.1.label>
+  <PKC_Blastoise.tools.1.labelNoLocation>Sharp Claw</PKC_Blastoise.tools.1.labelNoLocation>
+  <PKC_Blastoise.tools.2.label>Elemental Strike</PKC_Blastoise.tools.2.label>
+  <PKC_Caterpie.label>Caterpie</PKC_Caterpie.label>
+  <PKC_Caterpie.description>[Bug-type | National Pokédex #10] Caterpie (Base Stat Total 195). Camp specialty: agile scouting.</PKC_Caterpie.description>
+  <PKC_Caterpie.tools.0.label>Left Claw</PKC_Caterpie.tools.0.label>
+  <PKC_Caterpie.tools.0.labelNoLocation>Sharp Claw</PKC_Caterpie.tools.0.labelNoLocation>
+  <PKC_Caterpie.tools.1.label>Right Claw</PKC_Caterpie.tools.1.label>
+  <PKC_Caterpie.tools.1.labelNoLocation>Sharp Claw</PKC_Caterpie.tools.1.labelNoLocation>
+  <PKC_Caterpie.tools.2.label>Elemental Strike</PKC_Caterpie.tools.2.label>
+  <PKC_Metapod.label>Metapod</PKC_Metapod.label>
+  <PKC_Metapod.description>[Bug-type | National Pokédex #11] Metapod (Base Stat Total 205). Camp specialty: agile scouting.</PKC_Metapod.description>
+  <PKC_Metapod.tools.0.label>Left Claw</PKC_Metapod.tools.0.label>
+  <PKC_Metapod.tools.0.labelNoLocation>Sharp Claw</PKC_Metapod.tools.0.labelNoLocation>
+  <PKC_Metapod.tools.1.label>Right Claw</PKC_Metapod.tools.1.label>
+  <PKC_Metapod.tools.1.labelNoLocation>Sharp Claw</PKC_Metapod.tools.1.labelNoLocation>
+  <PKC_Metapod.tools.2.label>Elemental Strike</PKC_Metapod.tools.2.label>
+  <PKC_Butterfree.label>Butterfree</PKC_Butterfree.label>
+  <PKC_Butterfree.description>[Bug/Flying-type | National Pokédex #12] Butterfree (Base Stat Total 395). Camp specialty: agile scouting.</PKC_Butterfree.description>
+  <PKC_Butterfree.tools.0.label>Left Claw</PKC_Butterfree.tools.0.label>
+  <PKC_Butterfree.tools.0.labelNoLocation>Sharp Claw</PKC_Butterfree.tools.0.labelNoLocation>
+  <PKC_Butterfree.tools.1.label>Right Claw</PKC_Butterfree.tools.1.label>
+  <PKC_Butterfree.tools.1.labelNoLocation>Sharp Claw</PKC_Butterfree.tools.1.labelNoLocation>
+  <PKC_Butterfree.tools.2.label>Elemental Strike</PKC_Butterfree.tools.2.label>
+  <PKC_Weedle.label>Weedle</PKC_Weedle.label>
+  <PKC_Weedle.description>[Bug/Poison-type | National Pokédex #13] Weedle (Base Stat Total 195). Camp specialty: agile scouting.</PKC_Weedle.description>
+  <PKC_Weedle.tools.0.label>Left Claw</PKC_Weedle.tools.0.label>
+  <PKC_Weedle.tools.0.labelNoLocation>Sharp Claw</PKC_Weedle.tools.0.labelNoLocation>
+  <PKC_Weedle.tools.1.label>Right Claw</PKC_Weedle.tools.1.label>
+  <PKC_Weedle.tools.1.labelNoLocation>Sharp Claw</PKC_Weedle.tools.1.labelNoLocation>
+  <PKC_Weedle.tools.2.label>Elemental Strike</PKC_Weedle.tools.2.label>
+  <PKC_Kakuna.label>Kakuna</PKC_Kakuna.label>
+  <PKC_Kakuna.description>[Bug/Poison-type | National Pokédex #14] Kakuna (Base Stat Total 205). Camp specialty: agile scouting.</PKC_Kakuna.description>
+  <PKC_Kakuna.tools.0.label>Left Claw</PKC_Kakuna.tools.0.label>
+  <PKC_Kakuna.tools.0.labelNoLocation>Sharp Claw</PKC_Kakuna.tools.0.labelNoLocation>
+  <PKC_Kakuna.tools.1.label>Right Claw</PKC_Kakuna.tools.1.label>
+  <PKC_Kakuna.tools.1.labelNoLocation>Sharp Claw</PKC_Kakuna.tools.1.labelNoLocation>
+  <PKC_Kakuna.tools.2.label>Elemental Strike</PKC_Kakuna.tools.2.label>
+  <PKC_Beedrill.label>Beedrill</PKC_Beedrill.label>
+  <PKC_Beedrill.description>[Bug/Poison-type | National Pokédex #15] Beedrill (Base Stat Total 395). Camp specialty: agile scouting.</PKC_Beedrill.description>
+  <PKC_Beedrill.tools.0.label>Left Claw</PKC_Beedrill.tools.0.label>
+  <PKC_Beedrill.tools.0.labelNoLocation>Sharp Claw</PKC_Beedrill.tools.0.labelNoLocation>
+  <PKC_Beedrill.tools.1.label>Right Claw</PKC_Beedrill.tools.1.label>
+  <PKC_Beedrill.tools.1.labelNoLocation>Sharp Claw</PKC_Beedrill.tools.1.labelNoLocation>
+  <PKC_Beedrill.tools.2.label>Elemental Strike</PKC_Beedrill.tools.2.label>
+  <PKC_Pidgey.label>Pidgey</PKC_Pidgey.label>
+  <PKC_Pidgey.description>[Normal/Flying-type | National Pokédex #16] Pidgey (Base Stat Total 251). Camp specialty: farming.</PKC_Pidgey.description>
+  <PKC_Pidgey.tools.0.label>Left Claw</PKC_Pidgey.tools.0.label>
+  <PKC_Pidgey.tools.0.labelNoLocation>Sharp Claw</PKC_Pidgey.tools.0.labelNoLocation>
+  <PKC_Pidgey.tools.1.label>Right Claw</PKC_Pidgey.tools.1.label>
+  <PKC_Pidgey.tools.1.labelNoLocation>Sharp Claw</PKC_Pidgey.tools.1.labelNoLocation>
+  <PKC_Pidgey.tools.2.label>Elemental Strike</PKC_Pidgey.tools.2.label>
+  <PKC_Pidgeotto.label>Pidgeotto</PKC_Pidgeotto.label>
+  <PKC_Pidgeotto.description>[Normal/Flying-type | National Pokédex #17] Pidgeotto (Base Stat Total 349). Camp specialty: farming.</PKC_Pidgeotto.description>
+  <PKC_Pidgeotto.tools.0.label>Left Claw</PKC_Pidgeotto.tools.0.label>
+  <PKC_Pidgeotto.tools.0.labelNoLocation>Sharp Claw</PKC_Pidgeotto.tools.0.labelNoLocation>
+  <PKC_Pidgeotto.tools.1.label>Right Claw</PKC_Pidgeotto.tools.1.label>
+  <PKC_Pidgeotto.tools.1.labelNoLocation>Sharp Claw</PKC_Pidgeotto.tools.1.labelNoLocation>
+  <PKC_Pidgeotto.tools.2.label>Elemental Strike</PKC_Pidgeotto.tools.2.label>
+  <PKC_Pidgeot.label>Pidgeot</PKC_Pidgeot.label>
+  <PKC_Pidgeot.description>[Normal/Flying-type | National Pokédex #18] Pidgeot (Base Stat Total 479). Camp specialty: farming.</PKC_Pidgeot.description>
+  <PKC_Pidgeot.tools.0.label>Left Claw</PKC_Pidgeot.tools.0.label>
+  <PKC_Pidgeot.tools.0.labelNoLocation>Sharp Claw</PKC_Pidgeot.tools.0.labelNoLocation>
+  <PKC_Pidgeot.tools.1.label>Right Claw</PKC_Pidgeot.tools.1.label>
+  <PKC_Pidgeot.tools.1.labelNoLocation>Sharp Claw</PKC_Pidgeot.tools.1.labelNoLocation>
+  <PKC_Pidgeot.tools.2.label>Elemental Strike</PKC_Pidgeot.tools.2.label>
+  <PKC_Rattata.label>Rattata</PKC_Rattata.label>
+  <PKC_Rattata.description>[Normal-type | National Pokédex #19] Rattata (Base Stat Total 253). Camp specialty: medical care.</PKC_Rattata.description>
+  <PKC_Rattata.tools.0.label>Left Claw</PKC_Rattata.tools.0.label>
+  <PKC_Rattata.tools.0.labelNoLocation>Sharp Claw</PKC_Rattata.tools.0.labelNoLocation>
+  <PKC_Rattata.tools.1.label>Right Claw</PKC_Rattata.tools.1.label>
+  <PKC_Rattata.tools.1.labelNoLocation>Sharp Claw</PKC_Rattata.tools.1.labelNoLocation>
+  <PKC_Rattata.tools.2.label>Elemental Strike</PKC_Rattata.tools.2.label>
+  <PKC_Raticate.label>Raticate</PKC_Raticate.label>
+  <PKC_Raticate.description>[Normal-type | National Pokédex #20] Raticate (Base Stat Total 413). Camp specialty: medical care.</PKC_Raticate.description>
+  <PKC_Raticate.tools.0.label>Left Claw</PKC_Raticate.tools.0.label>
+  <PKC_Raticate.tools.0.labelNoLocation>Sharp Claw</PKC_Raticate.tools.0.labelNoLocation>
+  <PKC_Raticate.tools.1.label>Right Claw</PKC_Raticate.tools.1.label>
+  <PKC_Raticate.tools.1.labelNoLocation>Sharp Claw</PKC_Raticate.tools.1.labelNoLocation>
+  <PKC_Raticate.tools.2.label>Elemental Strike</PKC_Raticate.tools.2.label>
+  <PKC_Spearow.label>Spearow</PKC_Spearow.label>
+  <PKC_Spearow.description>[Normal/Flying-type | National Pokédex #21] Spearow (Base Stat Total 262). Camp specialty: fishing.</PKC_Spearow.description>
+  <PKC_Spearow.tools.0.label>Left Claw</PKC_Spearow.tools.0.label>
+  <PKC_Spearow.tools.0.labelNoLocation>Sharp Claw</PKC_Spearow.tools.0.labelNoLocation>
+  <PKC_Spearow.tools.1.label>Right Claw</PKC_Spearow.tools.1.label>
+  <PKC_Spearow.tools.1.labelNoLocation>Sharp Claw</PKC_Spearow.tools.1.labelNoLocation>
+  <PKC_Spearow.tools.2.label>Elemental Strike</PKC_Spearow.tools.2.label>
+  <PKC_Fearow.label>Fearow</PKC_Fearow.label>
+  <PKC_Fearow.description>[Normal/Flying-type | National Pokédex #22] Fearow (Base Stat Total 442). Camp specialty: fishing.</PKC_Fearow.description>
+  <PKC_Fearow.tools.0.label>Left Claw</PKC_Fearow.tools.0.label>
+  <PKC_Fearow.tools.0.labelNoLocation>Sharp Claw</PKC_Fearow.tools.0.labelNoLocation>
+  <PKC_Fearow.tools.1.label>Right Claw</PKC_Fearow.tools.1.label>
+  <PKC_Fearow.tools.1.labelNoLocation>Sharp Claw</PKC_Fearow.tools.1.labelNoLocation>
+  <PKC_Fearow.tools.2.label>Elemental Strike</PKC_Fearow.tools.2.label>
+  <PKC_Ekans.label>Ekans</PKC_Ekans.label>
+  <PKC_Ekans.description>[Poison-type | National Pokédex #23] Ekans (Base Stat Total 288). Camp specialty: hauling and companionship.</PKC_Ekans.description>
+  <PKC_Ekans.tools.0.label>Left Claw</PKC_Ekans.tools.0.label>
+  <PKC_Ekans.tools.0.labelNoLocation>Sharp Claw</PKC_Ekans.tools.0.labelNoLocation>
+  <PKC_Ekans.tools.1.label>Right Claw</PKC_Ekans.tools.1.label>
+  <PKC_Ekans.tools.1.labelNoLocation>Sharp Claw</PKC_Ekans.tools.1.labelNoLocation>
+  <PKC_Ekans.tools.2.label>Elemental Strike</PKC_Ekans.tools.2.label>
+  <PKC_Arbok.label>Arbok</PKC_Arbok.label>
+  <PKC_Arbok.description>[Poison-type | National Pokédex #24] Arbok (Base Stat Total 448). Camp specialty: hauling and companionship.</PKC_Arbok.description>
+  <PKC_Arbok.tools.0.label>Left Claw</PKC_Arbok.tools.0.label>
+  <PKC_Arbok.tools.0.labelNoLocation>Sharp Claw</PKC_Arbok.tools.0.labelNoLocation>
+  <PKC_Arbok.tools.1.label>Right Claw</PKC_Arbok.tools.1.label>
+  <PKC_Arbok.tools.1.labelNoLocation>Sharp Claw</PKC_Arbok.tools.1.labelNoLocation>
+  <PKC_Arbok.tools.2.label>Elemental Strike</PKC_Arbok.tools.2.label>
+  <PKC_Pikachu.label>Pikachu</PKC_Pikachu.label>
+  <PKC_Pikachu.description>[Electric-type | National Pokédex #25] Pikachu (Base Stat Total 320). Camp specialty: power generation.</PKC_Pikachu.description>
+  <PKC_Pikachu.tools.0.label>Left Claw</PKC_Pikachu.tools.0.label>
+  <PKC_Pikachu.tools.0.labelNoLocation>Sharp Claw</PKC_Pikachu.tools.0.labelNoLocation>
+  <PKC_Pikachu.tools.1.label>Right Claw</PKC_Pikachu.tools.1.label>
+  <PKC_Pikachu.tools.1.labelNoLocation>Sharp Claw</PKC_Pikachu.tools.1.labelNoLocation>
+  <PKC_Pikachu.tools.2.label>Elemental Strike</PKC_Pikachu.tools.2.label>
+  <PKC_Raichu.label>Raichu</PKC_Raichu.label>
+  <PKC_Raichu.description>[Electric-type | National Pokédex #26] Raichu (Base Stat Total 485). Camp specialty: power generation.</PKC_Raichu.description>
+  <PKC_Raichu.tools.0.label>Left Claw</PKC_Raichu.tools.0.label>
+  <PKC_Raichu.tools.0.labelNoLocation>Sharp Claw</PKC_Raichu.tools.0.labelNoLocation>
+  <PKC_Raichu.tools.1.label>Right Claw</PKC_Raichu.tools.1.label>
+  <PKC_Raichu.tools.1.labelNoLocation>Sharp Claw</PKC_Raichu.tools.1.labelNoLocation>
+  <PKC_Raichu.tools.2.label>Elemental Strike</PKC_Raichu.tools.2.label>
+  <PKC_Sandshrew.label>Sandshrew</PKC_Sandshrew.label>
+  <PKC_Sandshrew.description>[Ground-type | National Pokédex #27] Sandshrew (Base Stat Total 300). Camp specialty: heavy guard.</PKC_Sandshrew.description>
+  <PKC_Sandshrew.tools.0.label>Left Claw</PKC_Sandshrew.tools.0.label>
+  <PKC_Sandshrew.tools.0.labelNoLocation>Sharp Claw</PKC_Sandshrew.tools.0.labelNoLocation>
+  <PKC_Sandshrew.tools.1.label>Right Claw</PKC_Sandshrew.tools.1.label>
+  <PKC_Sandshrew.tools.1.labelNoLocation>Sharp Claw</PKC_Sandshrew.tools.1.labelNoLocation>
+  <PKC_Sandshrew.tools.2.label>Elemental Strike</PKC_Sandshrew.tools.2.label>
+  <PKC_Sandslash.label>Sandslash</PKC_Sandslash.label>
+  <PKC_Sandslash.description>[Ground-type | National Pokédex #28] Sandslash (Base Stat Total 450). Camp specialty: heavy guard.</PKC_Sandslash.description>
+  <PKC_Sandslash.tools.0.label>Left Claw</PKC_Sandslash.tools.0.label>
+  <PKC_Sandslash.tools.0.labelNoLocation>Sharp Claw</PKC_Sandslash.tools.0.labelNoLocation>
+  <PKC_Sandslash.tools.1.label>Right Claw</PKC_Sandslash.tools.1.label>
+  <PKC_Sandslash.tools.1.labelNoLocation>Sharp Claw</PKC_Sandslash.tools.1.labelNoLocation>
+  <PKC_Sandslash.tools.2.label>Elemental Strike</PKC_Sandslash.tools.2.label>
+  <PKC_NidoranF.label>Nidoran♀</PKC_NidoranF.label>
+  <PKC_NidoranF.description>[Poison-type | National Pokédex #29] Nidoran♀ (Base Stat Total 275). Camp specialty: hauling and companionship.</PKC_NidoranF.description>
+  <PKC_NidoranF.tools.0.label>Left Claw</PKC_NidoranF.tools.0.label>
+  <PKC_NidoranF.tools.0.labelNoLocation>Sharp Claw</PKC_NidoranF.tools.0.labelNoLocation>
+  <PKC_NidoranF.tools.1.label>Right Claw</PKC_NidoranF.tools.1.label>
+  <PKC_NidoranF.tools.1.labelNoLocation>Sharp Claw</PKC_NidoranF.tools.1.labelNoLocation>
+  <PKC_NidoranF.tools.2.label>Elemental Strike</PKC_NidoranF.tools.2.label>
+  <PKC_Nidorina.label>Nidorina</PKC_Nidorina.label>
+  <PKC_Nidorina.description>[Poison-type | National Pokédex #30] Nidorina (Base Stat Total 365). Camp specialty: hauling and companionship.</PKC_Nidorina.description>
+  <PKC_Nidorina.tools.0.label>Left Claw</PKC_Nidorina.tools.0.label>
+  <PKC_Nidorina.tools.0.labelNoLocation>Sharp Claw</PKC_Nidorina.tools.0.labelNoLocation>
+  <PKC_Nidorina.tools.1.label>Right Claw</PKC_Nidorina.tools.1.label>
+  <PKC_Nidorina.tools.1.labelNoLocation>Sharp Claw</PKC_Nidorina.tools.1.labelNoLocation>
+  <PKC_Nidorina.tools.2.label>Elemental Strike</PKC_Nidorina.tools.2.label>
+  <PKC_Nidoqueen.label>Nidoqueen</PKC_Nidoqueen.label>
+  <PKC_Nidoqueen.description>[Poison/Ground-type | National Pokédex #31] Nidoqueen (Base Stat Total 505). Camp specialty: heavy guard.</PKC_Nidoqueen.description>
+  <PKC_Nidoqueen.tools.0.label>Left Claw</PKC_Nidoqueen.tools.0.label>
+  <PKC_Nidoqueen.tools.0.labelNoLocation>Sharp Claw</PKC_Nidoqueen.tools.0.labelNoLocation>
+  <PKC_Nidoqueen.tools.1.label>Right Claw</PKC_Nidoqueen.tools.1.label>
+  <PKC_Nidoqueen.tools.1.labelNoLocation>Sharp Claw</PKC_Nidoqueen.tools.1.labelNoLocation>
+  <PKC_Nidoqueen.tools.2.label>Elemental Strike</PKC_Nidoqueen.tools.2.label>
+  <PKC_NidoranM.label>Nidoran♂</PKC_NidoranM.label>
+  <PKC_NidoranM.description>[Poison-type | National Pokédex #32] Nidoran♂ (Base Stat Total 273). Camp specialty: hauling and companionship.</PKC_NidoranM.description>
+  <PKC_NidoranM.tools.0.label>Left Claw</PKC_NidoranM.tools.0.label>
+  <PKC_NidoranM.tools.0.labelNoLocation>Sharp Claw</PKC_NidoranM.tools.0.labelNoLocation>
+  <PKC_NidoranM.tools.1.label>Right Claw</PKC_NidoranM.tools.1.label>
+  <PKC_NidoranM.tools.1.labelNoLocation>Sharp Claw</PKC_NidoranM.tools.1.labelNoLocation>
+  <PKC_NidoranM.tools.2.label>Elemental Strike</PKC_NidoranM.tools.2.label>
+  <PKC_Nidorino.label>Nidorino</PKC_Nidorino.label>
+  <PKC_Nidorino.description>[Poison-type | National Pokédex #33] Nidorino (Base Stat Total 365). Camp specialty: hauling and companionship.</PKC_Nidorino.description>
+  <PKC_Nidorino.tools.0.label>Left Claw</PKC_Nidorino.tools.0.label>
+  <PKC_Nidorino.tools.0.labelNoLocation>Sharp Claw</PKC_Nidorino.tools.0.labelNoLocation>
+  <PKC_Nidorino.tools.1.label>Right Claw</PKC_Nidorino.tools.1.label>
+  <PKC_Nidorino.tools.1.labelNoLocation>Sharp Claw</PKC_Nidorino.tools.1.labelNoLocation>
+  <PKC_Nidorino.tools.2.label>Elemental Strike</PKC_Nidorino.tools.2.label>
+  <PKC_Nidoking.label>Nidoking</PKC_Nidoking.label>
+  <PKC_Nidoking.description>[Poison/Ground-type | National Pokédex #34] Nidoking (Base Stat Total 505). Camp specialty: heavy guard.</PKC_Nidoking.description>
+  <PKC_Nidoking.tools.0.label>Left Claw</PKC_Nidoking.tools.0.label>
+  <PKC_Nidoking.tools.0.labelNoLocation>Sharp Claw</PKC_Nidoking.tools.0.labelNoLocation>
+  <PKC_Nidoking.tools.1.label>Right Claw</PKC_Nidoking.tools.1.label>
+  <PKC_Nidoking.tools.1.labelNoLocation>Sharp Claw</PKC_Nidoking.tools.1.labelNoLocation>
+  <PKC_Nidoking.tools.2.label>Elemental Strike</PKC_Nidoking.tools.2.label>
+  <PKC_Clefairy.label>Clefairy</PKC_Clefairy.label>
+  <PKC_Clefairy.description>[Fairy-type | National Pokédex #35] Clefairy (Base Stat Total 323). Camp specialty: camp defense.</PKC_Clefairy.description>
+  <PKC_Clefairy.tools.0.label>Left Claw</PKC_Clefairy.tools.0.label>
+  <PKC_Clefairy.tools.0.labelNoLocation>Sharp Claw</PKC_Clefairy.tools.0.labelNoLocation>
+  <PKC_Clefairy.tools.1.label>Right Claw</PKC_Clefairy.tools.1.label>
+  <PKC_Clefairy.tools.1.labelNoLocation>Sharp Claw</PKC_Clefairy.tools.1.labelNoLocation>
+  <PKC_Clefairy.tools.2.label>Elemental Strike</PKC_Clefairy.tools.2.label>
+  <PKC_Clefable.label>Clefable</PKC_Clefable.label>
+  <PKC_Clefable.description>[Fairy-type | National Pokédex #36] Clefable (Base Stat Total 483). Camp specialty: medical care.</PKC_Clefable.description>
+  <PKC_Clefable.tools.0.label>Left Claw</PKC_Clefable.tools.0.label>
+  <PKC_Clefable.tools.0.labelNoLocation>Sharp Claw</PKC_Clefable.tools.0.labelNoLocation>
+  <PKC_Clefable.tools.1.label>Right Claw</PKC_Clefable.tools.1.label>
+  <PKC_Clefable.tools.1.labelNoLocation>Sharp Claw</PKC_Clefable.tools.1.labelNoLocation>
+  <PKC_Clefable.tools.2.label>Elemental Strike</PKC_Clefable.tools.2.label>
+  <PKC_Vulpix.label>Vulpix</PKC_Vulpix.label>
+  <PKC_Vulpix.description>[Fire-type | National Pokédex #37] Vulpix (Base Stat Total 299). Camp specialty: indoor heating.</PKC_Vulpix.description>
+  <PKC_Vulpix.tools.0.label>Left Claw</PKC_Vulpix.tools.0.label>
+  <PKC_Vulpix.tools.0.labelNoLocation>Sharp Claw</PKC_Vulpix.tools.0.labelNoLocation>
+  <PKC_Vulpix.tools.1.label>Right Claw</PKC_Vulpix.tools.1.label>
+  <PKC_Vulpix.tools.1.labelNoLocation>Sharp Claw</PKC_Vulpix.tools.1.labelNoLocation>
+  <PKC_Vulpix.tools.2.label>Elemental Strike</PKC_Vulpix.tools.2.label>
+  <PKC_Ninetales.label>Ninetales</PKC_Ninetales.label>
+  <PKC_Ninetales.description>[Fire-type | National Pokédex #38] Ninetales (Base Stat Total 505). Camp specialty: indoor heating.</PKC_Ninetales.description>
+  <PKC_Ninetales.tools.0.label>Left Claw</PKC_Ninetales.tools.0.label>
+  <PKC_Ninetales.tools.0.labelNoLocation>Sharp Claw</PKC_Ninetales.tools.0.labelNoLocation>
+  <PKC_Ninetales.tools.1.label>Right Claw</PKC_Ninetales.tools.1.label>
+  <PKC_Ninetales.tools.1.labelNoLocation>Sharp Claw</PKC_Ninetales.tools.1.labelNoLocation>
+  <PKC_Ninetales.tools.2.label>Elemental Strike</PKC_Ninetales.tools.2.label>
+  <PKC_Jigglypuff.label>Jigglypuff</PKC_Jigglypuff.label>
+  <PKC_Jigglypuff.description>[Normal/Fairy-type | National Pokédex #39] Jigglypuff (Base Stat Total 270). Camp specialty: camp defense.</PKC_Jigglypuff.description>
+  <PKC_Jigglypuff.tools.0.label>Left Claw</PKC_Jigglypuff.tools.0.label>
+  <PKC_Jigglypuff.tools.0.labelNoLocation>Sharp Claw</PKC_Jigglypuff.tools.0.labelNoLocation>
+  <PKC_Jigglypuff.tools.1.label>Right Claw</PKC_Jigglypuff.tools.1.label>
+  <PKC_Jigglypuff.tools.1.labelNoLocation>Sharp Claw</PKC_Jigglypuff.tools.1.labelNoLocation>
+  <PKC_Jigglypuff.tools.2.label>Elemental Strike</PKC_Jigglypuff.tools.2.label>
+  <PKC_Wigglytuff.label>Wigglytuff</PKC_Wigglytuff.label>
+  <PKC_Wigglytuff.description>[Normal/Fairy-type | National Pokédex #40] Wigglytuff (Base Stat Total 435). Camp specialty: medical care.</PKC_Wigglytuff.description>
+  <PKC_Wigglytuff.tools.0.label>Left Claw</PKC_Wigglytuff.tools.0.label>
+  <PKC_Wigglytuff.tools.0.labelNoLocation>Sharp Claw</PKC_Wigglytuff.tools.0.labelNoLocation>
+  <PKC_Wigglytuff.tools.1.label>Right Claw</PKC_Wigglytuff.tools.1.label>
+  <PKC_Wigglytuff.tools.1.labelNoLocation>Sharp Claw</PKC_Wigglytuff.tools.1.labelNoLocation>
+  <PKC_Wigglytuff.tools.2.label>Elemental Strike</PKC_Wigglytuff.tools.2.label>
+  <PKC_Zubat.label>Zubat</PKC_Zubat.label>
+  <PKC_Zubat.description>[Poison/Flying-type | National Pokédex #41] Zubat (Base Stat Total 245). Camp specialty: agile scouting.</PKC_Zubat.description>
+  <PKC_Zubat.tools.0.label>Left Claw</PKC_Zubat.tools.0.label>
+  <PKC_Zubat.tools.0.labelNoLocation>Sharp Claw</PKC_Zubat.tools.0.labelNoLocation>
+  <PKC_Zubat.tools.1.label>Right Claw</PKC_Zubat.tools.1.label>
+  <PKC_Zubat.tools.1.labelNoLocation>Sharp Claw</PKC_Zubat.tools.1.labelNoLocation>
+  <PKC_Zubat.tools.2.label>Elemental Strike</PKC_Zubat.tools.2.label>
+  <PKC_Golbat.label>Golbat</PKC_Golbat.label>
+  <PKC_Golbat.description>[Poison/Flying-type | National Pokédex #42] Golbat (Base Stat Total 455). Camp specialty: agile scouting.</PKC_Golbat.description>
+  <PKC_Golbat.tools.0.label>Left Claw</PKC_Golbat.tools.0.label>
+  <PKC_Golbat.tools.0.labelNoLocation>Sharp Claw</PKC_Golbat.tools.0.labelNoLocation>
+  <PKC_Golbat.tools.1.label>Right Claw</PKC_Golbat.tools.1.label>
+  <PKC_Golbat.tools.1.labelNoLocation>Sharp Claw</PKC_Golbat.tools.1.labelNoLocation>
+  <PKC_Golbat.tools.2.label>Elemental Strike</PKC_Golbat.tools.2.label>
+  <PKC_Oddish.label>Oddish</PKC_Oddish.label>
+  <PKC_Oddish.description>[Grass/Poison-type | National Pokédex #43] Oddish (Base Stat Total 320). Camp specialty: farming catalyst.</PKC_Oddish.description>
+  <PKC_Oddish.tools.0.label>Left Claw</PKC_Oddish.tools.0.label>
+  <PKC_Oddish.tools.0.labelNoLocation>Sharp Claw</PKC_Oddish.tools.0.labelNoLocation>
+  <PKC_Oddish.tools.1.label>Right Claw</PKC_Oddish.tools.1.label>
+  <PKC_Oddish.tools.1.labelNoLocation>Sharp Claw</PKC_Oddish.tools.1.labelNoLocation>
+  <PKC_Oddish.tools.2.label>Elemental Strike</PKC_Oddish.tools.2.label>
+  <PKC_Gloom.label>Gloom</PKC_Gloom.label>
+  <PKC_Gloom.description>[Grass/Poison-type | National Pokédex #44] Gloom (Base Stat Total 395). Camp specialty: farming catalyst.</PKC_Gloom.description>
+  <PKC_Gloom.tools.0.label>Left Claw</PKC_Gloom.tools.0.label>
+  <PKC_Gloom.tools.0.labelNoLocation>Sharp Claw</PKC_Gloom.tools.0.labelNoLocation>
+  <PKC_Gloom.tools.1.label>Right Claw</PKC_Gloom.tools.1.label>
+  <PKC_Gloom.tools.1.labelNoLocation>Sharp Claw</PKC_Gloom.tools.1.labelNoLocation>
+  <PKC_Gloom.tools.2.label>Elemental Strike</PKC_Gloom.tools.2.label>
+  <PKC_Vileplume.label>Vileplume</PKC_Vileplume.label>
+  <PKC_Vileplume.description>[Grass/Poison-type | National Pokédex #45] Vileplume (Base Stat Total 490). Camp specialty: farming catalyst.</PKC_Vileplume.description>
+  <PKC_Vileplume.tools.0.label>Left Claw</PKC_Vileplume.tools.0.label>
+  <PKC_Vileplume.tools.0.labelNoLocation>Sharp Claw</PKC_Vileplume.tools.0.labelNoLocation>
+  <PKC_Vileplume.tools.1.label>Right Claw</PKC_Vileplume.tools.1.label>
+  <PKC_Vileplume.tools.1.labelNoLocation>Sharp Claw</PKC_Vileplume.tools.1.labelNoLocation>
+  <PKC_Vileplume.tools.2.label>Elemental Strike</PKC_Vileplume.tools.2.label>
+  <PKC_Paras.label>Paras</PKC_Paras.label>
+  <PKC_Paras.description>[Bug/Grass-type | National Pokédex #46] Paras (Base Stat Total 285). Camp specialty: farming catalyst.</PKC_Paras.description>
+  <PKC_Paras.tools.0.label>Left Claw</PKC_Paras.tools.0.label>
+  <PKC_Paras.tools.0.labelNoLocation>Sharp Claw</PKC_Paras.tools.0.labelNoLocation>
+  <PKC_Paras.tools.1.label>Right Claw</PKC_Paras.tools.1.label>
+  <PKC_Paras.tools.1.labelNoLocation>Sharp Claw</PKC_Paras.tools.1.labelNoLocation>
+  <PKC_Paras.tools.2.label>Elemental Strike</PKC_Paras.tools.2.label>
+  <PKC_Parasect.label>Parasect</PKC_Parasect.label>
+  <PKC_Parasect.description>[Bug/Grass-type | National Pokédex #47] Parasect (Base Stat Total 405). Camp specialty: farming catalyst.</PKC_Parasect.description>
+  <PKC_Parasect.tools.0.label>Left Claw</PKC_Parasect.tools.0.label>
+  <PKC_Parasect.tools.0.labelNoLocation>Sharp Claw</PKC_Parasect.tools.0.labelNoLocation>
+  <PKC_Parasect.tools.1.label>Right Claw</PKC_Parasect.tools.1.label>
+  <PKC_Parasect.tools.1.labelNoLocation>Sharp Claw</PKC_Parasect.tools.1.labelNoLocation>
+  <PKC_Parasect.tools.2.label>Elemental Strike</PKC_Parasect.tools.2.label>
+  <PKC_Venonat.label>Venonat</PKC_Venonat.label>
+  <PKC_Venonat.description>[Bug/Poison-type | National Pokédex #48] Venonat (Base Stat Total 305). Camp specialty: agile scouting.</PKC_Venonat.description>
+  <PKC_Venonat.tools.0.label>Left Claw</PKC_Venonat.tools.0.label>
+  <PKC_Venonat.tools.0.labelNoLocation>Sharp Claw</PKC_Venonat.tools.0.labelNoLocation>
+  <PKC_Venonat.tools.1.label>Right Claw</PKC_Venonat.tools.1.label>
+  <PKC_Venonat.tools.1.labelNoLocation>Sharp Claw</PKC_Venonat.tools.1.labelNoLocation>
+  <PKC_Venonat.tools.2.label>Elemental Strike</PKC_Venonat.tools.2.label>
+  <PKC_Venomoth.label>Venomoth</PKC_Venomoth.label>
+  <PKC_Venomoth.description>[Bug/Poison-type | National Pokédex #49] Venomoth (Base Stat Total 450). Camp specialty: agile scouting.</PKC_Venomoth.description>
+  <PKC_Venomoth.tools.0.label>Left Claw</PKC_Venomoth.tools.0.label>
+  <PKC_Venomoth.tools.0.labelNoLocation>Sharp Claw</PKC_Venomoth.tools.0.labelNoLocation>
+  <PKC_Venomoth.tools.1.label>Right Claw</PKC_Venomoth.tools.1.label>
+  <PKC_Venomoth.tools.1.labelNoLocation>Sharp Claw</PKC_Venomoth.tools.1.labelNoLocation>
+  <PKC_Venomoth.tools.2.label>Elemental Strike</PKC_Venomoth.tools.2.label>
+  <PKC_Diglett.label>Diglett</PKC_Diglett.label>
+  <PKC_Diglett.description>[Ground-type | National Pokédex #50] Diglett (Base Stat Total 265). Camp specialty: heavy guard.</PKC_Diglett.description>
+  <PKC_Diglett.tools.0.label>Left Claw</PKC_Diglett.tools.0.label>
+  <PKC_Diglett.tools.0.labelNoLocation>Sharp Claw</PKC_Diglett.tools.0.labelNoLocation>
+  <PKC_Diglett.tools.1.label>Right Claw</PKC_Diglett.tools.1.label>
+  <PKC_Diglett.tools.1.labelNoLocation>Sharp Claw</PKC_Diglett.tools.1.labelNoLocation>
+  <PKC_Diglett.tools.2.label>Elemental Strike</PKC_Diglett.tools.2.label>
+  <PKC_Dugtrio.label>Dugtrio</PKC_Dugtrio.label>
+  <PKC_Dugtrio.description>[Ground-type | National Pokédex #51] Dugtrio (Base Stat Total 425). Camp specialty: heavy guard.</PKC_Dugtrio.description>
+  <PKC_Dugtrio.tools.0.label>Left Claw</PKC_Dugtrio.tools.0.label>
+  <PKC_Dugtrio.tools.0.labelNoLocation>Sharp Claw</PKC_Dugtrio.tools.0.labelNoLocation>
+  <PKC_Dugtrio.tools.1.label>Right Claw</PKC_Dugtrio.tools.1.label>
+  <PKC_Dugtrio.tools.1.labelNoLocation>Sharp Claw</PKC_Dugtrio.tools.1.labelNoLocation>
+  <PKC_Dugtrio.tools.2.label>Elemental Strike</PKC_Dugtrio.tools.2.label>
+  <PKC_Meowth.label>Meowth</PKC_Meowth.label>
+  <PKC_Meowth.description>[Normal-type | National Pokédex #52] Meowth (Base Stat Total 290). Camp specialty: crafting.</PKC_Meowth.description>
+  <PKC_Meowth.tools.0.label>Left Claw</PKC_Meowth.tools.0.label>
+  <PKC_Meowth.tools.0.labelNoLocation>Sharp Claw</PKC_Meowth.tools.0.labelNoLocation>
+  <PKC_Meowth.tools.1.label>Right Claw</PKC_Meowth.tools.1.label>
+  <PKC_Meowth.tools.1.labelNoLocation>Sharp Claw</PKC_Meowth.tools.1.labelNoLocation>
+  <PKC_Meowth.tools.2.label>Elemental Strike</PKC_Meowth.tools.2.label>
+  <PKC_Persian.label>Persian</PKC_Persian.label>
+  <PKC_Persian.description>[Normal-type | National Pokédex #53] Persian (Base Stat Total 440). Camp specialty: crafting.</PKC_Persian.description>
+  <PKC_Persian.tools.0.label>Left Claw</PKC_Persian.tools.0.label>
+  <PKC_Persian.tools.0.labelNoLocation>Sharp Claw</PKC_Persian.tools.0.labelNoLocation>
+  <PKC_Persian.tools.1.label>Right Claw</PKC_Persian.tools.1.label>
+  <PKC_Persian.tools.1.labelNoLocation>Sharp Claw</PKC_Persian.tools.1.labelNoLocation>
+  <PKC_Persian.tools.2.label>Elemental Strike</PKC_Persian.tools.2.label>
+  <PKC_Psyduck.label>Psyduck</PKC_Psyduck.label>
+  <PKC_Psyduck.description>[Water-type | National Pokédex #54] Psyduck (Base Stat Total 320). Camp specialty: water suppression and firefighting.</PKC_Psyduck.description>
+  <PKC_Psyduck.tools.0.label>Left Claw</PKC_Psyduck.tools.0.label>
+  <PKC_Psyduck.tools.0.labelNoLocation>Sharp Claw</PKC_Psyduck.tools.0.labelNoLocation>
+  <PKC_Psyduck.tools.1.label>Right Claw</PKC_Psyduck.tools.1.label>
+  <PKC_Psyduck.tools.1.labelNoLocation>Sharp Claw</PKC_Psyduck.tools.1.labelNoLocation>
+  <PKC_Psyduck.tools.2.label>Elemental Strike</PKC_Psyduck.tools.2.label>
+  <PKC_Golduck.label>Golduck</PKC_Golduck.label>
+  <PKC_Golduck.description>[Water-type | National Pokédex #55] Golduck (Base Stat Total 500). Camp specialty: water suppression and firefighting.</PKC_Golduck.description>
+  <PKC_Golduck.tools.0.label>Left Claw</PKC_Golduck.tools.0.label>
+  <PKC_Golduck.tools.0.labelNoLocation>Sharp Claw</PKC_Golduck.tools.0.labelNoLocation>
+  <PKC_Golduck.tools.1.label>Right Claw</PKC_Golduck.tools.1.label>
+  <PKC_Golduck.tools.1.labelNoLocation>Sharp Claw</PKC_Golduck.tools.1.labelNoLocation>
+  <PKC_Golduck.tools.2.label>Elemental Strike</PKC_Golduck.tools.2.label>
+  <PKC_Mankey.label>Mankey</PKC_Mankey.label>
+  <PKC_Mankey.description>[Fighting-type | National Pokédex #56] Mankey (Base Stat Total 305). Camp specialty: core combat.</PKC_Mankey.description>
+  <PKC_Mankey.tools.0.label>Left Claw</PKC_Mankey.tools.0.label>
+  <PKC_Mankey.tools.0.labelNoLocation>Sharp Claw</PKC_Mankey.tools.0.labelNoLocation>
+  <PKC_Mankey.tools.1.label>Right Claw</PKC_Mankey.tools.1.label>
+  <PKC_Mankey.tools.1.labelNoLocation>Sharp Claw</PKC_Mankey.tools.1.labelNoLocation>
+  <PKC_Mankey.tools.2.label>Elemental Strike</PKC_Mankey.tools.2.label>
+  <PKC_Primeape.label>Primeape</PKC_Primeape.label>
+  <PKC_Primeape.description>[Fighting-type | National Pokédex #57] Primeape (Base Stat Total 455). Camp specialty: core combat.</PKC_Primeape.description>
+  <PKC_Primeape.tools.0.label>Left Claw</PKC_Primeape.tools.0.label>
+  <PKC_Primeape.tools.0.labelNoLocation>Sharp Claw</PKC_Primeape.tools.0.labelNoLocation>
+  <PKC_Primeape.tools.1.label>Right Claw</PKC_Primeape.tools.1.label>
+  <PKC_Primeape.tools.1.labelNoLocation>Sharp Claw</PKC_Primeape.tools.1.labelNoLocation>
+  <PKC_Primeape.tools.2.label>Elemental Strike</PKC_Primeape.tools.2.label>
+  <PKC_Growlithe.label>Growlithe</PKC_Growlithe.label>
+  <PKC_Growlithe.description>[Fire-type | National Pokédex #58] Growlithe (Base Stat Total 350). Camp specialty: indoor heating.</PKC_Growlithe.description>
+  <PKC_Growlithe.tools.0.label>Left Claw</PKC_Growlithe.tools.0.label>
+  <PKC_Growlithe.tools.0.labelNoLocation>Sharp Claw</PKC_Growlithe.tools.0.labelNoLocation>
+  <PKC_Growlithe.tools.1.label>Right Claw</PKC_Growlithe.tools.1.label>
+  <PKC_Growlithe.tools.1.labelNoLocation>Sharp Claw</PKC_Growlithe.tools.1.labelNoLocation>
+  <PKC_Growlithe.tools.2.label>Elemental Strike</PKC_Growlithe.tools.2.label>
+  <PKC_Arcanine.label>Arcanine</PKC_Arcanine.label>
+  <PKC_Arcanine.description>[Fire-type | National Pokédex #59] Arcanine (Base Stat Total 555). Camp specialty: indoor heating.</PKC_Arcanine.description>
+  <PKC_Arcanine.tools.0.label>Left Claw</PKC_Arcanine.tools.0.label>
+  <PKC_Arcanine.tools.0.labelNoLocation>Sharp Claw</PKC_Arcanine.tools.0.labelNoLocation>
+  <PKC_Arcanine.tools.1.label>Right Claw</PKC_Arcanine.tools.1.label>
+  <PKC_Arcanine.tools.1.labelNoLocation>Sharp Claw</PKC_Arcanine.tools.1.labelNoLocation>
+  <PKC_Arcanine.tools.2.label>Elemental Strike</PKC_Arcanine.tools.2.label>
+  <PKC_Poliwag.label>Poliwag</PKC_Poliwag.label>
+  <PKC_Poliwag.description>[Water-type | National Pokédex #60] Poliwag (Base Stat Total 300). Camp specialty: water suppression and firefighting.</PKC_Poliwag.description>
+  <PKC_Poliwag.tools.0.label>Left Claw</PKC_Poliwag.tools.0.label>
+  <PKC_Poliwag.tools.0.labelNoLocation>Sharp Claw</PKC_Poliwag.tools.0.labelNoLocation>
+  <PKC_Poliwag.tools.1.label>Right Claw</PKC_Poliwag.tools.1.label>
+  <PKC_Poliwag.tools.1.labelNoLocation>Sharp Claw</PKC_Poliwag.tools.1.labelNoLocation>
+  <PKC_Poliwag.tools.2.label>Elemental Strike</PKC_Poliwag.tools.2.label>
+  <PKC_Poliwhirl.label>Poliwhirl</PKC_Poliwhirl.label>
+  <PKC_Poliwhirl.description>[Water-type | National Pokédex #61] Poliwhirl (Base Stat Total 385). Camp specialty: water suppression and firefighting.</PKC_Poliwhirl.description>
+  <PKC_Poliwhirl.tools.0.label>Left Claw</PKC_Poliwhirl.tools.0.label>
+  <PKC_Poliwhirl.tools.0.labelNoLocation>Sharp Claw</PKC_Poliwhirl.tools.0.labelNoLocation>
+  <PKC_Poliwhirl.tools.1.label>Right Claw</PKC_Poliwhirl.tools.1.label>
+  <PKC_Poliwhirl.tools.1.labelNoLocation>Sharp Claw</PKC_Poliwhirl.tools.1.labelNoLocation>
+  <PKC_Poliwhirl.tools.2.label>Elemental Strike</PKC_Poliwhirl.tools.2.label>
+  <PKC_Poliwrath.label>Poliwrath</PKC_Poliwrath.label>
+  <PKC_Poliwrath.description>[Water/Fighting-type | National Pokédex #62] Poliwrath (Base Stat Total 510). Camp specialty: water suppression and firefighting.</PKC_Poliwrath.description>
+  <PKC_Poliwrath.tools.0.label>Left Claw</PKC_Poliwrath.tools.0.label>
+  <PKC_Poliwrath.tools.0.labelNoLocation>Sharp Claw</PKC_Poliwrath.tools.0.labelNoLocation>
+  <PKC_Poliwrath.tools.1.label>Right Claw</PKC_Poliwrath.tools.1.label>
+  <PKC_Poliwrath.tools.1.labelNoLocation>Sharp Claw</PKC_Poliwrath.tools.1.labelNoLocation>
+  <PKC_Poliwrath.tools.2.label>Elemental Strike</PKC_Poliwrath.tools.2.label>
+  <PKC_Abra.label>Abra</PKC_Abra.label>
+  <PKC_Abra.description>[Psychic-type | National Pokédex #63] Abra (Base Stat Total 310). Camp specialty: research.</PKC_Abra.description>
+  <PKC_Abra.tools.0.label>Left Claw</PKC_Abra.tools.0.label>
+  <PKC_Abra.tools.0.labelNoLocation>Sharp Claw</PKC_Abra.tools.0.labelNoLocation>
+  <PKC_Abra.tools.1.label>Right Claw</PKC_Abra.tools.1.label>
+  <PKC_Abra.tools.1.labelNoLocation>Sharp Claw</PKC_Abra.tools.1.labelNoLocation>
+  <PKC_Abra.tools.2.label>Elemental Strike</PKC_Abra.tools.2.label>
+  <PKC_Kadabra.label>Kadabra</PKC_Kadabra.label>
+  <PKC_Kadabra.description>[Psychic-type | National Pokédex #64] Kadabra (Base Stat Total 400). Camp specialty: research.</PKC_Kadabra.description>
+  <PKC_Kadabra.tools.0.label>Left Claw</PKC_Kadabra.tools.0.label>
+  <PKC_Kadabra.tools.0.labelNoLocation>Sharp Claw</PKC_Kadabra.tools.0.labelNoLocation>
+  <PKC_Kadabra.tools.1.label>Right Claw</PKC_Kadabra.tools.1.label>
+  <PKC_Kadabra.tools.1.labelNoLocation>Sharp Claw</PKC_Kadabra.tools.1.labelNoLocation>
+  <PKC_Kadabra.tools.2.label>Elemental Strike</PKC_Kadabra.tools.2.label>
+  <PKC_Alakazam.label>Alakazam</PKC_Alakazam.label>
+  <PKC_Alakazam.description>[Psychic-type | National Pokédex #65] Alakazam (Base Stat Total 500). Camp specialty: camp defense.</PKC_Alakazam.description>
+  <PKC_Alakazam.tools.0.label>Left Claw</PKC_Alakazam.tools.0.label>
+  <PKC_Alakazam.tools.0.labelNoLocation>Sharp Claw</PKC_Alakazam.tools.0.labelNoLocation>
+  <PKC_Alakazam.tools.1.label>Right Claw</PKC_Alakazam.tools.1.label>
+  <PKC_Alakazam.tools.1.labelNoLocation>Sharp Claw</PKC_Alakazam.tools.1.labelNoLocation>
+  <PKC_Alakazam.tools.2.label>Elemental Strike</PKC_Alakazam.tools.2.label>
+  <PKC_Machop.label>Machop</PKC_Machop.label>
+  <PKC_Machop.description>[Fighting-type | National Pokédex #66] Machop (Base Stat Total 305). Camp specialty: core combat.</PKC_Machop.description>
+  <PKC_Machop.tools.0.label>Left Claw</PKC_Machop.tools.0.label>
+  <PKC_Machop.tools.0.labelNoLocation>Sharp Claw</PKC_Machop.tools.0.labelNoLocation>
+  <PKC_Machop.tools.1.label>Right Claw</PKC_Machop.tools.1.label>
+  <PKC_Machop.tools.1.labelNoLocation>Sharp Claw</PKC_Machop.tools.1.labelNoLocation>
+  <PKC_Machop.tools.2.label>Elemental Strike</PKC_Machop.tools.2.label>
+  <PKC_Machoke.label>Machoke</PKC_Machoke.label>
+  <PKC_Machoke.description>[Fighting-type | National Pokédex #67] Machoke (Base Stat Total 405). Camp specialty: core combat.</PKC_Machoke.description>
+  <PKC_Machoke.tools.0.label>Left Claw</PKC_Machoke.tools.0.label>
+  <PKC_Machoke.tools.0.labelNoLocation>Sharp Claw</PKC_Machoke.tools.0.labelNoLocation>
+  <PKC_Machoke.tools.1.label>Right Claw</PKC_Machoke.tools.1.label>
+  <PKC_Machoke.tools.1.labelNoLocation>Sharp Claw</PKC_Machoke.tools.1.labelNoLocation>
+  <PKC_Machoke.tools.2.label>Elemental Strike</PKC_Machoke.tools.2.label>
+  <PKC_Machamp.label>Machamp</PKC_Machamp.label>
+  <PKC_Machamp.description>[Fighting-type | National Pokédex #68] Machamp (Base Stat Total 505). Camp specialty: core combat.</PKC_Machamp.description>
+  <PKC_Machamp.tools.0.label>Left Claw</PKC_Machamp.tools.0.label>
+  <PKC_Machamp.tools.0.labelNoLocation>Sharp Claw</PKC_Machamp.tools.0.labelNoLocation>
+  <PKC_Machamp.tools.1.label>Right Claw</PKC_Machamp.tools.1.label>
+  <PKC_Machamp.tools.1.labelNoLocation>Sharp Claw</PKC_Machamp.tools.1.labelNoLocation>
+  <PKC_Machamp.tools.2.label>Elemental Strike</PKC_Machamp.tools.2.label>
+  <PKC_Bellsprout.label>Bellsprout</PKC_Bellsprout.label>
+  <PKC_Bellsprout.description>[Grass/Poison-type | National Pokédex #69] Bellsprout (Base Stat Total 300). Camp specialty: farming catalyst.</PKC_Bellsprout.description>
+  <PKC_Bellsprout.tools.0.label>Left Claw</PKC_Bellsprout.tools.0.label>
+  <PKC_Bellsprout.tools.0.labelNoLocation>Sharp Claw</PKC_Bellsprout.tools.0.labelNoLocation>
+  <PKC_Bellsprout.tools.1.label>Right Claw</PKC_Bellsprout.tools.1.label>
+  <PKC_Bellsprout.tools.1.labelNoLocation>Sharp Claw</PKC_Bellsprout.tools.1.labelNoLocation>
+  <PKC_Bellsprout.tools.2.label>Elemental Strike</PKC_Bellsprout.tools.2.label>
+  <PKC_Weepinbell.label>Weepinbell</PKC_Weepinbell.label>
+  <PKC_Weepinbell.description>[Grass/Poison-type | National Pokédex #70] Weepinbell (Base Stat Total 390). Camp specialty: farming catalyst.</PKC_Weepinbell.description>
+  <PKC_Weepinbell.tools.0.label>Left Claw</PKC_Weepinbell.tools.0.label>
+  <PKC_Weepinbell.tools.0.labelNoLocation>Sharp Claw</PKC_Weepinbell.tools.0.labelNoLocation>
+  <PKC_Weepinbell.tools.1.label>Right Claw</PKC_Weepinbell.tools.1.label>
+  <PKC_Weepinbell.tools.1.labelNoLocation>Sharp Claw</PKC_Weepinbell.tools.1.labelNoLocation>
+  <PKC_Weepinbell.tools.2.label>Elemental Strike</PKC_Weepinbell.tools.2.label>
+  <PKC_Victreebel.label>Victreebel</PKC_Victreebel.label>
+  <PKC_Victreebel.description>[Grass/Poison-type | National Pokédex #71] Victreebel (Base Stat Total 490). Camp specialty: farming catalyst.</PKC_Victreebel.description>
+  <PKC_Victreebel.tools.0.label>Left Claw</PKC_Victreebel.tools.0.label>
+  <PKC_Victreebel.tools.0.labelNoLocation>Sharp Claw</PKC_Victreebel.tools.0.labelNoLocation>
+  <PKC_Victreebel.tools.1.label>Right Claw</PKC_Victreebel.tools.1.label>
+  <PKC_Victreebel.tools.1.labelNoLocation>Sharp Claw</PKC_Victreebel.tools.1.labelNoLocation>
+  <PKC_Victreebel.tools.2.label>Elemental Strike</PKC_Victreebel.tools.2.label>
+  <PKC_Tentacool.label>Tentacool</PKC_Tentacool.label>
+  <PKC_Tentacool.description>[Water/Poison-type | National Pokédex #72] Tentacool (Base Stat Total 335). Camp specialty: water suppression and firefighting.</PKC_Tentacool.description>
+  <PKC_Tentacool.tools.0.label>Left Claw</PKC_Tentacool.tools.0.label>
+  <PKC_Tentacool.tools.0.labelNoLocation>Sharp Claw</PKC_Tentacool.tools.0.labelNoLocation>
+  <PKC_Tentacool.tools.1.label>Right Claw</PKC_Tentacool.tools.1.label>
+  <PKC_Tentacool.tools.1.labelNoLocation>Sharp Claw</PKC_Tentacool.tools.1.labelNoLocation>
+  <PKC_Tentacool.tools.2.label>Elemental Strike</PKC_Tentacool.tools.2.label>
+  <PKC_Tentacruel.label>Tentacruel</PKC_Tentacruel.label>
+  <PKC_Tentacruel.description>[Water/Poison-type | National Pokédex #73] Tentacruel (Base Stat Total 515). Camp specialty: water suppression and firefighting.</PKC_Tentacruel.description>
+  <PKC_Tentacruel.tools.0.label>Left Claw</PKC_Tentacruel.tools.0.label>
+  <PKC_Tentacruel.tools.0.labelNoLocation>Sharp Claw</PKC_Tentacruel.tools.0.labelNoLocation>
+  <PKC_Tentacruel.tools.1.label>Right Claw</PKC_Tentacruel.tools.1.label>
+  <PKC_Tentacruel.tools.1.labelNoLocation>Sharp Claw</PKC_Tentacruel.tools.1.labelNoLocation>
+  <PKC_Tentacruel.tools.2.label>Elemental Strike</PKC_Tentacruel.tools.2.label>
+  <PKC_Geodude.label>Geodude</PKC_Geodude.label>
+  <PKC_Geodude.description>[Rock/Ground-type | National Pokédex #74] Geodude (Base Stat Total 300). Camp specialty: heavy guard.</PKC_Geodude.description>
+  <PKC_Geodude.tools.0.label>Left Claw</PKC_Geodude.tools.0.label>
+  <PKC_Geodude.tools.0.labelNoLocation>Sharp Claw</PKC_Geodude.tools.0.labelNoLocation>
+  <PKC_Geodude.tools.1.label>Right Claw</PKC_Geodude.tools.1.label>
+  <PKC_Geodude.tools.1.labelNoLocation>Sharp Claw</PKC_Geodude.tools.1.labelNoLocation>
+  <PKC_Geodude.tools.2.label>Elemental Strike</PKC_Geodude.tools.2.label>
+  <PKC_Graveler.label>Graveler</PKC_Graveler.label>
+  <PKC_Graveler.description>[Rock/Ground-type | National Pokédex #75] Graveler (Base Stat Total 390). Camp specialty: heavy guard.</PKC_Graveler.description>
+  <PKC_Graveler.tools.0.label>Left Claw</PKC_Graveler.tools.0.label>
+  <PKC_Graveler.tools.0.labelNoLocation>Sharp Claw</PKC_Graveler.tools.0.labelNoLocation>
+  <PKC_Graveler.tools.1.label>Right Claw</PKC_Graveler.tools.1.label>
+  <PKC_Graveler.tools.1.labelNoLocation>Sharp Claw</PKC_Graveler.tools.1.labelNoLocation>
+  <PKC_Graveler.tools.2.label>Elemental Strike</PKC_Graveler.tools.2.label>
+  <PKC_Golem.label>Golem</PKC_Golem.label>
+  <PKC_Golem.description>[Rock/Ground-type | National Pokédex #76] Golem (Base Stat Total 495). Camp specialty: heavy guard.</PKC_Golem.description>
+  <PKC_Golem.tools.0.label>Left Claw</PKC_Golem.tools.0.label>
+  <PKC_Golem.tools.0.labelNoLocation>Sharp Claw</PKC_Golem.tools.0.labelNoLocation>
+  <PKC_Golem.tools.1.label>Right Claw</PKC_Golem.tools.1.label>
+  <PKC_Golem.tools.1.labelNoLocation>Sharp Claw</PKC_Golem.tools.1.labelNoLocation>
+  <PKC_Golem.tools.2.label>Elemental Strike</PKC_Golem.tools.2.label>
+  <PKC_Ponyta.label>Ponyta</PKC_Ponyta.label>
+  <PKC_Ponyta.description>[Fire-type | National Pokédex #77] Ponyta (Base Stat Total 410). Camp specialty: indoor heating.</PKC_Ponyta.description>
+  <PKC_Ponyta.tools.0.label>Left Claw</PKC_Ponyta.tools.0.label>
+  <PKC_Ponyta.tools.0.labelNoLocation>Sharp Claw</PKC_Ponyta.tools.0.labelNoLocation>
+  <PKC_Ponyta.tools.1.label>Right Claw</PKC_Ponyta.tools.1.label>
+  <PKC_Ponyta.tools.1.labelNoLocation>Sharp Claw</PKC_Ponyta.tools.1.labelNoLocation>
+  <PKC_Ponyta.tools.2.label>Elemental Strike</PKC_Ponyta.tools.2.label>
+  <PKC_Rapidash.label>Rapidash</PKC_Rapidash.label>
+  <PKC_Rapidash.description>[Fire-type | National Pokédex #78] Rapidash (Base Stat Total 500). Camp specialty: indoor heating.</PKC_Rapidash.description>
+  <PKC_Rapidash.tools.0.label>Left Claw</PKC_Rapidash.tools.0.label>
+  <PKC_Rapidash.tools.0.labelNoLocation>Sharp Claw</PKC_Rapidash.tools.0.labelNoLocation>
+  <PKC_Rapidash.tools.1.label>Right Claw</PKC_Rapidash.tools.1.label>
+  <PKC_Rapidash.tools.1.labelNoLocation>Sharp Claw</PKC_Rapidash.tools.1.labelNoLocation>
+  <PKC_Rapidash.tools.2.label>Elemental Strike</PKC_Rapidash.tools.2.label>
+  <PKC_Slowpoke.label>Slowpoke</PKC_Slowpoke.label>
+  <PKC_Slowpoke.description>[Water/Psychic-type | National Pokédex #79] Slowpoke (Base Stat Total 315). Camp specialty: water suppression and firefighting.</PKC_Slowpoke.description>
+  <PKC_Slowpoke.tools.0.label>Left Claw</PKC_Slowpoke.tools.0.label>
+  <PKC_Slowpoke.tools.0.labelNoLocation>Sharp Claw</PKC_Slowpoke.tools.0.labelNoLocation>
+  <PKC_Slowpoke.tools.1.label>Right Claw</PKC_Slowpoke.tools.1.label>
+  <PKC_Slowpoke.tools.1.labelNoLocation>Sharp Claw</PKC_Slowpoke.tools.1.labelNoLocation>
+  <PKC_Slowpoke.tools.2.label>Elemental Strike</PKC_Slowpoke.tools.2.label>
+  <PKC_Slowbro.label>Slowbro</PKC_Slowbro.label>
+  <PKC_Slowbro.description>[Water/Psychic-type | National Pokédex #80] Slowbro (Base Stat Total 490). Camp specialty: water suppression and firefighting.</PKC_Slowbro.description>
+  <PKC_Slowbro.tools.0.label>Left Claw</PKC_Slowbro.tools.0.label>
+  <PKC_Slowbro.tools.0.labelNoLocation>Sharp Claw</PKC_Slowbro.tools.0.labelNoLocation>
+  <PKC_Slowbro.tools.1.label>Right Claw</PKC_Slowbro.tools.1.label>
+  <PKC_Slowbro.tools.1.labelNoLocation>Sharp Claw</PKC_Slowbro.tools.1.labelNoLocation>
+  <PKC_Slowbro.tools.2.label>Elemental Strike</PKC_Slowbro.tools.2.label>
+  <PKC_Magnemite.label>Magnemite</PKC_Magnemite.label>
+  <PKC_Magnemite.description>[Electric/Steel-type | National Pokédex #81] Magnemite (Base Stat Total 325). Camp specialty: power generation.</PKC_Magnemite.description>
+  <PKC_Magnemite.tools.0.label>Left Claw</PKC_Magnemite.tools.0.label>
+  <PKC_Magnemite.tools.0.labelNoLocation>Sharp Claw</PKC_Magnemite.tools.0.labelNoLocation>
+  <PKC_Magnemite.tools.1.label>Right Claw</PKC_Magnemite.tools.1.label>
+  <PKC_Magnemite.tools.1.labelNoLocation>Sharp Claw</PKC_Magnemite.tools.1.labelNoLocation>
+  <PKC_Magnemite.tools.2.label>Elemental Strike</PKC_Magnemite.tools.2.label>
+  <PKC_Magneton.label>Magneton</PKC_Magneton.label>
+  <PKC_Magneton.description>[Electric/Steel-type | National Pokédex #82] Magneton (Base Stat Total 465). Camp specialty: power generation.</PKC_Magneton.description>
+  <PKC_Magneton.tools.0.label>Left Claw</PKC_Magneton.tools.0.label>
+  <PKC_Magneton.tools.0.labelNoLocation>Sharp Claw</PKC_Magneton.tools.0.labelNoLocation>
+  <PKC_Magneton.tools.1.label>Right Claw</PKC_Magneton.tools.1.label>
+  <PKC_Magneton.tools.1.labelNoLocation>Sharp Claw</PKC_Magneton.tools.1.labelNoLocation>
+  <PKC_Magneton.tools.2.label>Elemental Strike</PKC_Magneton.tools.2.label>
+  <PKC_Farfetchd.label>Farfetch’d</PKC_Farfetchd.label>
+  <PKC_Farfetchd.description>[Normal/Flying-type | National Pokédex #83] Farfetch’d (Base Stat Total 377). Camp specialty: cooking.</PKC_Farfetchd.description>
+  <PKC_Farfetchd.tools.0.label>Left Claw</PKC_Farfetchd.tools.0.label>
+  <PKC_Farfetchd.tools.0.labelNoLocation>Sharp Claw</PKC_Farfetchd.tools.0.labelNoLocation>
+  <PKC_Farfetchd.tools.1.label>Right Claw</PKC_Farfetchd.tools.1.label>
+  <PKC_Farfetchd.tools.1.labelNoLocation>Sharp Claw</PKC_Farfetchd.tools.1.labelNoLocation>
+  <PKC_Farfetchd.tools.2.label>Elemental Strike</PKC_Farfetchd.tools.2.label>
+  <PKC_Doduo.label>Doduo</PKC_Doduo.label>
+  <PKC_Doduo.description>[Normal/Flying-type | National Pokédex #84] Doduo (Base Stat Total 310). Camp specialty: farming.</PKC_Doduo.description>
+  <PKC_Doduo.tools.0.label>Left Claw</PKC_Doduo.tools.0.label>
+  <PKC_Doduo.tools.0.labelNoLocation>Sharp Claw</PKC_Doduo.tools.0.labelNoLocation>
+  <PKC_Doduo.tools.1.label>Right Claw</PKC_Doduo.tools.1.label>
+  <PKC_Doduo.tools.1.labelNoLocation>Sharp Claw</PKC_Doduo.tools.1.labelNoLocation>
+  <PKC_Doduo.tools.2.label>Elemental Strike</PKC_Doduo.tools.2.label>
+  <PKC_Dodrio.label>Dodrio</PKC_Dodrio.label>
+  <PKC_Dodrio.description>[Normal/Flying-type | National Pokédex #85] Dodrio (Base Stat Total 470). Camp specialty: farming.</PKC_Dodrio.description>
+  <PKC_Dodrio.tools.0.label>Left Claw</PKC_Dodrio.tools.0.label>
+  <PKC_Dodrio.tools.0.labelNoLocation>Sharp Claw</PKC_Dodrio.tools.0.labelNoLocation>
+  <PKC_Dodrio.tools.1.label>Right Claw</PKC_Dodrio.tools.1.label>
+  <PKC_Dodrio.tools.1.labelNoLocation>Sharp Claw</PKC_Dodrio.tools.1.labelNoLocation>
+  <PKC_Dodrio.tools.2.label>Elemental Strike</PKC_Dodrio.tools.2.label>
+  <PKC_Seel.label>Seel</PKC_Seel.label>
+  <PKC_Seel.description>[Water-type | National Pokédex #86] Seel (Base Stat Total 325). Camp specialty: water suppression and firefighting.</PKC_Seel.description>
+  <PKC_Seel.tools.0.label>Left Claw</PKC_Seel.tools.0.label>
+  <PKC_Seel.tools.0.labelNoLocation>Sharp Claw</PKC_Seel.tools.0.labelNoLocation>
+  <PKC_Seel.tools.1.label>Right Claw</PKC_Seel.tools.1.label>
+  <PKC_Seel.tools.1.labelNoLocation>Sharp Claw</PKC_Seel.tools.1.labelNoLocation>
+  <PKC_Seel.tools.2.label>Elemental Strike</PKC_Seel.tools.2.label>
+  <PKC_Dewgong.label>Dewgong</PKC_Dewgong.label>
+  <PKC_Dewgong.description>[Water/Ice-type | National Pokédex #87] Dewgong (Base Stat Total 475). Camp specialty: water suppression, firefighting, and cold storage.</PKC_Dewgong.description>
+  <PKC_Dewgong.tools.0.label>Left Claw</PKC_Dewgong.tools.0.label>
+  <PKC_Dewgong.tools.0.labelNoLocation>Sharp Claw</PKC_Dewgong.tools.0.labelNoLocation>
+  <PKC_Dewgong.tools.1.label>Right Claw</PKC_Dewgong.tools.1.label>
+  <PKC_Dewgong.tools.1.labelNoLocation>Sharp Claw</PKC_Dewgong.tools.1.labelNoLocation>
+  <PKC_Dewgong.tools.2.label>Elemental Strike</PKC_Dewgong.tools.2.label>
+  <PKC_Grimer.label>Grimer</PKC_Grimer.label>
+  <PKC_Grimer.description>[Poison-type | National Pokédex #88] Grimer (Base Stat Total 325). Camp specialty: hauling and companionship.</PKC_Grimer.description>
+  <PKC_Grimer.tools.0.label>Left Claw</PKC_Grimer.tools.0.label>
+  <PKC_Grimer.tools.0.labelNoLocation>Sharp Claw</PKC_Grimer.tools.0.labelNoLocation>
+  <PKC_Grimer.tools.1.label>Right Claw</PKC_Grimer.tools.1.label>
+  <PKC_Grimer.tools.1.labelNoLocation>Sharp Claw</PKC_Grimer.tools.1.labelNoLocation>
+  <PKC_Grimer.tools.2.label>Elemental Strike</PKC_Grimer.tools.2.label>
+  <PKC_Muk.label>Muk</PKC_Muk.label>
+  <PKC_Muk.description>[Poison-type | National Pokédex #89] Muk (Base Stat Total 500). Camp specialty: hauling and companionship.</PKC_Muk.description>
+  <PKC_Muk.tools.0.label>Left Claw</PKC_Muk.tools.0.label>
+  <PKC_Muk.tools.0.labelNoLocation>Sharp Claw</PKC_Muk.tools.0.labelNoLocation>
+  <PKC_Muk.tools.1.label>Right Claw</PKC_Muk.tools.1.label>
+  <PKC_Muk.tools.1.labelNoLocation>Sharp Claw</PKC_Muk.tools.1.labelNoLocation>
+  <PKC_Muk.tools.2.label>Elemental Strike</PKC_Muk.tools.2.label>
+  <PKC_Shellder.label>Shellder</PKC_Shellder.label>
+  <PKC_Shellder.description>[Water-type | National Pokédex #90] Shellder (Base Stat Total 305). Camp specialty: water suppression and firefighting.</PKC_Shellder.description>
+  <PKC_Shellder.tools.0.label>Left Claw</PKC_Shellder.tools.0.label>
+  <PKC_Shellder.tools.0.labelNoLocation>Sharp Claw</PKC_Shellder.tools.0.labelNoLocation>
+  <PKC_Shellder.tools.1.label>Right Claw</PKC_Shellder.tools.1.label>
+  <PKC_Shellder.tools.1.labelNoLocation>Sharp Claw</PKC_Shellder.tools.1.labelNoLocation>
+  <PKC_Shellder.tools.2.label>Elemental Strike</PKC_Shellder.tools.2.label>
+  <PKC_Cloyster.label>Cloyster</PKC_Cloyster.label>
+  <PKC_Cloyster.description>[Water/Ice-type | National Pokédex #91] Cloyster (Base Stat Total 525). Camp specialty: water suppression, firefighting, and cold storage.</PKC_Cloyster.description>
+  <PKC_Cloyster.tools.0.label>Left Claw</PKC_Cloyster.tools.0.label>
+  <PKC_Cloyster.tools.0.labelNoLocation>Sharp Claw</PKC_Cloyster.tools.0.labelNoLocation>
+  <PKC_Cloyster.tools.1.label>Right Claw</PKC_Cloyster.tools.1.label>
+  <PKC_Cloyster.tools.1.labelNoLocation>Sharp Claw</PKC_Cloyster.tools.1.labelNoLocation>
+  <PKC_Cloyster.tools.2.label>Elemental Strike</PKC_Cloyster.tools.2.label>
+  <PKC_Gastly.label>Gastly</PKC_Gastly.label>
+  <PKC_Gastly.description>[Ghost/Poison-type | National Pokédex #92] Gastly (Base Stat Total 310). Camp specialty: hauling and companionship.</PKC_Gastly.description>
+  <PKC_Gastly.tools.0.label>Left Claw</PKC_Gastly.tools.0.label>
+  <PKC_Gastly.tools.0.labelNoLocation>Sharp Claw</PKC_Gastly.tools.0.labelNoLocation>
+  <PKC_Gastly.tools.1.label>Right Claw</PKC_Gastly.tools.1.label>
+  <PKC_Gastly.tools.1.labelNoLocation>Sharp Claw</PKC_Gastly.tools.1.labelNoLocation>
+  <PKC_Gastly.tools.2.label>Elemental Strike</PKC_Gastly.tools.2.label>
+  <PKC_Haunter.label>Haunter</PKC_Haunter.label>
+  <PKC_Haunter.description>[Ghost/Poison-type | National Pokédex #93] Haunter (Base Stat Total 405). Camp specialty: hauling and companionship.</PKC_Haunter.description>
+  <PKC_Haunter.tools.0.label>Left Claw</PKC_Haunter.tools.0.label>
+  <PKC_Haunter.tools.0.labelNoLocation>Sharp Claw</PKC_Haunter.tools.0.labelNoLocation>
+  <PKC_Haunter.tools.1.label>Right Claw</PKC_Haunter.tools.1.label>
+  <PKC_Haunter.tools.1.labelNoLocation>Sharp Claw</PKC_Haunter.tools.1.labelNoLocation>
+  <PKC_Haunter.tools.2.label>Elemental Strike</PKC_Haunter.tools.2.label>
+  <PKC_Gengar.label>Gengar</PKC_Gengar.label>
+  <PKC_Gengar.description>[Ghost/Poison-type | National Pokédex #94] Gengar (Base Stat Total 500). Camp specialty: hauling and companionship.</PKC_Gengar.description>
+  <PKC_Gengar.tools.0.label>Left Claw</PKC_Gengar.tools.0.label>
+  <PKC_Gengar.tools.0.labelNoLocation>Sharp Claw</PKC_Gengar.tools.0.labelNoLocation>
+  <PKC_Gengar.tools.1.label>Right Claw</PKC_Gengar.tools.1.label>
+  <PKC_Gengar.tools.1.labelNoLocation>Sharp Claw</PKC_Gengar.tools.1.labelNoLocation>
+  <PKC_Gengar.tools.2.label>Elemental Strike</PKC_Gengar.tools.2.label>
+  <PKC_Onix.label>Onix</PKC_Onix.label>
+  <PKC_Onix.description>[Rock/Ground-type | National Pokédex #95] Onix (Base Stat Total 385). Camp specialty: heavy guard.</PKC_Onix.description>
+  <PKC_Onix.tools.0.label>Left Claw</PKC_Onix.tools.0.label>
+  <PKC_Onix.tools.0.labelNoLocation>Sharp Claw</PKC_Onix.tools.0.labelNoLocation>
+  <PKC_Onix.tools.1.label>Right Claw</PKC_Onix.tools.1.label>
+  <PKC_Onix.tools.1.labelNoLocation>Sharp Claw</PKC_Onix.tools.1.labelNoLocation>
+  <PKC_Onix.tools.2.label>Elemental Strike</PKC_Onix.tools.2.label>
+  <PKC_Drowzee.label>Drowzee</PKC_Drowzee.label>
+  <PKC_Drowzee.description>[Psychic-type | National Pokédex #96] Drowzee (Base Stat Total 328). Camp specialty: camp defense.</PKC_Drowzee.description>
+  <PKC_Drowzee.tools.0.label>Left Claw</PKC_Drowzee.tools.0.label>
+  <PKC_Drowzee.tools.0.labelNoLocation>Sharp Claw</PKC_Drowzee.tools.0.labelNoLocation>
+  <PKC_Drowzee.tools.1.label>Right Claw</PKC_Drowzee.tools.1.label>
+  <PKC_Drowzee.tools.1.labelNoLocation>Sharp Claw</PKC_Drowzee.tools.1.labelNoLocation>
+  <PKC_Drowzee.tools.2.label>Elemental Strike</PKC_Drowzee.tools.2.label>
+  <PKC_Hypno.label>Hypno</PKC_Hypno.label>
+  <PKC_Hypno.description>[Psychic-type | National Pokédex #97] Hypno (Base Stat Total 483). Camp specialty: camp defense.</PKC_Hypno.description>
+  <PKC_Hypno.tools.0.label>Left Claw</PKC_Hypno.tools.0.label>
+  <PKC_Hypno.tools.0.labelNoLocation>Sharp Claw</PKC_Hypno.tools.0.labelNoLocation>
+  <PKC_Hypno.tools.1.label>Right Claw</PKC_Hypno.tools.1.label>
+  <PKC_Hypno.tools.1.labelNoLocation>Sharp Claw</PKC_Hypno.tools.1.labelNoLocation>
+  <PKC_Hypno.tools.2.label>Elemental Strike</PKC_Hypno.tools.2.label>
+  <PKC_Krabby.label>Krabby</PKC_Krabby.label>
+  <PKC_Krabby.description>[Water-type | National Pokédex #98] Krabby (Base Stat Total 325). Camp specialty: water suppression and firefighting.</PKC_Krabby.description>
+  <PKC_Krabby.tools.0.label>Left Claw</PKC_Krabby.tools.0.label>
+  <PKC_Krabby.tools.0.labelNoLocation>Sharp Claw</PKC_Krabby.tools.0.labelNoLocation>
+  <PKC_Krabby.tools.1.label>Right Claw</PKC_Krabby.tools.1.label>
+  <PKC_Krabby.tools.1.labelNoLocation>Sharp Claw</PKC_Krabby.tools.1.labelNoLocation>
+  <PKC_Krabby.tools.2.label>Elemental Strike</PKC_Krabby.tools.2.label>
+  <PKC_Kingler.label>Kingler</PKC_Kingler.label>
+  <PKC_Kingler.description>[Water-type | National Pokédex #99] Kingler (Base Stat Total 475). Camp specialty: water suppression and firefighting.</PKC_Kingler.description>
+  <PKC_Kingler.tools.0.label>Left Claw</PKC_Kingler.tools.0.label>
+  <PKC_Kingler.tools.0.labelNoLocation>Sharp Claw</PKC_Kingler.tools.0.labelNoLocation>
+  <PKC_Kingler.tools.1.label>Right Claw</PKC_Kingler.tools.1.label>
+  <PKC_Kingler.tools.1.labelNoLocation>Sharp Claw</PKC_Kingler.tools.1.labelNoLocation>
+  <PKC_Kingler.tools.2.label>Elemental Strike</PKC_Kingler.tools.2.label>
+  <PKC_Voltorb.label>Voltorb</PKC_Voltorb.label>
+  <PKC_Voltorb.description>[Electric-type | National Pokédex #100] Voltorb (Base Stat Total 330). Camp specialty: power generation.</PKC_Voltorb.description>
+  <PKC_Voltorb.tools.0.label>Left Claw</PKC_Voltorb.tools.0.label>
+  <PKC_Voltorb.tools.0.labelNoLocation>Sharp Claw</PKC_Voltorb.tools.0.labelNoLocation>
+  <PKC_Voltorb.tools.1.label>Right Claw</PKC_Voltorb.tools.1.label>
+  <PKC_Voltorb.tools.1.labelNoLocation>Sharp Claw</PKC_Voltorb.tools.1.labelNoLocation>
+  <PKC_Voltorb.tools.2.label>Elemental Strike</PKC_Voltorb.tools.2.label>
+  <PKC_Electrode.label>Electrode</PKC_Electrode.label>
+  <PKC_Electrode.description>[Electric-type | National Pokédex #101] Electrode (Base Stat Total 490). Camp specialty: power generation.</PKC_Electrode.description>
+  <PKC_Electrode.tools.0.label>Left Claw</PKC_Electrode.tools.0.label>
+  <PKC_Electrode.tools.0.labelNoLocation>Sharp Claw</PKC_Electrode.tools.0.labelNoLocation>
+  <PKC_Electrode.tools.1.label>Right Claw</PKC_Electrode.tools.1.label>
+  <PKC_Electrode.tools.1.labelNoLocation>Sharp Claw</PKC_Electrode.tools.1.labelNoLocation>
+  <PKC_Electrode.tools.2.label>Elemental Strike</PKC_Electrode.tools.2.label>
+  <PKC_Exeggcute.label>Exeggcute</PKC_Exeggcute.label>
+  <PKC_Exeggcute.description>[Grass/Psychic-type | National Pokédex #102] Exeggcute (Base Stat Total 325). Camp specialty: farming catalyst.</PKC_Exeggcute.description>
+  <PKC_Exeggcute.tools.0.label>Left Claw</PKC_Exeggcute.tools.0.label>
+  <PKC_Exeggcute.tools.0.labelNoLocation>Sharp Claw</PKC_Exeggcute.tools.0.labelNoLocation>
+  <PKC_Exeggcute.tools.1.label>Right Claw</PKC_Exeggcute.tools.1.label>
+  <PKC_Exeggcute.tools.1.labelNoLocation>Sharp Claw</PKC_Exeggcute.tools.1.labelNoLocation>
+  <PKC_Exeggcute.tools.2.label>Elemental Strike</PKC_Exeggcute.tools.2.label>
+  <PKC_Exeggutor.label>Exeggutor</PKC_Exeggutor.label>
+  <PKC_Exeggutor.description>[Grass/Psychic-type | National Pokédex #103] Exeggutor (Base Stat Total 530). Camp specialty: farming catalyst.</PKC_Exeggutor.description>
+  <PKC_Exeggutor.tools.0.label>Left Claw</PKC_Exeggutor.tools.0.label>
+  <PKC_Exeggutor.tools.0.labelNoLocation>Sharp Claw</PKC_Exeggutor.tools.0.labelNoLocation>
+  <PKC_Exeggutor.tools.1.label>Right Claw</PKC_Exeggutor.tools.1.label>
+  <PKC_Exeggutor.tools.1.labelNoLocation>Sharp Claw</PKC_Exeggutor.tools.1.labelNoLocation>
+  <PKC_Exeggutor.tools.2.label>Elemental Strike</PKC_Exeggutor.tools.2.label>
+  <PKC_Cubone.label>Cubone</PKC_Cubone.label>
+  <PKC_Cubone.description>[Ground-type | National Pokédex #104] Cubone (Base Stat Total 320). Camp specialty: heavy guard.</PKC_Cubone.description>
+  <PKC_Cubone.tools.0.label>Left Claw</PKC_Cubone.tools.0.label>
+  <PKC_Cubone.tools.0.labelNoLocation>Sharp Claw</PKC_Cubone.tools.0.labelNoLocation>
+  <PKC_Cubone.tools.1.label>Right Claw</PKC_Cubone.tools.1.label>
+  <PKC_Cubone.tools.1.labelNoLocation>Sharp Claw</PKC_Cubone.tools.1.labelNoLocation>
+  <PKC_Cubone.tools.2.label>Elemental Strike</PKC_Cubone.tools.2.label>
+  <PKC_Marowak.label>Marowak</PKC_Marowak.label>
+  <PKC_Marowak.description>[Ground-type | National Pokédex #105] Marowak (Base Stat Total 425). Camp specialty: heavy guard.</PKC_Marowak.description>
+  <PKC_Marowak.tools.0.label>Left Claw</PKC_Marowak.tools.0.label>
+  <PKC_Marowak.tools.0.labelNoLocation>Sharp Claw</PKC_Marowak.tools.0.labelNoLocation>
+  <PKC_Marowak.tools.1.label>Right Claw</PKC_Marowak.tools.1.label>
+  <PKC_Marowak.tools.1.labelNoLocation>Sharp Claw</PKC_Marowak.tools.1.labelNoLocation>
+  <PKC_Marowak.tools.2.label>Elemental Strike</PKC_Marowak.tools.2.label>
+  <PKC_Hitmonlee.label>Hitmonlee</PKC_Hitmonlee.label>
+  <PKC_Hitmonlee.description>[Fighting-type | National Pokédex #106] Hitmonlee (Base Stat Total 455). Camp specialty: core combat.</PKC_Hitmonlee.description>
+  <PKC_Hitmonlee.tools.0.label>Left Claw</PKC_Hitmonlee.tools.0.label>
+  <PKC_Hitmonlee.tools.0.labelNoLocation>Sharp Claw</PKC_Hitmonlee.tools.0.labelNoLocation>
+  <PKC_Hitmonlee.tools.1.label>Right Claw</PKC_Hitmonlee.tools.1.label>
+  <PKC_Hitmonlee.tools.1.labelNoLocation>Sharp Claw</PKC_Hitmonlee.tools.1.labelNoLocation>
+  <PKC_Hitmonlee.tools.2.label>Elemental Strike</PKC_Hitmonlee.tools.2.label>
+  <PKC_Hitmonchan.label>Hitmonchan</PKC_Hitmonchan.label>
+  <PKC_Hitmonchan.description>[Fighting-type | National Pokédex #107] Hitmonchan (Base Stat Total 455). Camp specialty: core combat.</PKC_Hitmonchan.description>
+  <PKC_Hitmonchan.tools.0.label>Left Claw</PKC_Hitmonchan.tools.0.label>
+  <PKC_Hitmonchan.tools.0.labelNoLocation>Sharp Claw</PKC_Hitmonchan.tools.0.labelNoLocation>
+  <PKC_Hitmonchan.tools.1.label>Right Claw</PKC_Hitmonchan.tools.1.label>
+  <PKC_Hitmonchan.tools.1.labelNoLocation>Sharp Claw</PKC_Hitmonchan.tools.1.labelNoLocation>
+  <PKC_Hitmonchan.tools.2.label>Elemental Strike</PKC_Hitmonchan.tools.2.label>
+  <PKC_Lickitung.label>Lickitung</PKC_Lickitung.label>
+  <PKC_Lickitung.description>[Normal-type | National Pokédex #108] Lickitung (Base Stat Total 385). Camp specialty: cooking.</PKC_Lickitung.description>
+  <PKC_Lickitung.tools.0.label>Left Claw</PKC_Lickitung.tools.0.label>
+  <PKC_Lickitung.tools.0.labelNoLocation>Sharp Claw</PKC_Lickitung.tools.0.labelNoLocation>
+  <PKC_Lickitung.tools.1.label>Right Claw</PKC_Lickitung.tools.1.label>
+  <PKC_Lickitung.tools.1.labelNoLocation>Sharp Claw</PKC_Lickitung.tools.1.labelNoLocation>
+  <PKC_Lickitung.tools.2.label>Elemental Strike</PKC_Lickitung.tools.2.label>
+  <PKC_Koffing.label>Koffing</PKC_Koffing.label>
+  <PKC_Koffing.description>[Poison-type | National Pokédex #109] Koffing (Base Stat Total 340). Camp specialty: hauling and companionship.</PKC_Koffing.description>
+  <PKC_Koffing.tools.0.label>Left Claw</PKC_Koffing.tools.0.label>
+  <PKC_Koffing.tools.0.labelNoLocation>Sharp Claw</PKC_Koffing.tools.0.labelNoLocation>
+  <PKC_Koffing.tools.1.label>Right Claw</PKC_Koffing.tools.1.label>
+  <PKC_Koffing.tools.1.labelNoLocation>Sharp Claw</PKC_Koffing.tools.1.labelNoLocation>
+  <PKC_Koffing.tools.2.label>Elemental Strike</PKC_Koffing.tools.2.label>
+  <PKC_Weezing.label>Weezing</PKC_Weezing.label>
+  <PKC_Weezing.description>[Poison-type | National Pokédex #110] Weezing (Base Stat Total 490). Camp specialty: hauling and companionship.</PKC_Weezing.description>
+  <PKC_Weezing.tools.0.label>Left Claw</PKC_Weezing.tools.0.label>
+  <PKC_Weezing.tools.0.labelNoLocation>Sharp Claw</PKC_Weezing.tools.0.labelNoLocation>
+  <PKC_Weezing.tools.1.label>Right Claw</PKC_Weezing.tools.1.label>
+  <PKC_Weezing.tools.1.labelNoLocation>Sharp Claw</PKC_Weezing.tools.1.labelNoLocation>
+  <PKC_Weezing.tools.2.label>Elemental Strike</PKC_Weezing.tools.2.label>
+  <PKC_Rhyhorn.label>Rhyhorn</PKC_Rhyhorn.label>
+  <PKC_Rhyhorn.description>[Ground/Rock-type | National Pokédex #111] Rhyhorn (Base Stat Total 345). Camp specialty: heavy guard.</PKC_Rhyhorn.description>
+  <PKC_Rhyhorn.tools.0.label>Left Claw</PKC_Rhyhorn.tools.0.label>
+  <PKC_Rhyhorn.tools.0.labelNoLocation>Sharp Claw</PKC_Rhyhorn.tools.0.labelNoLocation>
+  <PKC_Rhyhorn.tools.1.label>Right Claw</PKC_Rhyhorn.tools.1.label>
+  <PKC_Rhyhorn.tools.1.labelNoLocation>Sharp Claw</PKC_Rhyhorn.tools.1.labelNoLocation>
+  <PKC_Rhyhorn.tools.2.label>Elemental Strike</PKC_Rhyhorn.tools.2.label>
+  <PKC_Rhydon.label>Rhydon</PKC_Rhydon.label>
+  <PKC_Rhydon.description>[Ground/Rock-type | National Pokédex #112] Rhydon (Base Stat Total 485). Camp specialty: heavy guard.</PKC_Rhydon.description>
+  <PKC_Rhydon.tools.0.label>Left Claw</PKC_Rhydon.tools.0.label>
+  <PKC_Rhydon.tools.0.labelNoLocation>Sharp Claw</PKC_Rhydon.tools.0.labelNoLocation>
+  <PKC_Rhydon.tools.1.label>Right Claw</PKC_Rhydon.tools.1.label>
+  <PKC_Rhydon.tools.1.labelNoLocation>Sharp Claw</PKC_Rhydon.tools.1.labelNoLocation>
+  <PKC_Rhydon.tools.2.label>Elemental Strike</PKC_Rhydon.tools.2.label>
+  <PKC_Chansey.label>Chansey</PKC_Chansey.label>
+  <PKC_Chansey.description>[Normal-type | National Pokédex #113] Chansey (Base Stat Total 450). Camp specialty: medical care.</PKC_Chansey.description>
+  <PKC_Chansey.tools.0.label>Left Claw</PKC_Chansey.tools.0.label>
+  <PKC_Chansey.tools.0.labelNoLocation>Sharp Claw</PKC_Chansey.tools.0.labelNoLocation>
+  <PKC_Chansey.tools.1.label>Right Claw</PKC_Chansey.tools.1.label>
+  <PKC_Chansey.tools.1.labelNoLocation>Sharp Claw</PKC_Chansey.tools.1.labelNoLocation>
+  <PKC_Chansey.tools.2.label>Elemental Strike</PKC_Chansey.tools.2.label>
+  <PKC_Tangela.label>Tangela</PKC_Tangela.label>
+  <PKC_Tangela.description>[Grass-type | National Pokédex #114] Tangela (Base Stat Total 435). Camp specialty: farming catalyst.</PKC_Tangela.description>
+  <PKC_Tangela.tools.0.label>Left Claw</PKC_Tangela.tools.0.label>
+  <PKC_Tangela.tools.0.labelNoLocation>Sharp Claw</PKC_Tangela.tools.0.labelNoLocation>
+  <PKC_Tangela.tools.1.label>Right Claw</PKC_Tangela.tools.1.label>
+  <PKC_Tangela.tools.1.labelNoLocation>Sharp Claw</PKC_Tangela.tools.1.labelNoLocation>
+  <PKC_Tangela.tools.2.label>Elemental Strike</PKC_Tangela.tools.2.label>
+  <PKC_Kangaskhan.label>Kangaskhan</PKC_Kangaskhan.label>
+  <PKC_Kangaskhan.description>[Normal-type | National Pokédex #115] Kangaskhan (Base Stat Total 490). Camp specialty: farming.</PKC_Kangaskhan.description>
+  <PKC_Kangaskhan.tools.0.label>Left Claw</PKC_Kangaskhan.tools.0.label>
+  <PKC_Kangaskhan.tools.0.labelNoLocation>Sharp Claw</PKC_Kangaskhan.tools.0.labelNoLocation>
+  <PKC_Kangaskhan.tools.1.label>Right Claw</PKC_Kangaskhan.tools.1.label>
+  <PKC_Kangaskhan.tools.1.labelNoLocation>Sharp Claw</PKC_Kangaskhan.tools.1.labelNoLocation>
+  <PKC_Kangaskhan.tools.2.label>Elemental Strike</PKC_Kangaskhan.tools.2.label>
+  <PKC_Horsea.label>Horsea</PKC_Horsea.label>
+  <PKC_Horsea.description>[Water-type | National Pokédex #116] Horsea (Base Stat Total 295). Camp specialty: water suppression and firefighting.</PKC_Horsea.description>
+  <PKC_Horsea.tools.0.label>Left Claw</PKC_Horsea.tools.0.label>
+  <PKC_Horsea.tools.0.labelNoLocation>Sharp Claw</PKC_Horsea.tools.0.labelNoLocation>
+  <PKC_Horsea.tools.1.label>Right Claw</PKC_Horsea.tools.1.label>
+  <PKC_Horsea.tools.1.labelNoLocation>Sharp Claw</PKC_Horsea.tools.1.labelNoLocation>
+  <PKC_Horsea.tools.2.label>Elemental Strike</PKC_Horsea.tools.2.label>
+  <PKC_Seadra.label>Seadra</PKC_Seadra.label>
+  <PKC_Seadra.description>[Water-type | National Pokédex #117] Seadra (Base Stat Total 440). Camp specialty: water suppression and firefighting.</PKC_Seadra.description>
+  <PKC_Seadra.tools.0.label>Left Claw</PKC_Seadra.tools.0.label>
+  <PKC_Seadra.tools.0.labelNoLocation>Sharp Claw</PKC_Seadra.tools.0.labelNoLocation>
+  <PKC_Seadra.tools.1.label>Right Claw</PKC_Seadra.tools.1.label>
+  <PKC_Seadra.tools.1.labelNoLocation>Sharp Claw</PKC_Seadra.tools.1.labelNoLocation>
+  <PKC_Seadra.tools.2.label>Elemental Strike</PKC_Seadra.tools.2.label>
+  <PKC_Goldeen.label>Goldeen</PKC_Goldeen.label>
+  <PKC_Goldeen.description>[Water-type | National Pokédex #118] Goldeen (Base Stat Total 320). Camp specialty: water suppression and firefighting.</PKC_Goldeen.description>
+  <PKC_Goldeen.tools.0.label>Left Claw</PKC_Goldeen.tools.0.label>
+  <PKC_Goldeen.tools.0.labelNoLocation>Sharp Claw</PKC_Goldeen.tools.0.labelNoLocation>
+  <PKC_Goldeen.tools.1.label>Right Claw</PKC_Goldeen.tools.1.label>
+  <PKC_Goldeen.tools.1.labelNoLocation>Sharp Claw</PKC_Goldeen.tools.1.labelNoLocation>
+  <PKC_Goldeen.tools.2.label>Elemental Strike</PKC_Goldeen.tools.2.label>
+  <PKC_Seaking.label>Seaking</PKC_Seaking.label>
+  <PKC_Seaking.description>[Water-type | National Pokédex #119] Seaking (Base Stat Total 450). Camp specialty: water suppression and firefighting.</PKC_Seaking.description>
+  <PKC_Seaking.tools.0.label>Left Claw</PKC_Seaking.tools.0.label>
+  <PKC_Seaking.tools.0.labelNoLocation>Sharp Claw</PKC_Seaking.tools.0.labelNoLocation>
+  <PKC_Seaking.tools.1.label>Right Claw</PKC_Seaking.tools.1.label>
+  <PKC_Seaking.tools.1.labelNoLocation>Sharp Claw</PKC_Seaking.tools.1.labelNoLocation>
+  <PKC_Seaking.tools.2.label>Elemental Strike</PKC_Seaking.tools.2.label>
+  <PKC_Staryu.label>Staryu</PKC_Staryu.label>
+  <PKC_Staryu.description>[Water-type | National Pokédex #120] Staryu (Base Stat Total 340). Camp specialty: water suppression and firefighting.</PKC_Staryu.description>
+  <PKC_Staryu.tools.0.label>Left Claw</PKC_Staryu.tools.0.label>
+  <PKC_Staryu.tools.0.labelNoLocation>Sharp Claw</PKC_Staryu.tools.0.labelNoLocation>
+  <PKC_Staryu.tools.1.label>Right Claw</PKC_Staryu.tools.1.label>
+  <PKC_Staryu.tools.1.labelNoLocation>Sharp Claw</PKC_Staryu.tools.1.labelNoLocation>
+  <PKC_Staryu.tools.2.label>Elemental Strike</PKC_Staryu.tools.2.label>
+  <PKC_Starmie.label>Starmie</PKC_Starmie.label>
+  <PKC_Starmie.description>[Water/Psychic-type | National Pokédex #121] Starmie (Base Stat Total 520). Camp specialty: water suppression and firefighting.</PKC_Starmie.description>
+  <PKC_Starmie.tools.0.label>Left Claw</PKC_Starmie.tools.0.label>
+  <PKC_Starmie.tools.0.labelNoLocation>Sharp Claw</PKC_Starmie.tools.0.labelNoLocation>
+  <PKC_Starmie.tools.1.label>Right Claw</PKC_Starmie.tools.1.label>
+  <PKC_Starmie.tools.1.labelNoLocation>Sharp Claw</PKC_Starmie.tools.1.labelNoLocation>
+  <PKC_Starmie.tools.2.label>Elemental Strike</PKC_Starmie.tools.2.label>
+  <PKC_MrMime.label>Mr. Mime</PKC_MrMime.label>
+  <PKC_MrMime.description>[Psychic/Fairy-type | National Pokédex #122] Mr. Mime (Base Stat Total 460). Camp specialty: camp defense.</PKC_MrMime.description>
+  <PKC_MrMime.tools.0.label>Left Claw</PKC_MrMime.tools.0.label>
+  <PKC_MrMime.tools.0.labelNoLocation>Sharp Claw</PKC_MrMime.tools.0.labelNoLocation>
+  <PKC_MrMime.tools.1.label>Right Claw</PKC_MrMime.tools.1.label>
+  <PKC_MrMime.tools.1.labelNoLocation>Sharp Claw</PKC_MrMime.tools.1.labelNoLocation>
+  <PKC_MrMime.tools.2.label>Elemental Strike</PKC_MrMime.tools.2.label>
+  <PKC_Scyther.label>Scyther</PKC_Scyther.label>
+  <PKC_Scyther.description>[Bug/Flying-type | National Pokédex #123] Scyther (Base Stat Total 500). Camp specialty: agile scouting.</PKC_Scyther.description>
+  <PKC_Scyther.tools.0.label>Left Claw</PKC_Scyther.tools.0.label>
+  <PKC_Scyther.tools.0.labelNoLocation>Sharp Claw</PKC_Scyther.tools.0.labelNoLocation>
+  <PKC_Scyther.tools.1.label>Right Claw</PKC_Scyther.tools.1.label>
+  <PKC_Scyther.tools.1.labelNoLocation>Sharp Claw</PKC_Scyther.tools.1.labelNoLocation>
+  <PKC_Scyther.tools.2.label>Elemental Strike</PKC_Scyther.tools.2.label>
+  <PKC_Jynx.label>Jynx</PKC_Jynx.label>
+  <PKC_Jynx.description>[Ice/Psychic-type | National Pokédex #124] Jynx (Base Stat Total 455). Camp specialty: cold storage.</PKC_Jynx.description>
+  <PKC_Jynx.tools.0.label>Left Claw</PKC_Jynx.tools.0.label>
+  <PKC_Jynx.tools.0.labelNoLocation>Sharp Claw</PKC_Jynx.tools.0.labelNoLocation>
+  <PKC_Jynx.tools.1.label>Right Claw</PKC_Jynx.tools.1.label>
+  <PKC_Jynx.tools.1.labelNoLocation>Sharp Claw</PKC_Jynx.tools.1.labelNoLocation>
+  <PKC_Jynx.tools.2.label>Elemental Strike</PKC_Jynx.tools.2.label>
+  <PKC_Electabuzz.label>Electabuzz</PKC_Electabuzz.label>
+  <PKC_Electabuzz.description>[Electric-type | National Pokédex #125] Electabuzz (Base Stat Total 490). Camp specialty: power generation.</PKC_Electabuzz.description>
+  <PKC_Electabuzz.tools.0.label>Left Claw</PKC_Electabuzz.tools.0.label>
+  <PKC_Electabuzz.tools.0.labelNoLocation>Sharp Claw</PKC_Electabuzz.tools.0.labelNoLocation>
+  <PKC_Electabuzz.tools.1.label>Right Claw</PKC_Electabuzz.tools.1.label>
+  <PKC_Electabuzz.tools.1.labelNoLocation>Sharp Claw</PKC_Electabuzz.tools.1.labelNoLocation>
+  <PKC_Electabuzz.tools.2.label>Elemental Strike</PKC_Electabuzz.tools.2.label>
+  <PKC_Magmar.label>Magmar</PKC_Magmar.label>
+  <PKC_Magmar.description>[Fire-type | National Pokédex #126] Magmar (Base Stat Total 495). Camp specialty: indoor heating.</PKC_Magmar.description>
+  <PKC_Magmar.tools.0.label>Left Claw</PKC_Magmar.tools.0.label>
+  <PKC_Magmar.tools.0.labelNoLocation>Sharp Claw</PKC_Magmar.tools.0.labelNoLocation>
+  <PKC_Magmar.tools.1.label>Right Claw</PKC_Magmar.tools.1.label>
+  <PKC_Magmar.tools.1.labelNoLocation>Sharp Claw</PKC_Magmar.tools.1.labelNoLocation>
+  <PKC_Magmar.tools.2.label>Elemental Strike</PKC_Magmar.tools.2.label>
+  <PKC_Pinsir.label>Pinsir</PKC_Pinsir.label>
+  <PKC_Pinsir.description>[Bug-type | National Pokédex #127] Pinsir (Base Stat Total 500). Camp specialty: agile scouting.</PKC_Pinsir.description>
+  <PKC_Pinsir.tools.0.label>Left Claw</PKC_Pinsir.tools.0.label>
+  <PKC_Pinsir.tools.0.labelNoLocation>Sharp Claw</PKC_Pinsir.tools.0.labelNoLocation>
+  <PKC_Pinsir.tools.1.label>Right Claw</PKC_Pinsir.tools.1.label>
+  <PKC_Pinsir.tools.1.labelNoLocation>Sharp Claw</PKC_Pinsir.tools.1.labelNoLocation>
+  <PKC_Pinsir.tools.2.label>Elemental Strike</PKC_Pinsir.tools.2.label>
+  <PKC_Tauros.label>Tauros</PKC_Tauros.label>
+  <PKC_Tauros.description>[Normal-type | National Pokédex #128] Tauros (Base Stat Total 490). Camp specialty: farming.</PKC_Tauros.description>
+  <PKC_Tauros.tools.0.label>Left Claw</PKC_Tauros.tools.0.label>
+  <PKC_Tauros.tools.0.labelNoLocation>Sharp Claw</PKC_Tauros.tools.0.labelNoLocation>
+  <PKC_Tauros.tools.1.label>Right Claw</PKC_Tauros.tools.1.label>
+  <PKC_Tauros.tools.1.labelNoLocation>Sharp Claw</PKC_Tauros.tools.1.labelNoLocation>
+  <PKC_Tauros.tools.2.label>Elemental Strike</PKC_Tauros.tools.2.label>
+  <PKC_Magikarp.label>Magikarp</PKC_Magikarp.label>
+  <PKC_Magikarp.description>[Water-type | National Pokédex #129] Magikarp (Base Stat Total 200). Camp specialty: water suppression and firefighting.</PKC_Magikarp.description>
+  <PKC_Magikarp.tools.0.label>Left Claw</PKC_Magikarp.tools.0.label>
+  <PKC_Magikarp.tools.0.labelNoLocation>Sharp Claw</PKC_Magikarp.tools.0.labelNoLocation>
+  <PKC_Magikarp.tools.1.label>Right Claw</PKC_Magikarp.tools.1.label>
+  <PKC_Magikarp.tools.1.labelNoLocation>Sharp Claw</PKC_Magikarp.tools.1.labelNoLocation>
+  <PKC_Magikarp.tools.2.label>Elemental Strike</PKC_Magikarp.tools.2.label>
+  <PKC_Gyarados.label>Gyarados</PKC_Gyarados.label>
+  <PKC_Gyarados.description>[Water/Flying-type | National Pokédex #130] Gyarados (Base Stat Total 540). Camp specialty: water suppression and firefighting.</PKC_Gyarados.description>
+  <PKC_Gyarados.tools.0.label>Left Claw</PKC_Gyarados.tools.0.label>
+  <PKC_Gyarados.tools.0.labelNoLocation>Sharp Claw</PKC_Gyarados.tools.0.labelNoLocation>
+  <PKC_Gyarados.tools.1.label>Right Claw</PKC_Gyarados.tools.1.label>
+  <PKC_Gyarados.tools.1.labelNoLocation>Sharp Claw</PKC_Gyarados.tools.1.labelNoLocation>
+  <PKC_Gyarados.tools.2.label>Elemental Strike</PKC_Gyarados.tools.2.label>
+  <PKC_Lapras.label>Lapras</PKC_Lapras.label>
+  <PKC_Lapras.description>[Water/Ice-type | National Pokédex #131] Lapras (Base Stat Total 535). Camp specialty: water suppression, firefighting, and cold storage.</PKC_Lapras.description>
+  <PKC_Lapras.tools.0.label>Left Claw</PKC_Lapras.tools.0.label>
+  <PKC_Lapras.tools.0.labelNoLocation>Sharp Claw</PKC_Lapras.tools.0.labelNoLocation>
+  <PKC_Lapras.tools.1.label>Right Claw</PKC_Lapras.tools.1.label>
+  <PKC_Lapras.tools.1.labelNoLocation>Sharp Claw</PKC_Lapras.tools.1.labelNoLocation>
+  <PKC_Lapras.tools.2.label>Elemental Strike</PKC_Lapras.tools.2.label>
+  <PKC_Ditto.label>Ditto</PKC_Ditto.label>
+  <PKC_Ditto.description>[Normal-type | National Pokédex #132] Ditto (Base Stat Total 288). Camp specialty: crafting.</PKC_Ditto.description>
+  <PKC_Ditto.tools.0.label>Left Claw</PKC_Ditto.tools.0.label>
+  <PKC_Ditto.tools.0.labelNoLocation>Sharp Claw</PKC_Ditto.tools.0.labelNoLocation>
+  <PKC_Ditto.tools.1.label>Right Claw</PKC_Ditto.tools.1.label>
+  <PKC_Ditto.tools.1.labelNoLocation>Sharp Claw</PKC_Ditto.tools.1.labelNoLocation>
+  <PKC_Ditto.tools.2.label>Elemental Strike</PKC_Ditto.tools.2.label>
+  <PKC_Eevee.label>Eevee</PKC_Eevee.label>
+  <PKC_Eevee.description>[Normal-type | National Pokédex #133] Eevee (Base Stat Total 325). Camp specialty: medical care.</PKC_Eevee.description>
+  <PKC_Eevee.tools.0.label>Left Claw</PKC_Eevee.tools.0.label>
+  <PKC_Eevee.tools.0.labelNoLocation>Sharp Claw</PKC_Eevee.tools.0.labelNoLocation>
+  <PKC_Eevee.tools.1.label>Right Claw</PKC_Eevee.tools.1.label>
+  <PKC_Eevee.tools.1.labelNoLocation>Sharp Claw</PKC_Eevee.tools.1.labelNoLocation>
+  <PKC_Eevee.tools.2.label>Elemental Strike</PKC_Eevee.tools.2.label>
+  <PKC_Vaporeon.label>Vaporeon</PKC_Vaporeon.label>
+  <PKC_Vaporeon.description>[Water-type | National Pokédex #134] Vaporeon (Base Stat Total 525). Camp specialty: medical care and water suppression.</PKC_Vaporeon.description>
+  <PKC_Vaporeon.tools.0.label>Left Claw</PKC_Vaporeon.tools.0.label>
+  <PKC_Vaporeon.tools.0.labelNoLocation>Sharp Claw</PKC_Vaporeon.tools.0.labelNoLocation>
+  <PKC_Vaporeon.tools.1.label>Right Claw</PKC_Vaporeon.tools.1.label>
+  <PKC_Vaporeon.tools.1.labelNoLocation>Sharp Claw</PKC_Vaporeon.tools.1.labelNoLocation>
+  <PKC_Vaporeon.tools.2.label>Elemental Strike</PKC_Vaporeon.tools.2.label>
+  <PKC_Jolteon.label>Jolteon</PKC_Jolteon.label>
+  <PKC_Jolteon.description>[Electric-type | National Pokédex #135] Jolteon (Base Stat Total 525). Camp specialty: power generation.</PKC_Jolteon.description>
+  <PKC_Jolteon.tools.0.label>Left Claw</PKC_Jolteon.tools.0.label>
+  <PKC_Jolteon.tools.0.labelNoLocation>Sharp Claw</PKC_Jolteon.tools.0.labelNoLocation>
+  <PKC_Jolteon.tools.1.label>Right Claw</PKC_Jolteon.tools.1.label>
+  <PKC_Jolteon.tools.1.labelNoLocation>Sharp Claw</PKC_Jolteon.tools.1.labelNoLocation>
+  <PKC_Jolteon.tools.2.label>Elemental Strike</PKC_Jolteon.tools.2.label>
+  <PKC_Flareon.label>Flareon</PKC_Flareon.label>
+  <PKC_Flareon.description>[Fire-type | National Pokédex #136] Flareon (Base Stat Total 525). Camp specialty: indoor heating.</PKC_Flareon.description>
+  <PKC_Flareon.tools.0.label>Left Claw</PKC_Flareon.tools.0.label>
+  <PKC_Flareon.tools.0.labelNoLocation>Sharp Claw</PKC_Flareon.tools.0.labelNoLocation>
+  <PKC_Flareon.tools.1.label>Right Claw</PKC_Flareon.tools.1.label>
+  <PKC_Flareon.tools.1.labelNoLocation>Sharp Claw</PKC_Flareon.tools.1.labelNoLocation>
+  <PKC_Flareon.tools.2.label>Elemental Strike</PKC_Flareon.tools.2.label>
+  <PKC_Porygon.label>Porygon</PKC_Porygon.label>
+  <PKC_Porygon.description>[Normal-type | National Pokédex #137] Porygon (Base Stat Total 395). Camp specialty: research.</PKC_Porygon.description>
+  <PKC_Porygon.tools.0.label>Left Claw</PKC_Porygon.tools.0.label>
+  <PKC_Porygon.tools.0.labelNoLocation>Sharp Claw</PKC_Porygon.tools.0.labelNoLocation>
+  <PKC_Porygon.tools.1.label>Right Claw</PKC_Porygon.tools.1.label>
+  <PKC_Porygon.tools.1.labelNoLocation>Sharp Claw</PKC_Porygon.tools.1.labelNoLocation>
+  <PKC_Porygon.tools.2.label>Elemental Strike</PKC_Porygon.tools.2.label>
+  <PKC_Omanyte.label>Omanyte</PKC_Omanyte.label>
+  <PKC_Omanyte.description>[Rock/Water-type | National Pokédex #138] Omanyte (Base Stat Total 355). Camp specialty: water suppression and firefighting.</PKC_Omanyte.description>
+  <PKC_Omanyte.tools.0.label>Left Claw</PKC_Omanyte.tools.0.label>
+  <PKC_Omanyte.tools.0.labelNoLocation>Sharp Claw</PKC_Omanyte.tools.0.labelNoLocation>
+  <PKC_Omanyte.tools.1.label>Right Claw</PKC_Omanyte.tools.1.label>
+  <PKC_Omanyte.tools.1.labelNoLocation>Sharp Claw</PKC_Omanyte.tools.1.labelNoLocation>
+  <PKC_Omanyte.tools.2.label>Elemental Strike</PKC_Omanyte.tools.2.label>
+  <PKC_Omastar.label>Omastar</PKC_Omastar.label>
+  <PKC_Omastar.description>[Rock/Water-type | National Pokédex #139] Omastar (Base Stat Total 495). Camp specialty: water suppression and firefighting.</PKC_Omastar.description>
+  <PKC_Omastar.tools.0.label>Left Claw</PKC_Omastar.tools.0.label>
+  <PKC_Omastar.tools.0.labelNoLocation>Sharp Claw</PKC_Omastar.tools.0.labelNoLocation>
+  <PKC_Omastar.tools.1.label>Right Claw</PKC_Omastar.tools.1.label>
+  <PKC_Omastar.tools.1.labelNoLocation>Sharp Claw</PKC_Omastar.tools.1.labelNoLocation>
+  <PKC_Omastar.tools.2.label>Elemental Strike</PKC_Omastar.tools.2.label>
+  <PKC_Kabuto.label>Kabuto</PKC_Kabuto.label>
+  <PKC_Kabuto.description>[Rock/Water-type | National Pokédex #140] Kabuto (Base Stat Total 355). Camp specialty: water suppression and firefighting.</PKC_Kabuto.description>
+  <PKC_Kabuto.tools.0.label>Left Claw</PKC_Kabuto.tools.0.label>
+  <PKC_Kabuto.tools.0.labelNoLocation>Sharp Claw</PKC_Kabuto.tools.0.labelNoLocation>
+  <PKC_Kabuto.tools.1.label>Right Claw</PKC_Kabuto.tools.1.label>
+  <PKC_Kabuto.tools.1.labelNoLocation>Sharp Claw</PKC_Kabuto.tools.1.labelNoLocation>
+  <PKC_Kabuto.tools.2.label>Elemental Strike</PKC_Kabuto.tools.2.label>
+  <PKC_Kabutops.label>Kabutops</PKC_Kabutops.label>
+  <PKC_Kabutops.description>[Rock/Water-type | National Pokédex #141] Kabutops (Base Stat Total 495). Camp specialty: water suppression and firefighting.</PKC_Kabutops.description>
+  <PKC_Kabutops.tools.0.label>Left Claw</PKC_Kabutops.tools.0.label>
+  <PKC_Kabutops.tools.0.labelNoLocation>Sharp Claw</PKC_Kabutops.tools.0.labelNoLocation>
+  <PKC_Kabutops.tools.1.label>Right Claw</PKC_Kabutops.tools.1.label>
+  <PKC_Kabutops.tools.1.labelNoLocation>Sharp Claw</PKC_Kabutops.tools.1.labelNoLocation>
+  <PKC_Kabutops.tools.2.label>Elemental Strike</PKC_Kabutops.tools.2.label>
+  <PKC_Aerodactyl.label>Aerodactyl</PKC_Aerodactyl.label>
+  <PKC_Aerodactyl.description>[Rock/Flying-type | National Pokédex #142] Aerodactyl (Base Stat Total 515). Camp specialty: heavy guard.</PKC_Aerodactyl.description>
+  <PKC_Aerodactyl.tools.0.label>Left Claw</PKC_Aerodactyl.tools.0.label>
+  <PKC_Aerodactyl.tools.0.labelNoLocation>Sharp Claw</PKC_Aerodactyl.tools.0.labelNoLocation>
+  <PKC_Aerodactyl.tools.1.label>Right Claw</PKC_Aerodactyl.tools.1.label>
+  <PKC_Aerodactyl.tools.1.labelNoLocation>Sharp Claw</PKC_Aerodactyl.tools.1.labelNoLocation>
+  <PKC_Aerodactyl.tools.2.label>Elemental Strike</PKC_Aerodactyl.tools.2.label>
+  <PKC_Snorlax.label>Snorlax</PKC_Snorlax.label>
+  <PKC_Snorlax.description>[Normal-type | National Pokédex #143] Snorlax (Base Stat Total 540). Camp specialty: hauling and companionship.</PKC_Snorlax.description>
+  <PKC_Snorlax.tools.0.label>Left Claw</PKC_Snorlax.tools.0.label>
+  <PKC_Snorlax.tools.0.labelNoLocation>Sharp Claw</PKC_Snorlax.tools.0.labelNoLocation>
+  <PKC_Snorlax.tools.1.label>Right Claw</PKC_Snorlax.tools.1.label>
+  <PKC_Snorlax.tools.1.labelNoLocation>Sharp Claw</PKC_Snorlax.tools.1.labelNoLocation>
+  <PKC_Snorlax.tools.2.label>Elemental Strike</PKC_Snorlax.tools.2.label>
+  <PKC_Articuno.label>Articuno</PKC_Articuno.label>
+  <PKC_Articuno.description>[传说宝可梦】【冰/Flying-type | National Pokédex #144] Articuno (Base Stat Total 580). Camp specialty: cold storage.</PKC_Articuno.description>
+  <PKC_Articuno.tools.0.label>Left Claw</PKC_Articuno.tools.0.label>
+  <PKC_Articuno.tools.0.labelNoLocation>Sharp Claw</PKC_Articuno.tools.0.labelNoLocation>
+  <PKC_Articuno.tools.1.label>Right Claw</PKC_Articuno.tools.1.label>
+  <PKC_Articuno.tools.1.labelNoLocation>Sharp Claw</PKC_Articuno.tools.1.labelNoLocation>
+  <PKC_Articuno.tools.2.label>Elemental Strike</PKC_Articuno.tools.2.label>
+  <PKC_Zapdos.label>Zapdos</PKC_Zapdos.label>
+  <PKC_Zapdos.description>[传说宝可梦】【电/Flying-type | National Pokédex #145] Zapdos (Base Stat Total 580). Camp specialty: power generation.</PKC_Zapdos.description>
+  <PKC_Zapdos.tools.0.label>Left Claw</PKC_Zapdos.tools.0.label>
+  <PKC_Zapdos.tools.0.labelNoLocation>Sharp Claw</PKC_Zapdos.tools.0.labelNoLocation>
+  <PKC_Zapdos.tools.1.label>Right Claw</PKC_Zapdos.tools.1.label>
+  <PKC_Zapdos.tools.1.labelNoLocation>Sharp Claw</PKC_Zapdos.tools.1.labelNoLocation>
+  <PKC_Zapdos.tools.2.label>Elemental Strike</PKC_Zapdos.tools.2.label>
+  <PKC_Moltres.label>Moltres</PKC_Moltres.label>
+  <PKC_Moltres.description>[传说宝可梦】【火/Flying-type | National Pokédex #146] Moltres (Base Stat Total 580). Camp specialty: indoor heating.</PKC_Moltres.description>
+  <PKC_Moltres.tools.0.label>Left Claw</PKC_Moltres.tools.0.label>
+  <PKC_Moltres.tools.0.labelNoLocation>Sharp Claw</PKC_Moltres.tools.0.labelNoLocation>
+  <PKC_Moltres.tools.1.label>Right Claw</PKC_Moltres.tools.1.label>
+  <PKC_Moltres.tools.1.labelNoLocation>Sharp Claw</PKC_Moltres.tools.1.labelNoLocation>
+  <PKC_Moltres.tools.2.label>Elemental Strike</PKC_Moltres.tools.2.label>
+  <PKC_Dratini.label>Dratini</PKC_Dratini.label>
+  <PKC_Dratini.description>[Dragon-type | National Pokédex #147] Dratini (Base Stat Total 300). Camp specialty: fishing.</PKC_Dratini.description>
+  <PKC_Dratini.tools.0.label>Left Claw</PKC_Dratini.tools.0.label>
+  <PKC_Dratini.tools.0.labelNoLocation>Sharp Claw</PKC_Dratini.tools.0.labelNoLocation>
+  <PKC_Dratini.tools.1.label>Right Claw</PKC_Dratini.tools.1.label>
+  <PKC_Dratini.tools.1.labelNoLocation>Sharp Claw</PKC_Dratini.tools.1.labelNoLocation>
+  <PKC_Dratini.tools.2.label>Elemental Strike</PKC_Dratini.tools.2.label>
+  <PKC_Dragonair.label>Dragonair</PKC_Dragonair.label>
+  <PKC_Dragonair.description>[Dragon-type | National Pokédex #148] Dragonair (Base Stat Total 420). Camp specialty: fishing.</PKC_Dragonair.description>
+  <PKC_Dragonair.tools.0.label>Left Claw</PKC_Dragonair.tools.0.label>
+  <PKC_Dragonair.tools.0.labelNoLocation>Sharp Claw</PKC_Dragonair.tools.0.labelNoLocation>
+  <PKC_Dragonair.tools.1.label>Right Claw</PKC_Dragonair.tools.1.label>
+  <PKC_Dragonair.tools.1.labelNoLocation>Sharp Claw</PKC_Dragonair.tools.1.labelNoLocation>
+  <PKC_Dragonair.tools.2.label>Elemental Strike</PKC_Dragonair.tools.2.label>
+  <PKC_Dragonite.label>Dragonite</PKC_Dragonite.label>
+  <PKC_Dragonite.description>[Dragon/Flying-type | National Pokédex #149] Dragonite (Base Stat Total 600). Camp specialty: fishing.</PKC_Dragonite.description>
+  <PKC_Dragonite.tools.0.label>Left Claw</PKC_Dragonite.tools.0.label>
+  <PKC_Dragonite.tools.0.labelNoLocation>Sharp Claw</PKC_Dragonite.tools.0.labelNoLocation>
+  <PKC_Dragonite.tools.1.label>Right Claw</PKC_Dragonite.tools.1.label>
+  <PKC_Dragonite.tools.1.labelNoLocation>Sharp Claw</PKC_Dragonite.tools.1.labelNoLocation>
+  <PKC_Dragonite.tools.2.label>Elemental Strike</PKC_Dragonite.tools.2.label>
+  <PKC_Mewtwo.label>Mewtwo</PKC_Mewtwo.label>
+  <PKC_Mewtwo.description>[传说宝可梦】【超能力-type | National Pokédex #150] Mewtwo (Base Stat Total 680). Camp specialty: research.</PKC_Mewtwo.description>
+  <PKC_Mewtwo.tools.0.label>Left Claw</PKC_Mewtwo.tools.0.label>
+  <PKC_Mewtwo.tools.0.labelNoLocation>Sharp Claw</PKC_Mewtwo.tools.0.labelNoLocation>
+  <PKC_Mewtwo.tools.1.label>Right Claw</PKC_Mewtwo.tools.1.label>
+  <PKC_Mewtwo.tools.1.labelNoLocation>Sharp Claw</PKC_Mewtwo.tools.1.labelNoLocation>
+  <PKC_Mewtwo.tools.2.label>Elemental Strike</PKC_Mewtwo.tools.2.label>
+  <PKC_Mew.label>Mew</PKC_Mew.label>
+  <PKC_Mew.description>[幻之宝可梦】【超能力-type | National Pokédex #151] Mew (Base Stat Total 600). Camp specialty: medical care and research.</PKC_Mew.description>
+  <PKC_Mew.tools.0.label>Left Claw</PKC_Mew.tools.0.label>
+  <PKC_Mew.tools.0.labelNoLocation>Sharp Claw</PKC_Mew.tools.0.labelNoLocation>
+  <PKC_Mew.tools.1.label>Right Claw</PKC_Mew.tools.1.label>
+  <PKC_Mew.tools.1.labelNoLocation>Sharp Claw</PKC_Mew.tools.1.labelNoLocation>
+  <PKC_Mew.tools.2.label>Elemental Strike</PKC_Mew.tools.2.label>
+  <PKC_Chikorita.label>Chikorita</PKC_Chikorita.label>
+  <PKC_Chikorita.description>[Grass-type | National Pokédex #152] Chikorita (Base Stat Total 318). Camp specialty: farming catalyst.</PKC_Chikorita.description>
+  <PKC_Chikorita.tools.0.label>Left Claw</PKC_Chikorita.tools.0.label>
+  <PKC_Chikorita.tools.0.labelNoLocation>Sharp Claw</PKC_Chikorita.tools.0.labelNoLocation>
+  <PKC_Chikorita.tools.1.label>Right Claw</PKC_Chikorita.tools.1.label>
+  <PKC_Chikorita.tools.1.labelNoLocation>Sharp Claw</PKC_Chikorita.tools.1.labelNoLocation>
+  <PKC_Chikorita.tools.2.label>Elemental Strike</PKC_Chikorita.tools.2.label>
+  <PKC_Bayleef.label>Bayleef</PKC_Bayleef.label>
+  <PKC_Bayleef.description>[Grass-type | National Pokédex #153] Bayleef (Base Stat Total 405). Camp specialty: farming catalyst.</PKC_Bayleef.description>
+  <PKC_Bayleef.tools.0.label>Left Claw</PKC_Bayleef.tools.0.label>
+  <PKC_Bayleef.tools.0.labelNoLocation>Sharp Claw</PKC_Bayleef.tools.0.labelNoLocation>
+  <PKC_Bayleef.tools.1.label>Right Claw</PKC_Bayleef.tools.1.label>
+  <PKC_Bayleef.tools.1.labelNoLocation>Sharp Claw</PKC_Bayleef.tools.1.labelNoLocation>
+  <PKC_Bayleef.tools.2.label>Elemental Strike</PKC_Bayleef.tools.2.label>
+  <PKC_Meganium.label>Meganium</PKC_Meganium.label>
+  <PKC_Meganium.description>[Grass-type | National Pokédex #154] Meganium (Base Stat Total 525). Camp specialty: farming catalyst.</PKC_Meganium.description>
+  <PKC_Meganium.tools.0.label>Left Claw</PKC_Meganium.tools.0.label>
+  <PKC_Meganium.tools.0.labelNoLocation>Sharp Claw</PKC_Meganium.tools.0.labelNoLocation>
+  <PKC_Meganium.tools.1.label>Right Claw</PKC_Meganium.tools.1.label>
+  <PKC_Meganium.tools.1.labelNoLocation>Sharp Claw</PKC_Meganium.tools.1.labelNoLocation>
+  <PKC_Meganium.tools.2.label>Elemental Strike</PKC_Meganium.tools.2.label>
+  <PKC_Cyndaquil.label>Cyndaquil</PKC_Cyndaquil.label>
+  <PKC_Cyndaquil.description>[Fire-type | National Pokédex #155] Cyndaquil (Base Stat Total 309). Camp specialty: indoor heating.</PKC_Cyndaquil.description>
+  <PKC_Cyndaquil.tools.0.label>Left Claw</PKC_Cyndaquil.tools.0.label>
+  <PKC_Cyndaquil.tools.0.labelNoLocation>Sharp Claw</PKC_Cyndaquil.tools.0.labelNoLocation>
+  <PKC_Cyndaquil.tools.1.label>Right Claw</PKC_Cyndaquil.tools.1.label>
+  <PKC_Cyndaquil.tools.1.labelNoLocation>Sharp Claw</PKC_Cyndaquil.tools.1.labelNoLocation>
+  <PKC_Cyndaquil.tools.2.label>Elemental Strike</PKC_Cyndaquil.tools.2.label>
+  <PKC_Quilava.label>Quilava</PKC_Quilava.label>
+  <PKC_Quilava.description>[Fire-type | National Pokédex #156] Quilava (Base Stat Total 405). Camp specialty: indoor heating.</PKC_Quilava.description>
+  <PKC_Quilava.tools.0.label>Left Claw</PKC_Quilava.tools.0.label>
+  <PKC_Quilava.tools.0.labelNoLocation>Sharp Claw</PKC_Quilava.tools.0.labelNoLocation>
+  <PKC_Quilava.tools.1.label>Right Claw</PKC_Quilava.tools.1.label>
+  <PKC_Quilava.tools.1.labelNoLocation>Sharp Claw</PKC_Quilava.tools.1.labelNoLocation>
+  <PKC_Quilava.tools.2.label>Elemental Strike</PKC_Quilava.tools.2.label>
+  <PKC_Typhlosion.label>Typhlosion</PKC_Typhlosion.label>
+  <PKC_Typhlosion.description>[Fire-type | National Pokédex #157] Typhlosion (Base Stat Total 534). Camp specialty: indoor heating.</PKC_Typhlosion.description>
+  <PKC_Typhlosion.tools.0.label>Left Claw</PKC_Typhlosion.tools.0.label>
+  <PKC_Typhlosion.tools.0.labelNoLocation>Sharp Claw</PKC_Typhlosion.tools.0.labelNoLocation>
+  <PKC_Typhlosion.tools.1.label>Right Claw</PKC_Typhlosion.tools.1.label>
+  <PKC_Typhlosion.tools.1.labelNoLocation>Sharp Claw</PKC_Typhlosion.tools.1.labelNoLocation>
+  <PKC_Typhlosion.tools.2.label>Elemental Strike</PKC_Typhlosion.tools.2.label>
+  <PKC_Totodile.label>Totodile</PKC_Totodile.label>
+  <PKC_Totodile.description>[Water-type | National Pokédex #158] Totodile (Base Stat Total 314). Camp specialty: water suppression and firefighting.</PKC_Totodile.description>
+  <PKC_Totodile.tools.0.label>Left Claw</PKC_Totodile.tools.0.label>
+  <PKC_Totodile.tools.0.labelNoLocation>Sharp Claw</PKC_Totodile.tools.0.labelNoLocation>
+  <PKC_Totodile.tools.1.label>Right Claw</PKC_Totodile.tools.1.label>
+  <PKC_Totodile.tools.1.labelNoLocation>Sharp Claw</PKC_Totodile.tools.1.labelNoLocation>
+  <PKC_Totodile.tools.2.label>Elemental Strike</PKC_Totodile.tools.2.label>
+  <PKC_Croconaw.label>Croconaw</PKC_Croconaw.label>
+  <PKC_Croconaw.description>[Water-type | National Pokédex #159] Croconaw (Base Stat Total 405). Camp specialty: water suppression and firefighting.</PKC_Croconaw.description>
+  <PKC_Croconaw.tools.0.label>Left Claw</PKC_Croconaw.tools.0.label>
+  <PKC_Croconaw.tools.0.labelNoLocation>Sharp Claw</PKC_Croconaw.tools.0.labelNoLocation>
+  <PKC_Croconaw.tools.1.label>Right Claw</PKC_Croconaw.tools.1.label>
+  <PKC_Croconaw.tools.1.labelNoLocation>Sharp Claw</PKC_Croconaw.tools.1.labelNoLocation>
+  <PKC_Croconaw.tools.2.label>Elemental Strike</PKC_Croconaw.tools.2.label>
+  <PKC_Feraligatr.label>Feraligatr</PKC_Feraligatr.label>
+  <PKC_Feraligatr.description>[Water-type | National Pokédex #160] Feraligatr (Base Stat Total 530). Camp specialty: water suppression and firefighting.</PKC_Feraligatr.description>
+  <PKC_Feraligatr.tools.0.label>Left Claw</PKC_Feraligatr.tools.0.label>
+  <PKC_Feraligatr.tools.0.labelNoLocation>Sharp Claw</PKC_Feraligatr.tools.0.labelNoLocation>
+  <PKC_Feraligatr.tools.1.label>Right Claw</PKC_Feraligatr.tools.1.label>
+  <PKC_Feraligatr.tools.1.labelNoLocation>Sharp Claw</PKC_Feraligatr.tools.1.labelNoLocation>
+  <PKC_Feraligatr.tools.2.label>Elemental Strike</PKC_Feraligatr.tools.2.label>
+  <PKC_Sentret.label>Sentret</PKC_Sentret.label>
+  <PKC_Sentret.description>[Normal-type | National Pokédex #161] Sentret (Base Stat Total 215). Camp specialty: medical care.</PKC_Sentret.description>
+  <PKC_Sentret.tools.0.label>Left Claw</PKC_Sentret.tools.0.label>
+  <PKC_Sentret.tools.0.labelNoLocation>Sharp Claw</PKC_Sentret.tools.0.labelNoLocation>
+  <PKC_Sentret.tools.1.label>Right Claw</PKC_Sentret.tools.1.label>
+  <PKC_Sentret.tools.1.labelNoLocation>Sharp Claw</PKC_Sentret.tools.1.labelNoLocation>
+  <PKC_Sentret.tools.2.label>Elemental Strike</PKC_Sentret.tools.2.label>
+  <PKC_Furret.label>Furret</PKC_Furret.label>
+  <PKC_Furret.description>[Normal-type | National Pokédex #162] Furret (Base Stat Total 415). Camp specialty: medical care.</PKC_Furret.description>
+  <PKC_Furret.tools.0.label>Left Claw</PKC_Furret.tools.0.label>
+  <PKC_Furret.tools.0.labelNoLocation>Sharp Claw</PKC_Furret.tools.0.labelNoLocation>
+  <PKC_Furret.tools.1.label>Right Claw</PKC_Furret.tools.1.label>
+  <PKC_Furret.tools.1.labelNoLocation>Sharp Claw</PKC_Furret.tools.1.labelNoLocation>
+  <PKC_Furret.tools.2.label>Elemental Strike</PKC_Furret.tools.2.label>
+  <PKC_Hoothoot.label>Hoothoot</PKC_Hoothoot.label>
+  <PKC_Hoothoot.description>[Normal/Flying-type | National Pokédex #163] Hoothoot (Base Stat Total 262). Camp specialty: fishing.</PKC_Hoothoot.description>
+  <PKC_Hoothoot.tools.0.label>Left Claw</PKC_Hoothoot.tools.0.label>
+  <PKC_Hoothoot.tools.0.labelNoLocation>Sharp Claw</PKC_Hoothoot.tools.0.labelNoLocation>
+  <PKC_Hoothoot.tools.1.label>Right Claw</PKC_Hoothoot.tools.1.label>
+  <PKC_Hoothoot.tools.1.labelNoLocation>Sharp Claw</PKC_Hoothoot.tools.1.labelNoLocation>
+  <PKC_Hoothoot.tools.2.label>Elemental Strike</PKC_Hoothoot.tools.2.label>
+  <PKC_Noctowl.label>Noctowl</PKC_Noctowl.label>
+  <PKC_Noctowl.description>[Normal/Flying-type | National Pokédex #164] Noctowl (Base Stat Total 452). Camp specialty: research.</PKC_Noctowl.description>
+  <PKC_Noctowl.tools.0.label>Left Claw</PKC_Noctowl.tools.0.label>
+  <PKC_Noctowl.tools.0.labelNoLocation>Sharp Claw</PKC_Noctowl.tools.0.labelNoLocation>
+  <PKC_Noctowl.tools.1.label>Right Claw</PKC_Noctowl.tools.1.label>
+  <PKC_Noctowl.tools.1.labelNoLocation>Sharp Claw</PKC_Noctowl.tools.1.labelNoLocation>
+  <PKC_Noctowl.tools.2.label>Elemental Strike</PKC_Noctowl.tools.2.label>
+  <PKC_Ledyba.label>Ledyba</PKC_Ledyba.label>
+  <PKC_Ledyba.description>[Bug/Flying-type | National Pokédex #165] Ledyba (Base Stat Total 265). Camp specialty: agile scouting.</PKC_Ledyba.description>
+  <PKC_Ledyba.tools.0.label>Left Claw</PKC_Ledyba.tools.0.label>
+  <PKC_Ledyba.tools.0.labelNoLocation>Sharp Claw</PKC_Ledyba.tools.0.labelNoLocation>
+  <PKC_Ledyba.tools.1.label>Right Claw</PKC_Ledyba.tools.1.label>
+  <PKC_Ledyba.tools.1.labelNoLocation>Sharp Claw</PKC_Ledyba.tools.1.labelNoLocation>
+  <PKC_Ledyba.tools.2.label>Elemental Strike</PKC_Ledyba.tools.2.label>
+  <PKC_Ledian.label>Ledian</PKC_Ledian.label>
+  <PKC_Ledian.description>[Bug/Flying-type | National Pokédex #166] Ledian (Base Stat Total 390). Camp specialty: agile scouting.</PKC_Ledian.description>
+  <PKC_Ledian.tools.0.label>Left Claw</PKC_Ledian.tools.0.label>
+  <PKC_Ledian.tools.0.labelNoLocation>Sharp Claw</PKC_Ledian.tools.0.labelNoLocation>
+  <PKC_Ledian.tools.1.label>Right Claw</PKC_Ledian.tools.1.label>
+  <PKC_Ledian.tools.1.labelNoLocation>Sharp Claw</PKC_Ledian.tools.1.labelNoLocation>
+  <PKC_Ledian.tools.2.label>Elemental Strike</PKC_Ledian.tools.2.label>
+  <PKC_Spinarak.label>Spinarak</PKC_Spinarak.label>
+  <PKC_Spinarak.description>[Bug/Poison-type | National Pokédex #167] Spinarak (Base Stat Total 250). Camp specialty: agile scouting.</PKC_Spinarak.description>
+  <PKC_Spinarak.tools.0.label>Left Claw</PKC_Spinarak.tools.0.label>
+  <PKC_Spinarak.tools.0.labelNoLocation>Sharp Claw</PKC_Spinarak.tools.0.labelNoLocation>
+  <PKC_Spinarak.tools.1.label>Right Claw</PKC_Spinarak.tools.1.label>
+  <PKC_Spinarak.tools.1.labelNoLocation>Sharp Claw</PKC_Spinarak.tools.1.labelNoLocation>
+  <PKC_Spinarak.tools.2.label>Elemental Strike</PKC_Spinarak.tools.2.label>
+  <PKC_Ariados.label>Ariados</PKC_Ariados.label>
+  <PKC_Ariados.description>[Bug/Poison-type | National Pokédex #168] Ariados (Base Stat Total 400). Camp specialty: agile scouting.</PKC_Ariados.description>
+  <PKC_Ariados.tools.0.label>Left Claw</PKC_Ariados.tools.0.label>
+  <PKC_Ariados.tools.0.labelNoLocation>Sharp Claw</PKC_Ariados.tools.0.labelNoLocation>
+  <PKC_Ariados.tools.1.label>Right Claw</PKC_Ariados.tools.1.label>
+  <PKC_Ariados.tools.1.labelNoLocation>Sharp Claw</PKC_Ariados.tools.1.labelNoLocation>
+  <PKC_Ariados.tools.2.label>Elemental Strike</PKC_Ariados.tools.2.label>
+  <PKC_Crobat.label>Crobat</PKC_Crobat.label>
+  <PKC_Crobat.description>[Poison/Flying-type | National Pokédex #169] Crobat (Base Stat Total 535). Camp specialty: agile scouting.</PKC_Crobat.description>
+  <PKC_Crobat.tools.0.label>Left Claw</PKC_Crobat.tools.0.label>
+  <PKC_Crobat.tools.0.labelNoLocation>Sharp Claw</PKC_Crobat.tools.0.labelNoLocation>
+  <PKC_Crobat.tools.1.label>Right Claw</PKC_Crobat.tools.1.label>
+  <PKC_Crobat.tools.1.labelNoLocation>Sharp Claw</PKC_Crobat.tools.1.labelNoLocation>
+  <PKC_Crobat.tools.2.label>Elemental Strike</PKC_Crobat.tools.2.label>
+  <PKC_Chinchou.label>Chinchou</PKC_Chinchou.label>
+  <PKC_Chinchou.description>[Water/Electric-type | National Pokédex #170] Chinchou (Base Stat Total 330). Camp specialty: water suppression, firefighting, and power generation.</PKC_Chinchou.description>
+  <PKC_Chinchou.tools.0.label>Left Claw</PKC_Chinchou.tools.0.label>
+  <PKC_Chinchou.tools.0.labelNoLocation>Sharp Claw</PKC_Chinchou.tools.0.labelNoLocation>
+  <PKC_Chinchou.tools.1.label>Right Claw</PKC_Chinchou.tools.1.label>
+  <PKC_Chinchou.tools.1.labelNoLocation>Sharp Claw</PKC_Chinchou.tools.1.labelNoLocation>
+  <PKC_Chinchou.tools.2.label>Elemental Strike</PKC_Chinchou.tools.2.label>
+  <PKC_Lanturn.label>Lanturn</PKC_Lanturn.label>
+  <PKC_Lanturn.description>[Water/Electric-type | National Pokédex #171] Lanturn (Base Stat Total 460). Camp specialty: water suppression, firefighting, and power generation.</PKC_Lanturn.description>
+  <PKC_Lanturn.tools.0.label>Left Claw</PKC_Lanturn.tools.0.label>
+  <PKC_Lanturn.tools.0.labelNoLocation>Sharp Claw</PKC_Lanturn.tools.0.labelNoLocation>
+  <PKC_Lanturn.tools.1.label>Right Claw</PKC_Lanturn.tools.1.label>
+  <PKC_Lanturn.tools.1.labelNoLocation>Sharp Claw</PKC_Lanturn.tools.1.labelNoLocation>
+  <PKC_Lanturn.tools.2.label>Elemental Strike</PKC_Lanturn.tools.2.label>
+  <PKC_Pichu.label>Pichu</PKC_Pichu.label>
+  <PKC_Pichu.description>[Electric-type | National Pokédex #172] Pichu (Base Stat Total 205). Camp specialty: power generation.</PKC_Pichu.description>
+  <PKC_Pichu.tools.0.label>Left Claw</PKC_Pichu.tools.0.label>
+  <PKC_Pichu.tools.0.labelNoLocation>Sharp Claw</PKC_Pichu.tools.0.labelNoLocation>
+  <PKC_Pichu.tools.1.label>Right Claw</PKC_Pichu.tools.1.label>
+  <PKC_Pichu.tools.1.labelNoLocation>Sharp Claw</PKC_Pichu.tools.1.labelNoLocation>
+  <PKC_Pichu.tools.2.label>Elemental Strike</PKC_Pichu.tools.2.label>
+  <PKC_Cleffa.label>Cleffa</PKC_Cleffa.label>
+  <PKC_Cleffa.description>[Fairy-type | National Pokédex #173] Cleffa (Base Stat Total 218). Camp specialty: camp defense.</PKC_Cleffa.description>
+  <PKC_Cleffa.tools.0.label>Left Claw</PKC_Cleffa.tools.0.label>
+  <PKC_Cleffa.tools.0.labelNoLocation>Sharp Claw</PKC_Cleffa.tools.0.labelNoLocation>
+  <PKC_Cleffa.tools.1.label>Right Claw</PKC_Cleffa.tools.1.label>
+  <PKC_Cleffa.tools.1.labelNoLocation>Sharp Claw</PKC_Cleffa.tools.1.labelNoLocation>
+  <PKC_Cleffa.tools.2.label>Elemental Strike</PKC_Cleffa.tools.2.label>
+  <PKC_Igglybuff.label>Igglybuff</PKC_Igglybuff.label>
+  <PKC_Igglybuff.description>[Normal/Fairy-type | National Pokédex #174] Igglybuff (Base Stat Total 210). Camp specialty: camp defense.</PKC_Igglybuff.description>
+  <PKC_Igglybuff.tools.0.label>Left Claw</PKC_Igglybuff.tools.0.label>
+  <PKC_Igglybuff.tools.0.labelNoLocation>Sharp Claw</PKC_Igglybuff.tools.0.labelNoLocation>
+  <PKC_Igglybuff.tools.1.label>Right Claw</PKC_Igglybuff.tools.1.label>
+  <PKC_Igglybuff.tools.1.labelNoLocation>Sharp Claw</PKC_Igglybuff.tools.1.labelNoLocation>
+  <PKC_Igglybuff.tools.2.label>Elemental Strike</PKC_Igglybuff.tools.2.label>
+  <PKC_Togepi.label>Togepi</PKC_Togepi.label>
+  <PKC_Togepi.description>[Fairy-type | National Pokédex #175] Togepi (Base Stat Total 245). Camp specialty: camp defense.</PKC_Togepi.description>
+  <PKC_Togepi.tools.0.label>Left Claw</PKC_Togepi.tools.0.label>
+  <PKC_Togepi.tools.0.labelNoLocation>Sharp Claw</PKC_Togepi.tools.0.labelNoLocation>
+  <PKC_Togepi.tools.1.label>Right Claw</PKC_Togepi.tools.1.label>
+  <PKC_Togepi.tools.1.labelNoLocation>Sharp Claw</PKC_Togepi.tools.1.labelNoLocation>
+  <PKC_Togepi.tools.2.label>Elemental Strike</PKC_Togepi.tools.2.label>
+  <PKC_Togetic.label>Togetic</PKC_Togetic.label>
+  <PKC_Togetic.description>[Fairy/Flying-type | National Pokédex #176] Togetic (Base Stat Total 405). Camp specialty: agile scouting.</PKC_Togetic.description>
+  <PKC_Togetic.tools.0.label>Left Claw</PKC_Togetic.tools.0.label>
+  <PKC_Togetic.tools.0.labelNoLocation>Sharp Claw</PKC_Togetic.tools.0.labelNoLocation>
+  <PKC_Togetic.tools.1.label>Right Claw</PKC_Togetic.tools.1.label>
+  <PKC_Togetic.tools.1.labelNoLocation>Sharp Claw</PKC_Togetic.tools.1.labelNoLocation>
+  <PKC_Togetic.tools.2.label>Elemental Strike</PKC_Togetic.tools.2.label>
+  <PKC_Natu.label>Natu</PKC_Natu.label>
+  <PKC_Natu.description>[Psychic/Flying-type | National Pokédex #177] Natu (Base Stat Total 320). Camp specialty: research.</PKC_Natu.description>
+  <PKC_Natu.tools.0.label>Left Claw</PKC_Natu.tools.0.label>
+  <PKC_Natu.tools.0.labelNoLocation>Sharp Claw</PKC_Natu.tools.0.labelNoLocation>
+  <PKC_Natu.tools.1.label>Right Claw</PKC_Natu.tools.1.label>
+  <PKC_Natu.tools.1.labelNoLocation>Sharp Claw</PKC_Natu.tools.1.labelNoLocation>
+  <PKC_Natu.tools.2.label>Elemental Strike</PKC_Natu.tools.2.label>
+  <PKC_Xatu.label>Xatu</PKC_Xatu.label>
+  <PKC_Xatu.description>[Psychic/Flying-type | National Pokédex #178] Xatu (Base Stat Total 470). Camp specialty: research.</PKC_Xatu.description>
+  <PKC_Xatu.tools.0.label>Left Claw</PKC_Xatu.tools.0.label>
+  <PKC_Xatu.tools.0.labelNoLocation>Sharp Claw</PKC_Xatu.tools.0.labelNoLocation>
+  <PKC_Xatu.tools.1.label>Right Claw</PKC_Xatu.tools.1.label>
+  <PKC_Xatu.tools.1.labelNoLocation>Sharp Claw</PKC_Xatu.tools.1.labelNoLocation>
+  <PKC_Xatu.tools.2.label>Elemental Strike</PKC_Xatu.tools.2.label>
+  <PKC_Mareep.label>Mareep</PKC_Mareep.label>
+  <PKC_Mareep.description>[Electric-type | National Pokédex #179] Mareep (Base Stat Total 280). Camp specialty: power generation.</PKC_Mareep.description>
+  <PKC_Mareep.tools.0.label>Left Claw</PKC_Mareep.tools.0.label>
+  <PKC_Mareep.tools.0.labelNoLocation>Sharp Claw</PKC_Mareep.tools.0.labelNoLocation>
+  <PKC_Mareep.tools.1.label>Right Claw</PKC_Mareep.tools.1.label>
+  <PKC_Mareep.tools.1.labelNoLocation>Sharp Claw</PKC_Mareep.tools.1.labelNoLocation>
+  <PKC_Mareep.tools.2.label>Elemental Strike</PKC_Mareep.tools.2.label>
+  <PKC_Flaaffy.label>Flaaffy</PKC_Flaaffy.label>
+  <PKC_Flaaffy.description>[Electric-type | National Pokédex #180] Flaaffy (Base Stat Total 365). Camp specialty: power generation.</PKC_Flaaffy.description>
+  <PKC_Flaaffy.tools.0.label>Left Claw</PKC_Flaaffy.tools.0.label>
+  <PKC_Flaaffy.tools.0.labelNoLocation>Sharp Claw</PKC_Flaaffy.tools.0.labelNoLocation>
+  <PKC_Flaaffy.tools.1.label>Right Claw</PKC_Flaaffy.tools.1.label>
+  <PKC_Flaaffy.tools.1.labelNoLocation>Sharp Claw</PKC_Flaaffy.tools.1.labelNoLocation>
+  <PKC_Flaaffy.tools.2.label>Elemental Strike</PKC_Flaaffy.tools.2.label>
+  <PKC_Ampharos.label>Ampharos</PKC_Ampharos.label>
+  <PKC_Ampharos.description>[Electric-type | National Pokédex #181] Ampharos (Base Stat Total 510). Camp specialty: power generation.</PKC_Ampharos.description>
+  <PKC_Ampharos.tools.0.label>Left Claw</PKC_Ampharos.tools.0.label>
+  <PKC_Ampharos.tools.0.labelNoLocation>Sharp Claw</PKC_Ampharos.tools.0.labelNoLocation>
+  <PKC_Ampharos.tools.1.label>Right Claw</PKC_Ampharos.tools.1.label>
+  <PKC_Ampharos.tools.1.labelNoLocation>Sharp Claw</PKC_Ampharos.tools.1.labelNoLocation>
+  <PKC_Ampharos.tools.2.label>Elemental Strike</PKC_Ampharos.tools.2.label>
+  <PKC_Bellossom.label>Bellossom</PKC_Bellossom.label>
+  <PKC_Bellossom.description>[Grass-type | National Pokédex #182] Bellossom (Base Stat Total 490). Camp specialty: farming catalyst.</PKC_Bellossom.description>
+  <PKC_Bellossom.tools.0.label>Left Claw</PKC_Bellossom.tools.0.label>
+  <PKC_Bellossom.tools.0.labelNoLocation>Sharp Claw</PKC_Bellossom.tools.0.labelNoLocation>
+  <PKC_Bellossom.tools.1.label>Right Claw</PKC_Bellossom.tools.1.label>
+  <PKC_Bellossom.tools.1.labelNoLocation>Sharp Claw</PKC_Bellossom.tools.1.labelNoLocation>
+  <PKC_Bellossom.tools.2.label>Elemental Strike</PKC_Bellossom.tools.2.label>
+  <PKC_Marill.label>Marill</PKC_Marill.label>
+  <PKC_Marill.description>[Water/Fairy-type | National Pokédex #183] Marill (Base Stat Total 250). Camp specialty: water suppression and firefighting.</PKC_Marill.description>
+  <PKC_Marill.tools.0.label>Left Claw</PKC_Marill.tools.0.label>
+  <PKC_Marill.tools.0.labelNoLocation>Sharp Claw</PKC_Marill.tools.0.labelNoLocation>
+  <PKC_Marill.tools.1.label>Right Claw</PKC_Marill.tools.1.label>
+  <PKC_Marill.tools.1.labelNoLocation>Sharp Claw</PKC_Marill.tools.1.labelNoLocation>
+  <PKC_Marill.tools.2.label>Elemental Strike</PKC_Marill.tools.2.label>
+  <PKC_Azumarill.label>Azumarill</PKC_Azumarill.label>
+  <PKC_Azumarill.description>[Water/Fairy-type | National Pokédex #184] Azumarill (Base Stat Total 420). Camp specialty: water suppression and firefighting.</PKC_Azumarill.description>
+  <PKC_Azumarill.tools.0.label>Left Claw</PKC_Azumarill.tools.0.label>
+  <PKC_Azumarill.tools.0.labelNoLocation>Sharp Claw</PKC_Azumarill.tools.0.labelNoLocation>
+  <PKC_Azumarill.tools.1.label>Right Claw</PKC_Azumarill.tools.1.label>
+  <PKC_Azumarill.tools.1.labelNoLocation>Sharp Claw</PKC_Azumarill.tools.1.labelNoLocation>
+  <PKC_Azumarill.tools.2.label>Elemental Strike</PKC_Azumarill.tools.2.label>
+  <PKC_Sudowoodo.label>Sudowoodo</PKC_Sudowoodo.label>
+  <PKC_Sudowoodo.description>[Rock-type | National Pokédex #185] Sudowoodo (Base Stat Total 410). Camp specialty: heavy guard.</PKC_Sudowoodo.description>
+  <PKC_Sudowoodo.tools.0.label>Left Claw</PKC_Sudowoodo.tools.0.label>
+  <PKC_Sudowoodo.tools.0.labelNoLocation>Sharp Claw</PKC_Sudowoodo.tools.0.labelNoLocation>
+  <PKC_Sudowoodo.tools.1.label>Right Claw</PKC_Sudowoodo.tools.1.label>
+  <PKC_Sudowoodo.tools.1.labelNoLocation>Sharp Claw</PKC_Sudowoodo.tools.1.labelNoLocation>
+  <PKC_Sudowoodo.tools.2.label>Elemental Strike</PKC_Sudowoodo.tools.2.label>
+  <PKC_Politoed.label>Politoed</PKC_Politoed.label>
+  <PKC_Politoed.description>[Water-type | National Pokédex #186] Politoed (Base Stat Total 500). Camp specialty: water suppression and firefighting.</PKC_Politoed.description>
+  <PKC_Politoed.tools.0.label>Left Claw</PKC_Politoed.tools.0.label>
+  <PKC_Politoed.tools.0.labelNoLocation>Sharp Claw</PKC_Politoed.tools.0.labelNoLocation>
+  <PKC_Politoed.tools.1.label>Right Claw</PKC_Politoed.tools.1.label>
+  <PKC_Politoed.tools.1.labelNoLocation>Sharp Claw</PKC_Politoed.tools.1.labelNoLocation>
+  <PKC_Politoed.tools.2.label>Elemental Strike</PKC_Politoed.tools.2.label>
+  <PKC_Hoppip.label>Hoppip</PKC_Hoppip.label>
+  <PKC_Hoppip.description>[Grass/Flying-type | National Pokédex #187] Hoppip (Base Stat Total 250). Camp specialty: farming catalyst.</PKC_Hoppip.description>
+  <PKC_Hoppip.tools.0.label>Left Claw</PKC_Hoppip.tools.0.label>
+  <PKC_Hoppip.tools.0.labelNoLocation>Sharp Claw</PKC_Hoppip.tools.0.labelNoLocation>
+  <PKC_Hoppip.tools.1.label>Right Claw</PKC_Hoppip.tools.1.label>
+  <PKC_Hoppip.tools.1.labelNoLocation>Sharp Claw</PKC_Hoppip.tools.1.labelNoLocation>
+  <PKC_Hoppip.tools.2.label>Elemental Strike</PKC_Hoppip.tools.2.label>
+  <PKC_Skiploom.label>Skiploom</PKC_Skiploom.label>
+  <PKC_Skiploom.description>[Grass/Flying-type | National Pokédex #188] Skiploom (Base Stat Total 340). Camp specialty: farming catalyst.</PKC_Skiploom.description>
+  <PKC_Skiploom.tools.0.label>Left Claw</PKC_Skiploom.tools.0.label>
+  <PKC_Skiploom.tools.0.labelNoLocation>Sharp Claw</PKC_Skiploom.tools.0.labelNoLocation>
+  <PKC_Skiploom.tools.1.label>Right Claw</PKC_Skiploom.tools.1.label>
+  <PKC_Skiploom.tools.1.labelNoLocation>Sharp Claw</PKC_Skiploom.tools.1.labelNoLocation>
+  <PKC_Skiploom.tools.2.label>Elemental Strike</PKC_Skiploom.tools.2.label>
+  <PKC_Jumpluff.label>Jumpluff</PKC_Jumpluff.label>
+  <PKC_Jumpluff.description>[Grass/Flying-type | National Pokédex #189] Jumpluff (Base Stat Total 460). Camp specialty: farming catalyst.</PKC_Jumpluff.description>
+  <PKC_Jumpluff.tools.0.label>Left Claw</PKC_Jumpluff.tools.0.label>
+  <PKC_Jumpluff.tools.0.labelNoLocation>Sharp Claw</PKC_Jumpluff.tools.0.labelNoLocation>
+  <PKC_Jumpluff.tools.1.label>Right Claw</PKC_Jumpluff.tools.1.label>
+  <PKC_Jumpluff.tools.1.labelNoLocation>Sharp Claw</PKC_Jumpluff.tools.1.labelNoLocation>
+  <PKC_Jumpluff.tools.2.label>Elemental Strike</PKC_Jumpluff.tools.2.label>
+  <PKC_Aipom.label>Aipom</PKC_Aipom.label>
+  <PKC_Aipom.description>[Normal-type | National Pokédex #190] Aipom (Base Stat Total 360). Camp specialty: crafting.</PKC_Aipom.description>
+  <PKC_Aipom.tools.0.label>Left Claw</PKC_Aipom.tools.0.label>
+  <PKC_Aipom.tools.0.labelNoLocation>Sharp Claw</PKC_Aipom.tools.0.labelNoLocation>
+  <PKC_Aipom.tools.1.label>Right Claw</PKC_Aipom.tools.1.label>
+  <PKC_Aipom.tools.1.labelNoLocation>Sharp Claw</PKC_Aipom.tools.1.labelNoLocation>
+  <PKC_Aipom.tools.2.label>Elemental Strike</PKC_Aipom.tools.2.label>
+  <PKC_Sunkern.label>Sunkern</PKC_Sunkern.label>
+  <PKC_Sunkern.description>[Grass-type | National Pokédex #191] Sunkern (Base Stat Total 180). Camp specialty: farming catalyst.</PKC_Sunkern.description>
+  <PKC_Sunkern.tools.0.label>Left Claw</PKC_Sunkern.tools.0.label>
+  <PKC_Sunkern.tools.0.labelNoLocation>Sharp Claw</PKC_Sunkern.tools.0.labelNoLocation>
+  <PKC_Sunkern.tools.1.label>Right Claw</PKC_Sunkern.tools.1.label>
+  <PKC_Sunkern.tools.1.labelNoLocation>Sharp Claw</PKC_Sunkern.tools.1.labelNoLocation>
+  <PKC_Sunkern.tools.2.label>Elemental Strike</PKC_Sunkern.tools.2.label>
+  <PKC_Sunflora.label>Sunflora</PKC_Sunflora.label>
+  <PKC_Sunflora.description>[Grass-type | National Pokédex #192] Sunflora (Base Stat Total 425). Camp specialty: farming catalyst.</PKC_Sunflora.description>
+  <PKC_Sunflora.tools.0.label>Left Claw</PKC_Sunflora.tools.0.label>
+  <PKC_Sunflora.tools.0.labelNoLocation>Sharp Claw</PKC_Sunflora.tools.0.labelNoLocation>
+  <PKC_Sunflora.tools.1.label>Right Claw</PKC_Sunflora.tools.1.label>
+  <PKC_Sunflora.tools.1.labelNoLocation>Sharp Claw</PKC_Sunflora.tools.1.labelNoLocation>
+  <PKC_Sunflora.tools.2.label>Elemental Strike</PKC_Sunflora.tools.2.label>
+  <PKC_Yanma.label>Yanma</PKC_Yanma.label>
+  <PKC_Yanma.description>[Bug/Flying-type | National Pokédex #193] Yanma (Base Stat Total 390). Camp specialty: agile scouting.</PKC_Yanma.description>
+  <PKC_Yanma.tools.0.label>Left Claw</PKC_Yanma.tools.0.label>
+  <PKC_Yanma.tools.0.labelNoLocation>Sharp Claw</PKC_Yanma.tools.0.labelNoLocation>
+  <PKC_Yanma.tools.1.label>Right Claw</PKC_Yanma.tools.1.label>
+  <PKC_Yanma.tools.1.labelNoLocation>Sharp Claw</PKC_Yanma.tools.1.labelNoLocation>
+  <PKC_Yanma.tools.2.label>Elemental Strike</PKC_Yanma.tools.2.label>
+  <PKC_Wooper.label>Wooper</PKC_Wooper.label>
+  <PKC_Wooper.description>[Water/Ground-type | National Pokédex #194] Wooper (Base Stat Total 210). Camp specialty: water suppression and firefighting.</PKC_Wooper.description>
+  <PKC_Wooper.tools.0.label>Left Claw</PKC_Wooper.tools.0.label>
+  <PKC_Wooper.tools.0.labelNoLocation>Sharp Claw</PKC_Wooper.tools.0.labelNoLocation>
+  <PKC_Wooper.tools.1.label>Right Claw</PKC_Wooper.tools.1.label>
+  <PKC_Wooper.tools.1.labelNoLocation>Sharp Claw</PKC_Wooper.tools.1.labelNoLocation>
+  <PKC_Wooper.tools.2.label>Elemental Strike</PKC_Wooper.tools.2.label>
+  <PKC_Quagsire.label>Quagsire</PKC_Quagsire.label>
+  <PKC_Quagsire.description>[Water/Ground-type | National Pokédex #195] Quagsire (Base Stat Total 430). Camp specialty: water suppression and firefighting.</PKC_Quagsire.description>
+  <PKC_Quagsire.tools.0.label>Left Claw</PKC_Quagsire.tools.0.label>
+  <PKC_Quagsire.tools.0.labelNoLocation>Sharp Claw</PKC_Quagsire.tools.0.labelNoLocation>
+  <PKC_Quagsire.tools.1.label>Right Claw</PKC_Quagsire.tools.1.label>
+  <PKC_Quagsire.tools.1.labelNoLocation>Sharp Claw</PKC_Quagsire.tools.1.labelNoLocation>
+  <PKC_Quagsire.tools.2.label>Elemental Strike</PKC_Quagsire.tools.2.label>
+  <PKC_Espeon.label>Espeon</PKC_Espeon.label>
+  <PKC_Espeon.description>[Psychic-type | National Pokédex #196] Espeon (Base Stat Total 525). Camp specialty: research.</PKC_Espeon.description>
+  <PKC_Espeon.tools.0.label>Left Claw</PKC_Espeon.tools.0.label>
+  <PKC_Espeon.tools.0.labelNoLocation>Sharp Claw</PKC_Espeon.tools.0.labelNoLocation>
+  <PKC_Espeon.tools.1.label>Right Claw</PKC_Espeon.tools.1.label>
+  <PKC_Espeon.tools.1.labelNoLocation>Sharp Claw</PKC_Espeon.tools.1.labelNoLocation>
+  <PKC_Espeon.tools.2.label>Elemental Strike</PKC_Espeon.tools.2.label>
+  <PKC_Umbreon.label>Umbreon</PKC_Umbreon.label>
+  <PKC_Umbreon.description>[Dark-type | National Pokédex #197] Umbreon (Base Stat Total 525). Camp specialty: medical care.</PKC_Umbreon.description>
+  <PKC_Umbreon.tools.0.label>Left Claw</PKC_Umbreon.tools.0.label>
+  <PKC_Umbreon.tools.0.labelNoLocation>Sharp Claw</PKC_Umbreon.tools.0.labelNoLocation>
+  <PKC_Umbreon.tools.1.label>Right Claw</PKC_Umbreon.tools.1.label>
+  <PKC_Umbreon.tools.1.labelNoLocation>Sharp Claw</PKC_Umbreon.tools.1.labelNoLocation>
+  <PKC_Umbreon.tools.2.label>Elemental Strike</PKC_Umbreon.tools.2.label>
+  <PKC_Murkrow.label>Murkrow</PKC_Murkrow.label>
+  <PKC_Murkrow.description>[Dark/Flying-type | National Pokédex #198] Murkrow (Base Stat Total 405). Camp specialty: farming.</PKC_Murkrow.description>
+  <PKC_Murkrow.tools.0.label>Left Claw</PKC_Murkrow.tools.0.label>
+  <PKC_Murkrow.tools.0.labelNoLocation>Sharp Claw</PKC_Murkrow.tools.0.labelNoLocation>
+  <PKC_Murkrow.tools.1.label>Right Claw</PKC_Murkrow.tools.1.label>
+  <PKC_Murkrow.tools.1.labelNoLocation>Sharp Claw</PKC_Murkrow.tools.1.labelNoLocation>
+  <PKC_Murkrow.tools.2.label>Elemental Strike</PKC_Murkrow.tools.2.label>
+  <PKC_Slowking.label>Slowking</PKC_Slowking.label>
+  <PKC_Slowking.description>[Water/Psychic-type | National Pokédex #199] Slowking (Base Stat Total 490). Camp specialty: water suppression and firefighting.</PKC_Slowking.description>
+  <PKC_Slowking.tools.0.label>Left Claw</PKC_Slowking.tools.0.label>
+  <PKC_Slowking.tools.0.labelNoLocation>Sharp Claw</PKC_Slowking.tools.0.labelNoLocation>
+  <PKC_Slowking.tools.1.label>Right Claw</PKC_Slowking.tools.1.label>
+  <PKC_Slowking.tools.1.labelNoLocation>Sharp Claw</PKC_Slowking.tools.1.labelNoLocation>
+  <PKC_Slowking.tools.2.label>Elemental Strike</PKC_Slowking.tools.2.label>
+  <PKC_Misdreavus.label>Misdreavus</PKC_Misdreavus.label>
+  <PKC_Misdreavus.description>[Ghost-type | National Pokédex #200] Misdreavus (Base Stat Total 435). Camp specialty: research.</PKC_Misdreavus.description>
+  <PKC_Misdreavus.tools.0.label>Left Claw</PKC_Misdreavus.tools.0.label>
+  <PKC_Misdreavus.tools.0.labelNoLocation>Sharp Claw</PKC_Misdreavus.tools.0.labelNoLocation>
+  <PKC_Misdreavus.tools.1.label>Right Claw</PKC_Misdreavus.tools.1.label>
+  <PKC_Misdreavus.tools.1.labelNoLocation>Sharp Claw</PKC_Misdreavus.tools.1.labelNoLocation>
+  <PKC_Misdreavus.tools.2.label>Elemental Strike</PKC_Misdreavus.tools.2.label>
+  <PKC_Unown.label>Unown</PKC_Unown.label>
+  <PKC_Unown.description>[Psychic-type | National Pokédex #201] Unown (Base Stat Total 336). Camp specialty: research.</PKC_Unown.description>
+  <PKC_Unown.tools.0.label>Left Claw</PKC_Unown.tools.0.label>
+  <PKC_Unown.tools.0.labelNoLocation>Sharp Claw</PKC_Unown.tools.0.labelNoLocation>
+  <PKC_Unown.tools.1.label>Right Claw</PKC_Unown.tools.1.label>
+  <PKC_Unown.tools.1.labelNoLocation>Sharp Claw</PKC_Unown.tools.1.labelNoLocation>
+  <PKC_Unown.tools.2.label>Elemental Strike</PKC_Unown.tools.2.label>
+  <PKC_Wobbuffet.label>Wobbuffet</PKC_Wobbuffet.label>
+  <PKC_Wobbuffet.description>[Psychic-type | National Pokédex #202] Wobbuffet (Base Stat Total 405). Camp specialty: research.</PKC_Wobbuffet.description>
+  <PKC_Wobbuffet.tools.0.label>Left Claw</PKC_Wobbuffet.tools.0.label>
+  <PKC_Wobbuffet.tools.0.labelNoLocation>Sharp Claw</PKC_Wobbuffet.tools.0.labelNoLocation>
+  <PKC_Wobbuffet.tools.1.label>Right Claw</PKC_Wobbuffet.tools.1.label>
+  <PKC_Wobbuffet.tools.1.labelNoLocation>Sharp Claw</PKC_Wobbuffet.tools.1.labelNoLocation>
+  <PKC_Wobbuffet.tools.2.label>Elemental Strike</PKC_Wobbuffet.tools.2.label>
+  <PKC_Girafarig.label>Girafarig</PKC_Girafarig.label>
+  <PKC_Girafarig.description>[Normal/Psychic-type | National Pokédex #203] Girafarig (Base Stat Total 455). Camp specialty: research.</PKC_Girafarig.description>
+  <PKC_Girafarig.tools.0.label>Left Claw</PKC_Girafarig.tools.0.label>
+  <PKC_Girafarig.tools.0.labelNoLocation>Sharp Claw</PKC_Girafarig.tools.0.labelNoLocation>
+  <PKC_Girafarig.tools.1.label>Right Claw</PKC_Girafarig.tools.1.label>
+  <PKC_Girafarig.tools.1.labelNoLocation>Sharp Claw</PKC_Girafarig.tools.1.labelNoLocation>
+  <PKC_Girafarig.tools.2.label>Elemental Strike</PKC_Girafarig.tools.2.label>
+  <PKC_Pineco.label>Pineco</PKC_Pineco.label>
+  <PKC_Pineco.description>[Bug-type | National Pokédex #204] Pineco (Base Stat Total 290). Camp specialty: agile scouting.</PKC_Pineco.description>
+  <PKC_Pineco.tools.0.label>Left Claw</PKC_Pineco.tools.0.label>
+  <PKC_Pineco.tools.0.labelNoLocation>Sharp Claw</PKC_Pineco.tools.0.labelNoLocation>
+  <PKC_Pineco.tools.1.label>Right Claw</PKC_Pineco.tools.1.label>
+  <PKC_Pineco.tools.1.labelNoLocation>Sharp Claw</PKC_Pineco.tools.1.labelNoLocation>
+  <PKC_Pineco.tools.2.label>Elemental Strike</PKC_Pineco.tools.2.label>
+  <PKC_Forretress.label>Forretress</PKC_Forretress.label>
+  <PKC_Forretress.description>[Bug/Steel-type | National Pokédex #205] Forretress (Base Stat Total 465). Camp specialty: heavy guard.</PKC_Forretress.description>
+  <PKC_Forretress.tools.0.label>Left Claw</PKC_Forretress.tools.0.label>
+  <PKC_Forretress.tools.0.labelNoLocation>Sharp Claw</PKC_Forretress.tools.0.labelNoLocation>
+  <PKC_Forretress.tools.1.label>Right Claw</PKC_Forretress.tools.1.label>
+  <PKC_Forretress.tools.1.labelNoLocation>Sharp Claw</PKC_Forretress.tools.1.labelNoLocation>
+  <PKC_Forretress.tools.2.label>Elemental Strike</PKC_Forretress.tools.2.label>
+  <PKC_Dunsparce.label>Dunsparce</PKC_Dunsparce.label>
+  <PKC_Dunsparce.description>[Normal-type | National Pokédex #206] Dunsparce (Base Stat Total 415). Camp specialty: farming.</PKC_Dunsparce.description>
+  <PKC_Dunsparce.tools.0.label>Left Claw</PKC_Dunsparce.tools.0.label>
+  <PKC_Dunsparce.tools.0.labelNoLocation>Sharp Claw</PKC_Dunsparce.tools.0.labelNoLocation>
+  <PKC_Dunsparce.tools.1.label>Right Claw</PKC_Dunsparce.tools.1.label>
+  <PKC_Dunsparce.tools.1.labelNoLocation>Sharp Claw</PKC_Dunsparce.tools.1.labelNoLocation>
+  <PKC_Dunsparce.tools.2.label>Elemental Strike</PKC_Dunsparce.tools.2.label>
+  <PKC_Gligar.label>Gligar</PKC_Gligar.label>
+  <PKC_Gligar.description>[Ground/Flying-type | National Pokédex #207] Gligar (Base Stat Total 430). Camp specialty: heavy guard.</PKC_Gligar.description>
+  <PKC_Gligar.tools.0.label>Left Claw</PKC_Gligar.tools.0.label>
+  <PKC_Gligar.tools.0.labelNoLocation>Sharp Claw</PKC_Gligar.tools.0.labelNoLocation>
+  <PKC_Gligar.tools.1.label>Right Claw</PKC_Gligar.tools.1.label>
+  <PKC_Gligar.tools.1.labelNoLocation>Sharp Claw</PKC_Gligar.tools.1.labelNoLocation>
+  <PKC_Gligar.tools.2.label>Elemental Strike</PKC_Gligar.tools.2.label>
+  <PKC_Steelix.label>Steelix</PKC_Steelix.label>
+  <PKC_Steelix.description>[Steel/Ground-type | National Pokédex #208] Steelix (Base Stat Total 510). Camp specialty: heavy guard.</PKC_Steelix.description>
+  <PKC_Steelix.tools.0.label>Left Claw</PKC_Steelix.tools.0.label>
+  <PKC_Steelix.tools.0.labelNoLocation>Sharp Claw</PKC_Steelix.tools.0.labelNoLocation>
+  <PKC_Steelix.tools.1.label>Right Claw</PKC_Steelix.tools.1.label>
+  <PKC_Steelix.tools.1.labelNoLocation>Sharp Claw</PKC_Steelix.tools.1.labelNoLocation>
+  <PKC_Steelix.tools.2.label>Elemental Strike</PKC_Steelix.tools.2.label>
+  <PKC_Snubbull.label>Snubbull</PKC_Snubbull.label>
+  <PKC_Snubbull.description>[Fairy-type | National Pokédex #209] Snubbull (Base Stat Total 300). Camp specialty: camp defense.</PKC_Snubbull.description>
+  <PKC_Snubbull.tools.0.label>Left Claw</PKC_Snubbull.tools.0.label>
+  <PKC_Snubbull.tools.0.labelNoLocation>Sharp Claw</PKC_Snubbull.tools.0.labelNoLocation>
+  <PKC_Snubbull.tools.1.label>Right Claw</PKC_Snubbull.tools.1.label>
+  <PKC_Snubbull.tools.1.labelNoLocation>Sharp Claw</PKC_Snubbull.tools.1.labelNoLocation>
+  <PKC_Snubbull.tools.2.label>Elemental Strike</PKC_Snubbull.tools.2.label>
+  <PKC_Granbull.label>Granbull</PKC_Granbull.label>
+  <PKC_Granbull.description>[Fairy-type | National Pokédex #210] Granbull (Base Stat Total 450). Camp specialty: camp defense.</PKC_Granbull.description>
+  <PKC_Granbull.tools.0.label>Left Claw</PKC_Granbull.tools.0.label>
+  <PKC_Granbull.tools.0.labelNoLocation>Sharp Claw</PKC_Granbull.tools.0.labelNoLocation>
+  <PKC_Granbull.tools.1.label>Right Claw</PKC_Granbull.tools.1.label>
+  <PKC_Granbull.tools.1.labelNoLocation>Sharp Claw</PKC_Granbull.tools.1.labelNoLocation>
+  <PKC_Granbull.tools.2.label>Elemental Strike</PKC_Granbull.tools.2.label>
+  <PKC_Qwilfish.label>Qwilfish</PKC_Qwilfish.label>
+  <PKC_Qwilfish.description>[Water/Poison-type | National Pokédex #211] Qwilfish (Base Stat Total 440). Camp specialty: water suppression and firefighting.</PKC_Qwilfish.description>
+  <PKC_Qwilfish.tools.0.label>Left Claw</PKC_Qwilfish.tools.0.label>
+  <PKC_Qwilfish.tools.0.labelNoLocation>Sharp Claw</PKC_Qwilfish.tools.0.labelNoLocation>
+  <PKC_Qwilfish.tools.1.label>Right Claw</PKC_Qwilfish.tools.1.label>
+  <PKC_Qwilfish.tools.1.labelNoLocation>Sharp Claw</PKC_Qwilfish.tools.1.labelNoLocation>
+  <PKC_Qwilfish.tools.2.label>Elemental Strike</PKC_Qwilfish.tools.2.label>
+  <PKC_Scizor.label>Scizor</PKC_Scizor.label>
+  <PKC_Scizor.description>[Bug/Steel-type | National Pokédex #212] Scizor (Base Stat Total 500). Camp specialty: heavy guard.</PKC_Scizor.description>
+  <PKC_Scizor.tools.0.label>Left Claw</PKC_Scizor.tools.0.label>
+  <PKC_Scizor.tools.0.labelNoLocation>Sharp Claw</PKC_Scizor.tools.0.labelNoLocation>
+  <PKC_Scizor.tools.1.label>Right Claw</PKC_Scizor.tools.1.label>
+  <PKC_Scizor.tools.1.labelNoLocation>Sharp Claw</PKC_Scizor.tools.1.labelNoLocation>
+  <PKC_Scizor.tools.2.label>Elemental Strike</PKC_Scizor.tools.2.label>
+  <PKC_Shuckle.label>Shuckle</PKC_Shuckle.label>
+  <PKC_Shuckle.description>[Bug/Rock-type | National Pokédex #213] Shuckle (Base Stat Total 505). Camp specialty: heavy guard.</PKC_Shuckle.description>
+  <PKC_Shuckle.tools.0.label>Left Claw</PKC_Shuckle.tools.0.label>
+  <PKC_Shuckle.tools.0.labelNoLocation>Sharp Claw</PKC_Shuckle.tools.0.labelNoLocation>
+  <PKC_Shuckle.tools.1.label>Right Claw</PKC_Shuckle.tools.1.label>
+  <PKC_Shuckle.tools.1.labelNoLocation>Sharp Claw</PKC_Shuckle.tools.1.labelNoLocation>
+  <PKC_Shuckle.tools.2.label>Elemental Strike</PKC_Shuckle.tools.2.label>
+  <PKC_Heracross.label>Heracross</PKC_Heracross.label>
+  <PKC_Heracross.description>[Bug/Fighting-type | National Pokédex #214] Heracross (Base Stat Total 500). Camp specialty: agile scouting.</PKC_Heracross.description>
+  <PKC_Heracross.tools.0.label>Left Claw</PKC_Heracross.tools.0.label>
+  <PKC_Heracross.tools.0.labelNoLocation>Sharp Claw</PKC_Heracross.tools.0.labelNoLocation>
+  <PKC_Heracross.tools.1.label>Right Claw</PKC_Heracross.tools.1.label>
+  <PKC_Heracross.tools.1.labelNoLocation>Sharp Claw</PKC_Heracross.tools.1.labelNoLocation>
+  <PKC_Heracross.tools.2.label>Elemental Strike</PKC_Heracross.tools.2.label>
+  <PKC_Sneasel.label>Sneasel</PKC_Sneasel.label>
+  <PKC_Sneasel.description>[Dark/Ice-type | National Pokédex #215] Sneasel (Base Stat Total 430). Camp specialty: cold storage.</PKC_Sneasel.description>
+  <PKC_Sneasel.tools.0.label>Left Claw</PKC_Sneasel.tools.0.label>
+  <PKC_Sneasel.tools.0.labelNoLocation>Sharp Claw</PKC_Sneasel.tools.0.labelNoLocation>
+  <PKC_Sneasel.tools.1.label>Right Claw</PKC_Sneasel.tools.1.label>
+  <PKC_Sneasel.tools.1.labelNoLocation>Sharp Claw</PKC_Sneasel.tools.1.labelNoLocation>
+  <PKC_Sneasel.tools.2.label>Elemental Strike</PKC_Sneasel.tools.2.label>
+  <PKC_Teddiursa.label>Teddiursa</PKC_Teddiursa.label>
+  <PKC_Teddiursa.description>[Normal-type | National Pokédex #216] Teddiursa (Base Stat Total 330). Camp specialty: medical care.</PKC_Teddiursa.description>
+  <PKC_Teddiursa.tools.0.label>Left Claw</PKC_Teddiursa.tools.0.label>
+  <PKC_Teddiursa.tools.0.labelNoLocation>Sharp Claw</PKC_Teddiursa.tools.0.labelNoLocation>
+  <PKC_Teddiursa.tools.1.label>Right Claw</PKC_Teddiursa.tools.1.label>
+  <PKC_Teddiursa.tools.1.labelNoLocation>Sharp Claw</PKC_Teddiursa.tools.1.labelNoLocation>
+  <PKC_Teddiursa.tools.2.label>Elemental Strike</PKC_Teddiursa.tools.2.label>
+  <PKC_Ursaring.label>Ursaring</PKC_Ursaring.label>
+  <PKC_Ursaring.description>[Normal-type | National Pokédex #217] Ursaring (Base Stat Total 500). Camp specialty: crafting.</PKC_Ursaring.description>
+  <PKC_Ursaring.tools.0.label>Left Claw</PKC_Ursaring.tools.0.label>
+  <PKC_Ursaring.tools.0.labelNoLocation>Sharp Claw</PKC_Ursaring.tools.0.labelNoLocation>
+  <PKC_Ursaring.tools.1.label>Right Claw</PKC_Ursaring.tools.1.label>
+  <PKC_Ursaring.tools.1.labelNoLocation>Sharp Claw</PKC_Ursaring.tools.1.labelNoLocation>
+  <PKC_Ursaring.tools.2.label>Elemental Strike</PKC_Ursaring.tools.2.label>
+  <PKC_Slugma.label>Slugma</PKC_Slugma.label>
+  <PKC_Slugma.description>[Fire-type | National Pokédex #218] Slugma (Base Stat Total 250). Camp specialty: indoor heating.</PKC_Slugma.description>
+  <PKC_Slugma.tools.0.label>Left Claw</PKC_Slugma.tools.0.label>
+  <PKC_Slugma.tools.0.labelNoLocation>Sharp Claw</PKC_Slugma.tools.0.labelNoLocation>
+  <PKC_Slugma.tools.1.label>Right Claw</PKC_Slugma.tools.1.label>
+  <PKC_Slugma.tools.1.labelNoLocation>Sharp Claw</PKC_Slugma.tools.1.labelNoLocation>
+  <PKC_Slugma.tools.2.label>Elemental Strike</PKC_Slugma.tools.2.label>
+  <PKC_Magcargo.label>Magcargo</PKC_Magcargo.label>
+  <PKC_Magcargo.description>[Fire/Rock-type | National Pokédex #219] Magcargo (Base Stat Total 430). Camp specialty: lava refining and indoor heating.</PKC_Magcargo.description>
+  <PKC_Magcargo.tools.0.label>Left Claw</PKC_Magcargo.tools.0.label>
+  <PKC_Magcargo.tools.0.labelNoLocation>Sharp Claw</PKC_Magcargo.tools.0.labelNoLocation>
+  <PKC_Magcargo.tools.1.label>Right Claw</PKC_Magcargo.tools.1.label>
+  <PKC_Magcargo.tools.1.labelNoLocation>Sharp Claw</PKC_Magcargo.tools.1.labelNoLocation>
+  <PKC_Magcargo.tools.2.label>Elemental Strike</PKC_Magcargo.tools.2.label>
+  <PKC_Swinub.label>Swinub</PKC_Swinub.label>
+  <PKC_Swinub.description>[Ice/Ground-type | National Pokédex #220] Swinub (Base Stat Total 250). Camp specialty: cold storage.</PKC_Swinub.description>
+  <PKC_Swinub.tools.0.label>Left Claw</PKC_Swinub.tools.0.label>
+  <PKC_Swinub.tools.0.labelNoLocation>Sharp Claw</PKC_Swinub.tools.0.labelNoLocation>
+  <PKC_Swinub.tools.1.label>Right Claw</PKC_Swinub.tools.1.label>
+  <PKC_Swinub.tools.1.labelNoLocation>Sharp Claw</PKC_Swinub.tools.1.labelNoLocation>
+  <PKC_Swinub.tools.2.label>Elemental Strike</PKC_Swinub.tools.2.label>
+  <PKC_Piloswine.label>Piloswine</PKC_Piloswine.label>
+  <PKC_Piloswine.description>[Ice/Ground-type | National Pokédex #221] Piloswine (Base Stat Total 450). Camp specialty: cold storage.</PKC_Piloswine.description>
+  <PKC_Piloswine.tools.0.label>Left Claw</PKC_Piloswine.tools.0.label>
+  <PKC_Piloswine.tools.0.labelNoLocation>Sharp Claw</PKC_Piloswine.tools.0.labelNoLocation>
+  <PKC_Piloswine.tools.1.label>Right Claw</PKC_Piloswine.tools.1.label>
+  <PKC_Piloswine.tools.1.labelNoLocation>Sharp Claw</PKC_Piloswine.tools.1.labelNoLocation>
+  <PKC_Piloswine.tools.2.label>Elemental Strike</PKC_Piloswine.tools.2.label>
+  <PKC_Corsola.label>Corsola</PKC_Corsola.label>
+  <PKC_Corsola.description>[Water/Rock-type | National Pokédex #222] Corsola (Base Stat Total 410). Camp specialty: water suppression and firefighting.</PKC_Corsola.description>
+  <PKC_Corsola.tools.0.label>Left Claw</PKC_Corsola.tools.0.label>
+  <PKC_Corsola.tools.0.labelNoLocation>Sharp Claw</PKC_Corsola.tools.0.labelNoLocation>
+  <PKC_Corsola.tools.1.label>Right Claw</PKC_Corsola.tools.1.label>
+  <PKC_Corsola.tools.1.labelNoLocation>Sharp Claw</PKC_Corsola.tools.1.labelNoLocation>
+  <PKC_Corsola.tools.2.label>Elemental Strike</PKC_Corsola.tools.2.label>
+  <PKC_Remoraid.label>Remoraid</PKC_Remoraid.label>
+  <PKC_Remoraid.description>[Water-type | National Pokédex #223] Remoraid (Base Stat Total 300). Camp specialty: water suppression and firefighting.</PKC_Remoraid.description>
+  <PKC_Remoraid.tools.0.label>Left Claw</PKC_Remoraid.tools.0.label>
+  <PKC_Remoraid.tools.0.labelNoLocation>Sharp Claw</PKC_Remoraid.tools.0.labelNoLocation>
+  <PKC_Remoraid.tools.1.label>Right Claw</PKC_Remoraid.tools.1.label>
+  <PKC_Remoraid.tools.1.labelNoLocation>Sharp Claw</PKC_Remoraid.tools.1.labelNoLocation>
+  <PKC_Remoraid.tools.2.label>Elemental Strike</PKC_Remoraid.tools.2.label>
+  <PKC_Octillery.label>Octillery</PKC_Octillery.label>
+  <PKC_Octillery.description>[Water-type | National Pokédex #224] Octillery (Base Stat Total 480). Camp specialty: water suppression and firefighting.</PKC_Octillery.description>
+  <PKC_Octillery.tools.0.label>Left Claw</PKC_Octillery.tools.0.label>
+  <PKC_Octillery.tools.0.labelNoLocation>Sharp Claw</PKC_Octillery.tools.0.labelNoLocation>
+  <PKC_Octillery.tools.1.label>Right Claw</PKC_Octillery.tools.1.label>
+  <PKC_Octillery.tools.1.labelNoLocation>Sharp Claw</PKC_Octillery.tools.1.labelNoLocation>
+  <PKC_Octillery.tools.2.label>Elemental Strike</PKC_Octillery.tools.2.label>
+  <PKC_Delibird.label>Delibird</PKC_Delibird.label>
+  <PKC_Delibird.description>[Ice/Flying-type | National Pokédex #225] Delibird (Base Stat Total 330). Camp specialty: firefighting and cold storage.</PKC_Delibird.description>
+  <PKC_Delibird.tools.0.label>Left Claw</PKC_Delibird.tools.0.label>
+  <PKC_Delibird.tools.0.labelNoLocation>Sharp Claw</PKC_Delibird.tools.0.labelNoLocation>
+  <PKC_Delibird.tools.1.label>Right Claw</PKC_Delibird.tools.1.label>
+  <PKC_Delibird.tools.1.labelNoLocation>Sharp Claw</PKC_Delibird.tools.1.labelNoLocation>
+  <PKC_Delibird.tools.2.label>Elemental Strike</PKC_Delibird.tools.2.label>
+  <PKC_Mantine.label>Mantine</PKC_Mantine.label>
+  <PKC_Mantine.description>[Water/Flying-type | National Pokédex #226] Mantine (Base Stat Total 485). Camp specialty: water suppression and firefighting.</PKC_Mantine.description>
+  <PKC_Mantine.tools.0.label>Left Claw</PKC_Mantine.tools.0.label>
+  <PKC_Mantine.tools.0.labelNoLocation>Sharp Claw</PKC_Mantine.tools.0.labelNoLocation>
+  <PKC_Mantine.tools.1.label>Right Claw</PKC_Mantine.tools.1.label>
+  <PKC_Mantine.tools.1.labelNoLocation>Sharp Claw</PKC_Mantine.tools.1.labelNoLocation>
+  <PKC_Mantine.tools.2.label>Elemental Strike</PKC_Mantine.tools.2.label>
+  <PKC_Skarmory.label>Skarmory</PKC_Skarmory.label>
+  <PKC_Skarmory.description>[Steel/Flying-type | National Pokédex #227] Skarmory (Base Stat Total 465). Camp specialty: heavy guard.</PKC_Skarmory.description>
+  <PKC_Skarmory.tools.0.label>Left Claw</PKC_Skarmory.tools.0.label>
+  <PKC_Skarmory.tools.0.labelNoLocation>Sharp Claw</PKC_Skarmory.tools.0.labelNoLocation>
+  <PKC_Skarmory.tools.1.label>Right Claw</PKC_Skarmory.tools.1.label>
+  <PKC_Skarmory.tools.1.labelNoLocation>Sharp Claw</PKC_Skarmory.tools.1.labelNoLocation>
+  <PKC_Skarmory.tools.2.label>Elemental Strike</PKC_Skarmory.tools.2.label>
+  <PKC_Houndour.label>Houndour</PKC_Houndour.label>
+  <PKC_Houndour.description>[Dark/Fire-type | National Pokédex #228] Houndour (Base Stat Total 330). Camp specialty: indoor heating.</PKC_Houndour.description>
+  <PKC_Houndour.tools.0.label>Left Claw</PKC_Houndour.tools.0.label>
+  <PKC_Houndour.tools.0.labelNoLocation>Sharp Claw</PKC_Houndour.tools.0.labelNoLocation>
+  <PKC_Houndour.tools.1.label>Right Claw</PKC_Houndour.tools.1.label>
+  <PKC_Houndour.tools.1.labelNoLocation>Sharp Claw</PKC_Houndour.tools.1.labelNoLocation>
+  <PKC_Houndour.tools.2.label>Elemental Strike</PKC_Houndour.tools.2.label>
+  <PKC_Houndoom.label>Houndoom</PKC_Houndoom.label>
+  <PKC_Houndoom.description>[Dark/Fire-type | National Pokédex #229] Houndoom (Base Stat Total 500). Camp specialty: indoor heating.</PKC_Houndoom.description>
+  <PKC_Houndoom.tools.0.label>Left Claw</PKC_Houndoom.tools.0.label>
+  <PKC_Houndoom.tools.0.labelNoLocation>Sharp Claw</PKC_Houndoom.tools.0.labelNoLocation>
+  <PKC_Houndoom.tools.1.label>Right Claw</PKC_Houndoom.tools.1.label>
+  <PKC_Houndoom.tools.1.labelNoLocation>Sharp Claw</PKC_Houndoom.tools.1.labelNoLocation>
+  <PKC_Houndoom.tools.2.label>Elemental Strike</PKC_Houndoom.tools.2.label>
+  <PKC_Kingdra.label>Kingdra</PKC_Kingdra.label>
+  <PKC_Kingdra.description>[Water/Dragon-type | National Pokédex #230] Kingdra (Base Stat Total 540). Camp specialty: water suppression and firefighting.</PKC_Kingdra.description>
+  <PKC_Kingdra.tools.0.label>Left Claw</PKC_Kingdra.tools.0.label>
+  <PKC_Kingdra.tools.0.labelNoLocation>Sharp Claw</PKC_Kingdra.tools.0.labelNoLocation>
+  <PKC_Kingdra.tools.1.label>Right Claw</PKC_Kingdra.tools.1.label>
+  <PKC_Kingdra.tools.1.labelNoLocation>Sharp Claw</PKC_Kingdra.tools.1.labelNoLocation>
+  <PKC_Kingdra.tools.2.label>Elemental Strike</PKC_Kingdra.tools.2.label>
+  <PKC_Phanpy.label>Phanpy</PKC_Phanpy.label>
+  <PKC_Phanpy.description>[Ground-type | National Pokédex #231] Phanpy (Base Stat Total 330). Camp specialty: heavy guard.</PKC_Phanpy.description>
+  <PKC_Phanpy.tools.0.label>Left Claw</PKC_Phanpy.tools.0.label>
+  <PKC_Phanpy.tools.0.labelNoLocation>Sharp Claw</PKC_Phanpy.tools.0.labelNoLocation>
+  <PKC_Phanpy.tools.1.label>Right Claw</PKC_Phanpy.tools.1.label>
+  <PKC_Phanpy.tools.1.labelNoLocation>Sharp Claw</PKC_Phanpy.tools.1.labelNoLocation>
+  <PKC_Phanpy.tools.2.label>Elemental Strike</PKC_Phanpy.tools.2.label>
+  <PKC_Donphan.label>Donphan</PKC_Donphan.label>
+  <PKC_Donphan.description>[Ground-type | National Pokédex #232] Donphan (Base Stat Total 500). Camp specialty: heavy guard.</PKC_Donphan.description>
+  <PKC_Donphan.tools.0.label>Left Claw</PKC_Donphan.tools.0.label>
+  <PKC_Donphan.tools.0.labelNoLocation>Sharp Claw</PKC_Donphan.tools.0.labelNoLocation>
+  <PKC_Donphan.tools.1.label>Right Claw</PKC_Donphan.tools.1.label>
+  <PKC_Donphan.tools.1.labelNoLocation>Sharp Claw</PKC_Donphan.tools.1.labelNoLocation>
+  <PKC_Donphan.tools.2.label>Elemental Strike</PKC_Donphan.tools.2.label>
+  <PKC_PorygonTwo.label>Porygon2</PKC_PorygonTwo.label>
+  <PKC_PorygonTwo.description>[Normal-type | National Pokédex #233] Porygon2 (Base Stat Total 515). Camp specialty: research.</PKC_PorygonTwo.description>
+  <PKC_PorygonTwo.tools.0.label>Left Claw</PKC_PorygonTwo.tools.0.label>
+  <PKC_PorygonTwo.tools.0.labelNoLocation>Sharp Claw</PKC_PorygonTwo.tools.0.labelNoLocation>
+  <PKC_PorygonTwo.tools.1.label>Right Claw</PKC_PorygonTwo.tools.1.label>
+  <PKC_PorygonTwo.tools.1.labelNoLocation>Sharp Claw</PKC_PorygonTwo.tools.1.labelNoLocation>
+  <PKC_PorygonTwo.tools.2.label>Elemental Strike</PKC_PorygonTwo.tools.2.label>
+  <PKC_Stantler.label>Stantler</PKC_Stantler.label>
+  <PKC_Stantler.description>[Normal-type | National Pokédex #234] Stantler (Base Stat Total 465). Camp specialty: farming.</PKC_Stantler.description>
+  <PKC_Stantler.tools.0.label>Left Claw</PKC_Stantler.tools.0.label>
+  <PKC_Stantler.tools.0.labelNoLocation>Sharp Claw</PKC_Stantler.tools.0.labelNoLocation>
+  <PKC_Stantler.tools.1.label>Right Claw</PKC_Stantler.tools.1.label>
+  <PKC_Stantler.tools.1.labelNoLocation>Sharp Claw</PKC_Stantler.tools.1.labelNoLocation>
+  <PKC_Stantler.tools.2.label>Elemental Strike</PKC_Stantler.tools.2.label>
+  <PKC_Smeargle.label>Smeargle</PKC_Smeargle.label>
+  <PKC_Smeargle.description>[Normal-type | National Pokédex #235] Smeargle (Base Stat Total 250). Camp specialty: crafting.</PKC_Smeargle.description>
+  <PKC_Smeargle.tools.0.label>Left Claw</PKC_Smeargle.tools.0.label>
+  <PKC_Smeargle.tools.0.labelNoLocation>Sharp Claw</PKC_Smeargle.tools.0.labelNoLocation>
+  <PKC_Smeargle.tools.1.label>Right Claw</PKC_Smeargle.tools.1.label>
+  <PKC_Smeargle.tools.1.labelNoLocation>Sharp Claw</PKC_Smeargle.tools.1.labelNoLocation>
+  <PKC_Smeargle.tools.2.label>Elemental Strike</PKC_Smeargle.tools.2.label>
+  <PKC_Tyrogue.label>Tyrogue</PKC_Tyrogue.label>
+  <PKC_Tyrogue.description>[Fighting-type | National Pokédex #236] Tyrogue (Base Stat Total 210). Camp specialty: core combat.</PKC_Tyrogue.description>
+  <PKC_Tyrogue.tools.0.label>Left Claw</PKC_Tyrogue.tools.0.label>
+  <PKC_Tyrogue.tools.0.labelNoLocation>Sharp Claw</PKC_Tyrogue.tools.0.labelNoLocation>
+  <PKC_Tyrogue.tools.1.label>Right Claw</PKC_Tyrogue.tools.1.label>
+  <PKC_Tyrogue.tools.1.labelNoLocation>Sharp Claw</PKC_Tyrogue.tools.1.labelNoLocation>
+  <PKC_Tyrogue.tools.2.label>Elemental Strike</PKC_Tyrogue.tools.2.label>
+  <PKC_Hitmontop.label>Hitmontop</PKC_Hitmontop.label>
+  <PKC_Hitmontop.description>[Fighting-type | National Pokédex #237] Hitmontop (Base Stat Total 455). Camp specialty: core combat.</PKC_Hitmontop.description>
+  <PKC_Hitmontop.tools.0.label>Left Claw</PKC_Hitmontop.tools.0.label>
+  <PKC_Hitmontop.tools.0.labelNoLocation>Sharp Claw</PKC_Hitmontop.tools.0.labelNoLocation>
+  <PKC_Hitmontop.tools.1.label>Right Claw</PKC_Hitmontop.tools.1.label>
+  <PKC_Hitmontop.tools.1.labelNoLocation>Sharp Claw</PKC_Hitmontop.tools.1.labelNoLocation>
+  <PKC_Hitmontop.tools.2.label>Elemental Strike</PKC_Hitmontop.tools.2.label>
+  <PKC_Smoochum.label>Smoochum</PKC_Smoochum.label>
+  <PKC_Smoochum.description>[Ice/Psychic-type | National Pokédex #238] Smoochum (Base Stat Total 305). Camp specialty: cold storage.</PKC_Smoochum.description>
+  <PKC_Smoochum.tools.0.label>Left Claw</PKC_Smoochum.tools.0.label>
+  <PKC_Smoochum.tools.0.labelNoLocation>Sharp Claw</PKC_Smoochum.tools.0.labelNoLocation>
+  <PKC_Smoochum.tools.1.label>Right Claw</PKC_Smoochum.tools.1.label>
+  <PKC_Smoochum.tools.1.labelNoLocation>Sharp Claw</PKC_Smoochum.tools.1.labelNoLocation>
+  <PKC_Smoochum.tools.2.label>Elemental Strike</PKC_Smoochum.tools.2.label>
+  <PKC_Elekid.label>Elekid</PKC_Elekid.label>
+  <PKC_Elekid.description>[Electric-type | National Pokédex #239] Elekid (Base Stat Total 360). Camp specialty: power generation.</PKC_Elekid.description>
+  <PKC_Elekid.tools.0.label>Left Claw</PKC_Elekid.tools.0.label>
+  <PKC_Elekid.tools.0.labelNoLocation>Sharp Claw</PKC_Elekid.tools.0.labelNoLocation>
+  <PKC_Elekid.tools.1.label>Right Claw</PKC_Elekid.tools.1.label>
+  <PKC_Elekid.tools.1.labelNoLocation>Sharp Claw</PKC_Elekid.tools.1.labelNoLocation>
+  <PKC_Elekid.tools.2.label>Elemental Strike</PKC_Elekid.tools.2.label>
+  <PKC_Magby.label>Magby</PKC_Magby.label>
+  <PKC_Magby.description>[Fire-type | National Pokédex #240] Magby (Base Stat Total 365). Camp specialty: indoor heating.</PKC_Magby.description>
+  <PKC_Magby.tools.0.label>Left Claw</PKC_Magby.tools.0.label>
+  <PKC_Magby.tools.0.labelNoLocation>Sharp Claw</PKC_Magby.tools.0.labelNoLocation>
+  <PKC_Magby.tools.1.label>Right Claw</PKC_Magby.tools.1.label>
+  <PKC_Magby.tools.1.labelNoLocation>Sharp Claw</PKC_Magby.tools.1.labelNoLocation>
+  <PKC_Magby.tools.2.label>Elemental Strike</PKC_Magby.tools.2.label>
+  <PKC_Miltank.label>Miltank</PKC_Miltank.label>
+  <PKC_Miltank.description>[Normal-type | National Pokédex #241] Miltank (Base Stat Total 490). Camp specialty: medical care, cooking, and farming.</PKC_Miltank.description>
+  <PKC_Miltank.tools.0.label>Left Claw</PKC_Miltank.tools.0.label>
+  <PKC_Miltank.tools.0.labelNoLocation>Sharp Claw</PKC_Miltank.tools.0.labelNoLocation>
+  <PKC_Miltank.tools.1.label>Right Claw</PKC_Miltank.tools.1.label>
+  <PKC_Miltank.tools.1.labelNoLocation>Sharp Claw</PKC_Miltank.tools.1.labelNoLocation>
+  <PKC_Miltank.tools.2.label>Elemental Strike</PKC_Miltank.tools.2.label>
+  <PKC_Blissey.label>Blissey</PKC_Blissey.label>
+  <PKC_Blissey.description>[Normal-type | National Pokédex #242] Blissey (Base Stat Total 540). Camp specialty: medical care.</PKC_Blissey.description>
+  <PKC_Blissey.tools.0.label>Left Claw</PKC_Blissey.tools.0.label>
+  <PKC_Blissey.tools.0.labelNoLocation>Sharp Claw</PKC_Blissey.tools.0.labelNoLocation>
+  <PKC_Blissey.tools.1.label>Right Claw</PKC_Blissey.tools.1.label>
+  <PKC_Blissey.tools.1.labelNoLocation>Sharp Claw</PKC_Blissey.tools.1.labelNoLocation>
+  <PKC_Blissey.tools.2.label>Elemental Strike</PKC_Blissey.tools.2.label>
+  <PKC_Raikou.label>Raikou</PKC_Raikou.label>
+  <PKC_Raikou.description>[传说宝可梦】【电-type | National Pokédex #243] Raikou (Base Stat Total 580). Camp specialty: power generation.</PKC_Raikou.description>
+  <PKC_Raikou.tools.0.label>Left Claw</PKC_Raikou.tools.0.label>
+  <PKC_Raikou.tools.0.labelNoLocation>Sharp Claw</PKC_Raikou.tools.0.labelNoLocation>
+  <PKC_Raikou.tools.1.label>Right Claw</PKC_Raikou.tools.1.label>
+  <PKC_Raikou.tools.1.labelNoLocation>Sharp Claw</PKC_Raikou.tools.1.labelNoLocation>
+  <PKC_Raikou.tools.2.label>Elemental Strike</PKC_Raikou.tools.2.label>
+  <PKC_Entei.label>Entei</PKC_Entei.label>
+  <PKC_Entei.description>[传说宝可梦】【火-type | National Pokédex #244] Entei (Base Stat Total 580). Camp specialty: indoor heating.</PKC_Entei.description>
+  <PKC_Entei.tools.0.label>Left Claw</PKC_Entei.tools.0.label>
+  <PKC_Entei.tools.0.labelNoLocation>Sharp Claw</PKC_Entei.tools.0.labelNoLocation>
+  <PKC_Entei.tools.1.label>Right Claw</PKC_Entei.tools.1.label>
+  <PKC_Entei.tools.1.labelNoLocation>Sharp Claw</PKC_Entei.tools.1.labelNoLocation>
+  <PKC_Entei.tools.2.label>Elemental Strike</PKC_Entei.tools.2.label>
+  <PKC_Suicune.label>Suicune</PKC_Suicune.label>
+  <PKC_Suicune.description>[传说宝可梦】【水-type | National Pokédex #245] Suicune (Base Stat Total 580). Camp specialty: water suppression and firefighting.</PKC_Suicune.description>
+  <PKC_Suicune.tools.0.label>Left Claw</PKC_Suicune.tools.0.label>
+  <PKC_Suicune.tools.0.labelNoLocation>Sharp Claw</PKC_Suicune.tools.0.labelNoLocation>
+  <PKC_Suicune.tools.1.label>Right Claw</PKC_Suicune.tools.1.label>
+  <PKC_Suicune.tools.1.labelNoLocation>Sharp Claw</PKC_Suicune.tools.1.labelNoLocation>
+  <PKC_Suicune.tools.2.label>Elemental Strike</PKC_Suicune.tools.2.label>
+  <PKC_Larvitar.label>Larvitar</PKC_Larvitar.label>
+  <PKC_Larvitar.description>[Rock/Ground-type | National Pokédex #246] Larvitar (Base Stat Total 300). Camp specialty: heavy guard.</PKC_Larvitar.description>
+  <PKC_Larvitar.tools.0.label>Left Claw</PKC_Larvitar.tools.0.label>
+  <PKC_Larvitar.tools.0.labelNoLocation>Sharp Claw</PKC_Larvitar.tools.0.labelNoLocation>
+  <PKC_Larvitar.tools.1.label>Right Claw</PKC_Larvitar.tools.1.label>
+  <PKC_Larvitar.tools.1.labelNoLocation>Sharp Claw</PKC_Larvitar.tools.1.labelNoLocation>
+  <PKC_Larvitar.tools.2.label>Elemental Strike</PKC_Larvitar.tools.2.label>
+  <PKC_Pupitar.label>Pupitar</PKC_Pupitar.label>
+  <PKC_Pupitar.description>[Rock/Ground-type | National Pokédex #247] Pupitar (Base Stat Total 410). Camp specialty: heavy guard.</PKC_Pupitar.description>
+  <PKC_Pupitar.tools.0.label>Left Claw</PKC_Pupitar.tools.0.label>
+  <PKC_Pupitar.tools.0.labelNoLocation>Sharp Claw</PKC_Pupitar.tools.0.labelNoLocation>
+  <PKC_Pupitar.tools.1.label>Right Claw</PKC_Pupitar.tools.1.label>
+  <PKC_Pupitar.tools.1.labelNoLocation>Sharp Claw</PKC_Pupitar.tools.1.labelNoLocation>
+  <PKC_Pupitar.tools.2.label>Elemental Strike</PKC_Pupitar.tools.2.label>
+  <PKC_Tyranitar.label>Tyranitar</PKC_Tyranitar.label>
+  <PKC_Tyranitar.description>[Rock/Dark-type | National Pokédex #248] Tyranitar (Base Stat Total 600). Camp specialty: heavy guard.</PKC_Tyranitar.description>
+  <PKC_Tyranitar.tools.0.label>Left Claw</PKC_Tyranitar.tools.0.label>
+  <PKC_Tyranitar.tools.0.labelNoLocation>Sharp Claw</PKC_Tyranitar.tools.0.labelNoLocation>
+  <PKC_Tyranitar.tools.1.label>Right Claw</PKC_Tyranitar.tools.1.label>
+  <PKC_Tyranitar.tools.1.labelNoLocation>Sharp Claw</PKC_Tyranitar.tools.1.labelNoLocation>
+  <PKC_Tyranitar.tools.2.label>Elemental Strike</PKC_Tyranitar.tools.2.label>
+  <PKC_Lugia.label>Lugia</PKC_Lugia.label>
+  <PKC_Lugia.description>[传说宝可梦】【超能力/Flying-type | National Pokédex #249] Lugia (Base Stat Total 680). Camp specialty: fishing.</PKC_Lugia.description>
+  <PKC_Lugia.tools.0.label>Left Claw</PKC_Lugia.tools.0.label>
+  <PKC_Lugia.tools.0.labelNoLocation>Sharp Claw</PKC_Lugia.tools.0.labelNoLocation>
+  <PKC_Lugia.tools.1.label>Right Claw</PKC_Lugia.tools.1.label>
+  <PKC_Lugia.tools.1.labelNoLocation>Sharp Claw</PKC_Lugia.tools.1.labelNoLocation>
+  <PKC_Lugia.tools.2.label>Elemental Strike</PKC_Lugia.tools.2.label>
+  <PKC_HoOh.label>Ho-Oh</PKC_HoOh.label>
+  <PKC_HoOh.description>[传说宝可梦】【火/Flying-type | National Pokédex #250] Ho-Oh (Base Stat Total 680). Camp specialty: indoor heating.</PKC_HoOh.description>
+  <PKC_HoOh.tools.0.label>Left Claw</PKC_HoOh.tools.0.label>
+  <PKC_HoOh.tools.0.labelNoLocation>Sharp Claw</PKC_HoOh.tools.0.labelNoLocation>
+  <PKC_HoOh.tools.1.label>Right Claw</PKC_HoOh.tools.1.label>
+  <PKC_HoOh.tools.1.labelNoLocation>Sharp Claw</PKC_HoOh.tools.1.labelNoLocation>
+  <PKC_HoOh.tools.2.label>Elemental Strike</PKC_HoOh.tools.2.label>
+  <PKC_Celebi.label>Celebi</PKC_Celebi.label>
+  <PKC_Celebi.description>[幻之宝可梦】【超能力/Grass-type | National Pokédex #251] Celebi (Base Stat Total 600). Camp specialty: medical care and farming catalyst.</PKC_Celebi.description>
+  <PKC_Celebi.tools.0.label>Left Claw</PKC_Celebi.tools.0.label>
+  <PKC_Celebi.tools.0.labelNoLocation>Sharp Claw</PKC_Celebi.tools.0.labelNoLocation>
+  <PKC_Celebi.tools.1.label>Right Claw</PKC_Celebi.tools.1.label>
+  <PKC_Celebi.tools.1.labelNoLocation>Sharp Claw</PKC_Celebi.tools.1.labelNoLocation>
+  <PKC_Celebi.tools.2.label>Elemental Strike</PKC_Celebi.tools.2.label>
+</LanguageData>
